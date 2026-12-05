@@ -1,9 +1,9 @@
 name: Actualizar documentos públicos CNDC/ANC
 
 on:
-  schedule:
-    # Cada 4 horas extrae textos pendientes (la carga inicial lleva varios días).
-    - cron: "17 */4 * * *"
+  # Programación suspendida: el sitio de la CNDC responde HTTP 403 a los servidores de GitHub.
+  # schedule:
+  #   - cron: "17 */4 * * *"
   workflow_dispatch:
     inputs:
       paginas:
