@@ -1,0 +1,381 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
+  "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+<html lang="es" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# sioc: http://rdfs.org/sioc/ns# sioct: http://rdfs.org/sioc/types# skos: http://www.w3.org/2004/02/skos/core# xsd: http://www.w3.org/2001/XMLSchema#">
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="Generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="shortcut icon" href="https://cndc.produccion.gob.ar/sites/all/themes/cndcv2/favicon.ico" type="image/vnd.microsoft.icon" />
+  <title>Buscador de Dictámenes y Resoluciones | CNDC Buscador</title>
+  <style>
+@import url("https://cndc.produccion.gob.ar/modules/system/system.base.css?r8r1z7");
+</style>
+<style>
+@import url("https://cndc.produccion.gob.ar/sites/all/modules/jquery_update/replace/ui/themes/base/minified/jquery.ui.core.min.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/modules/jquery_update/replace/ui/themes/base/minified/jquery.ui.theme.min.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/modules/jquery_update/replace/ui/themes/base/minified/jquery.ui.datepicker.min.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/modules/date/date_popup/themes/jquery.timeentry.css?r8r1z7");
+</style>
+<style>
+@import url("https://cndc.produccion.gob.ar/sites/all/modules/date/date_api/date.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/modules/date/date_popup/themes/datepicker.1.7.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/modules/field/theme/field.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/modules/node/node.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/modules/views/css/views.css?r8r1z7");
+</style>
+<style>
+@import url("https://cndc.produccion.gob.ar/sites/all/modules/ctools/css/ctools.css?r8r1z7");
+</style>
+<link type="text/css" rel="stylesheet" href="//cdn.jsdelivr.net/bootstrap/3.3.5/css/bootstrap.css" media="all" />
+<style>
+@import url("https://cndc.produccion.gob.ar/sites/all/themes/bootstrap/css/3.3.7/overrides.min.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/themes/cndcv2/css/roboto-fontface.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/themes/cndcv2/css/bootstrap.min.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/themes/cndcv2/css/droid-serif.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/themes/cndcv2/css/font-awesome.min.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/themes/cndcv2/css/poncho.min.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/themes/cndcv2/css/palta.css?r8r1z7");
+@import url("https://cndc.produccion.gob.ar/sites/all/themes/cndcv2/css/style.css?r8r1z7");
+</style>
+  <!-- <link href="sites/all/themes/cndc/css/roboto-fontface.css" rel="stylesheet">
+  <link href="sites/all/themes/cndc/css/bootstrap.css" rel="stylesheet">
+  <link href="sites/all/themes/cndc/css/droid-serif.css" rel="stylesheet">
+  <link href="sites/all/themes/cndc/css/font-awesome.min.css" rel="stylesheet">
+  <link href="sites/all/themes/cndc/css/poncho.css" rel="stylesheet"> -->
+  <!-- HTML5 element support for IE6-8 -->
+  <!--[if lt IE 9]>
+    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+  <![endif]-->
+  <script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>window.jQuery || document.write("<script src='/sites/all/modules/jquery_update/replace/jquery/1.10/jquery.min.js'>\x3C/script>")</script>
+<script src="https://cndc.produccion.gob.ar/misc/jquery.once.js?v=1.2"></script>
+<script src="https://cndc.produccion.gob.ar/misc/drupal.js?r8r1z7"></script>
+<script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.2/jquery-ui.min.js"></script>
+<script>window.jQuery.ui || document.write("<script src='/sites/all/modules/jquery_update/replace/ui/ui/minified/jquery-ui.min.js'>\x3C/script>")</script>
+<script src="https://cndc.produccion.gob.ar/modules/locale/locale.datepicker.js?v=1.10.2"></script>
+<script src="https://cndc.produccion.gob.ar/sites/all/modules/date/date_popup/jquery.timeentry.pack.js?v=1.4.7"></script>
+<script src="//cdn.jsdelivr.net/bootstrap/3.3.5/js/bootstrap.js"></script>
+<script src="https://cndc.produccion.gob.ar/sites/default/files/languages/es_c32Rr3b9qOwUl-n8HDf1JFaIjPGUUrv77zUYt1dhja4.js?r8r1z7"></script>
+<script src="https://cndc.produccion.gob.ar/sites/all/modules/better_exposed_filters/better_exposed_filters.js?r8r1z7"></script>
+<script src="https://cndc.produccion.gob.ar/sites/all/modules/date/date_popup/date_popup.js?r8r1z7"></script>
+<script>jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"cndcv2","theme_token":"ZWSK2GhNsoEKgEZp3xE2ikQa1WS-Lq03varJioivhn8","js":{"sites\/all\/themes\/bootstrap\/js\/bootstrap.js":1,"\/\/ajax.googleapis.com\/ajax\/libs\/jquery\/1.10.2\/jquery.min.js":1,"0":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"\/\/ajax.googleapis.com\/ajax\/libs\/jqueryui\/1.10.2\/jquery-ui.min.js":1,"1":1,"modules\/locale\/locale.datepicker.js":1,"sites\/all\/modules\/date\/date_popup\/jquery.timeentry.pack.js":1,"\/\/cdn.jsdelivr.net\/bootstrap\/3.3.5\/js\/bootstrap.js":1,"public:\/\/languages\/es_c32Rr3b9qOwUl-n8HDf1JFaIjPGUUrv77zUYt1dhja4.js":1,"sites\/all\/modules\/better_exposed_filters\/better_exposed_filters.js":1,"sites\/all\/modules\/date\/date_popup\/date_popup.js":1},"css":{"modules\/system\/system.base.css":1,"misc\/ui\/jquery.ui.core.css":1,"misc\/ui\/jquery.ui.theme.css":1,"misc\/ui\/jquery.ui.datepicker.css":1,"sites\/all\/modules\/date\/date_popup\/themes\/jquery.timeentry.css":1,"sites\/all\/modules\/date\/date_api\/date.css":1,"sites\/all\/modules\/date\/date_popup\/themes\/datepicker.1.7.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"\/\/cdn.jsdelivr.net\/bootstrap\/3.3.5\/css\/bootstrap.css":1,"sites\/all\/themes\/bootstrap\/css\/3.3.7\/overrides.min.css":1,"sites\/all\/themes\/cndcv2\/css\/roboto-fontface.css":1,"sites\/all\/themes\/cndcv2\/css\/bootstrap.min.css":1,"sites\/all\/themes\/cndcv2\/css\/droid-serif.css":1,"sites\/all\/themes\/cndcv2\/css\/font-awesome.min.css":1,"sites\/all\/themes\/cndcv2\/css\/poncho.min.css":1,"sites\/all\/themes\/cndcv2\/css\/palta.css":1,"sites\/all\/themes\/cndcv2\/css\/style.css":1}},"better_exposed_filters":{"datepicker":false,"slider":false,"settings":[],"autosubmit":false,"views":{"buscador_simple":{"displays":{"page":{"filters":{"body_value":{"required":false},"field_fecha_value":{"required":false},"field_tipo_de_documento_tid":{"required":false}}}}}}},"jquery":{"ui":{"datepicker":{"isRTL":false,"firstDay":"1"}}},"datePopup":{"edit-field-fecha-value-min-datepicker-popup-0":{"func":"datepicker","settings":{"changeMonth":true,"changeYear":true,"autoPopUp":"focus","closeAtTop":false,"speed":"immediate","firstDay":1,"dateFormat":"mm\/dd\/yy","yearRange":"-46:+0","fromTo":false,"defaultDate":"0y"}},"edit-field-fecha-value-max-datepicker-popup-0":{"func":"datepicker","settings":{"changeMonth":true,"changeYear":true,"autoPopUp":"focus","closeAtTop":false,"speed":"immediate","firstDay":1,"dateFormat":"mm\/dd\/yy","yearRange":"-46:+0","fromTo":false,"defaultDate":"0y"}}},"urlIsAjaxTrusted":{"\/buscador":true},"bootstrap":{"anchorsFix":"0","anchorsSmoothScrolling":"0","formHasError":1,"popoverEnabled":"1","popoverOptions":{"animation":1,"html":0,"placement":"right","selector":"","trigger":"click","triggerAutoclose":1,"title":"","content":"","delay":0,"container":"body"},"tooltipEnabled":"1","tooltipOptions":{"animation":1,"html":0,"placement":"auto left","selector":"","trigger":"hover focus","delay":0,"container":"body"}}});</script>
+</head>
+<body class="html front not-logged-in no-sidebars page-buscador" >
+  
+
+  <!-- <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Pasar al contenido principal</a>
+  </div> -->
+    <header>
+
+
+      <nav class="navbar navbar-top navbar-default" role="navigation">
+        <div class="container">
+          <div>
+            <div class="navbar-header">
+              <a class="navbar-brand" href="/proyectos/argentina/">
+                
+                <img alt="Brand" src="/sites/all/themes/cndcv2/img/logoMinisterio.png" height="50">
+                <h1 class="sr-only">Argentina.gob.ar <small>Presidencia de la Nación</small></h1>
+              </a>
+              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbarMobileCollapse" aria-expanded="false">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarMobileCollapse" aria-expanded="false">
+              <nav role="navigation">
+                                  <ul class="menu nav navbar-nav"><li class="first leaf active"><a href="/" title="" class="active">Dictámenes y Resoluciones</a></li>
+<li class="last leaf"><a href="/fallos" title="">Fallos</a></li>
+</ul>                                                                
+              </nav>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+<div class="main-container container">
+
+  <header role="banner" id="page-header">
+    
+      </header> <!-- /#page-header -->
+
+  <div class="row">
+
+    
+    <section  class="col-sm-12">
+                      <a id="main-content"></a>
+                    <h1 class="page-header">Buscador de Dictámenes y Resoluciones</h1>
+                                                        
+        <div class="region region-content">
+    <section id="block-system-main" class="block block-system clearfix">
+
+      
+  <div class="view view-buscador-simple view-id-buscador_simple view-display-id-page view-dom-id-fc9eb229de53791751c039fb023c449a">
+            <div class="view-header">
+      <div class="text-right cndc-buscador-avanzado-link"><a href="/buscadoravanzado"><i class="fa fa-search" aria-hidden="true"></i> Buscador Avanzado</a></div>
+<script>
+<!--//--><![CDATA[// ><!--
+if(typeof($) == 'undefined'){ var $ = jQuery; }
+//--><!]]>
+</script>    </div>
+  
+      <div class="view-filters">
+      <form action="/buscador" method="get" id="views-exposed-form-buscador-simple-page" accept-charset="UTF-8"><div><div class="views-exposed-form">
+  <div class="views-exposed-widgets clearfix">
+          <div id="edit-body-value-wrapper" class="views-exposed-widget views-widget-filter-body_value">
+                  <label for="edit-body-value">
+            Palabras Clave          </label>
+                        <div class="views-widget">
+          <div class="form-item form-item-body-value form-type-textfield form-group"><input class="form-control form-text" type="text" id="edit-body-value" name="body_value" value="" size="30" maxlength="128" /></div>        </div>
+                  <div class="description">
+            Se puede buscar por: N° de Dictamen o Resolución, Empresa involucrada o Mercado económico, Tipo de Conducta o Concentración          </div>
+              </div>
+          <div id="edit-field-fecha-value-wrapper" class="views-exposed-widget views-widget-filter-field_fecha_value">
+                  <label for="edit-field-fecha-value">
+            Fecha          </label>
+                        <div class="views-widget">
+          <div id="edit-field-fecha-value-min-wrapper"><div id="edit-field-fecha-value-min-inside-wrapper"><div  class="container-inline-date"><div class="form-item form-item-field-fecha-value-min form-type-date-popup form-group"> <label class="control-label" for="edit-field-fecha-value-min">Fecha de inicio</label>
+<div id="edit-field-fecha-value-min"  class="date-padding clearfix"><div class="form-item form-item-field-fecha-value-min-date form-type-textfield form-group"><input class="form-control form-text" title=" Por ejemplo, 12/05/2026" data-toggle="tooltip" type="text" id="edit-field-fecha-value-min-datepicker-popup-0" name="field_fecha_value[min][date]" value="" size="20" maxlength="30" /> <label class="control-label element-invisible" for="edit-field-fecha-value-min-datepicker-popup-0">Fecha</label>
+</div></div></div></div></div></div><div id="edit-field-fecha-value-max-wrapper"><div id="edit-field-fecha-value-max-inside-wrapper"><div  class="container-inline-date"><div class="form-item form-item-field-fecha-value-max form-type-date-popup form-group"> <label class="control-label" for="edit-field-fecha-value-max">Fecha final</label>
+<div id="edit-field-fecha-value-max"  class="date-padding clearfix"><div class="form-item form-item-field-fecha-value-max-date form-type-textfield form-group"><input class="form-control form-text" title=" Por ejemplo, 12/05/2026" data-toggle="tooltip" type="text" id="edit-field-fecha-value-max-datepicker-popup-0" name="field_fecha_value[max][date]" value="" size="20" maxlength="30" /> <label class="control-label element-invisible" for="edit-field-fecha-value-max-datepicker-popup-0">Fecha</label>
+</div></div></div></div></div></div>        </div>
+              </div>
+          <div id="edit-field-tipo-de-documento-tid-wrapper" class="views-exposed-widget views-widget-filter-field_tipo_de_documento_tid">
+                  <label for="edit-field-tipo-de-documento-tid">
+            Tipo de Documento          </label>
+                        <div class="views-widget">
+          <div class="form-item form-item-field-tipo-de-documento-tid form-type-select form-group"><div class="form-control form-checkboxes bef-select-as-checkboxes"><div class="bef-checkboxes"><div class="form-item form-item-edit-field-tipo-de-documento-tid-1 form-type-bef-checkbox form-group"><input type="checkbox" name="field_tipo_de_documento_tid[]" id="edit-field-tipo-de-documento-tid-1" value="1"  class="form-control" /> <label class='option' for='edit-field-tipo-de-documento-tid-1'>Concentraciones</label></div><div class="form-item form-item-edit-field-tipo-de-documento-tid-3 form-type-bef-checkbox form-group"><input type="checkbox" name="field_tipo_de_documento_tid[]" id="edit-field-tipo-de-documento-tid-3" value="3" checked="checked"  class="form-control" /> <label class='option' for='edit-field-tipo-de-documento-tid-3'>Conductas</label></div><div class="form-item form-item-edit-field-tipo-de-documento-tid-5 form-type-bef-checkbox form-group"><input type="checkbox" name="field_tipo_de_documento_tid[]" id="edit-field-tipo-de-documento-tid-5" value="5"  class="form-control" /> <label class='option' for='edit-field-tipo-de-documento-tid-5'>Investigaciones de Mercado</label></div><div class="form-item form-item-edit-field-tipo-de-documento-tid-2 form-type-bef-checkbox form-group"><input type="checkbox" name="field_tipo_de_documento_tid[]" id="edit-field-tipo-de-documento-tid-2" value="2"  class="form-control" /> <label class='option' for='edit-field-tipo-de-documento-tid-2'>OPI</label></div></div></div></div>        </div>
+              </div>
+                    <div class="views-exposed-widget views-submit-button">
+      <button type="submit" id="edit-submit-buscador-simple" name="" value="Aplicar" class="btn btn-info form-submit">Aplicar</button>
+    </div>
+      </div>
+</div>
+</div></form>    </div>
+  
+  
+      <div class="view-content">
+      <div class="table-responsive">
+<table class="views-table cols-6 table table-hover" >
+         <thead>
+      <tr>
+                  <th class="views-field views-field-title" >
+                      </th>
+                  <th class="views-field views-field-field-archivo" >
+            <a href="/buscador?body_value=&amp;field_tipo_de_documento_tid%5B0%5D=3&amp;page=154&amp;field_fecha_value%5Bmin%5D&amp;field_fecha_value%5Bmax%5D&amp;order=field_archivo&amp;sort=asc" title="ordenar por Archivo" class="active">Archivo</a>          </th>
+                  <th class="views-field views-field-field-dictamen" >
+            Dictamen          </th>
+                  <th class="views-field views-field-field-resoluci-n" >
+            Resolución          </th>
+                  <th class="views-field views-field-field-fecha col-md-2" >
+            Fecha          </th>
+                  <th class="views-field views-field-field-tipo-de-documento" >
+            Tipo          </th>
+              </tr>
+    </thead>
+    <tbody>
+          <tr class="odd views-row-first">
+                  <td class="views-field views-field-title" >
+            <a href="/node/17">COOPERATIVA DE PROVISION DE SERVICIOS ELECTRICOS, OBRAS Y DE SERVICIOS PUBLICOS, ASISTENCIALES Y CREDITOS, VIVIENDA Y CONSUMO DE TRENQUE LAUQUEN	ASOCIACION SUREÑA DE EMPRESAS DE POMPAS FUNEBRES DE LA PROV. DE BUENOS AIRES.</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/10.pdf" type="application/pdf; length=1195192">10.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            10          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            703          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-12-18T00:00:00-03:00">18-12-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title" >
+            <a href="/node/16">Microsules Argentina S.A.	Cooper Argentina Saac</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/9.pdf" type="application/pdf; length=797016">9.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            9          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            699          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-01-18T00:00:00-03:00">18-01-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title" >
+            <a href="/node/15">ASOCIACIÓN ARGENTINA DE PRODUCTORES DE HUEVOS Conducta 41</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/8.pdf" type="application/pdf; length=2609577">8.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            8          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            633          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-12-04T00:00:00-03:00">04-12-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title" >
+            <a href="/node/14">CAMARA DEL FLETE AL INSTANTE	FLETES SALTA S.A CONDUCTA 2</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/7.pdf" type="application/pdf; length=695793">7.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            7          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            620          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-12-01T00:00:00-03:00">01-12-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title" >
+            <a href="/node/13">LA PLATENSE S.A.	EOLO S.A.	 Conducta 6</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/6.pdf" type="application/pdf; length=598640">6.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            6          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            574          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-11-24T00:00:00-03:00">24-11-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title" >
+            <a href="/node/12">(COND 26) ACINDAR IND ARG DE ACEROS SA C/ESTABLECIMIENTO ALTOS HORNOS ZAPLA</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/C26.pdf" type="application/pdf; length=5007232">C26.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            80          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            88          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1986-05-26T00:00:00-03:00">26-05-1986</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title" >
+            <a href="/node/11">CÁMARA INMOBILIARIA ARGENTINA	 Conducta 14</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/4.pdf" type="application/pdf; length=452572">4.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            4          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            325          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-08-28T00:00:00-03:00">28-08-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title" >
+            <a href="/node/10">SORENSEN Y CIA S.R.L.	TIBONI Y CIA S.R.L. Conducta 17</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/3_0.pdf" type="application/pdf; length=1013093">3.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            3          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            302          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-08-26T00:00:00-03:00">26-08-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title" >
+            <a href="/node/8">ASOCIACIÓN MUTUAL DE SUPERVISORES FERROVIARIOS	JUAN IGNACIO BORCHEX y OSCAR REMO DOS REIS Cond 10</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/2.pdf" type="application/pdf; length=417282">2.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            2          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            257          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-08-10T00:00:00-03:00">10-08-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+          <tr class="even views-row-last">
+                  <td class="views-field views-field-title" >
+            <a href="/node/7">INSTITUTO SUPERIOR MARIANO MORENO	INSTITUTO DE ESTUDIOS SUPERIORES Conducta 131</a>          </td>
+                  <td class="views-field views-field-field-archivo" >
+            <span class="file"><img class="file-icon" alt="Icono PDF" title="application/pdf" src="/modules/file/icons/application-pdf.png" /> <a href="https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/1.pdf" type="application/pdf; length=136333">1.pdf</a></span>          </td>
+                  <td class="views-field views-field-field-dictamen" >
+            1          </td>
+                  <td class="views-field views-field-field-resoluci-n" >
+            2582          </td>
+                  <td class="views-field views-field-field-fecha" >
+            <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="1981-03-26T00:00:00-03:00">26-03-1981</span>          </td>
+                  <td class="views-field views-field-field-tipo-de-documento" >
+            Conductas          </td>
+              </tr>
+      </tbody>
+</table>
+  </div>
+    </div>
+  
+      <div class="text-center"><ul class="pagination"><li class="pager-first"><a href="/buscador?body_value=&amp;field_tipo_de_documento_tid%5B0%5D=3">«</a></li>
+<li class="prev"><a href="/buscador?body_value=&amp;field_tipo_de_documento_tid%5B0%5D=3&amp;page=153">‹</a></li>
+<li class="pager-ellipsis disabled"><span>…</span></li>
+</ul></div>  
+  
+  
+  
+  
+</div>
+</section>
+  </div>
+    </section>
+
+    
+  </div>
+</div>
+<!--
+<footer class="main-footer bg-primary">
+
+<div class="container aligner">
+<div class="row">
+      <div class="col-sm-6">
+        <img class="image-responsive" src="/sites/all/themes/cndcv2/img/logoMinisterioBlanco.png" alt="Ministerio de Producción">
+      </div>
+      <div class="col-sm-6 text-right">
+        <p class="text-muted small">Los contenidos de Produccion.gob.ar están licenciados bajo <a href="https://creativecommons.org/licenses/by/2.5/ar/">Creative Commons Reconocimiento 2.5 Argentina License</a></p>
+      </div>
+    </div>
+    </div>
+  </footer>  
+-->
+<footer class="main-footer bg-primary" style="">
+    <div class="container">
+      <div class="col-sm-12">
+        <img class="image-responsive" src="/sites/all/themes/cndcv2/img/logoMinisterioBlanco.png" alt="Ministerio de Producción">
+      </div>
+    </div>
+    <div class="container aligner">
+      <div class="col-sm-6">
+        <p class="text-muted small">Los contenidos de Produccion.gob.ar están licenciados bajo <a href="https://creativecommons.org/licenses/by/2.5/ar/">Creative Commons Reconocimiento 2.5 Argentina License</a></p>
+      </div>
+      <div class="col-sm-6 text-right">
+        <p class="text-muted small">2017 | Ministerio de Producción | Hipólito Yrigoyen 250 | (C1086AAB)<br/>CABA | Tel. 0800.333.7963</p>
+      </div>
+    </div>
+  </footer>
+
+
+<script src="/sites/all/themes/cndcv2/js/main.js"></script>
+  <script src="https://cndc.produccion.gob.ar/sites/all/themes/bootstrap/js/bootstrap.js?r8r1z7"></script>
+
+</body>
+</html>

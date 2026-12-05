@@ -1,0 +1,78 @@
+name: Actualizar documentos públicos CNDC/ANC
+
+on:
+  schedule:
+    # Cada 4 horas extrae textos pendientes (la carga inicial lleva varios días).
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      paginas:
+        description: "Prueba: solo las N primeras páginas por tipo (vacío = todas)"
+        required: false
+        default: ""
+      max_textos:
+        description: "Máximo de textos a extraer en esta corrida"
+        required: false
+        default: "400"
+      listar:
+        description: "Recorrer el buscador para actualizar el índice (si/no)"
+        required: false
+        default: "si"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa
+          pip install -q requests beautifulsoup4
+
+      - name: Decidir si se recorre el buscador
+        id: plan
+        run: |
+          LISTAR=no
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            LISTAR="${{ github.event.inputs.listar }}"
+          elif [ ! -f datos/indice.csv ]; then
+            LISTAR=si
+          elif [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" -lt 4 ]; then
+            # Una vez por semana (lunes) se recorre el buscador completo.
+            LISTAR=si
+          fi
+          echo "listar=$LISTAR" >> "$GITHUB_OUTPUT"
+
+      - name: Recorrer el buscador de la CNDC
+        if: steps.plan.outputs.listar == 'si'
+        run: |
+          ARGS="--listar"
+          if [ -n "${{ github.event.inputs.paginas }}" ]; then ARGS="$ARGS --paginas ${{ github.event.inputs.paginas }}"; fi
+          python scripts/actualizar.py $ARGS
+
+      - name: Extraer textos pendientes
+        run: |
+          MAX="${{ github.event.inputs.max_textos }}"
+          python scripts/actualizar.py --textos --max "${MAX:-400}" --minutos 280
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "actualizador-automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git add datos texto
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -q -m "Actualización automática $(date -u +%Y-%m-%d\ %H:%M) UTC"
+            git push
+          fi
