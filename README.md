@@ -24,7 +24,7 @@ Los PDF no se copian, para no duplicar los archivos oficiales y para mantener el
 - Los documentos de un mismo expediente (dictamen, resolución, sentencia) se vinculan por `expediente`, no se fusionan.
 - 129 fallos que el buscador lista como documentos sin tipo y sin PDF se fusionaron con la fila correspondiente de la sección de fallos (`fuentes` indica ambos orígenes).
 - Si dos registros enlazan un PDF idéntico (mismo `sha1`), el texto se guarda una sola vez y el otro queda como `duplicado_de:<id>`, con una `nota`. Caso detectado: CONC 1985 (Newsan) enlaza el PDF de CONC 1983 (Amber Equityco); el documento de CONC 1985 no está publicado.
-- Los buscadores temáticos de argentina.gob.ar se cruzaron con el índice por URL y por nombre de archivo: de 554 PDF enlazados, 195 ya estaban (se les sumó la fuente y los datos de la tabla en `datos_anc`) y 359 son documentos nuevos. De estos, 316 comparten expediente con documentos ya indexados y quedan vinculados por `expediente`; al extraer el texto, los que resulten idénticos por `sha1` quedan marcados como `duplicado_de`.
+- Los buscadores temáticos de argentina.gob.ar se cruzaron con el índice por URL y por nombre de archivo: de 554 PDF enlazados, 195 ya estaban (se les sumó la fuente y los datos de la tabla en `datos_anc`) y 359 son documentos nuevos. De estos, 316 comparten expediente con documentos ya indexados y quedan vinculados por `expediente`; al extraer el texto, 33 resultaron idénticos por `sha1` a documentos ya indexados y quedaron marcados como `duplicado_de` (sin texto repetido). Dos enlaces del buscador de argentina.gob.ar devuelven error 404 (`metodo_texto = error_descarga`).
 - Se excluyó una entrada ajena al sitio cargada en el buscador ("Sektor Pertanian Indonesia").
 
 ## Cómo buscar

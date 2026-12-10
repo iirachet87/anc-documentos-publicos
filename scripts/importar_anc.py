@@ -47,6 +47,13 @@ def slug(u: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", norm_archivo(u.rsplit(".", 1)[0]) or "doc").strip("-")[:70]
 
 
+def titulo_detalle(det: dict) -> str:
+    if det.get("titulo"):
+        return det["titulo"]
+    m = re.search(r"Autoridad Nacional de la Competencia (.+?) (?:Jurisprudencia de la CNDC|Compartir en redes)", det.get("texto", ""))
+    return m.group(1).strip() if m else ""
+
+
 def datos_fila(tabla: str, cols: list[str], celdas: list[str]) -> str:
     pares = [f"{c}: {v}" for c, v in zip(cols, celdas) if c and v and not c.lower().startswith("acci")]
     return f"{tabla} ({'; '.join(pares)})"
@@ -72,6 +79,8 @@ def main(ruta: str) -> None:
         else:
             fid = f"anc-{slug(pdf)}"
             fila = indice.get(fid)
+            if fila is not None and fila.get("caratula", "").startswith("ver más"):
+                fila["caratula"] = caratula
             if fila is None:
                 fila = {"id": fid, "tipo": TIPO_POR_TABLA[tabla], "caratula": caratula, "dictamen": "", "resolucion": "",
                         "fecha": fecha, "pdf_url": pdf, "pdf_bytes": "", "actualizado": hoy, "fuentes": ""}
@@ -81,6 +90,8 @@ def main(ruta: str) -> None:
                 stats["nuevos"] += 1
             else:
                 stats["existentes"] += 1
+        if (fila.get("caratula") or "").startswith("ver más") and not caratula.startswith("ver más"):
+            fila["caratula"] = caratula
         fuentes = [x for x in (fila.get("fuentes") or "").split("; ") if x]
         if fuente not in fuentes:
             fuentes.append(fuente)
@@ -109,8 +120,9 @@ def main(ruta: str) -> None:
             if tabla == "investigaciones_mercado" and len(celdas) >= 3:
                 caratula = f"({celdas[2]}) Investigación de mercado: {celdas[1]}"
             if tabla == "jurisprudencia":
-                titulos = [d["detalle"].get(e, {}).get("titulo", "") for e in f["enlaces"]]
-                caratula = next((x for x in titulos if x), caratula)
+                titulos = [titulo_detalle(d["detalle"].get(e, {})) for e in f["enlaces"]]
+                base = next((x for x in titulos if x), "Sentencia")
+                caratula = f"{base} ({celdas[0]}; {celdas[4]}; {celdas[5]})" if len(celdas) >= 6 else base
             if not pdfs:
                 stats["sin_pdf"] += 1
                 continue

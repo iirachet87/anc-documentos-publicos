@@ -1,0 +1,3346 @@
+# Boletín de Jurisprudencia Judicial Tercera edición
+# Tipo: boletines_jurisprudencia | Dictamen:  | Resolución:  | Fecha: 
+# PDF oficial: https://www.argentina.gob.ar/sites/default/files/boletin_de_jurisprudencia_dgeeyl_3raed.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+         AUTORIDAD NACIONAL
+          DE LA COMPETENCIA
+
+
+
+
+BOLETÍN DE JURISPRUDENCIA JUDICIAL
+
+
+
+
+           TERCERA EDICIÓN
+             JUNIO DE 2026
+                                   Dirección General de Estudios Económicos y Legales
+
+
+
+
+ÍNDICE
+
+1. CONCENTRACIONES ECONÓMICAS                                                      3
+    A. CUESTIONES DE COMPETENCIA                                                   3
+    B. RECURSO DE APELACIÓN                                                        5
+    C. MULTA POR NOTIFICACIÓN TARDÍA                                              14
+2. OPINIONES CONSULTIVAS                                                          17
+    A. MULTA POR NOTIFICACIÓN TARDÍA                                              17
+3. DILIGENCIAS PRELIMINARES                                                       18
+    A. RECURSO DE APELACIÓN                                                       18
+4. CONDUCTAS ANTICOMPETITIVAS                                                     20
+    A. MEDIDAS CAUTELARES                                                         20
+    B. SANCIONES                                                                  23
+    D. ACCESO A LA INFORMACIÓN PÚBLICA                                            27
+    E. ARCHIVO                                                                    29
+    F. RECURSO DE APELACIÓN                                                       31
+ANEXO DE JURISPRUDENCIA INTERNACIONAL                                             37
+
+
+
+
+1
+                                        Dirección General de Estudios Económicos y Legales
+
+
+La presente publicación está dotada de un valor institucional distintivo ya que técnicamente
+corresponde a la Tercera Edición del Boletín de Jurisprudencia, pero es la Primera Edición
+encontrándose consolidada la nueva Autoridad Nacional de la Competencia de la Nación.
+
+Desde la Dirección General de Estudios Económicos y Legales el flamante organismo asume
+la responsabilidad de sistematizar y difundir criterios jurisprudenciales y administrativos
+relevantes para la práctica profesional afianzando de este modo un proyecto técnico e
+institucional de la defensa de la competencia.
+
+El presente sigue la misma metodología que los boletines anteriores, en los que se organizan
+las sentencias según el tipo de procedimiento administrativo al que refieren: concentraciones
+económicas, opiniones consultivas, diligencias preliminares y conductas anticompetitivas.
+
+La novedad en esta publicación es el Anexo de Jurisprudencia Internacional, que ofrece una
+selección y síntesis de resoluciones y tendencias jurisprudenciales relevantes en materia de
+competencia en América Latina y dos relevantes casos de jurisprudencia Europea.
+
+Renovamos de este modo nuestro compromiso institucional con la excelencia técnica, la
+investigación aplicada y la transparencia en la difusión de criterios..
+
+
+
+
+2
+                                          Dirección General de Estudios Económicos y Legales
+
+
+
+1) CONCENTRACIONES ECONÓMICAS
+
+    a) CUESTIONES DE COMPETENCIA
+
+CONC. 1736- “RENAISCO BV C/ COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA
+SECRETARIA DE COMERCIO INTERIOR MINISTERIO DE DESARROLLO PRODUCTIVO DE LA
+NACIÓN S/RECURSO QUEJA CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 11.08.2025
+
+Sumario:
+
+La Sala de la Cámara Nacional de Apelaciones , en decisión previa dictada el 30.05.2023, hizo
+lugar a la excepción de incompetencia planteada por la demandada, declarando la
+incompetencia ese Tribunal para entender en el caso y remitió las actuaciones a la Cámara
+Federal con competencia territorial en la provincia de Santa Fe. Para así decidir, se dilucidó
+cuál era en el sub lite el mercado relevante a los fines de determinar el Tribunal competente,
+en razón del territorio, que estaría llamado a resolver en los términos tanto de la norma
+vigente -artículo 67 de la Ley 27.442- como de la anterior Ley 25.156 -en su artículo 53-. Ello
+así, se dijo que, sin desconocer el carácter nacional de la comercialización de los productos
+objeto de la concentración económica que se pretende autorizar, si se debía determinar el
+lugar donde los efectos de esta operación resultan más importantes. Todo indicaba que
+existen claros puntos de conexión con la provincia de Santa Fe y ninguno con la Ciudad
+Autónoma de Buenos Aires (C.A.B.A.) De allí que, por más que la comercialización no esté
+limitada exclusivamente a la provincia de Santa Fe, resultaba claro que su actividad se
+centraliza en dicha jurisdicción. La decisión administrativa que motivó las actuaciones
+judiciales, tiene relación directa con medidas cautelares de no innovar y otras dictadas en
+causas penales y concursales.
+
+Las medidas judiciales se encontraban tramitando en el ambito territorial de la provincia de
+Santa Fe. Dichos aspectos fueron importantes para se conozcan y desarrollen los recursos
+directos por la Cámara Federal con competencia territorial, junto con los temas vinculados a
+la medida de suspension adoptada por la autoridad administrativa.
+
+Sobre ello, el tribunal sostuvo que la causa no fuera de su competencia. Siendo ello, así y
+radicadas las actuaciones ante la Sala A de la Cámara Federal de Apelaciones de Rosario,
+dicho tribunal, por mayoría, se declaró incompetente y ordenó su devolución a esta
+Cámara. La Sala II mantiene el criterio asumido, y resuelve, en razón del conflicto negativo
+de competencia suscitado, elevar las actuaciones a la Corte Suprema de Justicia de la Nación.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/renaisco_bv_ccomision_nacional_de_def
+ensa_de_la_competencia_s-_recurso_de_queja_cndc1.pdf
+
+
+
+CONC. 1675 - “OLEAGINOSA MORENO HNOS S.A. Y OTRO C/ ESTADO NACIONAL MINISTERIO
+DE DESARROLLO PRODUCTIVO Y OTRO S/APEL RESOL CNDC”
+
+
+3
+                                         Dirección General de Estudios Económicos y Legales
+
+
+CÁMARA CIVIL Y COMERCIAL FEDERAL (SALA II) 12.6.2025
+
+
+Sumario:
+
+En la sentencia del 05.09.2023, la Sala A de la Cámara Federal con asiento en Rosario, por
+mayoría, se declaró incompetente para conocer en las actuaciones del acápite, ordenando
+su remisión a la Cámara de Apelaciones en lo Civil y Comercial Federal con asiento en C.A.B.A.
+Este Tribunal señaló que el artículo 67 de la Ley N° 27.442 de Defensa de la Competencia
+(LDC), -recurso de apelación- ha de tramitar ante la Sala Especializada en Defensa de la
+Competencia de la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal creada
+por el Capítulo XI de la LDC o ante la Cámara Federal que corresponda en el interior del país.
+
+La Sala II ha considerado que la Ley 27.442 no circunscribe la jurisdicción revisora de la
+actuación administrativa desplegada en el marco de la LDC a los Tribunales Federales con
+asiento en C.A.B.A., sino que tiene especialmente en cuenta para su determinación el
+territorio en el que produce los efectos la conducta anticompetitiva investigada (artículo 37
+del Código Procesal Penal de la Nación, aplicable a la especie en virtud de lo normado por el
+artículo 79 de la Ley 27.442). En este sentido, a fin de establecer la competencia territorial
+en las materias regladas por la LDC, cabe atender el mercado y la comunidad presuntamente
+afectados por la conducta anticompetitiva imputada. No pasa desapercibido que la decisión
+administrativa que motiva las presentes actuaciones, tiene relación directa con medidas
+cautelares de no innovar y otras dictadas en causas penales y concursales que se encuentran
+tramitando en el ámbito territorial jurisdiccional de la provincia de Santa Fe. El Tribunal
+estima acertado que la causa no resulte de su competencia, ya que en el caso de autos, se
+cuestiona una decisión de la Comisión Nacional de Defensa de la Competencia (CNDC)
+respecto a una suspensión de plazos fundada en forma exclusiva en la existencia de procesos
+judiciales en trámite en la provincia de Santa Fe, los que involucrarían a las empresas parte
+de la operación e incidirán, en definitiva, en el análisis de la concentración económica
+notificada. Por ello, concluyó declarando la incompetencia de la Sala para conocer en las
+actuaciones y ordenando su devolución a la Cámara Federal de Apelaciones de Rosario.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/OLEAGINOSA_MORENO_HNOS._S.A._Y_OTRO_C
+-ESTADO_NACIONAL_S-APEL_RESOL_CNDC1.PDF
+
+
+
+CONC. 1489 - “VFG INVERSIONES Y ACTIVIDADES ESPECIALES SA Y OTRO C/ COMISIÓN
+NACIONAL DE DEFENSA DE LA COMPETENCIA SECRETARÍA DE COMERCIO INTERIOR
+S/RECURSO QUEJA CNDC”
+
+CÁMARA FEDERAL DE APELACIONES DE ROSARIO (SALA A) – 30.08.2024
+
+Sumario:
+
+La Cámara de Apelaciones en lo Civil y Comercial Federal (Sala II) hizo lugar a la excepción de
+incompetencia planteada por el Estado Nacional y ordenó la remisión de las actuaciones a la
+Cámara Federal de Apelaciones con asiento en Rosario (provincia de Santa Fe), con
+fundamento en que la competencia territorial está determinada por el lugar en que genera
+efectos la operación bajo análisis, destacando además que el asiento de la actividad
+
+4
+                                          Dirección General de Estudios Económicos y Legales
+
+
+desarrollada por la empresa objeto de la adquisición es la provincia de Santa Fe. Asimismo,
+consideró que un punto de conexión no definitorio podría ser que ciertas medidas cautelares
+fueron trabadas judicialmente en otra jurisdicción, las que podrían incidir en el análisis de la
+concentración. La Cámara Federal con asiento en Rosario, por voto de mayoría, determinó
+que establecida la intervención de la justicia federal por la conjunción de artículos 67 y 70 de
+la Ley N° 27.442 con el Decreto reglamentario 480/2018, correspondía determinar la
+competencia territorial. Para ello, sostuvo que los efectos de la operación notificada se
+extienden a lo largo de todo el territorio nacional, sin causar un impacto diferencial ni limitar
+sus efectos a ninguna zona en particular. Consideró que la localización geográfica de las
+plantas industriales en San Lorenzo, provincia de Santa Fe no determina ni limita el ámbito
+territorial sobre el cual se verificarían las consecuencias de la concentración, el cual es
+nacional. Concluyó que los efectos territoriales en la provincia no resultan definitorios en
+este asunto y declaró su incompetencia para intervenir en las actuaciones, ordenando la
+remisión a la Cámara de Apelaciones en lo Civil y Comercial Federal para su elevación al
+Superior.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/VFG_INVERSIONES_Y_ACTIVIDADES_ESPECIALES
+_S.A._Y_OTRO_C-_CNDC_S-_RECURSO_DE_QUEJA_CNDC_1.PDF
+
+
+
+    b) RECURSOS DE APELACIÓN
+
+C.1853- “TECNOVAX SA C/ ESTADO NACIONAL MINISTERIO DE ECONOMIA SECRETARIA DE IN
+DUSTRIA Y COMERCIO S/APEL RESOL CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 05.06.2025
+
+Sumario:
+
+La empresa TECNOVAX SA denunció ante la Comisión Nacional de Defensa de la Competencia
+(CNDC) a BIOGÉNESIS BAGÓ y a CDV por presunta cartelización y/o abuso de posición
+dominante, discriminación de precios, venta atada y precios excesivos, en infracción a la Ley
+de Defesa de la Competencia (LDC) N° 27.442. En ese marco solicitó el dictado de una medida
+preventiva en los términos del artículo 44 de la LDC a fin que se ordene el cese de las
+conductas anticompetitivas presuntamente ejercidas por las denunciadas y la erradicación
+inmediata de las barreras de entrada al mercado.
+
+La Resolución de la Secretaría de Industria y Comercio del 24.10.2024 rechazó el pedido de
+dictado de la tutela anticipada requerida por TECNOVAX S.A. La apelante TECNOVAX S.A. se
+agravió porque, según sostiene, se incurrió en un error conceptual al confundir los recaudos
+que son propios de una medida cautelar con los presupuestos de una medida preventiva de
+la Ley de Defensa de la Competencia.
+
+Agregó que se afecta el interés económico general dado que transcurrió otra campaña de
+vacunación sin que puedan ingresar sus productos al mercado y solicitó que se ordene el cese
+de la barrera de entrada normativa dispuesta por el SENASA.
+
+En ese contexto, la empresa TECNOVAX SA denunció como hecho nuevo el dictado de
+resoluciones de SENASA en virtud de las cuales se habría adoptado un procedimiento de
+
+5
+                                         Dirección General de Estudios Económicos y Legales
+
+
+aprobación de vacunas mediante equivalencias, hacia determinados países. Asimismo, fue
+contundente al solicitar que se dicte una medida preventiva de orden de cese por presuntas
+prácticas anticompetitivas por parte de BIOGÉNESIS BAGÓ y CDV.
+
+TECNOVAX S.A., al denunciar como hecho nuevo el dictado de las resoluciones SENASA, no
+expresó los obstáculos que le ocasionaban al mercado, y tampoco se refirió si podría o no
+obtener la aprobación de las vacunas e importarlas a la República Argentina.
+
+No surge de autos que la empresa TECNOVAX S.A. haya impugnado judicialmente las normas
+que le impiden importar las vacunas.
+
+Que la empresa TECNOVAX S.A., bajo el amparo de la Ley 27.442, pretende que se le permita
+importar a la República Argentina una cantidad suficiente de vacunas antiaftosa para
+comercializarlas en el mercado que ya ocupan, según denuncia, las empresas BIOGÉNESIS
+BAGÓ y CDV. La Cámara advierte que TECNOVAX SA pretende, sin impugnar concretamente
+las normas, que los jueces preventivamente la excusen de su cumplimiento, introduciendo
+en los hechos una modificación o una excepción a la aplicación de la normativa del SENASA,
+extremo que constituye una “violación del principio de división de poderes, fundamental en
+nuestro sistema republicano de gobierno”. Cabe aclarar que, como principio, se trataría de
+normativa dictada por el SENASA en ejercicio de sus funciones administrativas y
+reglamentarias.
+
+La Cámara sostiene que el recurrente no argumentó las razones por las cuales las
+categorizaciones de vacunas que estableció el SENASA serían injustas o perjudiciales, sólo
+discrepó con la categorización y el cumplimiento de los requisitos establecidos.
+
+Sostiene que no puede, en esta etapa preliminar del proceso administrativo de la CNDC,
+ordenar algún tipo de medida cautelar o preventiva, con el único fundamento de proteger el
+mercado y el interés económico general. Adicionalmente, advierte que no se encuentra
+verificado en el caso el presupuesto de verosimilitud en el derecho reivindicado, de manera
+que no puede admitirse el recurso interpuesto. La ausencia de uno de los presupuestos
+fundamentales necesarios para el dictado de una medida cautelar determina que resulte
+inoficioso analizar la presencia de los restantes. Atento a ello, se resuelve desestimar el
+recurso directo de apelación interpuesto por TECNOVAX SA contra la Resolución de la
+Secretaría de Industria y Comercio de la Nación
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/TECNOVAX_SA_C-_ESTADO_NACIONAL_S-
+APEL_RESOL_CNDC1.PDF
+
+
+
+
+C.1853- “TECNOVAX SA C/ ESTADO NACIONAL MINISTERIO DE ECONOMIA SECRETARIA DE
+INDUSTRIA Y COMERCIO S/APEL RESOL CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA I) – 26.02.2025
+
+Sumario:
+
+TECNOVAX S.A. dedujo una impugnación judicial contra la Resolución 363 dictada por el
+Secretario de Industria y Comercio el 24.10.2024, por la cual se rechazaba la medida de tutela
+anticipada (artículo 44 LDC) solicitada por TECNOVAX S.A. en el marco de un expediente en
+
+
+6
+                                         Dirección General de Estudios Económicos y Legales
+
+
+trámite bajo las previsiones de la LDC y se autorizaba a la Comisión Nacional de Defensa de
+la Competencia (CNDC) a publicar el dictamen en su página web. En la apelación deducida,
+TECNOVAX S.A. peticionó se revoque la mencionada resolución y se ordene la medida
+cautelar solicitada. El Estado Nacional elevó las actuaciones administrativas al Tribunal,
+solicitando que se resuelva sobre la competencia y la admisibilidad del recurso. En su
+dictamen, el Fiscal General opinó que la Cámara tiene competencia para intervenir y que la
+impugnación judicial debía ser admitida, ya que estaba dirigida contra un acto susceptible de
+causar un gravamen irreparable. Con base en esta recomendación, la Cámara resolvió, sin
+adentrarse en el análisis de fondo de la cuestión debatida, declarar su competencia y
+conceder la impugnación judicial con efecto devolutivo. De esta manera, la Cámara resolvió
+que el recurso interpuesto por TECNOVAX S.A. era formalmente admisible, otorgando la
+apelación con efecto devolutivo.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/TECNOVAX_SA_C-ESTADO_NACIONAL_S-
+APEL_RESOL_CNDC1.PDF
+
+
+
+
+CONC.1753 –“EXOR NV C/ESTADO NACIONAL MINISTERIO DE ECONOMÍA SECRETARIA DE
+INDUSTRIA Y COMERCIO CNDC S/RECURSO QUEJA CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 18.02.2025
+
+Sumario:
+
+El Secretario de Comercio autorizó la fusión entre FIAT CHRYSLER AUTOMOBILES N.V. y
+PEUGEOT S.A. por la que se creó la nueva firma STELLANTIS N.V. En la Resolución de
+autorización de la concentración económica, se indicó a EXOR N.V. que, en caso de adquirir
+acciones con derecho de voto especial, debía cumplir con la obligación de notificación
+prevista en el artículo 9° de la Ley 27.442. EXOR N.V. interpuso recurso de apelación contra
+esta decisión, argumentando que le causaba un gravamen irreparable, de acuerdo al artículo
+449 del Código Procesal Penal de la Nación. El Secretario de Industria y Comercio denegó el
+recurso, con fundamento en que la eventual obligación de notificación no generaba un
+perjuicio irreparable para EXOR N.V. Ante tal denegatoria, EXOR N.V. dedujo un recurso de
+queja ante la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, alegando que
+la decisión del Secretario de Industria y Comercio era ilegítima por carecer de atribuciones
+para denegar la admisibilidad del recurso. La Cámara Civil y Comercial Federal concluyó que,
+la Secretaría de Comercio y la Comisión Nacional de Defensa de la Competencia carecen de
+facultades legales para pronunciarse sobre la admisibilidad formal de los recursos contra sus
+decisiones. Asimismo, conforme al artículo 67 de la Ley 27.442, sostuvo que sólo las
+resoluciones que ordenen oposición o condicionamiento de la concentración económica son
+impugnables por vía de recurso directo.
+
+No obstante, ello, en el presente caso surge de las constancias del expediente que la
+Secretaria de Comercio le hizo saber a EXOR N.V. que de adquirir acciones con derecho a
+voto especial debía notificarlo a la CNDC, conforme el artículo 9 de la LDC. El Tribunal no
+encuentra que tal decisión genere un gravamen irreparable, ya que sólo se informó del deber
+de notificar conforme la norma vigente. Por lo tanto, en la actualidad no existe un gravamen
+
+
+
+7
+                                         Dirección General de Estudios Económicos y Legales
+
+
+concreto que deba ser examinado por parte de la autoridad administrativa, ni por parte del
+Tribunal. Siendo ello así, se desestimó la queja articulada por la empresa EXOR N.V.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/exor_nv_c-estado_nacional_s-
+_recurso_de_queja_cndc1.pdf
+
+
+
+C.1693-“ SOMBRA, JORGE HORACIO C/ ESTADO NACIONAL MINISTERIO DE ECONOMIA
+SECRETARIA DE COMERCIO COMISION NACIONAL DE DEFENSA DE LA COMPETENCIA S/APEL
+RESOL COMISION NAC DEFENSA DE LA COMPET”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 07.02.2025
+
+Sumario:
+
+En el marco de un expediente administrativo, la Secretaría de Comercio por Resolución
+1254/2023 rechazó una solicitud de dictado de una medida precautoria, desestimó la
+denuncia promovida por los actores, y ordenó el archivo de las actuaciones. El Sr. Sombra,
+empleado de TELECOM, dedujo recurso de apelación contra dicha resolución.
+
+El Tribunal de Cámara abordó una serie de impugnaciones relacionadas con la autorización
+de la concentración económica entre las empresas TELECOM y CABLEVISION. En primer lugar,
+se cuestionó la imparcialidad de algunos miembros de la Comisión Nacional de Defensa de la
+Competencia (CNDC), quienes, según los recurrentes, debieron haberse excusado debido a
+posibles conflictos de interés. Sin embargo, el Tribunal de la Cámara desestimó esta
+alegación, por no encuadrar dentro de los supuestos establecidos por la Ley de Defensa de
+la Competencia para impugnar una resolución. Además, dicho Tribunal puntualizó que el
+dictamen de la CNDC es consultivo y no vinculante, siendo la Secretaría de Comercio quien
+toma la decisión final. Respecto de la causal de impugnación relativa a la ausencia de
+comunicación por parte de TELECOM a la Comisión de Incumplimientos del Decreto N°
+62/1990, la Cámara de Apelaciones consideró que tampoco constituye un aspecto que pueda
+encuadrar en el artículo 16 de la Ley 27.442. También se desestimaron las impugnaciones
+basadas en una supuesta información distorsionada, que el impugnante fundamentó en el
+voto en minoría de uno de los vocales de la CNDC, quien objetó algunos remedios ofrecidos
+por las empresas fusionadas, pues se trata de un extremo ajeno a la previsión establecida en
+el artículo 16 de la Ley 27.442.
+
+Finalmente, la Cámara de Apelaciones subrayó que, para que una impugnación sea
+procedente, debe demostrarse que la Resolución cuestionada fue tomada con información
+falsa o incompleta proporcionada por las partes. Al no existir evidencia de ésto, se
+desestimaron los argumentos de los recurrentes y se ratificó la autorización de la
+concentración económica. Por ello, se estableció que no existió perjuicio suficiente para
+invalidar el procedimiento y la resolución impugnada fue judicialmente confirmada.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/sombra_jorge_horacio_c-
+estado_nacional_s-apelacion_cndc1.pdf
+
+
+
+
+8
+                                         Dirección General de Estudios Económicos y Legales
+
+
+CONC. 1493 - “LA HOLANDO SUDAMERICANA COMPAÑÍA DE SEGUROS SA Y OTRO C/ ESTADO
+NACIONAL MINISTERIO DE DESARROLLO PRODUCTIVO SECRETARÍA DE COMERCIO INTERIOR
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA S/RECURSO QUEJA CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 12.04.2023
+
+Sumario:
+
+LA HOLANDO SUDAMERICANA COMPAÑÍA DE SEGUROS S.A. interpuso recurso de apelación
+contra la Resolución 474/2022, de la Secretaría de Comercio Interior (SCI), por la cual se
+impuso una multa por notificación tardía. El recurso fue denegado por Resolución de la SCI,
+contra la cual se interpuso un recurso de queja por parte de al empresa ante la Cámara de
+Apelaciones en lo Civil y Comercial Federal. El Tribunal de dicha Cámara hizo lugar al recurso
+solicitado, no obstante su interposición fuera del plazo previsto en el artículo N° 477 del
+Código Procesal Penal de la Nación (CPPN) de aplicación supletoria conforme al artículo N°
+79 de la Ley N° 27.442 de Defensa de la Competencia (LDC), y concedió la impugnación
+judicial deducida contra la resolución precitada. Adicionalmente, advirtió que en lo sucesivo,
+la Autoridad de Aplicación de la Ley de Defensa de la Competencia debía abstenerse de
+examinar y/o expedirse sobre la admisibilidad formal de las impugnaciones judiciales
+deducidas contra sus decisiones.
+
+La denegatoria del recurso de apelación sostenida por la CNDC y la SCI, fue fundada en la
+falta de depósito previo del monto de la multa al interponer el recurso de apelación. Ante
+ello, la Cámara sostuvo que si bien el principio del solve et repete reconoce su origen en la
+necesidad del fisco de no ver afectada la recaudación normal y habitual frente a
+contribuyentes que puedan iniciar acciones infundadas y así impedir el regular ingreso de
+tributos en arcas del Estado, la multa por notificación tardía solo tiene raíz sancionatoria y
+no, naturaleza tributaria, advirtiendo que la falta de ingreso del monto de tal multa no
+afectaría el funcionamiento de la Administración. Tal como lo ha sostenido la Corte Suprema
+de Justicia de la Nación, la salvaguarda del patrimonio nacional no puede apuntar a las multas
+como fuente de recursos fiscales por más que accesoriamente lo sean (confr. Fallos: 287:76).
+No correspondía en el caso la exigencia de pago previo de la multa para la concesión del
+recurso, dado que la sanción se encontraba garantizada con el seguro de caución, aunque
+esa posibilidad no surgiera expresamente de la Ley 25.156 -aplicable al caso en virtud del
+artículo 81 del Decreto 480/2018-.
+
+Lo expuesto, lleva a la Cámara a considerar mal denegado el recurso interpuesto contra la
+Resolución 474/2022; decisión que es conteste con la postura de la Sala en lo atinente a la
+falta de atribuciones de la Autoridad de Defensa de la Competencia para pronunciarse sobre
+la admisibilidad formal del recurso y que, en caso de duda, corresponde conceder la
+impugnación por elementales principios que hacen al ejercicio de derecho de defensa en
+juicio.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/LA_HOLANDO_SUDAMERICANA_COMPANIA_DE
+_SEGUROS_S.A._Y_OTRO_C-ESTADO_NACIONAL_S-_RECURSO_DE_QUEJA_CNDC1.PDF
+
+
+
+
+9
+                                         Dirección General de Estudios Económicos y Legales
+
+
+ “ASOCIACIÓN DE CONSUMIDORES Y USUARIOS DE LA ARGENTINA C. EN -ENACOM- Y
+ OTROS S/ PROCESO DE CONOCIMIENTO - Y OTROS S/ PROCESO DE CONOCIMIENTO”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CONTENCIOSO ADMINISTRATIVO FEDERAL (SALA III) –
+24.05.2018
+
+Sumario:
+
+En el marco de una demanda iniciada por una asociación de consumidores con el objeto de
+impedir la fusión societaria entre Telecom Argentina S.A. y Cablevisión S.A., la jueza de
+primera instancia desestimó el pedido de inscribir la causa en el Registro Público de Procesos
+Colectivos por considerar que, al no haberse concretado aún la fusión ni dictado un acto
+administrativo que la autorizara, no era posible delimitar el colectivo afectado ni verificar
+una causa fáctica común.
+
+Contra dicha resolución, la parte actora interpuso recurso de apelación sosteniendo que la
+firma del compromiso de fusión ya generaba un peligro cierto de creación de un monopolio
+y que el colectivo estaba claramente identificado por todos los usuarios de servicios de
+telecomunicaciones del país. Para sustentar su pretensión, la parte actora basó su demanda
+en los términos del artículo 52 y concordantes de la Ley N° 24.240 de Defensa del
+Consumidor, así como en el artículo 51 y concordantes de la Ley N° 25.156 de Defensa de la
+Competencia. Asimismo, invocó lo dispuesto en el artículo 3° de la Ley N° 24.240 y la doctrina
+de la Corte Suprema en el precedente "Halabi" respecto a la tutela de intereses individuales
+homogéneos.
+
+Al analizar el caso, la Cámara resaltó que la adecuada determinación del colectivo es esencial
+para delimitar los alcances de la cosa juzgada y verificar la procedencia de la acción. El
+Tribunal consideró que en el caso se verificaba preliminarmente un colectivo interesado en
+la prevención de una concentración económica que distorsionaría la competencia, afectando
+a usuarios de telefonía fija, móvil, televisión por cable e internet. Finalmente, sostuvo que
+nuestro ordenamiento habilita la tutela preventiva, por lo que no es exigible que el daño se
+encuentre consumado para habilitar la vía colectiva, resolviendo admitir el recurso y ordenar
+la inscripción en el Registro Público de Procesos Colectivos.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/asociacion_de_consumidores_y_usuarios
+_de_la_argentina.pdf
+
+
+
+ CONC. 1030 - “TALANX INTERNATIONAL A.G. Y OTROS S/ APEL. RESOL. COMISIÓN NAC.
+ DEFENSA DE LA COMPET.”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA I) – 10.07.2012
+
+Sumario:
+
+Como resultado de una opinión consultiva para determinar la obligatoriedad de notificar una
+operación de concentración económica, la Secretaría de Comercio Interior dictó la
+Resolución 106/2011 mediante la cual dispuso que la compraventa de una empresa
+celebrada entre Talanx International AG y los señores Antonio Ramón Tedin y Marcelo
+Gustavo Fabiano debía someterse al control previo y notificación obligatoria establecidos en
+
+10
+                                          Dirección General de Estudios Económicos y Legales
+
+
+el artículo 8 de la Ley 25.156. La decisión se fundó en que no se verificaba la exención prevista
+en el artículo 10, inciso c, de la citada norma —que beneficia a empresas extranjeras sin
+activos previos en el país—, ya que una de las firmas integrantes del mismo grupo económico,
+Hannover, realiza habitualmente actividades de reaseguros sobre eventuales siniestros a
+producirse en la República Argentina, lo cual genera un volumen de negocios independiente
+y clientela propia en el mercado local.
+
+Contra dicha resolución, Talanx International AG interpuso recurso de apelación alegando
+que la Secretaría de Comercio Interior incurrió en un error al no considerar que el volumen
+de negocios de la operación no superaba el umbral de 200 millones de pesos exigido por la
+ley para la notificación obligatoria. Asimismo, la apelante sostuvo que Talanx International
+AG no es titular de acciones ni de activos en el país, y que la firma Hannover presta servicios
+de reaseguros desde el extranjero a favor de aseguradoras argentinas sin poseer bienes
+físicos o acciones locales, por lo cual la operación debería estar exenta del trámite de control
+de concentraciones.
+
+Al analizar el caso, la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal sostuvo
+que la opinión consultiva emitida por la autoridad no decide sobre la existencia de derechos
+ni provoca un gravamen irreparable, sino que tiene por objeto despejar una situación
+inicialmente dudosa para las partes frente a la administración.
+
+El Tribunal entendió que la obligación de informar detalladamente una operación a la
+administración constituye una carga pública que toda persona debe soportar en una
+comunidad jurídicamente organizada, sin que se haya demostrado que dicho trámite exceda
+lo normalmente tolerable. Además, los jueces señalaron que no se probó de manera concreta
+y fehaciente la inexistencia de activos en el país por parte de la adquirente, considerando
+que integra un grupo económico que ya se desempeña comercialmente en el territorio
+nacional. Finalmente, el Tribunal resolvió por mayoría de votos desestimar el recurso de
+apelación y confirmar la resolución de la Secretaría de Comercio Interior.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/4-_talanx_international_a.g.pdf
+
+
+
+ CONC. 847 - “BOLDT S.A. Y CICCONE CALCOGRÁFICA S.A. S/NOTIFICACIÓN ART. 8 DE LA
+ LEY 25.156”
+
+CÁMARA NACIONAL DE APELACIONES EN LO PENAL ECONÓMICO (SALA B) – 03.02.2012
+
+Sumario:
+
+En el marco de la notificación de un contrato de arrendamiento de activos industriales entre
+las firmas Boldt S.A. y Ciccone Calcográfica S.A. —suscripto el 27 de agosto de 2010 con
+autorización judicial en una quiebra—, la Secretaría de Comercio Interior dictó la Resolución
+538/2010 ordenando el cese inmediato de los efectos de dicho contrato. Ante el presunto
+incumplimiento de esta orden, la autoridad administrativa dictó la Resolución 82/2011
+imponiendo a Boldt S.A. una multa diaria de quince mil pesos ($15.000), la cual totalizaba un
+monto líquido de un millón seiscientos cincuenta mil pesos ($1.650.000).
+
+Contra esta sanción, la empresa interpuso recurso de apelación alegando que la orden de
+cese se encontraba suspendida. Al analizar el caso, la Cámara sostuvo que la resolución que
+
+11
+                                         Dirección General de Estudios Económicos y Legales
+
+
+impuso la multa no se ajustaba a derecho, ya que el Tribunal, mediante un pronunciamiento
+previo en un recurso de queja, había dispuesto que la apelación contra la orden de cese
+original tuviera efecto suspensivo. Por tal motivo, la ejecución de la medida administrativa
+quedó paralizada hasta la finalización del trámite judicial del incidente, lo que tornaba
+improcedente la aplicación de sanciones por incumplimiento durante dicho periodo.
+
+Para sustentar su pretensión, la parte actora se basó en el artículo 8 de la Ley N° 25.156, los
+artículos 107 y concordantes de la Ley N° 24.522 de Concursos y Quiebras, y el artículo 454
+del Código Procesal Penal de la Nación. Adicionalmente, el Tribunal destacó la irregularidad
+que implica la falta de constitución del Tribunal Nacional de Defensa de la Competencia tras
+más de doce años de la sanción de la ley, exhortando al Poder Ejecutivo a su integración.
+
+Finalmente, la Cámara resolvió por unanimidad revocar la resolución apelada, dejando sin
+efecto la multa impuesta, y por mayoría librar oficio a la Corte Suprema para requerir la
+integración del organismo de control previsto por la ley.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/2-_boldt_s.a.pdf
+
+
+
+ CONC. 634 – “AGCO ARGENTINA S.A. Y VALTRA ARGENTINA TRACTORES S.A INDAMO S.A.,
+ DEUTZ AGCO MOTORES S.A. VALTRA OY AB, VALTRA INC., VALTRA ARGENTINA TRACTORES
+ S.A VALTRA ARGENTINA TRACTORES”
+
+CÁMARA NACIONAL DE APELACIONES EN LO PENAL ECONÓMICO (SALA A) – 05.07.2007
+
+Sumario:
+
+A raíz de una operación de concentración económica celebrada el 5 de enero de 2004, la
+Comisión Nacional de Defensa de la Competencia (CNDC) inició una actuación de oficio e
+intimó a las firmas AGCO Argentina S.A. y Massey Ferguson Argentina S.A. a que sometieran
+el acuerdo a su examen, tras verificar que el valor de los activos transferidos superaba el
+umbral de exención previsto en el artículo 10, inciso e), de la Ley N° 25.156. Para determinar
+que se había superado dicho umbral, la CNDC tomó en cuenta el balance presentado por los
+administradores a la asamblea de accionistas correspondiente al ejercicio cerrado el 31 de
+diciembre de 2003, el cual indicaba un total de activos valuados en treinta y cuatro millones
+doscientos setenta y dos mil novecientos treinta y ocho pesos ($34.272.938).
+
+Contra dicha intimación, las empresas interpusieron recurso de apelación alegando que, al
+momento de la firma (apenas cinco días después del cierre del año), no contaban con el
+balance de 2003 ya que el mismo no había sido elaborado ni aprobado formalmente. La
+postura de la recurrente se fundamentó en que debía tomarse en cuenta el último balance
+disponible y aprobado, correspondiente al ejercicio de 2002, el cual indicaba activos por
+dieciséis millones setecientos noventa y cinco mil setecientos dos pesos ($16.795.702), cifra
+inferior al mínimo legal exigido para la notificación. Asimismo, sostuvieron que incluso sobre
+el balance de 2003 debía descontarse el monto del pasivo para el cálculo del umbral.
+
+Al analizar el caso, el Tribunal sostuvo que la magnitud de la operación se determina por la
+realidad económica al momento de la celebración, por lo que el desconocimiento de las cifras
+definitivas no exime del control si los activos efectivamente superaban el límite legal. No
+
+
+12
+                                         Dirección General de Estudios Económicos y Legales
+
+
+obstante, la Cámara consideró atendible la postura de la empresa respecto a la falta de
+disponibilidad de los estados contables actualizados para justificar la buena fe en la demora.
+
+Finalmente, se resolvió confirmar la obligatoriedad de la notificación, pero con la salvedad
+de que no deberán imponerse sanciones por la demora incurrida ante la autoridad de control.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/agco_argentina_sa_y_otros.pdf
+
+
+
+ “Petrobras Energía S.A. y otro”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA III) – 21.06.2007
+
+Sumario:
+
+En el marco de un compromiso de desinversión asumido por Petrobras Energía Sociedad
+Anónima tras la adquisición de Pérez Companc Sociedad Anónima, la Secretaría de Comercio
+Interior dictó la Resolución 9/2007 por la cual rechazó la propuesta de venta de la
+participación accionaria que Petrobras Energía Sociedad Anónima poseía en Compañía de
+Inversiones de Energía Sociedad Anónima (en adelante, Citelec S.A.) —empresa controlante
+de la transportista de energía Compañía de Transporte de Energía Eléctrica en Alta Tensión
+Sociedad Anónima (Transener S.A.) y de Empresa de Transporte de Energía Eléctrica por
+Distribución Troncal de la Provincia de Buenos Aires Sociedad Anónima (Transba S.A.)— a
+favor de la firma EP Primrose Spain S.L., la cual es controlada por fondos de inversión
+vinculados a Eton Park. La decisión de la Secretaría de Comercio Interior se fundó en las
+objeciones técnicas del Ente Nacional Regulador de la Electricidad (ENRE) y la Secretaría de
+Energía, quienes consideraron que la firma adquirente no acreditaba experiencia técnica
+como operador ni garantizaba la solvencia financiera de largo plazo requerida para un
+servicio público esencial, dada la naturaleza de los fondos de inversión involucrados.
+
+Contra dicha resolución, EP Primrose Spain S.L. interpuso recurso de apelación alegando que
+la resolución se sustentó en un dictamen del Ente Nacional Regulador de la Electricidad
+(ENRE) que carecía de fundamento legal y poseía naturaleza meramente consultiva.
+Asimismo, la apelante sostuvo que la legislación vigente en materia de regulación eléctrica
+no exige que el adquirente de las acciones de Citelec S.A. revista carácter de operador
+técnico, y que la autoridad de competencia no podía evaluar cuestiones regulatorias de
+idoneidad para prohibir la operación.
+
+Al analizar el caso, la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal sostuvo
+que en sectores regulados de servicios públicos la autoridad de aplicación debe integrar el
+análisis de competencia con la normativa específica del sector, en este caso la Ley 24.065, y
+la opinión de los entes reguladores. El Tribunal entendió que la idoneidad y el perfil del
+adquirente son requisitos esenciales para garantizar la continuidad, seguridad y confiabilidad
+del servicio público, facultando al Estado, en virtud del artículo 42 de la Constitución
+Nacional, a rechazar la transferencia si se pone en riesgo la eficiencia del sistema frente a
+intereses netamente especulativos. Finalmente, el Tribunal resolvió rechazar el recurso y
+confirmar la resolución de la Secretaría de Comercio Interior, ratificando la validez del
+rechazo de la propuesta de desinversión a fin de salvaguardar el interés económico general.
+
+Acceder a la sentencia:
+
+13
+                                         Dirección General de Estudios Económicos y Legales
+
+
+https://www.argentina.gob.ar/sites/default/files/3-_petrobras_energia_sa.pdf
+
+
+
+     c) MULTA POR NOTIFICACIÓN TARDÍA
+
+
+
+CONC. 1062 “EMPRESA DISTRIBUIDORA Y COMERCIALIZADORA NORTE S.A. c/ ESTADO
+NACIONAL s/ LEY DE DEFENSA DE LA COMPETENCIA”
+
+CÁMARA FEDERAL DE CÓRDOBA – SALA A (25.03.2025)
+
+Sumario:
+
+En el marco de un recurso judicial interpuesto conforme a la Ley 25.156, la Sala A de la
+Cámara Federal de Apelaciones de Córdoba confirmó la Resolución 309/2016 de la Secretaría
+de Comercio, que impuso una multa a Empresa Distribuidora y Comercializadora Norte S.A.
+(EDENOR) por la notificación tardía de una operación de concentración económica. La
+autoridad administrativa tuvo por acreditado que la operación fue notificada con un retraso
+de 242 días, motivo por el cual aplicó una sanción de $20.000 por cada día de demora, lo que
+arrojó un total de $4.840.000.
+
+Contra dicha resolución, EDENOR sostuvo que, según los acuerdos contractuales celebrados,
+la obligación de efectuar la notificación ante la Comisión Nacional de Defensa de la
+Competencia recaía exclusivamente en la parte compradora, correspondiéndole a la
+vendedora un deber meramente cooperativo. Asimismo, alegó que la multa resultaba
+irrazonable y desproporcionada, por tratarse de una infracción de carácter formal que no
+había generado daño a la competencia ni afectado el interés económico general, y cuestionó
+que se hubiera considerado su capacidad económica para graduar la sanción.
+
+Al resolver, la Cámara señaló que, conforme al artículo 8° de la Ley 25.156 y su decreto
+reglamentario, la obligación de notificar una concentración económica alcanza a todas las
+partes intervinientes, sin que los acuerdos privados puedan alterar las responsabilidades
+legales. En cuanto al monto de la sanción, destacó que la multa diaria aplicada representaba
+un porcentaje reducido del máximo legal vigente al momento de los hechos y, por ello, no
+resultaba arbitraria ni excesiva. Asimismo, precisó que la infracción por falta de notificación
+es de naturaleza formal, por lo que no se requiere acreditar un perjuicio concreto al mercado
+para la procedencia de la sanción, y consideró razonable la utilización de la situación
+patrimonial de EDENOR en su carácter de continuadora legal de la sociedad vendedora.
+
+En consecuencia, la Cámara rechazó el recurso interpuesto y confirmó la resolución
+administrativa, con imposición de costas a la actora.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/8_empresa_distribuidora_y_comercializa
+dora_norte_s.a._c_estado_nacional_ley_de_defensa_de_la_competencia.pdf
+
+
+
+
+14
+                                          Dirección General de Estudios Económicos y Legales
+
+
+CONC.1493- “LA HOLANDO SUDAMERICANA COMPAÑIA DE SEGUROS SA Y OTRO C/ ESTADO
+NACIONAL MINISTERIO DE DESARROLLO PRODUCTIVO SECRETARIA DE COMERCIO INTERIOR
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA S/APEL RESOL. COMISIÓN NAC.
+DEFENSA DE LA COMPET.”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL –(SALA II)-31.10.2024
+
+Sumario:
+
+Mediante Resolución 474/2022 de la Secretaría de Comercio Interior (SCI), en lo que aquí
+interesa destacar, se impuso a la empresa LA HOLANDO SUDAMERICANA S.A. multa por
+notificación tardía en los términos de la Ley 25.156, dado que el expediente se había iniciado
+bajo vigencia de esa norma. A su vez, se eximió de esa sanción a los vendedores en aplicación
+del principio de ley penal más benigna. En el caso se hallaba controvertido que la operación
+por la cual LA HOLANDO SUDAMERICANA S.A. ingresó como nuevo accionista de NOVA RE
+S.A. con el 31,458% de las acciones requería ser notificada por haber adquirido influencia
+sustancial.
+
+La Cámara analiza el concepto del control para la Ley de Defensa de la Competencia (LDC) y
+ratifica la posición de la Corte Suprema de Justicia de la Nación en el caso “Pirelli”, en cuanto
+a que para que exista influencia sustancial basta con que el socio pueda incidir en la
+determinación de la estrategia competitiva de la empresa, no siendo necesario que, además,
+incida en todas sus decisiones. A su vez, esa posibilidad de injerencia puede ejercerse en
+forma positiva -a través de la posibilidad de imponer su propia voluntad en la adopción de
+decisiones- o negativa -a través de la posibilidad de vetar decisiones de los restantes socios.
+A su vez agregó que entre los actos que pueden importar una posición de control, se
+encuentra el nombramiento de altos ejecutivos. También consideró, entre los principales
+actos con efectos estructurales sobre la competencia, la existencia de directorios u otros
+órganos de Administración comunes entre empresas aparentemente independientes. Es
+evidente que la participación de una misma persona humana en diversos órganos de
+Administración será un medio particularmente idóneo para evitar toda competencia entre
+ellas y permitir la perfecta concertación de sus conductas. Sostuvo que el derecho europeo
+de la competencia entiende que la existencia de directores comunes debe ser tenida en
+consideración con el fin de evaluar actos de concentración societaria. La Cámara confirmó la
+resolución apelada.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/la_holando_sudamericana_compania_de
+_seguros_sa_y_otro_c-_estado_nacional_s-recurso_de_queja_cndc1.pdf
+
+
+
+CONC. 1803 - “SHELL ARGENTINA S.A. C/ ESTADO NACIONAL – MINISTERIO DE ECONOMÍA
+(SECRETARÍA DE INDUSTRIA Y DESARROLLO PRODUCTIVO) S/ APEL. DE RESOLUCIÓN
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA”.
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA III) – 17.08.2023
+
+Sumario:
+
+
+
+15
+                                         Dirección General de Estudios Económicos y Legales
+
+
+Mediante la Resolución 908/2021, la Secretaría de Comercio Interior (SCI) autorizó una
+operación de concentración económica e impuso una multa por notificación tardía. La parte
+notificante interpuso recurso de apelación contra la mencionada resolución, en relación con
+la multa impuesta. Para la imposición de la multa, la Autoridad de Aplicación de la Ley N°
+27.442 de Defensa de la Competencia (LDC) tuvo en consideración la fecha de cierre de la
+operación de acuerdo con el día informado y acreditado por las partes, lo cual tiene carácter
+de declaración jurada. La multa aplicada se basó en la demora de un día hábil administrativo
+en notificar la operación. Sin embargo, la parte acompañó nueva documentación respecto
+de la fecha de cierre de la operación siendo, de acuerdo con ello, una fecha posterior a la
+inicialmente informada. La Cámara de Apelaciones sostuvo que la contradicción en la que
+incurrió la empresa no la exoneraba del deber de abonar la multa impuesta por la SCI, la cual
+fue confirmada, como así también su monto.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/SHELL_ARGENTINA_S.A._S-
+APEL_DE_RESOLUCION_CNDC1.PDF
+
+
+
+
+CONC. 394 - “BBV ADESLAS SALUD S.A. Y AGBAREX S.L.”
+
+CÁMARA NACIONAL DE APELACIONES EN LO PENAL ECONÓMICO (SALA A) – 13.07.2007
+
+Sumario:
+
+En el marco de una operación de concentración económica consistente en la celebración de
+convenios de venta de acciones con fecha 1° de agosto de 2002, la entonces Secretaría de la
+Competencia, la Desregulación y la Defensa del Consumidor impuso multas de trescientos
+cuarenta y ocho mil pesos ($348.000) a las firmas Banco Bilbao Vizcaya Argentaria S.A. y
+Agbarex S.L. por haber omitido notificar dicha operación dentro del plazo legal de una
+semana establecido en el artículo 8 de la Ley N° 25.156.
+
+Contra dicha resolución, las empresas interpusieron recurso de apelación alegando que el
+plazo se encontraba suspendido debido a la presentación de una solicitud de opinión
+consultiva realizada el 9 de agosto de 2002. La autoridad administrativa había descartado
+inicialmente dicha solicitud argumentando que el representante actuó como simple gestor
+sin mandato expreso.
+
+Al analizar el caso, el Tribunal sostuvo que la ratificación posterior del mandato tiene efecto
+retroactivo según el entonces Código Civil de Vélez Sarsfield y que la solicitud de cualquiera
+de las partes es suficiente para suspender el plazo, ya que cumple con la finalidad de informar
+a la autoridad de control. La Cámara entendió que el plazo solo se encontraba excedido por
+el periodo transcurrido entre la notificación de la opinión consultiva, producida el 25 de
+noviembre de 2002, y la presentación efectiva de los contratos el 17 de enero de 2003. Para
+sustentar su pretensión, la parte actora se basó en el artículo 8 de la Ley N° 25.156 y en el
+Decreto 89/2001, que reglamentaba la suspensión de plazos durante la sustanciación de
+opiniones consultivas. Finalmente, por unanimidad se confirmó la existencia de la infracción,
+pero por mayoría se resolvió reducir el monto de las multas a la suma de ciento cinco mil
+pesos ($105.000) para cada sancionada, considerando la menor gravedad del incumplimiento
+temporal.
+
+16
+                                         Dirección General de Estudios Económicos y Legales
+
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/1-_bbv_adeslas_salud_s.a._y_otro.pdf
+
+2) OPINIONES CONSULTIVAS
+
+     a) MULTA POR NOTIFICACIÓN TARDÍA
+
+OPI 343 - “MIRGOR SACIFIA C/ ESTADO NACIONAL SECRETARÍA DE COMERCIO INTERIOR
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA S/RECURSO QUEJA CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) –6.06.2023
+
+Sumario:
+
+En el marco de un expediente de Opinión Consultiva la Secretaría de Comercio Interior (SCI)
+dictó la Resolución 391/2022 por la cual (i) dispuso que la operación objeto de consulta
+consistente en la adquisición del control exclusivo de las firmas Holdcar S.A., Farmar Fueguina
+S.A., y Electrofueguina S.A.C.I.F.I.A. se encontraba sujeta a la obligación de notificación
+establecida en el artículo 9 de la Ley N° 27.442; (ii) impuso a la firma Mirgor S.A.C.I.F.I.A.
+(Mirgor), una multa por notificación tardía de un millón quinientas siete mil quinientas
+(1.507.500) unidades móviles; (iii) estableció que esa sanción debía ser abonada en un plazo
+de 15 días hábiles de notificada la Resolución. Contra dicha Resolución, Mirgor interpuso
+recurso de apelación. El recurso iniciado fue dseestimado por parte de la SCI por no
+encontrarse previsto dentro de los supuestos que establece el artículo 66 de la Ley N° 27.442
+de Defensa de la Competencia (LDC) y fue concedido con efecto devolutivo respecto a la
+imposición de la multa y a la orden de abonarla. Tanto para cuestionar la denegatoria del
+recurso como lo referido a los efectos de la concesión -en lo pertinente-, la empresa planteó
+recurso de queja. La Cámara de Apelaciones, sin considerar que el artículo 10 de la LDC
+establece la inapelabilidad de las decisiones en materia de opiniones consultivas y con
+remisión a lo sostenido por la Fiscalía interviniente, entendió que, si bien el acto dictado en
+el marco de una opinión consultiva no está previsto como apelable en el artículo 66 de la
+LDC, ello no obsta a la procedencia de la apelación cuando el acto genera un gravamen
+irreparable.
+
+Asimismo, refirió a lo dispuesto en la Resolución 26/2006 de la ex Secretaría de Coordinación
+Técnica del ex Ministerio de Economía y Producción, por la cual se aprobaron las “Normas de
+Procedimiento Aplicables a las Solicitudes de Opiniones Consultivas” que establecían la
+posibilidad de impugnar judicialmente lo resuelto en esa clase de procedimiento. Respecto
+al efecto de la concesión del recurso, la apelante había presentado un seguro de caución para
+garantizar el pago de la multa. La Cámara consideró que, al decidir los efectos de concesión
+del recurso, la CNDC y la SCI no expusieron motivaciones que explicitaran las razones de
+considerar inhábil dicho título. Adicionalmente sostuvo, reiterando expresiones anteriores,
+que la SCI y la CNDC carecen de facultades legales para pronunciarse en torno a la
+admisibilidad formal de una impugnación judicial, ya que la norma jurídica aplicable
+únicamente previó que es en el organismo administrativo donde se debe presentar el
+recurso, siendo éste el encargado de elevarlo junto con su contestación ante el juez
+competente. Finalmente, la Cámara resolvió: (i) hacer lugar al recurso de queja y conceder el
+recurso de apelación interpuesto contra la decisión que determina que la operación
+consultada está sujeta a la notificación establecida en el artículo 9 de la Ley 27.442; (ii)
+
+
+17
+                                         Dirección General de Estudios Económicos y Legales
+
+
+Admitir el seguro de caución presentado por la firma sancionada a los fines de obtener la
+revisión judicial de lo dispuesto la Resolución de la SCI N°391/22, debiendo abstenerse la
+autoridad administrativa de ejecutar cualquier acto tendiente al cobro de la multa en
+cuestión.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/opi_343_mirgor_sacifia_c-
+_estado_nacional_s-recurso_de_queja1.pdf
+
+
+
+3) DILIGENCIAS PRELIMINARES
+
+     a) RECURSO DE APELACIÓN
+
+
+DP. 77 – “TRAPPA ROLANDO CARLOS Y OTROS C/ ESTADO NACIONAL-MINISTERIO DE
+ECONOMÍA -SECRETARÍA DE COMERCIO S/ RECURSO DE QUEJA CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 12.09.2024
+
+Sumario:
+
+Mediante Resolución 104/2024 de la Secretaría de Comercio Interior (SCI) se rechazó la
+impugnación judicial deducida por las partes contra la Resolución SCI 1015/2023, por la cual
+se ordenó notificar una determinada operación de concentración económica e imponer una
+multa en los términos de los arts. 8, 9 y 46 inciso d) de la Ley 25.156.
+
+Para resolver se consideró que el recurso de apelación debía plantearse en el plazo de 10
+días conforme lo establecía la Ley 25.156 (texto reformado mediante Ley 26.993), aplicable
+en virtud de lo establecido en el articulo 81 del Decreto reglamentario 480/2018, por lo cual
+sostuvo que la apelación había sido planteada de forma extemporánea y no se había
+satisfecho el requisito de pago previo de la multa.
+
+Contra esa decisión, las partes interpusieron recurso de queja. La Sala entendió que: (i) el
+acto denegatorio del recurso había sido suscripto por el Secretario de Comercio quien carecía
+de facultades para ello, reiterando el criterio expuesto en anteriores sentencias, en cuanto a
+la ausencia de facultades de la Secretaría de Comercio y de la Comisión Nacional de Defensa
+de la Competencia para pronunciarse sobre la admisibilidad formal de los recursos
+interpuestos contra sus decisiones; (ii) ese criterio, según consigna la Cámara, se
+corresponde con el adoptado en el Proyecto de Ley de Bases y Puntos de Partida para la
+Libertad de los Argentinos con relación a la modificación de la Ley 27.442;
+
+(iii) la reciente reforma de la Ley de Procedimiento Administrativo aprobada por Ley 27.742,
+incluyó en el articulo 25 bis una norma que establece que en ningún caso el órgano
+administrativo ante quien se interponga el recurso judicial podrá denegar su admisibilidad,
+debiendo limitarse a elevarlo al tribunal judicial competente.
+
+Asimismo, consideró que la norma que regula el procedimiento administrativo no
+contraviene lo dispuesto en el articulo 79 de la Ley 27.442 en cuanto a que las cuestiones allí
+regidas no son aplicables a los trámites de defensa de la competencia, sino que su cita resulta
+
+
+
+18
+                                         Dirección General de Estudios Económicos y Legales
+
+
+pertinente para ilustrar los límites con los que se encuentra la actuación de la autoridad
+administrativa cuando se trata de una impugnación judicial;
+
+(iv) remitió al Dictamen del Fiscal de Cámara en cuanto consideró que el plazo y los efectos
+del recurso interpuesto debían decidirse de conformidad con lo establecido en la Ley 27.442,
+dado que era la norma vigente en la fecha de emisión del acto sancionatorio y su notificación;
+
+(v) en cuanto a los efectos de concesión del recurso, consideró innecesario su análisis al
+decidir la suficiencia del seguro de caución acompañado. Finalmente, la Sala hizo lugar a la
+queja y consideró que el recurso había sido deducido dentro del plazo previsto en la Ley
+27.442, por lo que correspondía su concesión y estableció la suficiencia del seguro de caución
+como garantía de pago de la multa.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/trappa_rolando_carlos_y_otros_c-
+_estado_nacional_s-recurso_de_queja_cndc1.pdf
+
+
+DP 29 - “ASSICURAZIONI GENERALI S.P.A S/ RECURSO DE QUEJA POR REC. DIRECTO
+DENEGADO”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 23.06.2009
+
+Sumario:
+
+ASSICURAZIONI GENERALI S.p.A interpuso recurso de apelación contra la Resolución de la
+Comisión Nacional de Defensa de la Competencia (CNDC) 4/2009 que dispuso: (i). que la
+operación de concentración económica por la cual TELCO SpA y sus accionistas habían
+adquirido el paquete de control de TELECOM ITALIA SpA debía ser notificada en los términos
+del artículo 8 de la Ley 25.156 y (ii). que las empresas que fueron parte de la contratación
+debían abstenerse – directa e indirectamente- de ejercer los derechos políticos como
+accionistas directos o indirectos de TELECOM Italia SpA, TELCO SpA, OLIMPIA SpA, TELECOM
+ITALIA INTERNACIONAL NV, SOFORA TELECOMUNICACIONES S.A., NORTEL INVERSORA S.A. Y
+TELECOM ARGENTINA S.A. derivados de acuerdos de accionistas hasta tanto la Autoridad de
+Aplicación de la Ley de Defensa de la Competencia (LDC) se expidiera sobre la operación
+notificada. La CNDC rechazó el recurso de apelación interpuesto por ASSICURAZIONI
+GENERALI S.p.A lo que motivó se dedujera recurso de queja.
+
+Al respecto, la Cámara sostuvo, respecto del primer punto que, si bien parecía dudoso que la
+orden de notificar una determinada operación produzca por sí sola un gravamen irreparable
+para el destinatario dado que no se trata de un acto definitivo o asimilable a tal, no resuelve
+la cuestión de fondo y tampoco impide la tramitación del expediente, por lo tanto, la cuestión
+debe resolverse teniendo en consideración la reglamentación dictada por la propia autoridad
+administrativa.
+
+En efecto, la Administración ha diseñado un régimen recursivo con posterior intervención
+judicial contra los actos adoptados en el marco de una Opinión Consultiva -iniciada a pedido
+del particular-, de ese extremo se deriva la procedencia de un canal de impugnación similar
+contra las resoluciones dictadas en el ámbito de un procedimiento iniciado a instancias de la
+propia CNDC. Un criterio diferente conduciría a un resultado jurídicamente disvalioso, pues
+en el caso de una opinión consultiva, reglada por el ordenamiento y que es iniciada a pedido
+
+
+19
+                                         Dirección General de Estudios Económicos y Legales
+
+
+del interesado, éste podría deducir apelación si se le ordena notificar la operación; pero no
+habría revisión judicial posible en una Diligencia Preliminar, aunque el acto final es en
+sustancia idéntico. Por lo tanto, la Cámara de Apelaciones sostuvo que no puede estar en
+posición más desfavorable para el ejercicio del derecho constitucional de defensa quien no
+participó en las actuaciones administrativas que aquél que le ha dado inicio y fue tenido por
+parte.
+
+Respecto de la orden de abstención de ejercicio de los derechos políticos, la Cámara sostuvo
+que encuadraba en la hipótesis contemplada en el artículo 52, inc. b) de la Ley 25.156 referida
+a la apelación de resoluciones, que ordenan el cese o la abstención de una conducta.
+Concluyó haciendo lugar al recurso de queja y concediendo el recurso contra la Resolución
+CNDC 4/2007 con efecto devolutivo y rechazando la medida cautelar suspensiva de los
+efectos de dicha resolución con fundamento en la ausencia de peligro en su aplicación.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/DP.29-ASSICURAZIONI_GENERALI_S.P.A._S-
+_RECURSO_DE_QUEJA_POR_REC._DENEGADO1.PDF
+
+
+
+4) CONDUCTAS ANTICOMPETITIVAS
+
+     a) MEDIDAS CAUTELARES
+
+C.1637 -“MOLINO CAÑUELAS SACIFIA ¢/ ESTADO NACIONAL MINISTERIO DE ECONOMIA
+SECRETARIA DE INDUSTRIA Y DESARROLLO PRODUCTIVO S/APEL RESOL COMISION NAC
+DEFENSA DE LA COMPET.”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II)- 19.12.2024
+
+Sumario:
+
+MOLINO CAÑUELAS (MOLCA) impugnó la Resolución 332/22 de la Secretaría de Comercio
+Interior (SCI) por la cual se le impuso una sanción de multa. Para que el recuso tuviera efecto
+suspensivo, MOLCA debía presentar un seguro de caución que garantizara el eventual pago
+de la sanción. Sin embargo, debido a su situación económica crítica, que había derivado en
+la apertura de un concurso preventivo de acreedores en la provincia de Córdoba, la empresa
+no pudo cumplir con este requisito. MOLCA intentó obtener el seguro a través de diferentes
+aseguradoras, pero todas rechazaron su solicitud, lo que imposibilitó que pudiera cumplir
+con la normativa. Ante esta situación, MOLCA solicitó una exención del requisito del seguro
+de caución, argumentando que su situación patrimonial y la negativa de las aseguradoras no
+dependían de su voluntad. La Cámara, tras analizar la documentación presentada, aceptó los
+argumentos de la empresa, concluyendo que no podía exigirsele cumplir con un requisito
+cuyo cumplimiento no dependía de la empresa, sino de terceros que lo negaban debido a su
+insolvencia. Además, destacó que la estricta aplicación de la Ley podría generar una
+desigualdad frente a otros sujetos que no enfrentaran el mismo obstáculo. Como resultado,
+el Tribunal de la Cámara resolvió conceder la impugnación judicial con efecto suspensivo,
+eximiendo a MOLCA de presentar el seguro de caución, y desestimó el planteo sobre la
+extemporaneidad de la contestación del Estado Nacional. Las costas del proceso, se
+impusieron en el orden causado.
+
+
+20
+                                         Dirección General de Estudios Económicos y Legales
+
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/molino_canuelas_sacifia_c-
+estado_nacional_s-apel_cndc_1.pdf
+
+
+
+C. 1776- “VISA INTERNATIONAL SERVICE ASSOCIATION Y OTROS C/ ESTADO NACIONAL
+MINISTERIO DE ECONOMÍA SECRETARIA DE INDUSTRIA Y DESARROLLO PRODUCTIVO CNDC
+S/APEL. RESOL. COMISIÓN NAC. DEFENSA DE LA COMPET”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA I) – 3.09.2024
+
+Sumario
+
+VISA INTERNATIONAL SERVICE ASSOCIATION y VISA INC. dedujeron recurso de apelación
+contra la Resolución del Secretario de Comercio que ordenó medidas del artículo 44 de la
+Ley 27.442 de Defensa de la Competencia (LDC) a las apelantes, a PRISMA MEDIOS DE PAGO
+S.A.U. y a FIRST DATA CONO SUR S.R.L., en lo que a cada una le correspondiere, de: (i)
+suspender hasta el dictado de una decisión sobre el fondo de la cuestión, la ejecución y/o
+implementación de cualquier cláusula contractual que impida que una empresa facilitadora
+de pagos o similar, que opere en la República Argentina, procese transacciones de comercios
+que se encuentran fuera de la República Argentina en virtud de compras realizadas por
+consumidores que se encuentran en la República Argentina; (ii) abstenerse de implementar
+cualquier política comercial que limite la sub-adquirencia de transacciones transfronterizas;
+(iii) abstenerse de dar de baja a los comercios que se encuentren fuera de la República
+Argentina y hayan sido afiliados por facilitadoras de pagos locales, así como abstenerse de
+bloquear el acceso a la red VISA para concretar operaciones transfronterizas que involucren
+a dichos comercios, siempre y cuando se esté cumpliendo con la normativa argentina. Para
+ello, la Secretaria de Comercio consideró que las conductas de las empresas denunciadas
+podrían ser consideradas como una amenaza de negar el acceso a la red de tarjeta de crédito
+propia y disponer un aumento de tarifas para transacciones transfronterizas, contrario al
+artículo 3 de la LDC.
+
+La Cámara de Apelaciones sostuvo que, de acuerdo con los agravios, la cuestión a resolver
+era si la Secretaría de Comercio había valorado adecuadamente la presencia de los
+presupuestos indispensables para el dictado de una medida prevista en el artículo 44 LDC.
+
+Al respecto, sostuvo que: (i) la mayor parte de los agravios se relacionan y sustentan en la
+“regla de la territorialidad” que se encontraría prevista en los contratos que vinculan a VISA
+con las facilitadoras de medios de pago y que, en la etapa preliminar en la cual se encuentra
+el expediente, no habían sido sustanciadas ni debatidas las previsiones de los contratos. Y
+siendo ello así, no podría ser objeto de expresa decisión por parte de la Cámara, debido a
+que no se debatió en sede administrativa.(ii) acerca de los recaudos que habilitan el dictado
+de medidas cautelares, la Cámara sostuvo que se encontraba configurada la verosimilitud en
+el derecho, dado que se advertía que una parte de la relación contractual pretendió
+introducir ciertas modificaciones a un contrato que estaba en vías de ejecución; (iii) la
+decisión comunicada por las apelantes conduciría a una pronta sustitución de la persona
+jurídica que procesa los pagos de bienes y servicios del exterior, desplazando a quienes hasta
+entonces los venían procesando, todo lo cual podría ––con la superficial aproximación propia
+de las medidas cautelares––, constituir un abuso de posición dominante en el mercado; (iv)
+
+
+21
+                                         Dirección General de Estudios Económicos y Legales
+
+
+sobre el peligro en la demora, la puesta en ejecución de las prohibiciones dispuestas por una
+de las co-contratantes conduciría a que las facilitadoras no puedan realizar una parte de las
+operaciones comerciales que venían realizando hasta esa fecha, con el evidente menoscabo
+que les produciría cesar de manera intempestiva en una parte aún no dimensionada de sus
+actividades comerciales. Conforme ello, la Cámara de Apelaciones confirmó la medida
+cautelar dictada por la Secretaría de Comercio.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/visa_international_service_association_y
+_otros_c-_estado_nacional_s-apel_resol_cndc1.pdf
+
+
+
+C. 1767 – “WHATSAPP LLC Y OTROS C/ESTADO NACIONAL MINISTERIO DE DESARROLLO
+PRODUCTIVO SCI CNDC S/APEL. DE RESOLUCIÓN COMISIÓN NACIONAL DEFENSA DE LA
+COMPETENCIA”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 11.08.2023
+
+Sumario:
+
+Mediante la Resolución 224/2022, la Secretaría de Comercio extendió la vigencia de la
+medida de tutela anticipada ordenada por Resolución SCI 492/2021, hasta la finalización de
+la investigación por presunto abuso de posición dominante, a determinadas empresas del
+GRUPO META. En consecuencia, ordenó a WHATSAPP LLC y a META PLATAFORMS INC., así
+como a toda otra empresa del GRUPO META, que directa o indirectamente participen del
+negocio de la aplicación de mensajería Whatsapp Messenger, que: (i) se abstengan de
+implementar y/o suspendan la aplicación de la actualización de las Condiciones de Servicio y
+Política de Privacidad de Whatsapp Messenger, cuya entrada en vigencia se previó para el
+15.05.2021; (ii) se abstengan de degradar la calidad del servicio y/o las funcionalidades de
+Whatsapp Messenger a los usuarios de la aplicación que no hubieran aceptado las
+Condiciones de Servicio y Política de Privacidad en cuestión, incluyendo a la eliminación de
+mensajes persistentes o cualquier otro tipo de imposibilidad uso habitual de la aplicación;
+(iii) se abstengan de intercambiar los datos, metadatos y todo otro tipo de información
+proporcionados por los usuarios de Whatsapp Messenger y/o recopilados automáticamente
+por WHATSAPP LLC, con otras empresas y/o plataformas controladas por META PLATFORMS
+INC. y con terceros, incluso en los casos de usuarios que hubieran aceptado la actualización;
+(iv) también se ordenó que ambas firmas comuniquen a los usuarios de Whatsapp
+Messenger, a través la aplicación o mediante el sitio web oficial, el texto completo de la
+medida administrativa dictada.
+
+Contra la extensión de la medida, sus destinatarios interpusieron recurso de apelación. Con
+relación a los agravios, la Cámara de Apelaciones sostuvo que se debían desestimar las
+críticas expuestas por las impugnantes, ya que varias cuestiones se referían a los mismos
+aspectos planteados respecto de la apelación deducida contra la Resolución SC 492/2021 que
+ordenó originalmente la medida de tutela anticipada, siendo que la Cámara de Apelaciones
+ya había desestimado las impugnaciones contra la precitada resolución. Asimismo, y con
+relación a la alegada ambigüedad de los términos de la resolución ampliatoria, sostuvo que
+no correspondía que el Tribunal de Cámara se expida en orden a un aspecto hermenéutico
+de la resolución mediante la vía de impugnación judicial, cuando ello ha sido resuelto en sede
+
+22
+                                          Dirección General de Estudios Económicos y Legales
+
+
+administrativa. Declaró, entonces la improcedencia del recurso y rechazó la petición de una
+medida cautelar contra la implementación de la medida del artículo 44 de la Ley 27.442
+prorrogada por la resolución en crisis.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/whatsapp_llc_y_otros_c-
+estado_nacional_s-_apel_resolucion_cndc1.pdf
+
+
+
+     b) SANCIONES
+
+
+C.1520 “COLEGIO DE ÓPTICOS DE LA PROVINCIA DE BUENOS AIRES C/ ESTADO NACIONAL
+MINISTERIO DE DESARROLLO PRODUCTIVO SECRETARIA DE COMERCIO INTERIOR COMISIÓN
+NACIONAL DE DEFENSA DE LA COMPETENCIA S/ APEL RESOL COMISIÓN NAC DEFENSA DE LA
+COMPET”
+
+CÁMARA FEDERAL DE LA PLATA – (SALA II) – 30.04.2025
+
+Sumario:
+
+Por Resolución de la entonces Secretaría de Comercio se sancionó al COLEGIO DE ÓPTICOS
+DE LA PROVINCIA DE BUENOS AIRES por una práctica anticompetitiva consistente en la
+fijación discriminatoria de aranceles para los directores técnicos de calidad, lo que impidió la
+libre competencia en el mercado. Desde 2011 hasta al menos 2018, la diferencia del monto
+en las matrículas entre las distintas categorías de directores técnicos fue excesiva, con una
+disparidad que en 2011 llegó a ser casi 11 veces mayor, y en 2014 alcanzó hasta 87 veces
+más. Esta distorsión afectó la capacidad de estas empresas para comercializar productos,
+limitando su acceso a otros canales de venta, como farmacias, centros comerciales, locales
+de venta de indumentaria, etc. Además, el Colegio no aportó pruebas suficientes que
+justificaran la magnitud de las diferencias arancelarias, lo que llevó a la conclusión de que la
+práctica buscaba restringir la competencia. Por otro lado, el COLEGIO DE ÓPTICOS DE LA
+PROVINCIA DE BUENOS AIRES argumentó que la acción estaba prescripta debido al tiempo
+transcurrido desde que se cometieron las supuestas infracciones. Sin embargo, Cámara no
+consideró que hubiera operado la prescripción, dado que las conductas anticompetitivas
+continuaron afectando el mercado hasta al menos el año 2018. En cuanto al quantum de la
+multa, la Comisión Nacional de Defensa de la Competencia en su dictamen adoptó una
+postura que consideró tanto la capacidad económica del COLEGIO DE ÓPTICOS DE LA
+PROVINCIA DE BUENOS AIRES como la aplicación de la ley penal más benigna. En el dictamen
+de la CNDC de fecha 25 de agosto de 2021, se fijó una sanción del 5% de los ingresos totales
+del Colegio, lo que resultó en una multa de $3.392.154,84, la cual fue considerada razonable
+y proporcional a la magnitud de la infracción. La Cámara Federal, tras analizar el caso,
+desestimó la apelación presentada por el COLEGIO DE ÓPTICOS DE LA PROVINCIA DE BUENOS
+AIRES y confirmó la resolución administrativa.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/COLEGIO_DE_OPTICOS_DE_LA_PCIA_DE_BUEN
+OS_AIRES_C-_ESTADO_NACIONAL_S-_RESOL_APEL_CNDC1.PDF
+
+
+
+
+23
+                                           Dirección General de Estudios Económicos y Legales
+
+
+C.1462- “COLEGIO DE FARMACÉUTICOS DE TUCUMÁN S/ APEL. RESOL. COMISIÓN NAC.
+DEFENSA DE LA COMPETENCIA”
+
+CÁMARA FEDERAL DE APELACIONES DE TUCUMÁN -19.12.2024
+
+Sumario:
+
+Mediante Resolución 47/2018 de la Secretaría de Comercio se declaró responsables a la
+ASOCIACIÓN DE FARMACIAS DE TUCUMÁN, CÍRCULO DE FARMACIAS DEL SUD y COLEGIO DE
+FARMACÉUTICOS DE TUCUMÁN, de instrumentar un acuerdo para limitar y restringir la
+competencia entre las farmacias del territorio de la provincia de Tucumán, en cuestiones
+tales como prohibición o limitación de descuentos, prohibición de efectuar publicidad
+vinculada con precios, descuentos u ofertas, tanto de medicamentos como de artículos de
+perfumería; limitación de horarios de apertura y cierre de farmacias. La Cámara de
+Apelaciones sostuvo que: (i) existe una delegación de facultades de las provincias que son
+preexistentes a la Nación y en ese marco Tucumán se reservó el ejercicio del poder de policía
+sanitaria; (ii) en el orden nacional, la Ley 17.565 regula lo referido a la industria farmacéutica,
+mientras que la competencia en la comercialización de bienes y servicios se rige por lo
+establecido en la Ley 25.156, que dispone las condiciones en que deben producirse e
+intercambiarse bienes o servicios prohibiendo conductas que limiten, restrinjan o
+distorsionen la competencia y el acceso al mercado o constituyan abuso de una posición
+dominante, para así evitar perjuicio al interés económico general; (iii) con relación a la
+aplicación de la ley de defensa de la competencia, el apelante sostuvo que correspondía la
+aplicación de la Ley 27.442 con relación al pago previo de la multa, pero la Ley 25.156
+resultaba aplicable para juzgar el caso. Sobre ello, la Cámara de Apelaciones sostuvo que es
+una sola ley la que rige y debe aplicarse a un caso teniendo en cuenta sus prescripciones en
+conjunto. Tras medulosas consideraciones hizo lugar parcialmente a la procedencia del
+recurso, así i) revocó la decisión de la Autoridad de Competencia en lo que refería a la
+prohibición de realizar publicidad sobre medicamentos; ii) redujo la multa impuesta a las
+entidades farmacéuticas por falta de suficiente fundamento en su ponderación y iii) revocó
+la decisión administrativa en cuanto a sustituir y adecuar ciertas prescripciones del
+Reglamento de Prestaciones Farmacéuticas y el Código de Ética.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/colegio_de_farmaceuticos_de_tucuman-
+c-_estado_nac_s-_apel_resol_cndc1.pdf
+
+
+COND. 1676 – “ARTE RADIOTELEVISIVO S.A. Y OTRO C/ ESTADO NACIONAL S/APEL RESOL
+CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) - 19.12.2024
+Sumario:
+
+Las empresas ARTE RADIOTELEVISIVO ARGENTINO S.A. y TELECOM ARGENTINA S.A.
+interpusieron recurso de apelación contra la Resolución 8/2023 que había rechazado un
+planteo de nulidad contra una prueba pericial realizada en las oficinas de AMX ARGENTINA
+S.A. y les impuso a ambas empresas una sanción de multa por una conducta anticompetitiva
+
+
+
+24
+                                          Dirección General de Estudios Económicos y Legales
+
+
+de abuso de posición dominante en el mercado de telecomunicaciones, con efectos en el
+área del conglomerado urbano de AMBA, Rosario y Córdoba.
+
+En lo que interesa destacar, la nulidad planteada se impuso, al tiempo de presentar los
+alegatos y respecto a una pericia contable que tuvo lugar en las oficinas de AMX ARGENTINA
+S.A., en relación a la cual las investigadas no fueron debidamente notificadas de la fecha, el
+lugar ni los detalles de dicha medida probatoria. La notificación de dicha medida probatoria
+no habría hecho de forma adecuada ni con una antelación razonable.
+
+La Cámara consideró que esa falta de notificación y participación violaba el derecho de las
+empresas a ejercer su defensa en juicio. Siendo así, la Sala declara la admisibilidad formal de
+las impugnaciones judiciales presentadas por ARTEAR Y TELECOM.
+
+El pedido de nulidad de las empresas guarda relación con los vicios planteados en el
+procedimiento administrativo. Cabe destacar, que la autoridad administrativa sostiene su
+correcta participación, en tanto ARTEAR tuvo la posibilidad de designar un perito consultor
+de parte y participar de la pericia y no lo hizo. La CNDC sustenta esa posición en haber
+notificado a las empresas investigadas mediante Disposición CNDC N° 16/22 de apertura a
+prueba, en la cual se les hizo saber que podrían designar un perito dentro de los 5 días de
+notificados, bajo apercibimiento de efectuar la pericia sobre los libros de AMX sin su
+intervención. Para la Sala el apercibimiento efectuado a las investigadas no encuentra
+sustento en la Ley de Defensa de la Competencia (LDC). La Sala también cuestiona el
+temperamento de la autoridad administrativa de considerar notificada a ARTEAR con la vista
+del expediente, tomada por su representante legal sin un plazo razonable para acudir a la
+diligencia.
+
+La Sala manifestó que la autoridad administrativa no solamente omitió la notificación
+oportuna del día y lugar, sino que, además, una vez producida la pericia contable tampoco
+notificó a las investigadas de la presentación del informe. En definitiva, los sumariados tenían
+derecho a conocer las conclusiones de la pericia, para poder luego alegar lo que hubiesen
+considerado pertinente. Se trató de una nulidad que afecta la intervención de las sociedades
+investigadas y que vulnera su derecho de controlar y producir la prueba, siendo una nulidad
+absoluta que afectó una garantía constitucional.
+
+Por los argumentos señalados, el Tribunal de Cámara hizo lugar a las impugnaciones
+judiciales interpuestas por ARTEAR y por TELECOM, y en consecuencia se declaró la nulidad
+de lo actuado en el expediente administrativo.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/arte_radiotelevisivo_s.a._y_otro_c-
+estado_nacional_secretaria_de_comercio_cndc_s-_apel_resol_cndc_1.pdf
+
+
+
+C. 1589 -“COMPAÑÍA INDUSTRIAL CERVECERA S.A. Y OTROS C/ESTADO NACIONAL MINISTERIO
+DE DESARROLLO PRODUCTIVO S/APELACIÓN RESOLUCIÓN COMISIÓN NACIONAL DE DEFENSA
+DE LA COMPETENCIA”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 11.04.2023
+
+Sumario:
+
+
+25
+                                          Dirección General de Estudios Económicos y Legales
+
+
+Mediante la Resolución 866/2021 de la Secretaría de Comercio Interior : (i) Se rechazó el
+compromiso ofrecido por CERVECERÍA Y MALTERÍA QUILMES S.A. (CMQ); adicionalmente, no
+se hizo lugar al planteo de prescripción y al planteo de nulidad; (ii) se impuso sanción de
+multa a la empresa CMQ por abuso de posición dominante en el mercado de producción y
+distribución de cerveza en Argentina; (iii) se emitió orden de cese de determinadas conductas
+y se le impusieron condiciones; (iv) se le fijo plazo para el pago de la multa y (v) se le ordenó
+la publicación de la Resolución SCI 866/2021.Tanto denunciantes como denunciada apelaron
+la decisión.
+
+La Secretaría de Comercio Interior había sancionado a CMQ a partir de la acreditación de un
+abuso de posición dominante de tipo exclusorio. La investigación comenzó en el año 2016 a
+raíz de denuncias presentadas por Compañía Cervecerías Unidas S.A., Compañía Industrial
+Cervecera SA y Otro Mundo Brewing Company S.A. En dicha investigación, se corroboró que
+CMQ había desarrollado un conjunto de estrategias de fidelización con el propósito de
+generar espacios exclusivos de venta minorista de cervezas, a partir del cual se produjo un
+cierre vertical del mercado para los competidores actuales y potenciales.
+
+La Cámara de Apelaciones dividió el tratamiento de los agravios, tal como resumidamente se
+expone a continuación: (i) respecto a la aplicación de la ley penal más benigna y al planteo
+de la prescripción de la acción, sostuvo que, también en el ámbito del derecho administrativo
+sancionador, si el comienzo de la conducta reprochable tuvo lugar con anterioridad a la
+vigencia de la norma sancionadora, pero continúa ejecutándose con posterioridad a su
+entrada en vigor –infracción de acción continuada-, la aplicación de la ley vigente y
+sancionada en último término, no menoscaba las garantías constitucionales de la ley
+sancionatoria más benigna, como así tampoco el principio de igualdad ante la ley. En relación
+al planteo de prescripción sostuvo que, no existen obstáculos para la aplicación al caso de las
+previsiones contenidas en la Ley 27.442, la cual ya se encontraba en vigencia al momento de
+imputársele las conductas restrictivas de la competencia por medio del dictado de la
+Disposición CNDC 4/2019.- Adicionalmente en relación al dies a quo para el cómputo de la
+prescripción, se sostuvo que, en la medida en que persista la omisión por parte del
+administrado de dar observancia a la obligación legal, la prescripción debe comenzar a correr
+desde que cesa la conducta infractora, por lo que se concluyó que la prescripción de la acción
+no había operado;
+
+(ii) en cuanto al planteo de nulidad, la Cámara consignó que el artículo 80 de la Ley 27.442
+mantiene, hasta la constitución del Tribunal de Defensa de la Competencia, la Autoridad de
+Aplicación tal como se encontraba prevista en el anterior régimen legal. Asimismo, agrega
+que la Corte Suprema de Justicia de la Nación se ha pronunciado en el sentido que mientras
+rija el sistema de transitoriedad previsto por la Ley 25.156, dicha autoridad comprende a la
+Comisión Nacional de Defensa de la Competencia (CNDC) –con facultades de instrucción y de
+asesoramiento–, y al órgano ejecutivo de la cartera económica al que, según su estructura
+organizativa, le corresponde la facultad resolutoria a través del dictado de los actos
+administrativos pertinentes, como imponer las multas previstas por la Ley de Defensa de la
+Competencia (LDC);
+
+(iii) sobre la posición dominante en el mercado de CMQ, la Cámara llega a la conclusión de
+que el mercado cervecero argentino se encuentra altamente concentrado en CMQ, sin que
+pueda afirmarse que ese actor dominante se encuentre expuesto a una competencia
+sustancial por parte de los restantes actores del mercado;
+
+
+26
+                                         Dirección General de Estudios Económicos y Legales
+
+
+(iv) respecto a la legitimación de las denunciantes para apelar la resolución sancionatoria, la
+Cámara le reconoce al denunciante legitimación para apelar lo resuelto sobre su
+presentación, pero no para objetar la sanción que se le aplicó a la denunciada por
+considerarla insuficiente. La Cámara de Apelaciones, con remisión al Dictamen de la Fiscalía,
+consideró que las apelaciones de las denunciantes tenían como objetivo obtener una sanción
+más gravosa y no la revisión de la decisión a su respecto. Concluyó que el reconocimiento de
+una legitimación extraordinaria en favor de las denunciantes que las autorizara a requerir en
+defensa del interés económico general un incremento de la sanción aplicada, hubiere exigido
+una norma expresa que el legislador no contempló. Así, la Cámara de Apelaciones concluyó
+rechazando la apelación de las denunciantes y confirmando la Resolución de la SCI incluido
+el monto de la multa aplicada, esto último por cuanto, la reformatio in peius se vincula al
+gravamen que experimenta el apelante y no al acierto en la aplicación de las normas que
+rigen el caso.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/COMPANIA_INDUSTRIAL_CERVECERA_SA_Y_OTR
+OS_C-_ESTADO_NACIONAL-_S-APELACION_RESOL_CNDC1.PDF
+
+C. 505 – “COOPERATIVA ENTRERRIANA DE PRODUCTORES MINEROS LTDA.”
+
+CORTE SUPREMA DE LA NACIÓN – 08.05.2007
+
+Sumario:
+
+En el marco de una investigación por prácticas colusivas en el mercado de la arena, la Corte
+Suprema de Justicia de la Nación rechazó el recurso extraordinario interpuesto por la
+Cooperativa Entrerriana de Productores Mineros Ltda. y otras empresas del sector, dejando
+firme la sentencia de la Cámara Federal de Apelaciones de Paraná que había confirmado la
+infracción a la ley 22.262 y reducido en un 75% el monto de las multas impuestas por la
+Secretaría de Coordinación Técnica. La autoridad administrativa había considerado que los
+sancionados utilizaron a la cooperativa como un mecanismo para facilitar la concertación de
+precios, condiciones de comercialización y fletes de transporte.
+
+Contra la sentencia de Cámara, los recurrentes alegaron principalmente la violación de la
+garantía del artículo 18 de la Constitución Nacional, sosteniendo que se produjo un cambio
+indebido en el encuadramiento legal de la conducta, ya que en sede administrativa se había
+calificado como restricción de la competencia y el tribunal de alzada aludió al ejercicio
+abusivo de una posición dominante. Al resolver, la Corte —haciendo suyos los fundamentos
+del Procurador Fiscal— consideró infundado el planteo, al señalar que ambas figuras se
+encuentran previstas en el artículo 1° de la ley 22.262 y que los hechos materia del proceso
+no fueron alterados.
+
+Asimismo, el Tribunal sostuvo que no se vulnera la defensa en juicio cuando el juez califica
+jurídicamente los hechos en ejercicio de la regla iura novit curia, siempre que se mantenga
+dentro del objeto del proceso, destacando que dicho encuadre era previsible para las
+imputadas. Finalmente, rechazó el agravio relativo a la igualdad ante la ley y al derecho de
+propiedad, al considerar que las propias recurrentes habían convalidado la razonabilidad del
+criterio utilizado por la Cámara para la reducción de las multas. En consecuencia, se
+desestimó el recurso extraordinario.
+
+Acceder a la sentencia:
+
+27
+                                         Dirección General de Estudios Económicos y Legales
+
+
+https://www.argentina.gob.ar/sites/default/files/71_fallo_cooperativa_entrerriana_corte.p
+df
+
+     c) ACCESO A LA INFORMACIÓN PÚBLICA
+
+C. 1698- “REYES, HERNÁN LEANDRO Y OTRO C/ EN -M ECONOMÍA DE LA NACIÓN- LEY 27275
+S/ AMPARO LEY 16.986"
+
+CÁMARA NACIONAL DE APELACIONES EN LO CONTENCIOSO ADMINISTRATIVO FEDERAL (SALA III) –
+18.04.2023
+
+Sumario:
+
+
+Mediante sentencia de primera instancia del 22.12.2022, se rechazó la acción de amparo
+promovida en virtud de una denegatoria por parte de la entonces Comisión Nacional de
+Defensa de la Competencia (CNDC) a un pedido de acceso a la información pública.
+
+Interpuesto recurso de apelación contra tal decisión, la Cámara de Apelaciones sostuvo que:
+(i) la negativa de la autoridad administrativa en proporcionar la información solicitada se
+fundó sustancialmente en que el pedido encuadraba en la excepción a proporcionar
+información prevista en el inciso l) del artículo 8 de la Ley 27.275; (ii) de acuerdo a la
+interpretación dada al artículo 34 de la ley N° 27.442 de Defensa de la Competencia (LDC),
+los expedientes administrativos instruidos a fin de investigar la existencia de una posible
+conducta anticompetitiva resultan, en principio, públicos solo para las partes y sus
+defensores; mientras que –por el contrario– tales procedimientos son “siempre” secretos
+para los terceros. Los recurrentes no cuestionaron la constitucionalidad de la norma, siendo
+que tal carácter ostentan las resoluciones, dictámenes e informes que se dictan en esos
+procedimientos; (iii) no se verifica la existencia de una ilegalidad o arbitrariedad manifiesta
+en el acto de la Administración que rechazó el pedido de acceso a la información pública, en
+tanto lo actuado se ajusta a una excepción prevista en la Ley 27.275. Por lo cual se confirmó
+la sentencia de primera instacia que confirmo la decisión de la Autoridad de Aplicación de la
+Ley de Defensa de la Competencia.
+
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/REYES_HERNAN_LEANDRO_C-
+MINISTERIO_DE_ECONOMIA-_S-_AMPARO_169861.PDF
+
+COND. 1535 – “MOLINOS RÍO DE LA PLATA SA S/ RESOL. COMISIÓN NAC. DEFENSA DE LA
+COMPETENCIA”
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 21.06.2016
+
+Sumario:
+
+La Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, Sala II, confirmó la
+resolución de la Secretaría de Comercio que había rechazado la medida cautelar solicitada
+por Molinos Río de la Plata S.A. en el marco de una denuncia por presunta violación a la Ley
+de Defensa de la Competencia.
+
+
+
+28
+                                          Dirección General de Estudios Económicos y Legales
+
+
+Molinos Río de la Plata S.A. había denunciado a Maxiconsumo ante la Comisión Nacional de
+Defensa de la Competencia por la supuesta práctica anticompetitiva de venta atada,
+consistente en obligar a los clientes a adquirir determinados productos de la marca “Molto”
+junto con la compra de aceite. En ese contexto, solicitó mediante una mediante una medida
+cautelar el cese de la conducta.
+
+La Secretaría de Comercio rechazó la solicitud de la medida cautelar con fundamento en el
+dictamen de la CNDC, al considerar que no se encontraba acreditada, en esta etapa del
+procedimiento, la verosimilitud del derecho invocado ni la efectiva violación de la normativa
+antitrust. En particular, se señaló que la prueba acompañada no permitía tener por
+demostrada la existencia de la conducta denunciada ni su localización en establecimientos
+de Maxiconsumo.
+
+Al resolver el recurso judicial interpuesto por Molinos, la Cámara recordó que las medidas
+previstas en el artículo 35 de la ley 25.156 tienen naturaleza cautelar y requieren, entre otros
+extremos, la acreditación de una afectación actual o potencial al interés económico general.
+Señaló que, tratándose de una práctica de venta atada, resulta determinante la existencia de
+una posición dominante en el mercado relevante.
+
+El tribunal consideró que no había elementos suficientes para afirmar, en esta instancia, que
+Maxiconsumo ostentara una posición dominante, ni en el mercado del producto
+condicionante (aceite) ni en el de los productos subordinados. Asimismo, destacó
+inconsistencias en la definición del mercado relevante efectuada por la propia actora y la
+insuficiencia de la prueba aportada.
+
+También sostuvo que, aun en la hipótesis más favorable para Molinos, la prueba solo
+permitiría tener por acreditada la conducta en dos sucursales y no demostraba que se tratara
+de una política general vigente ni que existiera una afectación actual o potencial al interés
+económico general.
+
+Por estos motivos, la Cámara confirmó la resolución administrativa que rechazó la medida
+cautelar.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/5-_molinos_rio_de_la_planta_sa-1.pdf
+
+     d) ARCHIVO
+
+
+C.1729- “RAMOS Y COMPAÑÍA S.C. C/. SECRETARIA DE DEFENSA DE LA COMPETENCIA S/APEL.
+RESOL. COMISIÓN NAC. DEFENSA DE LA COMPET.”
+
+CÁMARA FEDERAL DE APELACIONES DE BAHÍA BLANCA-22.10.2024
+
+Sumario:
+
+Mediante la Resolución de la Secretaría de Comercio (SCI) N° 1517/2023 se ordenó el archivo
+de las actuaciones, fundado en que la COOPERATIVA DE ELECTRICIDAD, SERVICIOS PÚBLICOS
+Y VIVIENDAS LIMITADA SAN JOSÉ, PARTIDO DE CORONEL SUÁREZ denunciada había cumplido
+con la medida cautelar ordenada por dicha Autoridad, y que no surgía de las actuaciones que
+la denunciante estuviera siendo excluida del mercado. Dicha resolución fue apelada por la
+
+29
+                                          Dirección General de Estudios Económicos y Legales
+
+
+denunciante, quien cuestionó puntualmente la definición de mercado geográfico realizada y
+solicitó se revoque el archivo dispuesto.
+
+La Cámara sostuvo que el hecho de que la CNDC haya definido el mercado geográfico
+relevante en forma unificada al subconjunto de localidades que componen los denominados
+“pueblos alemanes” con la ciudad de Coronel Suárez, no resultaba teóricamente incorrecta,
+ya que el hecho de que sólo en los primeros la Cooperativa tenga una posición de dominio
+sobre un servicio público básico, resulta ser un factor diferencial importante respecto de lo
+que acontece en la ciudad cabecera. En especial, teniendo en cuenta que en razón de la
+amplia diferencia en cantidad de habitantes que posee Coronel Suárez, la suma total de
+servicios entre uno y otro sector también resulta notoria.
+
+La Cámara sostiene que existen incongruencias en los fundamentos de la resolución atacada,
+que impiden mantenerla como acto administrativo valido. Una cuestión procesal es que en
+las instancias primarias se dictó una medida cautelar a través de la cual se le impartieron una
+serie de órdenes a la Cooperativa investigada, a fin de que cesara inmediatamente con el
+cobro de los servicios de sepelio dentro de las facturas de electricidad, e incluyera una
+leyenda informativa para todos sus clientes. Que si bien a criterio de la CNDC habrían sido
+formalmente cumplidas en forma casi inmediata por la Cooperativa, no obstante, ello, el
+proceso cautelar careció de autonomía, en tanto sirvió para garantizar el buen fin de otro
+proceso, por depender su existencia de las contingencias del trámite principal. En la causa se
+observa que el hecho de haber constatado la utilización del cobro y promoción del servicio
+fúnebre dentro del de electricidad hasta el dictado de dicha medida, emerge como un
+elemento que evidencia un posible mecanismo desplegado por la Cooperativa para
+posicionarse en el mercado y captar clientes aprovechándose de su situación monopólica en
+el rubro energético en los Pueblos Alemanes. A lo que se suma que dichas conductas no
+habrían causado una expulsión total de la actividad de “Ramos y Cía. S.C.” –en razón de los
+servicios que mantiene en Coronel Suárez-. En el expediente administrativo, se advierte que
+el total de los servicios de sepelio de cada empresa están relativamente emparejados, en las
+localidades ajenas a Coronel Suárez, y que la cantidad de “Ramos y Cía. S.C.” disminuyó
+considerablemente a lo largo de los años, precisamente, donde la Cooperativa tiene el
+monopolio de la electricidad. La firma “Ramos y Cía. S.C.” al formular su denuncia, señaló la
+utilización de un subsidio cruzado de parte de la Cooperativa, desde el servicio eléctrico hacia
+el de sepelios. Cuestión que fue especialmente tenida en cuenta como objeto de la
+investigación al momento de ordenarse la apertura del sumario.
+
+La Cámara manifiesta que tampoco se vislumbra que se hayan tomado en cuenta, ni
+adoptado medidas, respecto de los hechos nuevos denunciados por “Ramos y Cía. S.C.” un
+mes antes del dictado de la resolución apelada, que denotan que la Cooperativa continuaba
+ofreciendo los servicios de sepelio dentro de la factura de electricidad a aquellos asociados
+que no lo tenían contratado. Si bien no son irrazonables las conclusiones a las que arribó la
+autoridad de aplicación sobre la legalidad y/o no afectación de la competencia, en relación a
+la posibilidad de que la Cooperativa remita a los clientes que hubieran voluntariamente
+contratado el servicio de sepelio, el cobro de dicho servicio en un troquel fácilmente
+diferenciable dentro de la misma factura de electricidad, lo cierto y concreto es que, a los
+efectos de las maniobras anticompetitivas denunciadas, se omitió emitir juicio de valor sobre
+inclusión de una promoción de dicha actividad dentro de la factura eléctrica de sus clientes.
+Lo cual resulta demostrado la efectiva utilización de su posición dominante en el mercado
+
+
+
+30
+                                        Dirección General de Estudios Económicos y Legales
+
+
+eléctrico para lograr captar y atraer clientes hacia otra de sus actividades, que, conforme
+sostienen, se supone que funcionan como unidades de negocio independientes y separadas.
+
+Atento a ello, la Cámara sostuvo que fue una decisión improcedente el archivo dispuesto, y
+por tal motivo, se resolvió hacer lugar parcialmente al recurso directo deducido por “Ramos
+y Cía. S.C.” y revocar la Resolución n° 1517/2023.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/ramos_y_compania_s.c._c_secretaria_de
+_defensa_de_la_competencia_s-apel_cndc1.pdf
+
+
+C. 1414 “FARMCITY SA C/ ESTADO NACIONAL SECRETARÍA DE INDUSTRIA Y DESARROLLO
+PRODUCTIVO CNDC S/APEL RESOL COMISIÓN NAC DEFENSA DE LA COMPET”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA I)– 20.02.2024
+
+Sumario:
+
+La empresa FARMCITY S.A. dedujo recurso de apelación contra la Resolución de la Secretaría
+de Comercio 71/2022 que ordenó el archivo del expediente de conformidad con el artículo
+43 de la ley N° 27.442 de defensa de la competencia (LDC). La Cámara de Apelaciones sostuvo
+que la cuestión a resolver consistía en determinar si existió alguna situación de injusta
+discriminación en perjuicio de FARMCITY S.A., en lo referido a las condiciones de venta de
+medicamentos a afiliados del INSSJP (PAMI). La Cámara tuvo en consideración el análisis
+efectuado en el Dictamen de la CNDC con referencia a que las bonificaciones implementadas
+a FARMCITY S.A. desde septiembre de 2011 no parecían arbitrarias en tanto,
+fundamentalmente, coincidían con las aceptadas por la empresa en otros convenios con
+obras sociales y empresas de medicina. Asimismo, la Cámara consideró que determinadas
+cuestiones alegadas por la apelante no habían sido debidamente acreditadas. En particular,
+la recurrente no demostró de manera concluyente que el sistema de bonificaciones la
+excluya del mercado o que la autoridad administrativa haya decidido injustamente y en
+apartamiento de las constancias de las actuaciones administrativas. Por lo anterior, la
+Cámara concluyó confirmando la Resolución de la Secretaría de Comercio.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/farmacity_s.a._c-estado_nacional_s-
+apela_resol_cndc1.pdf
+
+
+
+     e) RECURSO DE APELACIÓN
+
+C. 1769 “MC INGENIERIA EN SERVICIOS SRL C/ ESTADO NACIONAL MINISTERIO DE ECONOMIA
+SECRETARIA DE INDUSTRIA Y COMERCIO CNDC S/APEL RESOL COMISION NAC DEFENSA DE LA
+COMPET
+
+CÁMARA FEDERAL DE COMODORO RIVADAVIA - 3.10.2025
+
+Sumario:
+
+
+
+31
+                                         Dirección General de Estudios Económicos y Legales
+
+
+MC INGENIERÍA EN SERVICIOS S.R.L. interpuso recurso de apelación contra la Resolución
+454/2024 del 05.12.2024. La Resolución desestimó la denuncia formulada por la recurrente
+contra OROPLATA S.A.; MINERA ANDINA DEL SOL S.A; Marcelo ÁLVAREZ, y la CÁMARA
+ARGENTINA DE EMPRESARIOS MINEROS (CAEM) por la presunta comisión de conductas
+anticompetitivas. La CNDC para dictaminar expresó que las conductas denunciadas consisten
+en: “(i) la presunta negativa a contratar a la firma denunciante por parte de la firma
+OROPLATA S.A. y MINERA ANDINA DEL SOL S.A., instrumentada mediante la falta de
+invitación a sus contrataciones privadas de diversos servicios especializados de ingeniería; y
+(ii) la presunta proscripción, por parte de la CAEM para que tampoco sea contratada por otras
+empresas del sector de minería de oro, todo ello de acuerdo a lo establecido en los Artículos
+1° y 3° incisos d) e i) de la Ley N° 27.442 de Defensa de la Competencia (LDC). La Comisión
+Nacional de Defensa de la Competencia (CNDC) argumentó que el denunciante había
+continuado operando en el mercado de servicios de ingeniería para el sector minero
+nacional, motivo por el que no advirtió la existencia de una acción unilateral ni concertada
+para excluirlo y verificó que las empresas denunciadas no tienen -en forma directa ni a través
+de sociedades controladas- una posición dominante en el mercado de servicios de ingeniería.
+La Secretaria de Comercio, de conformidad con lo dictaminado por la CNDC, resolvió que los
+hechos denunciados no constituyen una conducta sancionable por la LDC sino que se trata
+de un conflicto entre particulares, razón por la cual ordenó el archivo de las actuaciones.
+Contra dicha resolución la denunciante interpuso recurso de apelación de conformidad a lo
+previsto en la LDC, expresando que el acto administrativo que desestimó su denuncia es
+arbitrario, puesto que la misma contiene una correcta interpretación de las normas en pugna
+y no se apoya en las constancias de la causa.
+
+La Cámara sostiene que la negativa por parte de las denunciadas de continuar contratando
+los servicios de MC INGENIERÍA no puede ser motivo para aplicar una sanción bajo la Ley de
+Defensa de la Competencia, debido a que no es una acción contraria a los intereses tutelados
+por dicha norma. La Cámara sostiene que sería paradójico calificar el comportamiento de los
+denunciados como presunta infracción o práctica anticompetitiva. Asimismo, afirmó que el
+acto cuestionado no adolece de fisura alguna, y que el conflicto que subyace entre los
+particulares escapa al plano que puede ser revisado en el marco del presente recurso. Que
+para que una conducta sea anticompetitiva y sancionada por las disposiciones de la Ley
+27.442 es necesario que trascienda el interés meramente individual de un empresario,
+debiendo proyectar sus efectos nocivos hacia la comunidad en general, y el colectivo de
+consumidores, como destinatarios últimos de la norma. Es evidente que las maniobras
+descriptas por el recurrente en el expediente no encuentran asidero en la Ley 27.442. Es por
+ello que se rechazó el recurso de reposición y el recurso directo promovido por MC
+INGENIERÍA, confirmando en todas sus partes la Resolución 454/24.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/mc_ingenieria_en_servicios_srl_c-
+estado_nacional_s-apel_cndc.pdf
+
+
+
+C. 1786 “LABORATORIOS ALEF MEDICAL ARGENTINA S.A C/ESTADO NACIONAL MINISTERIO DE
+ECONOMIA SECRETARIA DE INDUSTRIA Y DESARROLLO PRODUCTIVO CNDC S/APEL RESOL
+COMISION NACIONAL DE DEFENSA DE LA COMPETENCIA”
+
+
+32
+                                         Dirección General de Estudios Económicos y Legales
+
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA I) – 29.05.2025
+
+Sumario:
+
+ La Resolución de la Secretaría de Comercio (SC) del 30.11.2023, ordenó el archivo de las
+actuaciones administrativas y declaró abstracto el requerimiento de dictado de una medida
+preventiva efectuado por la firma LABORATORIO ALEF MEDICAL SA. La Secretaría de
+Comercio ponderó que los hechos denunciados refieren a un conflicto ajeno a la competencia
+de la Autoridad Administrativa, pues se trata de dudas que tiene LABORATORIOS ALEF S.A.
+sobre la calidad y procedencia de la materia prima utilizada por su competidora
+LABORATORIOS ELEA para obtener el registro del medicamento “Kanbis” y su autorización
+de comercialización, cuestiones de exclusiva competencia de la ANMAT.
+
+LABORATORIOS ALEF S.A. criticó la resolución administrativa porque, sostiene que el análisis
+de precio predatorio debe circunscribirse al primer lote. Reiteró que LABORATORIOS ELEA
+vendió el primer lote a un precio menor al de costo y que el margen de ganancia del producto
+“Kanbis” de LABORATORIOS ELEA arrojó valores positivos, a excepción del correspondiente
+a enero de 2022, que daría margen negativo; y que erróneamente la CNDC justificó por los
+costos de “inversión promocional y fuerza de venta”. También denunció que LABORATORIOS
+ELEA violó la exclusividad en la provisión de la droga. Asimismo, la recurrente afirma que
+habría existido un incumplimiento en la ejecución del contrato de provisión –contrato que
+vincula a LABORATORIOS ALEF S.A. con su proveedor suizo LABORATORIOS LINNEA S.A–; ello
+así, dado que se habría violado la cláusula de exclusividad de la provisión a favor de
+LABORATORIOS ALEF S.A. Ante tal controversia contractual, la Cámara de Apelaciones limitó
+el conocimiento de los agravios vertidos por el recurrente, aclarando que tales cuestiones no
+pueden ser ponderadas y decididas al resolver este recurso, por resultar ajenas a la
+competencia atribuida por la Ley 27.442. En fundamento de ello sostuvo que lo concerniente
+a los controles y autorizaciones sanitarias, exceden el marco de conocimiento de una
+denuncia de precios predatorios ante la CNDC. En lo referente a la Ley 27.442 (LDC), sostiene
+que en su artículo 1°, describe como susceptible de reproche todo acto o conducta que, de
+cualquier forma y siempre que esté relacionado con la producción e intercambio de bienes o
+servicios, tenga por objeto o efecto limitar, restringir, falsear o distorsionar la competencia
+o el acceso al mercado o que constituyan abuso de una posición dominante en un mercado,
+de modo que pueda resultar perjuicio para el interés económico general. En lo particular, el
+artículo 3° la LDC describe como prácticas restrictivas de la competencia la venta de bienes a
+precios inferiores a su costo, sin razones fundadas en los usos y costumbres comerciales, con
+la finalidad de desplazar la competencia en el mercado o de producir daños en la imagen o
+en el patrimonio o en el valor de las marcas de sus proveedores de bienes o servicios.
+Adicionalmente, afirma que la Cámara debe ponderar que el agravio que pudo producir la
+venta del medicamento a un precio menor al costo “estimado” de producción, en diciembre
+de 2021 y enero de 2022, es un hecho que ya no subsiste. Por lo que, se tornó inoficioso
+ordenar la tramitación de un sumario administrativo de la Ley 27.442 para detener una
+supuesta conducta comercial que ya no se está desplegando y que ya no estaría afectando al
+mercado, en tanto la misma habría existido únicamente en enero de 2022.
+
+Por ello, la Cámara sostiene que no corresponde ordenar la iniciación y sustanciación de un
+sumario del artículo 39 y subsiguientes de la Ley 27.442 a los efectos de constatar si existió
+o no una conducta irregular, por haber cesado dicho comportamiento en febrero de 2022,
+de una empresa que ingresó al mercado y que, al ingresar, habría vendido el primer lote de
+
+
+33
+                                         Dirección General de Estudios Económicos y Legales
+
+
+medicamentos a un precio 6,29% más bajo del costo “estimado” de producción. Por ello, se
+confirma la resolución de la Secretaría de Comercio.
+
+Accede a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/laboratorio_alef_medical_s.a._c-
+estado_nacional_s-apel_resol_cndc1.pdf
+
+
+
+C. 1617 “ASOCIACIÓN DE ANESTESIA, ANALGESIA Y REANIMACIÓN DE BUENOS AIRES C/
+ESTADO NACIONAL-MINISTERIO DE ECONOMÍA-COMISIÓN NACIONAL DE DEFENSA DE LA
+COMPETENCIA S/RECURSO DE QUEJA CNDC”
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA II) – 25.06.2024
+
+Sumario:
+
+La Comisión Nacional de Defensa de la Competencia (CNDC), en uso de sus facultades
+instructorias, requirió información a distintos prestadores de servicios de salud en el marco
+de la verificación de un compromiso previamente aceptado por la Autoridad de Aplicación
+de la Ley de Defensa de la Competencia (artículo 45 de la LDC). Contra dicha decisión, una de
+las asociaciones a cargo de cumplir el compromiso, interpuso recurso de revocatoria con
+apelación en subsidio, el cual fue rechazado por la CNDC. Para así decidir, consideró que no
+se trataba de un supuesto susceptible de apelación previsto en el artículo 66 de la LDC y que
+las decisiones en materia de prueba sólo son recurribles conforme al artículo 42 LDC.
+También consideró que no había gravamen irreparable en los términos del artículo 449 del
+Código Procesal Penal de la Nación (CPPN). Contra dicha decisión, la Asociación interpuso
+recurso de queja.
+
+La Cámara de Apelaciones remitió a lo dictaminado por la Fiscalía de Cámara y sostuvo que
+(i) la decisión recurrida no se encuentra dentro de los supuestos del artículo 66 de la LDC y
+tampoco se demostró que causara gravamen irreparable en los términos del artículo 449 del
+CPPN; (ii) respecto del artículo 42 de la LDC determinó que la irrecurribilidad allí dispuesta
+constituye un obstáculo para la admisión de la queja presentada; (iii) la inapelabilidad en
+materia de prueba tiene como fin evitar interrupciones en el procedimiento y el interesado
+podía obtener un reexamen de lo decidido mediante la interposición de un recurso de
+reconsideración. En cuanto a la existencia de gravamen irreparable, las ocasiones en las que
+la Cámara de Apelaciones admitió el recurso con tal fundamento, fue porque las resoluciones
+no se encontraban previstas en la enumeración del artículo 66 de la LDC, pero en caso alguno
+para supuestos en los que se previó su irrecurribilidad. Además, consideró que lo contrario
+implicaría habilitar la jurisdicción recursiva en supuestos en los que el legislador tuvo la
+intención de excluirla. La Cámara se pronunció por el rechazó del recurso de queja.
+
+Acceder a la sentencia:
+
+HTTPS://WWW.ARGENTINA.GOB.AR/SITES/DEFAULT/FILES/ASOCIACION_DE_ANESTESIA_ANALGESIA_Y_REA
+NIMACION_DE_BUENOS_AIRES_C-ESTADO_NACIONAL_S-_RECURSO_DE_QUEJA_CNDC1.PDF
+
+
+
+C. 1698 “JUAN FELIPE GANCEDO SA C/ COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA
+S/ RECURSO QUEJA CNDC”
+
+
+
+34
+                                         Dirección General de Estudios Económicos y Legales
+
+
+CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL (SALA I) – 23.03.2022
+
+Sumario:
+
+Ante un requerimiento dirigido a una de las empresas investigadas para que proporcione
+determinada información referida a su actividad, ésta se opuso y solicitó que se dejara sin
+efecto, lo cual fue rechazado por la Comisión Nacional de Defensa de la Competencia (CNDC).
+Contra esa providencia, la empresa interpuso recurso de apelación fundado en que no podía
+ser obligada a declarar en contra de su voluntad, dado que ello es una garantía constitucional
+propia del derecho penal, régimen de aplicación supletoria al procedimiento de la Ley N°
+27.442 de Defensa de la Competencia (LDC).
+
+El recurso fue desestimado por la CNDC con base en que: (i) no se trata de una de las
+decisiones apelables y (ii) no le provoca un gravamen irreparable al apelante, tras lo cual la
+empresa planteó recurso de queja. La Cámara de Apelaciones se remitió a los fundamentos
+de la Fiscalía y sostuvo que de admitirse la impugnación judicial de cualquier decisión que se
+adopta en el curso de un procedimiento administrativo sancionador, prescindiendo de los
+supuestos expresamente habilitados en las normas, sería muy difícil satisfacer el derecho de
+raíz constitucional y supranacional del imputado referido a que su situación sea resuelta sin
+dilaciones indebidas (artículo 75, inc. 22 de la Constitución Nacional, artículo 8 de la
+Convención Americana de Derechos Humanos, CSJN: “Losicer” y “Aaron Bonder”). El
+dictamen de la Fiscalía sostenía que la alegación de la empresa en cuanto a que el pedido de
+información vulneraba sus derechos constitucionales, resultaba insuficiente para justificar la
+admisibilidad del recurso. Al respecto, la CSJN —en materia propiamente penal— señaló que
+las decisiones que rechazan planteos de nulidad del proceso, en tanto su consecuencia sea
+la obligación del imputado de seguir sometido a proceso criminal, no ocasionan un agravio
+de imposible o insuficiente reparación ulterior (Fallos: 310:1486 y 311:252, entre otros). La
+Fiscalía consideró que, desde esta perspectiva, no se había acreditado que el acto atacado
+ocasionara un gravamen irreparable dado que, aun si el procedimiento derivase en la
+imposición de una sanción o en la adopción de una medida coercitiva que cause una
+afectación concreta a la interesada, existirá la oportunidad de obtener una revisión plena de
+tal decisión a través de los recursos pertinentes. El recurso de queja fue rechazado.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/juan_felipe_gancedo_c-
+comision_nacional_de_defnsa_de_la_competencia_s-_recurso_de_queja_cndc1.pdf
+
+
+
+COND. 1262 “GRUPO BIMBO S.A. DE C.V. Y COMPAÑÍA DE ALIMENTOS FARGO S.A.”
+
+CÁMARA NACIONAL DE APELACIONES EN LO PENAL ECONÓMICO (SALA A) - 02.02.2011
+
+Sumario:
+
+La Cámara analizó un recurso de apelación interpuesto por Dilexis S.A. contra una resolución
+del Secretario de Comercio Interior que había desestimado y archivado una denuncia por
+presuntas infracciones a la Ley de Defensa de la Competencia (Ley 25.156) vinculadas al
+incumplimiento de un compromiso de desinversión asumido en el marco de una operación
+de concentración económica entre Grupo Bimbo Sociedad Anónima de Capital Variable y
+Compañía de Alimentos Fargo S.A..
+
+
+35
+                                         Dirección General de Estudios Económicos y Legales
+
+
+La denuncia se originó en la autorización condicionada que la Comisión Nacional de Defensa
+de la Competencia había otorgado en 2004 a la operación de concentración, subordinándola
+al cumplimiento de un compromiso de desinversión. Dilexis sostuvo que dicho compromiso
+no había sido cumplido y que ello favorecía la monopolización del mercado del pan industrial,
+solicitando incluso que se dejara sin efecto la autorización o que se ordenara el cumplimiento
+forzado del compromiso. La Secretaría de Comercio Interior, siguiendo un dictamen de la
+CNDC, consideró que la denuncia era improcedente en los términos en que había sido
+articulada, ordenó su archivo y dispuso, en paralelo, iniciar una investigación de mercado.
+
+En disidencia, el juez Bonzón entendió que la resolución administrativa era válida y que el
+planteo de Dilexis no podía prosperar, ya que el control de concentraciones económicas
+constituye un procedimiento especial, de carácter preventivo, en el que sólo son partes las
+empresas notificantes. Señaló que el eventual incumplimiento de un compromiso impuesto
+como condición para autorizar una concentración debe ser monitoreado exclusivamente por
+la autoridad de aplicación, y no puede ser atacado mediante la denuncia prevista en el
+artículo 26 de la ley, que está destinada a la investigación de conductas anticompetitivas
+típicas. Asimismo, sostuvo que la CNDC actuó conforme al procedimiento legal al correr
+traslado de la denuncia, valorar las explicaciones de las empresas y disponer el archivo por
+falta de mérito suficiente.
+
+La mayoría del tribunal, integrada por los jueces Hendler y Repetto, adoptó un criterio
+opuesto. Consideró que la resolución del Secretario de Comercio Interior carecía de
+motivación suficiente, ya que no contenía ninguna explicación concreta sobre las prácticas
+anticompetitivas denunciadas ni sobre las defensas ofrecidas por las empresas imputadas,
+limitándose a afirmar de manera genérica que la denuncia era improcedente.
+
+Esa forma de resolver fue calificada como una discrecionalidad absoluta, incompatible con el
+debido proceso y violatoria del derecho de defensa en juicio garantizado por el artículo 18
+de la Constitución Nacional, lo que tornaba procedente su nulidad de oficio conforme al
+artículo 123 del Código Procesal Penal de la Nación.
+
+La Cámara también destacó la contradicción evidente de la actuación administrativa, ya que,
+al mismo tiempo que se ordenó el archivo de la denuncia, se dispuso iniciar una investigación
+de mercado sobre los mismos hechos, lo que fue considerado una práctica carente de lógica
+jurídica y de finalidad legal clara.
+
+Finalmente, el tribunal puso de relieve la grave omisión del Poder Ejecutivo en no haber
+constituido, pese al tiempo transcurrido, el Tribunal Nacional de Defensa de la Competencia
+previsto por la Ley 25.156.
+
+En consecuencia, por mayoría, la Cámara anuló la resolución que había desestimado y
+archivado la denuncia, ordenó reiterar la comunicación al Poder Ejecutivo para que integre
+el Tribunal Nacional de Defensa de la Competencia y dejó sin efecto el archivo dispuesto por
+la Secretaría de Comercio Interior.
+
+Acceder a la sentencia:
+
+https://www.argentina.gob.ar/sites/default/files/6_grupo_bimbo_s.a._de_c.v._y_compani
+a_de_alimentos_fargo_s.a.pdf
+
+
+
+
+36
+                                           Dirección General de Estudios Económicos y Legales
+
+
+              Anexo de Jurisprudencia Internacional
+
+1.REQUERIMIENTO DE LA FNE EN CONTRA DE BANCO BCI POR ABUSO DE POSICIÓN DOMINANTE.
+ Ficha del Caso
+
+ Conducta               Abuso de posición dominante
+
+ Autoridad              Tribunal de Defensa de Libre Competencia- Corte Suprema
+
+ Fecha                  11/10/23
+
+ Industria              Licitación y provisión de seguros colectivos de desgravamen asociados
+                        a créditos hipotecarios.
+
+ Resultado              La Corte Suprema de Chile aprobó la conciliación entre la Fiscalía
+                        Nacional Económica y el Banco de Crédito e Inversiones, puso término
+                        al proceso y no emitió pronunciamiento de fondo sobre el abuso de
+                        posición dominante.
+
+
+
+RESUMEN DE LOS HECHOS:
+
+La FNE acusó a BCI de haber abusado de su posición dominante en el marco de una licitación
+de seguros de desgravamen asociados a créditos hipotecarios (2017). Según el
+requerimiento, el banco excluyó arbitrariamente la oferta más económica y adjudicó el
+contrato a una aseguradora vinculada a su propio corredor de seguros, explotando así a sus
+clientes. El Tribunal acogió el requerimiento y declaró que BCI infringió el artículo 3° del DL
+211, al configurar una hipótesis de abuso de posición dominante de carácter explotativo,
+imponiéndole multa.
+
+Ambas partes reclamaron, pero durante la tramitación alcanzaron una conciliación. La Corte
+aprobó el acuerdo, dio término al proceso y no emitió un pronunciamiento de fondo.
+
+El caso se enmarca en un abuso unilateral, donde una empresa con poder relevante en el
+mercado utilizó su posición para alterar una licitación en beneficio propio, afectando el
+precio pagado por los consumidores. Aunque la Corte no desarrolló doctrina adicional, el
+caso reafirma que las entidades financieras con poder de mercado pueden incurrir en abuso
+cuando manipulan procesos competitivos para obtener ventajas indebidas.
+
+DECISIÓN/SENTENCIA
+
+El Tribunal resolvió:
+
+Acoger parcialmente el requerimiento interpuesto por la Fiscalía Nacional Económica,
+declarar que la conducta imputada configuró una infracción a la normativa de libre
+competencia, imponer a BCI las medidas y sanciones correspondientes, consistentes en
+obligaciones de hacer y en el pago de multa, orientadas a prevenir la reiteración de conductas
+similares, y ordenar ajustes en los contratos y/o condiciones comerciales cuestionadas
+
+FUNDAMENTOS PRINCIPALES:
+
+El Tribunal sostuvo, en síntesis, que:
+
+37
+                                        Dirección General de Estudios Económicos y Legales
+
+
+Se acreditó la existencia de una conducta unilateral desplegada por BCI en un mercado
+relevante previamente delimitado. El banco detentaba una posición relevante dentro del
+mercado analizado, lo que le otorgaba capacidad para influir en las condiciones de
+competencia, ya que las cláusulas o prácticas cuestionadas tenían aptitud objetiva para
+restringir la competencia, afectando a competidores y/o clientes. El análisis económico
+demostró efectos exclusorios o de obstaculización, configurándose una hipótesis de abuso
+de posición dominante. Asimismo, no se acreditaron eficiencias suficientes que justificaran
+la conducta bajo un estándar de razonabilidad competitivo.
+
+El Tribunal enfatizó que, en mercados con poder significativo de un agente, las conductas
+contractuales deben analizarse bajo un estándar estricto, especialmente cuando pueden
+producir cierre de mercado o limitación estratégica a rivales.
+
+DECISIÓN/SENTENCIA
+
+La Corte Suprema de Chile resolvió:
+
+Aprobar el acuerdo conciliatorio alcanzado entre las partes, declarar que la conciliación
+cumple con los requisitos legales y no vulnera el orden público económico, y tener por
+terminado el proceso en los términos pactados.
+
+FUNDAMENTOS PRINCIPALES:
+
+La Corte consideró que:
+
+El acuerdo fue celebrado válidamente por las partes, con plena capacidad y representación.
+El contenido de la conciliación no contraviene normas imperativas ni principios de libre
+competencia, ya que el acuerdo resguarda adecuadamente el interés público comprometido
+en el proceso.
+
+Por otro lado, no se advierten efectos anticompetitivos derivados de la conciliación, ya que
+se respetan los fines preventivos y correctivos propios del derecho de la competencia.
+
+Asimismo, el tribunal sostuvo que el control judicial en materia de conciliaciones en sede de
+libre competencia no es meramente formal, sino sustantivo, debiendo verificarse que el
+acuerdo no consolide restricciones indebidas al mercado ni impida el restablecimiento de
+condiciones competitivas.
+
+https://www.fne.gob.cl/wp-content/uploads/2023/10/Sentencia-186-BCI.pdf
+
+https://centrocompetencia.com/wp-content/uploads/2023/11/Resolucion-aprueba-
+conciliacion-245937-2023-CS.pdf
+
+
+
+
+38
+                                         Dirección General de Estudios Económicos y Legales
+
+
+2. CONSULTA DE TRANSBANK SOBRE NUEVO PLAN DE AUTORREGULACIÓN TARIFARIA: DETERMINAR SI
+EL NUEVO PLAN DE AUTORREGULACIÓN TARIFARIA DE TRANSBANK SE AJUSTA AL DECRETO LEY N°
+211.
+ Ficha del caso
+
+ Conducta             Abuso de posición dominante
+
+ Autoridad            Tribunal de Defensa de Libre Competencia- Corte Suprema
+
+ Fecha                11/03/25
+
+ Industria            Medios de pago con tarjeta
+
+ Resultado            Se impugno, y se rechazo
+
+
+
+RESUMEN DE LOS HECHOS:
+
+Transbank y la transición al modelo de cuatro partes: control estructural, cambio de
+circunstancias y límites a la desregulación: El caso Transbank constituye uno de los
+precedentes más relevantes del derecho de la competencia chileno en mercados de
+plataformas y sistemas de pago. La Resolución N° 86/2025 del TDLC aprobó, con condiciones,
+un nuevo sistema tarifario propuesto por Transbank S.A., declarando la existencia de un
+cambio sustancial de circunstancias que justificaba modificar el histórico Plan de
+Autorregulación Tarifaria (PAR) de 2006. Posteriormente, la Corte Suprema —al conocer
+múltiples recursos de reclamación— revisó los criterios aplicados por el TDLC a la luz de sus
+propias sentencias de 2019 y 2022, consolidando estándares sobre no discriminación,
+estructura de precios y desregulación progresiva en mercados de dos lados. El caso articula
+tres ejes centrales: (i) la naturaleza mutable de las medidas estructurales en libre
+competencia; (ii) el alcance vinculante de las sentencias previas de la Corte Suprema; y (iii)
+las condiciones económicas necesarias para liberalizar precios en un mercado históricamente
+concentrado.
+
+Transbank fue creada como operador conjunto de los principales bancos chilenos,
+consolidando durante años una posición monopólica en el mercado de adquirencia bajo un
+modelo de tres partes (M3P). En 2006, el TDLC aprobó un Plan de Autorregulación Tarifaria
+(PAR) que regulaba el merchant discount (MD), incluyendo margen adquirente (MA), tasas
+de intercambio (TI) y costos de marca (CM).
+
+En 2018, el TDLC cuestionó la compatibilidad competitiva del PAR (Resolución N°53/2018).
+La controversia dio lugar a dos sentencias clave de la Corte Suprema (2019 y 2022), que
+fijaron criterios estructurales para cualquier sistema tarifario de Transbank: Publicidad,
+objetividad, razonabilidad, generalidad, no discriminación y respeto a la igualdad ante la ley.
+Además, la Corte prohibió descuentos por volumen y segmentaciones arbitrarias,
+enfatizando que estos principios rigen bajo cualquier modelo industrial (M3P o M4P).
+
+La Resolución N° 86/2025 del TDLC: El TDLC declaró que el mercado había experimentado
+transformaciones sustanciales: Migración efectiva al modelo de cuatro partes (M4P),
+regulación legal de tasas de intercambio (Ley N°21.365), mayor interoperabilidad, entrada
+de nuevos adquirentes (Getnet, Klap, Mercado Pago, entre otros) y reducción significativa de
+la participación de Transbank (aunque aún relevante).
+
+39
+                                          Dirección General de Estudios Económicos y Legales
+
+
+En consecuencia, consideró jurídicamente procedente revisar y dejar sin efecto el PAR de
+2006, aplicando el artículo 32 del D.L. N°211. El TDLC aprobó la primera etapa del nuevo
+sistema tarifario —estructura mixta con componente fijo y variable— sujeta a: Basarse en
+costos auditados., incorporar recomendaciones del Panel de Expertos o acuerdo con la
+Fiscalía Nacional Económica, mantener diferenciaciones justificadas por costos, permitir
+límites objetivos y generales de cobro, autorizar meeting competition, y prohibir exenciones
+arbitrarias a recaudadores.
+
+Respecto de la desregulación total del margen adquirente, el TDLC la rechazó de forma
+inmediata, pero la condicionó a que la participación mensual de Transbank en procesamiento
+adquirente sea inferior al 50% durante seis meses consecutivos, verificado por la FNE.
+
+Revisión de la Corte Suprema (Rol N°14.488-2025). La Corte Suprema revisó la resolución del
+TDLC a la luz de sus sentencias previas (2019 y 2022), centrando el análisis en tres cuestiones:
+
+1. Alcance vinculante de las sentencias previas. La Corte examinó si el TDLC podía considerar
+alternativas —y no copulativas— las condiciones fijadas en 2019 para la migración al M4P. El
+debate giró en torno a si era indispensable una reducción sustantiva de TI y CM o si bastaba
+la autorización previa del Tribunal. El fallo reafirma que los principios establecidos en 2019 y
+2022 tienen validez permanente, pero ciertas prohibiciones específicas deben leerse en su
+contexto económico original.
+
+2. Estructura tarifaria mixta. La Corte evaluó si la combinación de cargo fijo y variable se
+ajusta a los criterios de: No discriminación, razonabilidad económica y vinculación con costos.
+
+Se reconoce que en mercados de dos lados la estructura de precios puede no replicar
+exactamente la estructura de costos, siempre que exista justificación económica y no se
+produzcan efectos exclusorios.
+
+3. Desregulación condicionada. La Corte analizó la regla del 50% de participación como
+umbral objetivo para permitir la liberalización. El punto central fue determinar si la
+competencia efectiva se encuentra suficientemente consolidada para eliminar el control
+estructural.
+
+El caso reafirma que las medidas regulatorias impuestas en libre competencia no son
+perpetuas. Pueden revisarse cuando cambian sustancialmente las condiciones del mercado,
+sin vulnerar cosa juzgada. La decisión incorpora análisis propios de mercados de dos lados,
+reconociendo que: Los efectos competitivos deben evaluarse sistémicamente, la estructura
+tarifaria puede tener impactos distributivos distintos según ticket promedio, la inclusión
+financiera y la eficiencia deben ponderarse conjuntamente, y la desregulación progresiva y
+basada en umbrales
+
+Se consolida un modelo de liberalización condicionada a indicadores objetivos de
+competencia efectiva. No basta la entrada de competidores; se requiere pérdida significativa
+de poder estructural..
+
+El caso Transbank representa la transición desde un régimen de autorregulación estructural
+derivado de posición dominante histórica hacia un esquema de control dinámico basado en
+competencia efectiva.
+
+La interacción entre el TDLC y la Corte Suprema revela una arquitectura institucional
+compleja: la Corte fija principios estructurales; el TDLC evalúa su aplicación en contextos
+
+
+40
+                                           Dirección General de Estudios Económicos y Legales
+
+
+económicos cambiantes; y la revisión judicial garantiza coherencia interpretativa. En
+términos comparados, el precedente ofrece un modelo sofisticado para gestionar la
+transición regulatoria en mercados digitales y financieros donde la estructura de precios
+constituye el principal instrumento de ejercicio de poder económico.
+
+DECISIÓN/SENTENCIA
+
+Decisión del TDLC (Resolución N° 86/2025).
+
+El Tribunal resolvió:
+
+Declarar que existió un cambio sustancial de circunstancias en el mercado de medios de pago
+que justifica revisar el Plan de Autorregulación Tarifaria (PAR) de 2006.
+
+Dejar sin efecto el PAR histórico, al estimar que el contexto estructural que lo motivó (modelo
+de tres partes y monopolio de adquirencia) fue superado por la transición al modelo de
+cuatro partes.
+
+Aprobar, con condiciones, el nuevo sistema tarifario propuesto por Transbank,
+especialmente en su primera etapa (estructura mixta con componente fijo y variable del
+margen adquirente).
+
+Rechazar la desregulación inmediata del margen adquirente, pero establecer una regla
+objetiva para su eventual liberalización: que la participación de Transbank en procesamiento
+adquirente sea inferior al 50% durante seis meses consecutivos, verificado por la Fiscalía
+Nacional Económica.Establecer condiciones específicas destina das a: Garantizar objetividad
+y generalidad, evitar discriminaciones arbitrarias, permitir “meeting competition”, prohibir
+exenciones injustificadas, y exigir respaldo en costos auditados.
+
+Decisión de la Corte Suprema (Rol 14.488-2025)
+
+Al conocer los recursos de reclamación interpuestos por distintos actores del mercado, la
+Corte: Revisó la correcta aplicación de sus propias sentencias previas (2019 y 2022)., examinó
+si el TDLC respetó los principios estructurales fijados en dichos fallos., analizó la legalidad del
+nuevo esquema tarifario mixto, y evaluó la razonabilidad del umbral del 50% como condición
+de desregulación.
+
+La Corte confirmó en lo sustancial la potestad del TDLC para revisar el PAR frente a cambios
+estructurales, pero sometió el análisis a un escrutinio estricto de coherencia con los
+principios previamente establecidos.
+
+FUNDAMENTOS PRINCIPALES:
+
+Fundamentos del TDLC:
+
+El Tribunal sostuvo que las medidas estructurales impuestas en libre competencia no son
+inmutables. Procede su revisión cuando cambian de manera relevante las condiciones
+económicas o regulatorias.
+
+Identificó como cambios sustantivos: en la migración al modelo de cuatro partes, en la
+regulación legal de tasas de intercambio, en la entrada de nuevos adquirentes, en la mayor
+interoperabilidad y en la isminución relativa de la cuota de mercado de Transbank. Todo esto
+habilita la revisión del régimen previo sin vulnerar cosa juzgada.
+
+
+
+41
+                                        Dirección General de Estudios Económicos y Legales
+
+
+El Tribunal fundamentó que: la mera entrada de competidores no implica competencia
+efectiva, que Transbank aún conserva poder estructural relevante, que la desregulación debe
+basarse en indicadores objetivos de pérdida de poder de mercado, y que el umbral del 50%
+durante seis meses busca evitar una liberalización prematura.
+
+Fundamentos de la Corte Suprema:
+
+La Corte recordó que en 2019 y 2022 fijó principios obligatorios para cualquier sistema
+tarifario de Transbank, bajo cualquier modelo industrial.
+
+Subrayó que: La prohibición de discriminaciones arbitrarias es permanente, las
+diferenciaciones deben estar estrictamente justificadas por costo, y que no pueden
+reintroducirse segmentaciones que ya fueron rechazadas.
+
+La Corte examinó si el nuevo esquema:umple con igualdad ante la ley, sino encubre
+descuentos por volumen y sino afecta desproporcionadamente a ciertos segmentos.
+
+Reconoció que en mercados de plataformas el pricing puede tener lógica distinta, pero ello
+no exime del control de razonabilidad.
+
+La Corte analizó si el criterio del 50% es: Objetivo, medible y coherente con la noción de
+competencia efectiva.
+
+El fundamento central es que la liberalización solo es admisible cuando el poder dominante
+haya disminuido estructuralmente y no solo formalmente. El caso consolida una doctrina
+relevante en derecho de la competencia chileno ya que los remedios estructurales son
+revisables ante cambios sustantivos, porque en mercados de plataformas, la estructura
+tarifaria es el principal instrumento de ejercicio de poder económico, y asimismo, porque la
+desregulación requiere pérdida efectiva de poder dominante, no mera apertura formal.
+
+El caso Transbank no declara un abuso consumado, pero construye un marco preventivo
+robusto. Se trata de un ejemplo paradigmático de cómo el derecho de la competencia
+gestiona la transición desde monopolio regulado hacia competencia efectiva en mercados de
+redes.
+
+https://centrocompetencia.com/wp-content/uploads/2025/04/Sentencia-14488-2025.pdf
+
+https://centrocompetencia.com/wpcontent/uploads/2025/04/Resolucion_N%C2%B0_86.p
+df
+
+
+
+
+42
+                                          Dirección General de Estudios Económicos y Legales
+
+
+3. CHILE -TDLC : BULLILEO C. LUZPARRAL Y CHILQUINTA POR ABUSO DE POSICIÓN DOMINANTE
+ Ficha del caso
+
+ Conducta             Abuso de posición dominante
+
+ Autoridad            Tribunal de Defensa de la Libre Competencia
+
+ Fecha                08/08/2024
+
+ Industria            Energía Eléctrica
+
+ Resultado            Se rechaza el recurso de reclamación y se confirma íntegramente el
+                      rechazo de la demanda. Demanda rechazada en todas sus partes, sin
+                      costas.
+
+
+
+RESUMEN DE LOS HECHOS:
+
+Bullileo Spa (Bullileo- empresa distribuidora de energía, filial de la sucursal Sociedad
+TransAntarticEnergía) y TransAntarticEnergía S.A. (TAE) demandaron a Luzparral
+S.A.(Luzparral- empresa distribuidora de enregia controlada por Chilquinta Distribucion S.A.)
+y a su controladora Chilquinta S.A por abuso de posición dominante (art. 3° DL 211). Alegaron
+que las demandadas, en su calidad de distribuidoras eléctricas, habrían impedido u
+obstaculizado la conexión del proyecto Pequeño Medio Generacion Distribuida Bullileo
+(PMGD Bullileo) a la red, excluyéndolo del mercado de venta de energía y potencia. El día 30
+de noviembre de 2021 Bullileo y TAE interpusieron ante el TDLC una denuncia contra
+Luzparral y Chilquinta. Las demandantes sostuvieron que las demandadas habrían abusado
+de su posición monopólica natural, de una conducta de carácter exclusoria con el fin de
+impedir la entrada de PMGD Bullileo al mercado de venta de energía eléctrica y potencia. El
+TDLC rechazó íntegramente la demanda de Bullileo SpA y TransAntarticEnergía S.A.
+
+CORTE SUPREMA
+
+El 22 de agosto de 2024 Bullileo y TransAntartic reclamaron ante la Corte Suprema la
+sentencia del TDLC que rechazó su demanda por abuso de posición dominante (art. 3° DL
+211), alegando prácticas exclusorias que habrían impedido la conexión y operación del PMGD
+Bullileo a la red de distribución de Luzparral (controlada por Chilquinta).
+
+La Corte precisó que rige la sana crítica (no un estándar rígido de “prueba clara y
+concluyente”). Aun así, coincidió con el fondo del TDLC: la prueba no demuestra negativa
+(directa o constructiva) ni abuso. El 13 de agosto de 2025, la Corte Suprema rechazó el
+recurso de reclamación y se confirma íntegramente el rechazo de la demanda.
+
+DECISIÓN/SENTENCIA:
+
+Si bien el Tribunal reconoció que la red de distribución de Luzparral constituye un insumo
+esencial y que la demandada ostenta posición dominante, concluyó que no se probó una
+negativa de acceso directa ni constructiva, ni conductas injustificadas que excluyeran al
+PMGD Bullileo del mercado, por lo que rechazó la demanda sin costas. La Corte Suprema
+confirmó este enfoque y ratificó la sentencia del TDLC, considerando que la evidencia
+aportada no bastó para demostrar un abuso de posición dominante, porque no se
+
+
+43
+                                         Dirección General de Estudios Económicos y Legales
+
+
+acreditaron hechos suficientes para demostrar una negativa de acceso injustificada al insumo
+esencial ni conductas excluyentes.
+
+FUNDAMENTOS PRINCIPALES:
+
+Reconocimiento de posición dominante, pero no suficiente por sí sola
+
+El Tribunal reconoció que Luzparral ostenta posición dominante respecto del acceso a su red
+de distribución, la cual constituye un insumo esencial para el PMGD Bullileo. Sin embargo,
+sostuvo que la mera dominancia no configura infracción si no se acredita una conducta
+abusiva.
+
+Tras aplicar el estándar de abuso por negativa de venta o acceso, el TDLC concluyó que no se
+probó que las demandadas hubieran negado o dificultado injustificadamente el acceso a la
+red, ni mediante actos directos ni mediante dilaciones o condiciones comerciales
+irrazonables.
+
+El Tribunal estimó que no se acreditó la existencia de un acuerdo vinculante sobre la revisión
+de los costos de conexión, por lo que la conducta imputada no podía calificarse como una
+estrategia exclusoria. No se acreditó que Bullileo haya sido obligada a aceptar el cambio de
+punto de conexión ni el pago de obras adicionales; por el contrario, el Tribunal entendió que
+esas decisiones fueron adoptadas voluntariamente para mantener la vigencia del ICC. Al no
+acreditarse conductas anticompetitivas ni una negativa injustificada de acceso a un insumo
+esencial, el Tribunal concluyó que no se configuró infracción al artículo 3° del DL 211,
+rechazando la demanda. La Corte Suprema confirmó íntegramente el fallo del TDLC,
+rechazando el recurso de reclamación, ya que no se acreditó abuso de posición dominante
+ni negativa injustificada de acceso a la red. Se destacó la insuficiencia probatoria y el uso
+incompleto de vías regulatorias por las demandantes.
+
+https://centrocompetencia.com/wp-content/uploads/2024/09/docCausaSuprema-1.pdf
+
+https://centrocompetencia.com/wp-content/uploads/2024/09/Sentencia_N%C2%B0_194-
+24-1.pdf
+
+
+
+
+44
+                                          Dirección General de Estudios Económicos y Legales
+
+
+4. CHILE TDLC: TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA ACOGE REQUERIMIENTO DE LA
+FISCALIA NACIONAL ECONÓMICA CONTRA JUAN JOSE HURTADO VICUÑA, CONSORCIO FINANCIERO
+S.A. Y LARRAÍN VIAL SPA.
+ Ficha del caso
+
+ Conducta            Interlocking Horizontal
+
+ Autoridad           Tribunal de Defensa de la Libre Competencia
+
+ Fecha               14/04/2025
+
+ Industria           Servicios Financieros
+
+ Resultado           Se impone multas a los requeridos y prohíbe la reiteración futura de la
+                     conducta. El Tribunal de Defensa de la Libre Competencia acogió el
+                     requerimiento de la Fiscalía Nacional Económica y declaró que Juan
+                     José Hurtado Vicuña, Consorcio Financiero y Larraín Vial infringieron el
+                     artículo 3° del DL 211 por conducta contraria a la libre competencia.
+
+
+
+RESUMEN DE LOS HECHOS:
+
+El Tribunal de Defensa de la Libre Competencia atendió el requerimiento de la Fiscalía
+Nacional Económica y declaró que Juan José Hurtado Vicuña, Larraín Vial SpA y Consorcio
+Financiero S.A. infringieron el artículo 3° inciso segundo letra d) del D.L. N° 211, al
+configurarse un interlocking horizontal, (El interlocking horizontal es una práctica
+anticompetitiva donde una misma persona forma parte del directorio o cargos ejecutivos
+relevantes de dos o más empresas competidoras entre sí. Esta figura busca prevenir la
+coordinación comercial, intercambio de información sensible y la reducción de la libre
+competencia en el mercado.)
+
+El Tribunal estableció que Juan Hurtado participó simultáneamente como director en Larraín
+Vial y Consorcio entre 2017 y 2019, período en el cual ambas empresas eran competidoras
+en el mercado de intermediación de valores, considerando que cada una, junto a sus filiales,
+constituye una unidad económica. Asimismo, se acreditó que los grupos empresariales
+superaban el umbral legal de ingresos (100.000 UF).
+
+El TDLC sostuvo que la conducta prevista en el artículo 3° inciso segundo letra d) constituye
+un ilícito “per se”, de carácter preventivo, sin necesidad de acreditar efectos anticompetitivos
+concretos, bastando la verificación de los requisitos legales. Por ello, rechazó las defensas de
+prescripción, falta de legitimación pasiva y confianza legítima.
+
+En consecuencia, el Tribunal impuso multas tanto a las empresas requeridas como a la
+persona natural involucrada y prohibió la reiteración futura de la conducta, reafirmando que
+el interlocking horizontal es una práctica prohibida por el solo riesgo que implica para la libre
+competencia
+
+DECISIÓN/SENTENCIA:
+
+El TDLC acoge el requerimiento de la FNE y declara que Juan José Hurtado Vicuña, Larraín
+Vial SpA y Consorcio Financiero S.A. infringieron el artículo 3° inciso segundo letra d) del DL
+
+
+45
+                                         Dirección General de Estudios Económicos y Legales
+
+
+211 por interlocking horizontal; impone multas a los requeridos y prohíbe la reiteración
+futura de la conducta.
+
+FUNDAMENTOS PRINCIPALES:
+
+Existencia de interlocking: Juan Hurtado participó simultáneamente como director en Larraín
+Vial y Consorcio.
+
+Empresas competidoras: Aunque la competencia se materializa a través de filiales, las
+matrices y sus filiales constituyen una misma unidad económica.
+
+Ilícito per se: La infracción del artículo 3° inciso segundo letra d) es preventiva y no exige
+probar efectos anticompetitivos ni poder de mercado. Ilícito per se (infracción preventiva de
+libre competencia por interlocking horizontal). Condenatorio (sancionatorio), dictado en
+procedimiento contencioso por infracción a la libre competencia (interlocking horizontal)
+
+Umbral legal cumplido: Los grupos empresariales superaban las 100.000 UF exigidas por la
+norma.
+
+Rechazo de defensas: Se desestiman la prescripción, la falta de legitimación pasiva y la
+confianza legítima.
+
+https://www.tdlc.cl/wp-content/uploads/2025/04/Sentencia-N-202-2025.pdf
+
+
+
+
+46
+                                         Dirección General de Estudios Económicos y Legales
+
+
+5. CHILE TDLC: TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA ACOGE REQUERIMIENTO DE LA
+FISCALIA NACIONAL ECONÓMICA CONTRA HERNÁN BÜCHI BUC, BANCO DE CHILE S.A., CONSORCIO
+FINANCIERO S.A., FALABELLA S.A.
+ Ficha del caso
+
+ Conducta              Interlocking Horizontal
+
+ Autoridad             Tribunal de Defensa de la Libre Competencia
+
+ Fecha                 06/06/2025
+
+ Industria             Servicios Financieros/Bancarios
+
+ Resultado             El Tribunal de Defensa de la Libre Competencia acogió el
+                       requerimiento de la Fiscalía Nacional Económica y declaró que los
+                       demandados infringieron el artículo 3° del DL 211 por conducta
+                       contraria a la libre competencia..
+
+
+
+RESUMEN DE LOS HECHOS:
+
+La Fiscalía Nacional Económica dedujo requerimiento por infracción al artículo 3° inciso
+segundo letra d) del DL 211, imputando a Hernán Büchi haber participado simultáneamente
+como director en Banco de Chile, Consorcio Financiero y Falabella, empresas que competían
+entre sí en diversos mercados financieros a través de sus filiales, superando los umbrales
+legales de ingresos (100.000 UF).
+
+La FNE sostuvo que las matrices y sus filiales constituyen una sola unidad económica, por lo
+que existe competencia relevante, y que el interlocking horizontal es un ilícito per se, de
+carácter preventivo, que no exige acreditar efectos anticompetitivos ni poder de mercado.
+
+Durante el proceso, el TDLC aprobó conciliaciones entre la FNE y Hernán Büchi (pago de multa
+y renuncia a cargos) y entre la FNE y Falabella (multa y medidas de cumplimiento), poniendo
+término al juicio respecto de ellos. El procedimiento continuó respecto de Banco de Chile y
+Consorcio, quienes alegaron, entre otras defensas, que no eran competidores directos, que
+se trataba de un interlocking indirecto no sancionado, falta de legitimación pasiva, confianza
+legítima y prescripción.
+
+El Tribunal rechazó dichas defensas, sostuvo que la letra d) del artículo 3° consagra una
+prohibición autónoma y específica, distinta del tipo genérico del inciso primero, y que su
+finalidad es evitar riesgos estructurales para la libre competencia, como el intercambio de
+información sensible y la reducción de la intensidad competitiva.
+
+En consecuencia, el TDLC declaró configurada la infracción, aplicó las sanciones y medidas
+correspondientes a las empresas que continuaron en juicio, y reafirmó que el interlocking
+horizontal constituye una infracción per se, aun cuando la competencia se materialice a
+través de filiales
+
+DECISIÓN/SENTENCIA:
+
+El TDLC declara configurada la infracción al artículo 3° inciso segundo letra d) del DL 211
+(interlocking horizontal). Tiene por terminado el juicio respecto de Hernán Büchi y Falabella
+
+47
+                                        Dirección General de Estudios Económicos y Legales
+
+
+por conciliación aprobada, y resuelve el fondo respecto de Banco de Chile y Consorcio,
+imponiendo las sanciones y medidas correspondientes conforme al carácter preventivo del
+ilícito
+
+FUNDAMENTOS PRINCIPALES:
+
+Ilícito per se: La participación simultánea de una persona como director en empresas
+competidoras constituye una infracción preventiva, sin necesidad de acreditar efectos
+anticompetitivos.
+
+Unidad económica: Las matrices y sus filiales que operan en los mercados relevantes
+conforman una misma unidad económica, por lo que existe competencia relevante.
+
+Umbral legal: Se cumple el requisito de ingresos superiores a 100.000 UF del grupo
+empresarial.
+
+Rechazo de defensas: Se desestiman las alegaciones de interlocking indirecto, falta de
+competencia, falta de legitimación pasiva, confianza legítima y prescripción.
+
+Finalidad preventiva: La norma busca evitar riesgos estructurales para la libre competencia
+asociados al flujo de información entre competidores
+
+https://www.tdlc.cl/wp-content/uploads/2025/06/Sentencia_N%C2%B0_203-2025.pdf
+
+
+
+
+48
+                                            Dirección General de Estudios Económicos y Legales
+
+
+6. ECUADOR- CRPI: EMSEGURIDAD C. ANDEANTRADE, MEGASUPPLY, FULLTEC POR
+PRÁCTICAS DESLEALES
+
+ Ficha del caso
+
+ Conducta             Prácticas Desleales
+
+ Autoridad            Superintendencia de Competencia Económica- Comisión de Resolución
+                      de Primera Instancia
+
+ Fecha                13/08/24
+
+ Industria            Equipos electrónicos de control y vigilancia
+
+ Resultado            La Comisión de Resolución de Primera Instancia (CRPI) declaró que
+                      EMSEGURIDAD no acreditó suficientemente la existencia de prácticas
+                      desleales imputables a ANDEANTRADE, MEGASUPPLY y FULLTEC,
+                      resolviendo en consecuencia conforme al mérito probatorio del
+                      expediente.
+
+
+
+RESUMEN DE LOS HECHOS:
+
+La denuncia presentada por EMSEGURIDAD EP contra ANDEANTRADE S.A., FULL
+TECNOLOGÍA FULLTEC CÍA. LTDA., MEGASUPPLY S.A. y el CONSORCIO RECONOCIMIENTO
+FACIAL QUITO, por la presunta comisión de un acuerdo colusorio horizontal en los procesos
+de contratación pública correspondientes a las Fases I y II del Proyecto de Reconocimiento
+Facial del Distrito Metropolitano de Quito, así como el expediente administrativo remitido
+por la Intendencia Nacional de Investigación y Control de Abuso del Poder de Mercado,
+Acuerdos y Prácticas Restrictivas. La Comisión de Resolución de Primera Instancia (CRPI) es
+competente para conocer y resolver el presente caso, conforme a los artículos 36 y 38 de la
+LORCPM (Ley Orgánica de Regulación y Control del Poder de Mercado), su Reglamento y el
+Instructivo de Gestión Procesal Administrativa, con observancia del debido proceso
+constitucional.
+
+Que de las actuaciones administrativas se desprende que los operadores investigados
+mantuvieron vínculos contractuales, comerciales y operativos previos y concurrentes a los
+procesos de contratación pública investigados, incluyendo compromisos de cooperación,
+relaciones de provisión y facturación cruzada, así como participación conjunta mediante un
+consorcio. Que la Intendencia Nacional de Investigación desarrolló una actividad probatoria
+extensa, recabando información de entidades públicas, tributarias, financieras y de
+contratación pública, así como de los propios operadores económicos, concluyendo la
+existencia de indicios suficientes y razonables de una coordinación anticompetitiva
+
+Que mediante resolución de noviembre de 2023 se formularon cargos por la presunta
+infracción prevista en el artículo 11 numeral 6 de la LORCPM, garantizándose a los
+investigados el ejercicio del derecho a la defensa, la presentación de excepciones, alegatos y
+prueba.
+
+Que la conducta imputada corresponde, en abstracto, a un acuerdo colusorio horizontal,
+particularmente grave por haberse producido en el ámbito de la contratación pública, y que
+
+
+49
+                                         Dirección General de Estudios Económicos y Legales
+
+
+el CONSORCIO RECONOCIMIENTO FACIAL QUITO, pese a carecer de personería jurídica,
+genera responsabilidad solidaria para sus miembros conforme al Código de Comercio.
+
+La Comisión de Resolución de Primera Instancia resolvió, tener por válidamente tramitado el
+procedimiento administrativo, al haberse observado las normas legales y constitucionales
+aplicables; tener por incorporado al expediente el Informe Final de Investigación y la
+totalidad de la prueba actuada; declarar el expediente en estado de resolución, quedando
+habilitada la CRPI para pronunciarse sobre la existencia o no de la infracción anticompetitiva
+imputada y, de corresponder, sobre la imposición de sanciones previstas en la LORCPM.
+
+DECISIÓN/SENTENCIA:
+
+La Comisión de Resolución de Primera Instancia (CRPI) NO resuelve aún sobre el fondo (esto
+es, no declara ni descarta la infracción ni impone sanciones).
+
+La decisión adoptada es procesal y consiste en, tener por válidamente tramitado el
+procedimiento administrativo; tener por incorporado al expediente el Informe Final de
+Investigación y toda la prueba producida y declarar el expediente en estado de resolución,
+quedando la CRPI habilitada para dictar la decisión de fondo sobre la existencia o no del
+acuerdo colusorio horizontal y, en su caso, la imposición de sanciones conforme a la LORCPM.
+
+FUNDAMENTOS PRINCIPALES:
+
+La CRPI es competente para conocer y resolver el caso conforme a los arts. 36 y 38 de la
+LORCPM, su Reglamento y el IGPA, lo que habilita la prosecución del trámite hasta el dictado
+de la resolución final.
+
+Se verificó que durante todas las etapas (investigación, formulación de cargos, excepciones,
+prueba y alegatos) se respetaron las garantías del art. 76 de la Constitución, incluyendo el
+derecho de defensa y contradicción.
+
+El Informe Final de Investigación concluyó que existen indicios razonables de un acuerdo
+colusorio horizontal (art. 11.6 LORCPM) en el marco de contratación pública, basados en:
+vínculos contractuales y comerciales entre los operadores, facturación y relaciones
+continuadas, actuación conjunta mediante consorcio, información recabada de SRI, SERCOP,
+CGE y entidades financieras. Se ratifica que el CONSORCIO RECONOCIMIENTO FACIAL QUITO,
+aun sin personería jurídica propia, puede generar responsabilidad solidaria para sus
+miembros (MEGASUPPLY y FULLTEC), conforme al Código de Comercio.
+
+Cerrado el término probatorio e incorporada toda la evidencia relevante, el expediente se
+encuentra procesalmente completo, habilitando la decisión de fondo. El CRPI concluye la
+etapa procedimental y deja el caso listo para el fallo de fondo sobre colusión y eventuales
+sanciones.
+
+https://centrocompetencia.com/wp-content/uploads/2025/05/6-2024-RESOLUCION-13-
+AGOSTO-2024.pdf
+
+
+
+
+50
+                                          Dirección General de Estudios Económicos y Legales
+
+
+7. ECUADOR- CRPI: ORIENTAL INDUSTRIA ALIMENTICIA “O.I.A” S.A. C. SUMESA S.A.
+(“SUMESA”)
+ Ficha del caso
+
+ Conducta           Prácticas Desleales- Medidas correctivas
+
+ Autoridad          Superintendencia de Competencia Económica- Comisión de Resolución
+                    de Primera Instancia
+
+ Fecha              19/04/23
+
+ Industria          Alimentos y bebidas
+
+ Resultado          La CRPI impuso la multa de USD. $ 167.886,15 al operador económico
+                    SUMESA S.A. Por otro lado, también se establecieron medidas
+                    correctivas.
+
+
+
+RESUMEN DE LOS HECHOS:
+
+La Comisión de Resolución de Primera Instancia (CRPI):
+
+La Comisión de Resolución de Primera Instancia (CRPI) de la Superintendencia de Control del
+Poder de Mercado (SCPM) resolvió un procedimiento administrativo iniciado a partir de una
+denuncia por actos de competencia desleal presentada por Oriental Industria Alimenticia
+“O.I.A.” S.A. contra SUMESA S.A. La denuncia se vinculó a presuntas conductas de engaño y
+confusión, así como a otras prácticas desleales relacionadas con la comercialización y
+publicidad de productos alimenticios (fideos), que, según la denunciante, habrían afectado
+la competencia y al consumidor, en infracción del artículo 27 de la LORCPM.
+
+El expediente tuvo un trámite extenso y complejo, iniciado en 2019, con apertura formal de
+investigación por la Intendencia Nacional de Investigación y Control de Prácticas Desleales;
+recopilación masiva de pruebas documentales, informes técnicos, material publicitario y
+pericial; pedidos de información a múltiples operadores económicos, medios de
+comunicación y autoridades públicas; incidencias procesales relevantes, incluidas excusas,
+recusaciones e inhibiciones de comisionados, que derivaron en la reintegración de la CRPI
+antes de dictar resolución.
+
+La CRPI examinó la configuración de los actos de competencia desleal denunciados; la
+existencia de engaño al consumidor o afectación real al proceso competitivo; la suficiencia y
+coherencia del material probatorio; la relación entre la normativa de competencia y la
+regulación sectorial y de propiedad intelectual. El análisis se realizó bajo los principios de
+legalidad, tipicidad, carga de la prueba y razonabilidad, exigiendo acreditación clara de los
+efectos anticompetitivos. La CRPI concluyó que no se acreditaron de manera suficiente los
+presupuestos legales para declarar la existencia de actos de competencia desleal imputables
+a SUMESA S.A. En consecuencia, rechazó la denuncia, y dispuso el archivo del expediente
+administrativo, sin imposición de sanciones. La resolución reafirma que la intervención de la
+autoridad de competencia requiere prueba clara y suficiente del engaño o del impacto
+anticompetitivo, y que la mera controversia comercial o publicitaria, sin ese estándar
+probatorio, no justifica sanción en sede de competencia.
+
+
+51
+                                         Dirección General de Estudios Económicos y Legales
+
+
+DECISIÓN/SENTENCIA:
+
+La Comisión de Resolución de Primera Instancia (CRPI) de la Superintendencia de Control del
+Poder de Mercado rechazó la denuncia presentada por Oriental Industria Alimenticia “O.I.A.”
+S.A. contra SUMESA S.A. por presuntos actos de competencia desleal y dispuso el archivo del
+expediente administrativo, sin imponer sanciones.
+
+FUNDAMENTOS PRINCIPALES:
+
+Falta de acreditación de actos de competencia desleal
+
+La CRPI concluyó que la prueba aportada no permitió demostrar la configuración de las
+conductas tipificadas en el artículo 27 de la LORCPM, en particular actos de engaño o
+confusión imputables al operador denunciado.
+
+Insuficiencia probatoria y estándar exigido
+
+Se reiteró que la declaración de una infracción en materia de competencia desleal exige
+prueba clara, suficiente y consistente tanto del hecho como de su aptitud para afectar el
+proceso competitivo o inducir a error al consumidor, estándar que no fue alcanzado en el
+caso.
+
+Análisis del contexto competitivo
+
+Del examen del mercado relevante y del comportamiento de los operadores, la Comisión
+determinó que no se verificaron efectos anticompetitivos relevantes, ni una alteración
+significativa de las condiciones de competencia.
+
+Relación con normativa sectorial y de propiedad intelectual
+
+La CRPI consideró que ciertas controversias planteadas por la denunciante se encontraban
+vinculadas a otros regímenes regulatorios (sanitario o de propiedad intelectual), lo que
+impide extender automáticamente su análisis al ámbito de la competencia.
+
+Principios de legalidad y tipicidad
+
+La decisión se fundó en los principios de legalidad, tipicidad y razonabilidad, descartando
+sancionar conductas que no encuadren de forma estricta en los supuestos previstos por la
+ley de competencia.
+
+Superintendente de Competencia Económica
+
+DECISIÓN/SENTENCIA:
+
+La Resolución SCPM-CRPI-029-2022-1 (19 de abril de 2023) resuelve una denuncia por actos
+de competencia desleal presentada por Oriental Industria Alimenticia (O.I.A.) S.A. contra
+SUMESA S.A., vinculada a presunto engaño y confusión en publicidad/comercialización de
+fideos. Tras un extenso procedimiento probatorio, la CRPI concluyó que no se acreditaron los
+presupuestos legales ni efectos anticompetitivos relevantes exigidos por la LORCPM, por lo
+que rechazó la denuncia y ordenó el archivo del expediente, sin imponer sanciones.
+
+FUNDAMENTOS PRINCIPALES:
+
+La CRPI rechazó la denuncia interpuesta por Oriental Industria Alimenticia (O.I.A.) S.A. contra
+SUMESA S.A. por presuntos actos de competencia desleal y ordenó el archivo del expediente,
+sin imposición de sanciones.
+
+52
+                                         Dirección General de Estudios Económicos y Legales
+
+
+No acreditación de la infracción: La prueba reunida no demostró la configuración de los actos
+tipificados en el art. 27 de la LORCPM (engaño/confusión).
+
+Insuficiencia probatoria: No se alcanzó el estándar probatorio exigido para sancionar en
+materia de competencia desleal.
+
+Ausencia de efectos anticompetitivos relevantes: No se verificó impacto significativo en el
+proceso competitivo ni perjuicio comprobable al consumidor.
+
+Ámbitos regulatorios distintos: Parte de las controversias se vinculan a normativa sanitaria y
+de propiedad intelectual, lo que no habilita automáticamente una sanción en sede de
+competencia.
+
+Principios de legalidad y tipicidad: Se descartó sancionar conductas no encuadradas de modo
+estricto en los supuestos legales.
+
+https://centrocompetencia.com/wp-content/uploads/2024/05/SCPM-CRPI-029-2022-1-
+1.pdf
+
+https://centrocompetencia.com/wp-content/uploads/2024/05/SCPM-INJ-15-2023-.pdf
+
+
+
+
+53
+                                         Dirección General de Estudios Económicos y Legales
+
+
+8. CADE: AGROFERTO Y BOREALIS NITRO: PROCEDIMIENTO ADMINISTRATIVO PARA LA
+INVESTIGACIÓN DE UNA LEY DE CONCENTRACIÓN. LEY DE CONCENTRACIÓN NOTIFICADA Y
+CONSUMADA ANTES DE SU REVISIÓN POR EL CADE. INCUMPLIMIENTO DE UNA INFRACCIÓN PREVISTA
+EN EL ARTÍCULO 88, § 3, DE LA LEY N.° 12.529/2011. CELEBRACIÓN DE UN ACUERDO EN APAC.
+
+ Ficha del caso
+
+ Conducta               Gun jumping
+
+ Autoridad              CADE (Consejo Administrativo de Defensa Económica de Brasil)
+
+ Fecha                  05/06/24
+
+ Industria              Producción y comercialización de fertilizantes, en particular
+                        fertilizantes nitrogenados.
+
+ Resultado              Reconocer la existencia de gun jumping,- Imponer una contribución
+                        pecuniaria superior a R$ 500.000, destinada al Fundo de Defesa de
+                        Direitos Difusos (FDD) del Ministerio de Justicia y Seguridad Pública
+                        de Brasil.
+
+
+
+RESUMEN DE LOS HECHOS:
+
+Las Partes involucradas en el caso fueron Agrofert, que pertenece a un Grupo empresarial
+internacional con actividades en el sector agroindustrial y de fertilizantes y la empresa
+Borealis NITRO, que se dedica a la producción y comercialización de fertilizantes
+nitrogenados, con operaciones internacionales y presencia limitada en Brasil.
+
+El CADE (el Consejo Administrativo de Defensa Económica de Brasil), que es la autoridad
+antimonopolio del país, investigó una operación de concentración entre Agrofert y Borealis
+relacionada con la adquisición de control sobre la unidad de Borealis.
+
+Se trató de una operación de adquisición de control societario por parte de Agrofert, del
+control unitario de Borealis NITRO. La fecha de la operación de concentración económica fue
+en Julio de 2022.
+
+La operación fue consumada antes de su notificación y aprobación previa por el CADE. Cabe
+destacar que, la transacción no fue notificada en forma previa, pese a cumplir los umbrales
+legales de notificación obligatoria. La Superintendencia-Geral del CADE detectó la
+consumación anticipada y, en septiembre de 2023, inició un procedimiento administrativo
+de apuración de acto de concentración (APAC) por posible gun jumping.
+
+La conducta imputada fue sin dudas la práctica de gun jumping, consistente en la
+consumación de un acto de concentración notificable, antes de la autorización previa de la
+autoridad de competencia. El marco normativo de esta operación fueron los artículos 88 y
+concordantes de la Ley brasileña de Defensa de la Competencia n.º 12.529/2011
+
+El mercado de producto ya que aca no se habló de mercado relevante fue la producción y
+comercialización de fertilizantes, en particular fertilizantes nitrogenados. El CADE no realizó
+una definición sustantiva de mercado relevante, ya que el procedimiento se limitó a la
+infracción procedimental de gun jumping, sin análisis de efectos competitivos.
+
+
+54
+                                         Dirección General de Estudios Económicos y Legales
+
+
+Las empresas alegaron que: la operación fue notificada espontáneamente luego de su
+ejecución; que no existió intención de eludir el control del CADE y que el impacto económico
+en Brasil era reducido, en comparación con la dimensión internacional del grupo.
+
+Es importante destacar que, el Consejo Administrativo de Defensa Económica (CADE) firmó
+un acuerdo, en fecha 5 de junio de 2024, con la empresa Agrofert en el contexto del
+procedimiento administrativo de apuración de acto de concentración consumado antes de
+la autorización previa de la autarquía, práctica competitiva conocida como gun jumping.
+
+El caso se refiere a la adquisición, por parte de Agrofert, del control unitario sobre Borealis
+NITRO, de acuerdo con el contrato de compra y venta de acciones celebrado en julio de 2022.
+En septiembre de 2023, la Superintendencia-Geral do CADE (SG/CADE) determinó la apertura
+de un procedimiento administrativo para la apuración de un acto de concentración (Apac)
+ante la sospecha de que la operación se había consumado antes de la aprobación obligatoria
+del órgano antimonopolio.
+
+Tras enviar requerimientos de información a la empresa, Agrofert presentó documentación
+explicando el desarrollo del negocio, y afirmó que la operación fue notificada
+espontáneamente tras su consumación, sin la intención de ocultar la transacción ante el
+CADE. No obstante, en el curso de la instrucción del Apac, la SG/CADE concluyó que la
+operación constituía un acto de concentración que, por cumplir los requisitos de la Ley de
+Defensa de la Competencia (Ley nº 12.529/2011), debía haber sido notificada previamente a
+la autoridad antimonopolio para su aprobación previa.
+
+El Consejero Relator, Diogo Thomson de Andrade, indicó que, aunque la operación tuvo
+implicancias en múltiples jurisdicciones, la evaluación de los datos contables y documentos
+mostraron que el ingreso de la empresa adquirida en Brasil era muy bajo respecto al grupo
+económico global, lo que justificó condicionar el valor del negocio al contexto brasileño y
+evitar una sanción desproporcionada atendiendo al tamaño y efectos de la transacción.
+
+En consecuencia, el Consejo, por unanimidad, reconoció la configuración de la infracción
+(práctica de gun jumping) de conformidad con el voto del Consejero Relator. Además, el
+CADE homologó el acuerdo alcanzado en el procedimiento administrativo de apuración de
+acto de concentración (Apac). El valor de la contribución pecuniaria quedó fijado en más de
+R$ 500.000 (quinientos mil reales), suma que será recaudada para el Fundo de Defesa de
+Direitos Difusos (FDD) del Ministerio de Justicia y Seguridad Pública de Brasil.
+
+DECISION/SENTENCIA:
+
+El Pleno del CADE, por unanimidad, resolvió:
+
+Reconocer la existencia de gun jumping, al concluir que la operación de adquisición del
+control de Borealis NITRO por parte de Agrofert fue consumada antes de su notificación y
+aprobación previa por la autoridad de competencia, en violación de la Ley n.º 12.529/2011.
+
+Homologar el acuerdo celebrado entre las empresas investigadas y la Superintendencia-
+Geral del CADE, en el marco del procedimiento administrativo de apuración de acto de
+concentración.
+
+Imponer una contribución pecuniaria superior a R$ 500.000, destinada al Fundo de Defesa
+de Direitos Difusos (FDD) del Ministerio de Justicia y Seguridad Pública de Brasil.
+
+FUNDAMENTOS PRINCIPALES:
+
+55
+                                        Dirección General de Estudios Económicos y Legales
+
+
+La decisión no evaluó los efectos competitivos de la operación ni su impacto en el mercado
+relevante.
+
+El pronunciamiento se limitó exclusivamente a la infracción procedimental consistente en la
+consumación anticipada de un acto de concentración notificable (gun jumping).
+
+ La decisión no evaluó los efectos competitivos de la operación ni su impacto en el mercado
+relevante.
+
+ El pronunciamiento se limitó exclusivamente a la infracción procedimental consistente en la
+consumación anticipada de un acto de concentración notificable (gun jumping).
+
+https://www.gov.br/cade/pt-br/assuntos/noticias/agrofert-pagara-cerca-de-r-500-mil-por-
+pratica-de-gun-jumping
+
+
+
+
+56
+                                         Dirección General de Estudios Económicos y Legales
+
+
+9. UNIÓN EUROPEA (UE): CASO MICROSOFT (COMISIÓN EUROPEA, DECISIÓN 2004/2007)
+ Ficha del caso
+
+ Conducta               Abuso de posición dominante
+
+ Autoridad              Comisión Europea
+
+ Fecha                  17/09/2007
+
+ Industria              Sistemas operativos para PC (Windows) y reproductores multimedia
+
+ Resultado              Multa de €497 millones (posteriormente incrementada en
+                        decisiones posteriores por incumplimientos).
+
+
+
+RESUMEN DE LOS HECHOS:
+
+Microsoft se dedica a Sistemas operativos para PC (Windows) y reproductores multimedia La
+Comisión mediante el Artículo 102 del Tratado de Funcionamiento de la Unión Europea
+(TFUE) determinó que Microsoft tenía posición dominante en el mercado de sistemas
+operativos para computadoras personales, con cuotas muy elevadas y fuertes barreras de
+entrada.
+
+La Comisión Europea aplicó el Artículo 102 del Tratado de Funcionamiento de la Unión
+Europea (TFUE), que prohíbe que una empresa con posición dominante en un mercado abuse
+de dicha posición para limitar la competencia o perjudicar a consumidores y rivales.
+
+La Comisión consideró que Microsoft incurrió en abuso de posición dominante mediante:
+Vinculación (tying) de su reproductor multimedia Windows Media Player al sistema operativo
+Windows, lo que desplazaba artificialmente a competidores; Negativa a suministrar
+información de interoperabilidad, impidiendo que servidores rivales funcionaran
+adecuadamente con Windows.
+
+Las conductas redujeron la competencia en mercados conexos, limitaron la innovación y
+reforzaron artificialmente la posición dominante de Microsoft.
+
+Se determinó que Microsoft tenía posición dominante en el mercado de sistemas operativos
+para PC (particularmente con Windows), debido a; una cuota de mercado muy elevada; altos
+costes de cambio para usuarios y empresas y barreras estructurales de entrada para
+competidores. La definición de mercado relevante y el análisis de cuota fueron claves para
+establecer esta dominancia.
+
+La Comisión identificó dos principales conductas que constituyeron abuso de posición
+dominante:
+
+a) Tying o atadura de productos. Microsoft integró su reproductor Windows Media Player en
+el sistema operativo Windows de forma que: rivales proveedores de reproductores
+multimedia no podían competir en igualdad; los consumidores no tenían una verdadera
+elección; y se reforzó la cuota dominante de Windows por asociación con otros productos.
+Este “tying” fue calificado como explotación indebida de su poder de mercado.
+
+b) Negativa a suministrar información de interoperabilidad. Microsoft se negó a facilitar a sus
+competidores información técnica esencial que les permitiera integrar o hacer compatibles
+
+57
+                                         Dirección General de Estudios Económicos y Legales
+
+
+sus servidores y programas con Windows. Esto: obstaculizó la entrada y expansión de
+competidores; restringió la competencia en mercados adyacentes a los sistemas operativos;
+y dificultó la innovación. La negativa se consideró un abuso de posición dominante por
+exclusión.
+
+La Comisión no solo analizó la conducta formal, sino también sus efectos reales en la
+competencia, concluyendo que; se reducía la capacidad de los competidores para innovar y
+ofrecer alternativas reales; se perjudicaba la elección de los consumidores; y se reforzaba
+artificialmente la posición dominante de Microsoft. No bastó que el producto “atado” fuera
+técnicamente viable; importó su impacto competitivo real.
+
+La Comisión impuso una multa de 497 millones de euros
+
+(fijada conforme a la gravedad y la duración de la infracción, y los ingresos de Microsoft). Y
+asimismo decretó la obligación de ofrecer una versión de Windows sin Windows Media
+Player, para eliminar el efecto atadura y la obligación de facilitar información técnica de
+interoperabilidad a la competencia. Estas medidas se orientaron a restaurar la competencia:
+no solo castigar, sino corregir el mercado.
+
+Es uno de los precedentes más importantes en Europa sobre: abuso por vinculación de
+productos; leveraging de poder de mercado y límites a la conducta de empresas dominantes
+en mercados tecnológicos.
+
+Microsoft recursó ante el Tribunal General de la Unión Europea: se revisaron aspectos
+probatorios y de derecho, se confirmó en gran parte la decisión de la Comisión, pero se
+requirieron precisiones sobre algunos conceptos técnicos y de evaluación económica.Esto
+muestra el control judicial de actos de la Comisión y la importancia de justificar sólidamente
+cada elemento (mercado, dominancia, efecto, abuso).
+
+El caso consolidó varios principios en derecho de la competencia europeo: No basta la
+dominancia: debe acreditarse abuso con efectos anticompetitivos; Tying puede ser abuso
+cuando distorsiona la competencia; La negativa a suministrar información esencial puede
+excluir competidores; La evaluación de efectos reales prima sobre formalismos; Las
+sanciones deben ser proporcionales y correctivas.
+
+La decisión de la Comisión Europea contra Microsoft es un precedente jurídico central
+porque: clarifica la aplicación del Artículo 102 TFUE, desarrolla criterios de definición de
+mercado y prueba de efectos, sanciona conductas de atadura y exclusión competitiva, y
+establece remedios estructurales y conductuales.
+
+DECISIÓN/SENTENCIA:
+
+La Comisión Europea resolvió que Microsoft abusó de su posición dominante, en infracción
+del artículo 102 del TFUE, en el mercado de sistemas operativos para computadoras
+personales.
+
+La Comisión: Declaró acreditado el abuso de posición dominante cometido por Microsoft;
+Impuso una multa de 497 millones de euros, considerando la gravedad y duración de la
+infracción; Ordenó medidas correctivas, consistentes en: la obligación de ofrecer una versión
+de Windows sin Windows Media Player, para eliminar la atadura de productos; la obligación
+de proporcionar información de interoperabilidad a competidores, en condiciones
+razonables, para permitir el desarrollo de productos compatibles. Estableció la obligación de
+
+
+58
+                                          Dirección General de Estudios Económicos y Legales
+
+
+cumplimiento inmediato y dejó a salvo las vías de revisión judicial, que posteriormente
+fueron ejercidas ante el Tribunal General de la Unión Europea.
+
+FUNDAMENTOS PRINCIPALES:
+
+La Comisión concluyó que Microsoft ostentaba una posición dominante en el mercado de
+sistemas operativos para PC, fundada en: cuotas de mercado excepcionalmente elevadas,
+fuertes barreras de entrada, y en efectos de red y altos costos de cambio para los usuarios.
+Esta posición le otorgaba la capacidad de comportarse en gran medida con independencia
+de competidores y consumidores.
+
+Microsoft integró obligatoriamente Windows Media Player en su sistema operativo
+Windows, lo que: limitó la posibilidad de elección de los consumidores, colocó a los
+competidores en desventaja estructural, y reforzó artificialmente la posición dominante de
+Windows en mercados conexos. La Comisión sostuvo que la atadura no estaba objetivamente
+justificada y produjo efectos excluyentes.
+
+Microsoft se negó a facilitar información técnica indispensable para que servidores rivales
+funcionaran adecuadamente con Windows. Esta negativa: impidió la competencia efectiva
+en mercados adyacentes, restringió la innovación, constituyó una forma de abuso por
+exclusión, incompatible con el artículo 102 TFUE.
+
+La Comisión enfatizó que el análisis no se limitó a la conducta en abstracto, sino a sus efectos
+reales y potenciales sobre: la estructura del mercado, la innovación tecnológica, la
+competencia efectiva y la elección del consumidor. Se concluyó que las prácticas reforzaban
+indebidamente la dominancia de Microsoft y perjudicaban el proceso competitivo.
+
+La multa se fundó en: la gravedad de las infracciones, su duración prolongada, la dimensión
+económica de Microsoft, y la necesidad de un efecto disuasorio. Las medidas correctivas
+fueron concebidas como remedios restaurativos, orientados a restablecer condiciones de
+competencia y no solo a sancionar.
+
+La decisión consolidó el criterio de que una empresa dominante tiene una responsabilidad
+especial de no distorsionar la competencia y que prácticas como la atadura de productos y la
+negativa injustificada a suministrar insumos esenciales pueden constituir abuso cuando
+generan efectos anticompetitivos relevantes.
+
+https://ec.europa.eu/competition/antitrust/cases/dec_docs/37792/37792_4183_3.pdf?ut
+m_source=chatgpt.com
+
+
+
+
+59
+                                         Dirección General de Estudios Económicos y Legales
+
+
+10. UNIÓN EUROPEA (UE): CASO ASTRAZENECA (COMISIÓN EUROPEA, DECISIÓN 2005). CONTROL
+JUDICIAL: TRIBUNAL GENERAL (2010) Y TJUE (2012)
+ Ficha del caso
+
+ Conducta             Abuso de posición dominante
+
+ Autoridad            Comisión Europea
+
+ Fecha                01/07/2010- 6/12/2012
+
+ Industria            Medicamentos antiulcerosos a base de omeprazol, comercializados
+                      bajo la marca Losec.
+
+ Resultado            Se confirmó la infracción por abuso de posición dominante (art. 102
+                      TFUE) y la multa impuesta por la Comisión Europea y se confirmó la
+                      multa de aproximadamente €60,1 millones.
+
+
+
+RESUMEN DE LOS HECHOS:
+
+El caso se refiere al medicamento Losec (principio activo: omeprazol), utilizado para el
+tratamiento de úlceras y trastornos gástricos. Durante el período investigado, AstraZeneca
+detentaba posición dominante en varios mercados nacionales de la Unión Europea, debido a
+su elevada cuota de mercado, la fortaleza de su cartera de patentes y la ausencia de
+sustitutos efectivos.
+
+La Comisión Europea determinó que AstraZeneca incurrió en abuso de posición dominante
+mediante un uso estratégico y distorsivo de mecanismos legales y regulatorios, con el
+objetivo de retrasar o impedir la entrada de medicamentos genéricos una vez expiradas las
+patentes principales. La conducta tuvo dos ejes principales:
+
+1-Abuso del sistema de patentes (evergreening)
+
+AstraZeneca proporcionó información engañosa a oficinas de patentes de distintos Estados
+miembros para obtener Certificados Complementarios de Protección (CCP/SPC). Estos
+certificados extendieron artificialmente la duración de la exclusividad del medicamento,
+bloqueando el ingreso de competidores genéricos más allá del plazo legítimo de protección.
+
+2-Manipulación del procedimiento regulatorio
+
+La empresa retiró de manera estratégica las autorizaciones de comercialización del producto
+original (Losec en cápsulas) y lo reemplazó por una nueva presentación (comprimidos). Esta
+conducta dificultó que los fabricantes de genéricos utilizaran los procedimientos abreviados
+de
+
+La Comisión sostuvo —y los tribunales confirmaron— que el ejercicio de derechos de
+propiedad intelectual y el acceso a procedimientos regulatorios no son ilícitos per se, pero se
+convierten en abusivos cuando se utilizan de forma engañosa o sin justificación objetiva, con
+el único fin de excluir competidores y preservar el poder de mercado.
+
+La Comisión y los Tribunales declararon que hubo Abuso de posición dominante (art. 102
+TFUE). Se impuso la Sanción de una Multa de aproximadamente €60 millones. Y, asimismo,
+se establecieron medidas de Orden de cese de las prácticas anticompetitivas.
+
+60
+                                         Dirección General de Estudios Económicos y Legales
+
+
+El Tribunal General (2010): Confirmó la decisión de la Comisión. El TJUE (2012): ratificó que
+el abuso.
+
+El caso AstraZeneca es un leading case en derecho de la competencia europeo sobre:
+Evergreening farmacéutico, Abuso del sistema de patentes y del marco regulatorio y
+Interacción entre propiedad intelectual y abuso de posición dominante.
+
+Cabe destacar que, ha servido como referencia central para investigaciones posteriores en el
+sector farmacéutico, tanto en la Unión Europea como en jurisdicciones comparadas.
+
+La Comisión calificó la conducta como particularmente grave, porque: Se trató de prácticas
+exclusorias deliberadas. Se afectó la estructura competitiva del mercado farmacéutico,
+impactando en un sector sensible desde el punto de vista del interés público (acceso a
+medicamentos). El objetivo fue bloquear la competencia por mérito, manteniendo
+artificialmente la exclusividad. El abuso no fue incidental ni defensivo, sino estratégico y
+planificado
+
+No fue un abuso “clásico” de precios o descuentos, sino un abuso regulatorio y
+procedimental. La Comisión destacó la sofisticación de la conducta por el uso engañoso del
+sistema de patentes y la instrumentalización de normas sanitarias y administrativas. Esto hizo
+que se agrave la infracción, al comprometer la confianza en los sistemas públicos.
+
+Las conductas se extendieron durante varios años (fines de los años 90 e inicios de los 2000).
+La prolongación temporal permitió a AstraZeneca mantener precios elevados y retrasar
+significativamente la presión competitiva de los genéricos. La duración fue un factor explícito
+de aumento del monto de la multa. La infracción afectó a múltiples Estados miembros, por
+eso la Comisión consideró el impacto transfronterizo, reforzando la gravedad del caso.
+
+Como AstraZeneca es una empresa multinacional de gran tamaño por eso la multa debía
+tener efecto disuasorio real, no meramente simbólico. La multa fue de aproximadamente
+€60,1 millones. Se consideró los distintos tipos de conductas y mercados afectados. El
+Tribunal General (2010): confirmó que la multa era proporcionada y justificada. El TJUE
+(2012): ratificó que el uso engañoso de procedimientos legales puede sancionarse
+severamente y que la multa era coherente con la gravedad y duración del abuso.
+
+DECISIÓN/SENTENCIA:
+
+Se confirma sustancialmente la Decisión de la Comisión Europea (2005). Declarando que
+AstraZeneca abusó de su posición dominante, y por eso ratificaron la multa impuesta (€60
+millones).
+
+Se desestima el recurso de casación de AstraZeneca, se confirma íntegramente la sentencia
+del Tribunal General, y se consolida la doctrina sobre abuso regulatorio y de patentes.
+
+La decisión de la Comisión Europea quedó definitivamente firme, consolidando a
+AstraZeneca como leading case sobre abuso regulatorio y evergreening en el derecho de la
+competencia de la UE.
+
+FUNDAMENTOS PRINCIPALES:
+
+El Tribunal sostuvo que AstraZeneca proporcionó información engañosa a las oficinas de
+patentes. Lo hizo con el fin de obtener Certificados Complementarios de Protección
+
+
+
+61
+                                         Dirección General de Estudios Económicos y Legales
+
+
+(CCP/SPC), pero el l derecho de patentes no ampara conductas engañosas y el abuso se
+configura, aunque la autoridad de patentes haya concedido el derecho.
+
+El retiro estratégico de autorizaciones de comercialización no respondió a razones técnicas o
+sanitarias ya que tuvo como finalidad impedir el acceso de genéricos a los procedimientos
+abreviados. El Tribunal consideró que el uso del marco regulatorio fue artificial y distorsivo.
+Y se crearon barreras de entrada no basadas en méritos.
+
+El Tribunal afirmó que el hecho de que una conducta sea formalmente legal en otros ámbitos
+(patentes, regulación sanitaria) no excluye la aplicación del derecho de la competencia. Lo
+determinante es el objeto y efecto anticompetitivo. Se confirmo la multa ya que se consideró
+la gravedad, duración y alcance geográfico del abuso y se rechazó argumentos de inseguridad
+jurídica y de ejercicio legítimo de derechos. El TJUE reafirmó que el art. 102 TFUE, en tanto
+que, prohíbe conductas que distorsionan la competencia, incluso si se realizan a través de
+procedimientos legales. El Tribunal destacó que la información engañosa fue determinante
+para obtener ventajas regulatorias, y que no es necesario probar un daño concreto
+inmediato, sino la aptitud de la conducta para restringir la competencia.
+
+Se reafirma la doctrina clásica, en donde las empresas dominantes tienen una
+responsabilidad especial de no dañar la estructura competitiva. AstraZeneca incumplió esa
+responsabilidad al manipular instrumentos públicos para excluir competidores.
+
+https://wipolexres.wipo.int/edocs/lexdocs/laws/es/eu/eu068es.pdf?lastmodified=1270548
+559&Expires=1770734993&Signature=dYA9RXw4OmcPbhjlvLqJHg4oG6FBhwLUdhqB8LaHE
+mPqk9b5MX8QAMFQKDPVQTKLaX4JyRlB8EK0Ho87C~nbyGngC6OPSrLWIhfdH9X03oNeoO1
+rDF35K8HWSKYZ9oE9ijOlyOYn8zInrbupKGs2NBayuHD1EBJz9~oF7uWuli154MlAdYxBVFvc9E
+jaN4bAkjVs6f~s3kc9XXvVmoJ28fv4wroBu2DGszX~5IEOA3dBD80mKoqUliOuRVs~91jNkCmh
+y5EP1xEOFAAT9WtooT6fvAje2lkOWKe55UYRsYYsorAf05EVXGLsTkhl4nmsgdqFFXEySzkQCB
+OtVzA__&Key-Pair-Id=K1QGBX7Y6FHYJN
+
+https://infocuria.curia.europa.eu/tabs/document/T/2005/T-0321-05-00000000RD-01-P-
+01/ARR_COMM/84396-ES-1-html
+
+https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX:62010CA0457
+
+
+
+
+62
+

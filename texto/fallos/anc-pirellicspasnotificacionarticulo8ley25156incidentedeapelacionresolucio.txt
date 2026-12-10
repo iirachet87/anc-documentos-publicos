@@ -1,0 +1,763 @@
+# Pirelli CSPA (CONC 741; CSJN (Fallos 338, 176); 10/03/2015)
+# Tipo: fallos | Dictamen:  | Resolución:  | Fecha: 2015-03-10
+# PDF oficial: https://www.argentina.gob.ar/sites/default/files/2022/07/pirelli_cspa_s-_notificacion_articulo_8_ley_25.156-incidente_de_apelacion_resolucion_2-10_sci.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+S.e. P. 208, L. XLVII; S.e. P. 209, L. XLVII;
+S.e. P. 216, L. XLVII
+Pirelli Y e. SpA y otros
+
+
+
+
+         Suprema               Corte:
+
+                                                                  -1-
+
+                                                Entre abril y octubre de 2007 se negoció y suscribió un
+         acuerdo por el cual las sociedades europeas Telefónica SA, Assicurazioni Generali
+         SpA, Sintonia SA, 1ntesa San Paolo SpA y Mediobanca SpA constituyeron la socie-
+         dad Telco SpA, de la cual pasaron a ser accionistas en las siguientes proporciones:
+         Telefónica SA adquirió el 42,3 por ciento del capital accionarío; Assicurazioni Gene-
+         rali SpA, el 28 por ciento; Sintonia SA, el 8,4 por ciento; 1ntesa San Paolo SpA, el
+         10,6 por ciento; y Mediobanca SpA, el 10,6 por ciento.
+
+                                                A través de Telco SpA adquirieron cerca del 24 por ciento
+         de las acciones con derecho a voto de Telecom Italia SpA. Más específicamente,
+         Telco SpA le compró a Pirelli & C. SpA, Sintonia SA y Sintonia SpA la totalidad de
+         las acciones de la sociedad Olimpia SpA y de ese modo adquirió el 17,9 por ciento
+         del capital accionarío de Telecom Italia SpA. El 5,6 por ciento restante fue aportado
+         a Telco SpA por Assicurazioni Generali SpA y Mediobanca SpA.
+
+                                                La noticia de esta operación -identificada en estas actua-
+         ciones como "Operación Telco"- apareció en la prensa argentina a comienzos de
+         mayo de 2007. La noticia dio lugar a una investigación de la Comisión Nacional de
+         Defensa de la Competencia (CNDC) dado que esa operación implicaba que Telefó-
+         nica SA --empresa controlante de uno de los dos actores dominantes del mercado
+         de telecomunicaciones de la Argentina, Telefónica de Argentina SA- adquiriera
+         acciones de una empresa controlante del otro de los actores dominantes de ese mer-
+         cado -Telecom Argentina SA, de la que Telecom Italia es, indirectamente, uno de
+
+
+
+
+                                                               -1-
+los accionistas principales-o Esa investigación tuvo por objeto determinar si la ope-
+ración descripta configuraba una concentración económica de las que exigen el con-
+trol previo de la autoridad de aplicación de la Ley de Defensa de la Competencia Oey
+25.156).
+
+                          Tras esa actuación -registrada como Diligencia Preliminar
+nO 29 en el expediente SOl-0147971/2007-, la CNDC entendió que ·Telco SpA
+había sido constituída con el propósito de controlar Telecom Italia y que Telefónica
+SA tenia influencia sustancial sobre Telco SpA, en los términos del artículo 6, inciso
+c, de la ley 25.156. Por ello, y dado el volumen de negocios de las empresas afectadas
+en el país (Telecom Atgentina y Telefónica de Atgentina), el organismo concluyó
+que la operación debió haber sido notificada y sometida al procedimiento de control
+previo de acuerdo con las normas previstas en el capítulo nI de la ley 25.156. En
+consecuencia, el organismo dictó la resolución 4/09, el 9 de enero de 2009, por la
+que ordenó a las empresas involucradas en la "Operación Telco" a "que procedan a
+dar cumplimiento con lo dispuesto en el artículo 8 de la ley nO 25.156, bajo aperci-
+bimiento de ley, y sin perjuicio de aplicar el artículo 9° del mismo cuerpo legal, por
+el tiempo transcurrido desde la efectiva concreción de la operación indicada hasta la
+fecha en que se dé cumplimiento a lo dispuesto en el artículo 8° conforme lo esta-
+blecido en la presente resolución" (CNDC, resolución nO 4/09, artículo 1, fs.
+191/265, expediente nO 61.183 -al que me referité de aqui en más, salvo aclaración
+en contrario--, folio nO 012 del registro de la sala interviniente).
+
+                          Entre el 15 de enero y el 9 de marzo de 2009, las seis em-
+presas involucradas en la "Operación Telco" (Telefónica SA, Assicurazioni Generali
+SpA, Mediobanca SpA, Intesa San Paolo SpA, Sintonia SA y Pirelli SpA) notificaron
+
+
+
+
+                                           -2-
+S.e. P. 208, L XLVII; S.e. P. 209, L XLVII;
+S.e. P. 216, L XLVII
+Pirelli Y e. SpA y otros
+
+
+
+
+        la transacción. A raíz de ello, se inició un proceso de evaluación que culminó, tras
+        varias incidencias, en la autorización de la operación, aunque subordinada al cum-
+        plimiento de ciertas condiciones en los términos del artículo 13, inciso b, de la citada
+        ley (cf. CNDC, dictamen nO 835, del 12 de octubre de 2010; y resolución nO
+        148/2010 de la Secretaria de Política Económica del Ministerio de Economía y Fi-
+        nanzas Públicas, del 13 de octubre de 2010, fs. 80/360 vta., expediente nO 61.925,
+        folio 74 del registro de la cámara).
+
+                                              Las presentes actuaciones versan sobre una de esas inci-
+         dencias: la imposición de multas por la omisión de notificar en tiempo y fo=a la
+        "Operación Telco" a la autoridad de aplicación de la ley 25.156. En efecto, mediante
+        la resolución nO 2/2010, el Secretario de Comercio Interior del Ministerio de Eco-
+        nomia y Finanzas Públicas, haciendo propias las consideraciones del dictamen de la
+         CNDC nO 775/2010, concluyó que las seis empresas involucradas en la "Operación
+        Telco" habían incumplido su deber de notificar la operación dentro del plazo legal-
+        mente previsto (fs. 152/180 vta.). Apuntó que las empresas notificaron la operación
+        más de un año después y tras haber sido intimadas a hacerlo por la CNDe. Por ello,
+         en aplicación de los artículos 9 y 46, inciso d, de la Ley 25.156, el Secretario de Co-
+         mercio Interior les impuso las siguientes multas: Telefónica SA, $ 104.692.500; Assi-
+         curazioni Generali SpA, $ 43.414.500; Intesa San Paolo SpA, $ 17.649.000; Medio-
+         banca SpA, $ 17.437.000; Sintonia SA, $ 17.264.000; Y Pirelli SpA, $ 35.520.000 (cf.
+         Secretaria de Comercio Interior, resolución 2/2010, artículo 1, fs. 152/155).
+
+                                                               -II-
+
+                                              Las empresas mencionadas apelaron esa decisión y, ante
+         ello, la Sala A de la Cámara Nacional de Apelaciones en lo Penal Económico con-
+
+
+
+
+                                                            -3-
+firmó la medida en cuanto imporua una multa a Telefónica SA -aunque redujo su
+monto-- y la revocó en cuanto sancionaba a las restantes empresas involucradas en
+la "Operación Telco" (fs. 2740-2743 vta.).
+
+                          Al respecto, la cámara concluyó que la "Operación Telco"
+debió haber sido informada porque produjo un cambio de control en Te!ecom Italia
+SpA, permitiendo la injerencia de Te!efónica SA. El tribunal ponderó la participa-
+ción accionaria de Telefónica SA en Telco SpA, e! hecho de que es la única accionis-
+ta de Telco SpA dedicada al negocio de las telecomunicaciones y las restricciones
+contractuales tendientes a controlar e! ingreso de otros accionistas de esa naturaleza.
+A partir de esas circunstancias, concluyó que, a través de la "Operación Telco", Te-
+lefónica SA adquirió influencia sustancial, en los términos de! artículo 6 de la ley
+25.156, sobre Telco SpA, y pasó a controlar Te!ecom Italia e, indirectamente, Te!e-
+com Argentina SA.
+
+                          Sin embargo, la cámara hizo lugar a la defensa de error ex-
+cusable opuesta por las sociedades constituidas en el extranjero, a excepción de Te-
+lefónica SA. Consideró que esas empresas, que celebraron una transacción financie-
+ra o bursátil desvinculada de la actividad de las telecomunicaciones, pudieron vero-
+símilmente haber incurrido en un error respecto de los recaudos impuestos por la
+autoridad argentina concernientes a la competencia en el mercado de esa actividad.
+A su vez, con relación a la empresa Mediobanca SpA, el a quo estimó procedente la
+exención de! artículo 10, inciso e, de la ley 25.156.
+
+                          Por último, el tribunal redujo el monto de la multa aplicada
+a Telefónica SA, considerando especialmente que era excesiva la ponderación de la
+CNDC sobre la extensión de! incumplimiento del deber de notificar. Teniendo en
+
+
+
+
+                                           -4-
+S.e. P. 208, L. XLVII; S.e. P. 209, L. XLVII;
+S.e. P. 216, L. XLVII
+Pi<elli Y e. SpA y otros
+
+
+
+
+         cuenta la gravedad de la infracción, el daño causado, los indicios de intencionalidad,
+         la participación del infractor en el mercado y el tamaño del mercado afectado, sos-
+         tuvo que el monto de $ 104.692.500 era excesivo y lo redujo a la suma de $
+         50.000.000.
+
+                                                                 -III-
+
+                                                Contra la sentencia de la cámara, Telefónica SA y el Estado
+         Nacional interpusieron sendos recursos extraordinarios federales (fs. 1/21 vta. y
+         31/51, respectivamente).
+
+                                                Por un lado, Telefónica SA impugna la decisión alegando
+         que el a quo interpretó erróneamente los articulos 6, inciso c, y 8 de la ley 25.156 al
+         concluir que la "Operación Telco" generaba el deber de notificar a la autoridad de
+         aplicación. En concreto, arguye que el deber de notificación del articulo 8 deberia
+         estar determinado por estándares generales como los relacionados con el porcentaje
+         del capital accionario adquirido, y no con apreciaciones subjetivas del organismo de
+         control.
+
+                                                Además, la recurrente postula que la decisión de la cámara
+         fue arbitraria al determinar que la "Operación Telco" conferia a Telefónica SA in-
+         fluencia sustancial sobre Telco SpA e, indirectamente, sobre Telecom Argentina SA,
+         pues habría ignorado consideraciones relevantes oportunamente planteadas. En par-
+         ticular, sostiene que el a quo no tuvo en cuenta que, en atención a los porcentajes
+         accionarios adquiridos, la capacidad de controlar las empresas adquiridas dependería
+         de coaliciones variables. Además, niega que los especiales derechos políticos reser-
+
+
+
+
+                                                               -5-
+vados le otorguen un derecho de veto, pasible de ser encuadrado en el concepto de
+influencia sustancial.
+
+                            A su vez, objeta también la cuantía de la sanción aplicada
+por el tribunal de apelación. En ese sentido, atribuye arbitrariedad a la decisión en
+virtud de la carencia de fundamentos en respaldo del monto de la multa. Agrega que
+la decisión contiene una interpretación errónea del régimen de defensa de la compe-
+tencia con relación al tiempo por el que se habría e..'Ctendido el alegado incumpli-
+miento.
+
+                            Por otro lado, el Estado Nacional objeta, en primer tér-
+mino, la reducción de la multa impuesta a Telefónica SA aduciendo que el a quo in-
+terpretó erróneamente las no=as de la ley 25.156 que determinan el tiempo del in-
+cumplimiento. Agrega que ese tribunal desconoció el precedente de esa Corte regis-
+trado en Fallos: 329:972.
+
+                            En segundo término, el Estado Nacional se agravia por la
+revocación de las sanciones pecuniarias impuestas a las otras empresas que partici-
+paron de la "Operación Telco". Alega que el tribunal de apelación habría interpreta-
+do equivocadamente la ley 25.156 al hacer lugar a una defensa de error que esa ley
+no prevé y al aplicar la excepción de su articulo 10, inciso c, a la empresa Medioban-
+ca SpA.
+
+                                              -N-
+
+                            La Sala A de la Cámara de Apelaciones en lo Penal Eco-
+nómico concedió los dos recursos extraordinarios en la medida en que pusieron en
+tela de juicio la inteligencia de las cláusulas de los articulo s 6, 7, 8 y 10 de la ley
+
+
+
+
+                                           -6-
+s.e. P. 208,L. XLVII; S.e. P. 209, L. XLVII;
+S.e. P. 216, L. XLVII
+Pirelli y C. SpA y otros
+
+
+
+
+         25.156. Sin embargo, rechazó las impugnaciones en cuanto atribuyeron arbitrariedad
+        al fallo (fs. 198-199). Ante ello, ambas partes interpusieron sendos recursos de queja
+         (cE. expedientes S.e. P. 209, L. XLVII, YS.e. P. 216, L. XLVII, que acompañan a las
+         presentes actuaciones).
+
+                                               En mi entender, la cámara ha declarado correctamente ad-
+         misibles las dos apelaciones federales interpuestas (artículo 14, inciso 3°, de la ley 48,
+        y Fallos: 329:972, entre otros) en tanto objetan la inteligencia de normas de carácter
+         federal. A su vez, la decisión definitiva impugnada ha sido contraria a las pretensio-
+         nes que los recurrentes han fundado en ellas.
+
+                                               Por el contrario, estimo que la cámara ha errado, en parte,
+         al rechazar los recursos en relación con las arbitrariedades planteadas por las partes.
+         Tal como se mostrará en la sección VI, las objeciones de hecho formuladas por Te-
+         lefónica SA en relación con su adquisición de influencia sustancial sobre Telco SpA
+         no logran demostrar que la decisión impugnada sea arbitraria. Sin embargo, tal co-
+         mo desarrollaré en las secciones VII y VIII, los agravios traídos por ambos recu-
+         rrentes con relación a la graduación de la multa, y los expuestos por el Estado N a-
+         cional vinculados a la procedencia de la defensa del error excusable en el caso, de-
+         ben ser tratados en tanto la decisión apelada luce, al respecto, dogmática y carente
+         de fundamentos. Por ello, entiendo que las tachas de arbitrariedad son procedentes
+         en esos aspectos. Finalmente, en la sección IX, se mostrará que las objeciones de
+         hecho formuladas con relación a si la "Operación Telco" es una transacción com-
+         prendida en la exención del artículo 10, inciso e, de la ley 25.156 están inescindible-
+         mente asociadas a las cuestiones federales planteadas y, por lo tanto, deben ser exa-
+
+
+
+
+                                                              -7-
+minadas en forma conjunta de confomúdad con la doctrina de ese Tribunal (Fallos:
+330:2206).
+
+                          Por ello, opino, las quejas registradas en los expedientes
+S.e. P. 209, L. XLVII, YS.e. P. 216, L. XLVII han de ser acogidas, en la medida que
+se desarrollará en los puntos siguientes.
+
+                                              -V-
+
+                          En el caso, se encuentra en juego la interpretación del con-
+cepto de adquisición de influencia sustancial sobre una empresa previsto en el ar-
+tículo 6, inciso c, de la ley 25.156. En esta instancia, la cuestión controvertida versa
+sobre si Telefónica SA adquirió, a través de la "Operación Telco", influencia sustan-
+cial sobre Telco SpA. Cabe destacar que la empresa recurrente no trae argumentos
+concretos para cuestionar que Telco SpA controla Telecom Italia SpA e, indirecta-
+mente, Telecom Argentina SA, sino que sus defensas se centran en su falta de in-
+fluencia sustancial sobre Telco SpA.
+
+                          La Ley de Defensa de la Competencia prevé que las opera-
+ciones de concentración económica de gran trascendencia en el mercado deben ser
+notificadas en fo=a previa a su perfeccionamiento --o dentro de una semana des-
+pués de su concreción- para su fiscalización y autorización por parte de la autori-
+dad de aplicación (artículos 6 y 8, ley 25.156). Ese sistema de control previo respon-
+de a la manda constitucional prevista en el artículo 42 de la Constitución Nacional, y
+tiende a prevenir que ciertas concentraciones puedan causar daños irreparables al
+correcto funcionamiento del mercado, a sus agentes económicos y, en definitiva, a
+
+
+
+
+                                            -8-
+S.e. P. 208, L XLVII; S.e. P. 209, L XLVII;
+S.e. P. 216, L XLVII
+Pirelli Ye. SpA y otros
+
+
+
+
+        los usuarios y consumidores, así como evitar los costos que implica la reversión de
+        los resultados de una concentración ilegítima.
+
+                                              Cabe precisar que la determinación de la existencia de una
+        concentración económica no implica un juicio sobre su capacidad efectiva de distor-
+        sionar la competencia, lo que justificaría su prohibición en los términos del articulo
+        7 de la ley 25.156. Por el contrario, sólo genera el nacimiento del deber de informar,
+        que está sustentado en el carácter especialmente riesgoso de determinadas operacio-
+        nes por su volumen y sus características, lo que justifica su control previo. El in-
+         cumplimiento de ese deber es el que determinó las sanciones pecuniarias aquí con-
+        trovertidas.
+
+                                              A los fines de la Ley de Defensa de la Competencia, su ar-
+        tículo 6 entiende por concentración económica la toma de control de una o varias
+         empresas a través de la realización de las operaciones detalladas en sus cuatro inci-
+         sos. En lo que aquí interesa, en el inciso c establece que ello oc=e cuando un suje-
+         to adquiere el controlo la influencia sustancial de una empresa a través de la adqui-
+         sición de la propiedad o de cualquier derecho sobre acciones o participaciones de
+         capital.
+
+                                              Para desentrañar la inteligencia de la noción de control de
+         la ley 25.156, cabe tener en cuenta el concepto de control societario previsto en el
+         articulo 33 de la Ley de Sociedades Comerciales (ley 19.550). Por un lado, la ley so-
+         cietaria contempla el llamado control interno o de derecho, que oc=e cuando un
+         socio posee participación, por cualquier título, que le otorga los votos necesarios
+         para formar la voluntad social en las reuniones sociales o asambleas ordinarias (ar-
+         tículo 33, inciso 1°, ley citada). Por otro lado, la norma recepta el llamado control
+
+
+
+
+                                                             -9-
+externo o de hecho, que ocurre cuando un sujeto ejerce una influencia dominante
+como consecuencia de las acciones, cuotas o partes de interés poseídas, o por los
+especiales vínculos existentes (articulo 33, inciso 2°, ley citada).
+
+                           Ambas supuestos previstos en la ley societaria están com-
+prendidos en e! articulo 6, inciso c, de la ley 25.156, cuando se refiere a la adquisición
+de control. Sin embargo, esta última extiende la noción de toma de control como
+elemento relevante para determinar la existencia de una concentración económica en
+e! ámbito de! régimen de defensa de la competencia al incorporar la figura de la in-
+fluencia sustancial. Ese supuesto se configura cuando un sujeto adquiere la posibili-
+dad de injerir sobre la estrategia y e! comportamiento competitivo de una empresa, a
+través de la adquisición de capital, aun cuando no posea e! control en los términos
+de! articulo 33, incisos 1° Y 2°, de la ley 19.550.
+
+                           No puede perderse de vista que e! propósito de la Ley de
+Defensa de la Competencia es garantizar la libre competencia entre los distintos
+agentes económicos de! mercado. Para ello, es dirimente que los actores puedan
+comportarse como libres competidores y ello puede ser afectado por las concentra-
+ciones económicas en cuanto implican que la sociedad controlada o participada
+pierda autonolIÚa para adoptar sus decisiones competitivas.
+
+                           Esta misión de! régimen de la ley 25.156 explica los moti-
+vos por los que e! concepto de toma de control en e! ámbito de! régimen de defensa
+de la competencia excede la noción de control societario de! articulo 33 de la ley
+19.550, para abarcar también e! supuesto de influencia sustancial. Para que exista
+influencia sustancial basta con que e! socio pueda incidir en la determinación de la
+estrategia competitiva de la empresa; no es necesario que, además, incida en otras
+
+
+
+
+                                           -10-
+S.e. P. 208, L. XLVII; S.e. P. 209, L. XLVII;
+S.e. P. 216, L. XLVII
+Pirelli Ye. SpA y otros
+
+
+
+
+         decisiones de la empresa. A su vez, esa posibilidad de injerencia puede ejercerse en
+         forma positiva -a través de la posibilidad de imponer su propia voluntad en la
+         adopción de decisiones- o negativa -a través de la posibilidad de vetar decisiones
+         de los restantes socios-o La razón de ello es que la pérdida de autononúa de un
+         competidor puede darse en todos los supuestos mencionados. Además, a los efectos
+         de determinar la existencia de influencia sustancial, no se requiere que el socio haya
+         ejercido efectivamente su capacidad de incidir en la determinación del comporta-
+         núento competitivo; basta con que sea razonablemente probable que la ejerza en
+         atención al conjunto de circunstancias del caso (Notan, Mario, "La nozione di
+         «controllo» nella disciplina antittust", Ed. Giuffre, Milán, 1996, p. 258 Y ss.).
+
+                                                                  -VI-
+                                                De acuerdo con esa inteligencia del articulo 6, inciso c, de
+         la ley 25.156, Telefónica SA no ha demostrado, en el recurso bajo examen, que la
+         decisión apelada sea arbitraria en cuanto entiende que esa empresa adquirió, a través
+         de la "Operación Telco", influencia sustancial sobre Telco SpA.
+
+                                            La recurrente alega que su adquisición del 43,2 por ciento
+         del capital accionario de Telco SpA reviste el carácter de una participación minorita-
+         ria y no controlante de esa sociedad. Enfatiza que dependerá de la conformación de
+         coaliciones variables con otros accionistas para imponer la voluntad social de Telco
+         SpA. Sin embargo, tal como expliqué en la sección anterior, la noción de influencia
+         sustancial de la Ley de Defensa de la Competencia excede al control interno o de
+         derecho previsto en el articulo 33, inciso 1, de la Ley de Sociedades Comerciales.
+
+
+
+
+                                                               -11-
+                          A los efectos de tener por acreditada la existencia de in-
+fluencia sustancial, el tribunal a quo ponderó que la recurrente posee la mayor parti-
+cipación accionaria en Telco SpA. Concretamente, tiene el 42,3 por ciento de las
+acciones con derecho a voto, mientras que Assicurazioni Generali SpA posee el 28
+por ciento; Sintonia SA, el 8,4 por ciento; Intesa San Paolo SpA, el 10,6 por ciento;
+y Mediobanca SpA, el 10,6 por ciento. La participación accionaria de Telefónica SA
+se acerca al porcentaje que le permitiría imponer positivamente su voluntad en las
+reuniones sociales y en las asambleas de accionistas de Telco SpA, donde las deci-
+siones se adoptan por simple mayoria (cf. convenio de accionistas agregado a fs.
+472/482). A su vez, el resto del capital accionario está fragmentado en cuatro socie-
+. dades, lo que acrecienta la capacidad de Telefónica SA de incidir efectivamente en
+las decisiones de Telco SpA. Por último, cabe destacar que Telefónica SA designa 4
+ de los 10 directores que conforman el consejo de administración de Telco SpA (cf.
+ convenio de accionistas agregado a fs. 472/482).
+
+                          Más allá de la posibilidad de Telefónica SA de imponer
+ positivamente su voluntad, su tenencia accionaria configura un derecho de veto so-
+ bre diversas decisiones de la sociedad que hacen al diseño de la estrategia competiti-
+ va de la empresa. En este sentido, cabe destacar que Telefónica SA tiene un poder
+ de obstaculizar las decisiones de los restantes socios en todas las cuestiones que re-
+ quieren para su aprobación del voto de una mayoria calificada en la asamblea de
+ accionistas y en el consejo de administración de Telco SpA, como la aprobación y
+ modificación del presupuesto de Telco SpA, o las decisiones sobre el voto a ser emi-
+ tido en la asamblea extraordinaria de Telecom Italia SpA (cf. instrumento de fs.
+ 472/482).
+
+
+
+
+                                         -12-
+s.e. P. 208, L. XLVII; S.e. P. 209, L. XLVII;
+S.e. P. 216, L. XLVII
+Pirelli y C. SpA y otros
+
+
+
+
+                                            A su vez, el tribunal a quo ponderó la incidencia de la parti-
+         cipación accionaría de Telefónica SA junto con el hecho de que es el único accionis-
+         ta de Telco SpA que se dedica al negocio de las telecomunicaciones, que es la activi-
+         dad desarrollada por la empresa que Telco SpA estaba dirigida a controlar. Además,
+         consideró las estipulaciones contractuales tendientes a controlar el ingreso de otros
+         accionistas que operen en ese mercado. En el convenio de accionistas, los socios de
+         Telco SpA pactaron que no ingresarían nuevos socios que fueran operadores de
+         telecomunicaciones (cf. instrumento de fs. 472/482). En ese acuerdo, las partes
+         comprendieron en su definición de "operador de telecomunicaciones" a cualquier
+         sujeto físico o jurídico que tenga más del 10 por ciento de las acciones de una socie-
+         dad que cotice en bolsa y opere en ese negocio, o que al menos tenga derecho a
+         nombrar un miembro del directorio. Además, en el acuerdo de accionistas, Telefó-
+         nica SA se reservó el derecho a peticionar la escisión en el caso de que Telecom Ita-
+         lia SpA celebre alguna alianza estratégica con algún operador de telecomunicaciones.
+
+                                                En conclusión, la cámara ha ofrecido razones suficientes
+         en apoyo de la tesis de que Telefónica SA ocupa una posición de privilegio y lide-
+         razgo sobre la determinación de la estrategia competitiva de Telco SpA e, indirecta-
+         mente, de Telecom Italia y sus empresas controladas, a pesar de que no adquirió el
+         control formal de su gobierno.
+
+                                                Por último, la recurrente enfatiza la relevancia de las con-
+         venciones contractuales celebradas entre los accionistas a los efectos de garantizar
+         una administración independiente entre Telefónica SA y Telecom Italia SpA, y, en
+         definitiva, que la operación no afecte la libre competencia. Al respecto, entiendo que
+         la decisión recurrida no luce arbitraría en cuanto entendió que esas convenciones
+
+
+
+
+                                                               -13-
+entre partes no podían reemplazar el control estatal sobre los efectos de una opera-
+ción de concentración. Precisamente, la función de la autoridad de aplicación de la
+ley 25.156 consiste en determinar si las concentraciones económicas introducen
+condiciones anticompetitivas en el mercado o no. No compete a la sociedad sino al
+organismo de control determinar si las medidas adoptadas son suficientemente efi-
+caces para reguardar la libre competencia. Ello reafirma la necesidad de que la ope-
+ración fuera notificada oportunamente, lo que habría permitido a la CNDC evaluar
+la suficiencia de las condiciones establecidas.
+
+                          Por lo dicho en esta sección, concluyo que, en lo que res-
+pecta al agravio considerado, el recurso de Telefónica SA debe ser rechazado.
+
+                                             -VII-
+
+                          Por otra parte, Telefónica SA impugnó la graduación de la
+multa fijada por la Secretaría de Comercio Interior por considerarla excesiva y peti-
+cionó su reducción. El Estado Nacional, por su parte, impugnó la decisión apelada
+en cuanto redujo el monto de la sanción.
+
+                          Las multas originalmente impuestas por la Secretaría de
+Comercio Interior fueron determinadas en función de un conjunto de factores: la
+estimación del impacto probable de la operación en la competitividad del mercado
+(cf. CNDC, dictamen 775, párrafos 26-32), el perjuicio al interés económico general
+(id., párrafos 33-35), el tamaño del mercado afectado en el país (id., párrafos 36-37),
+el patrimonio y la capacidad económica de las empresas (id., párrafos 38-64), el
+monto de la operación y los activos involucrados (id., párrafos 80-86), las implican-
+cias de la realización de la diligencia preliminar por parte de la CNDC (id., párrafos
+
+
+
+
+                                          -14-
+S.e. P. 208, L. XLVII; S.e. P. 209, L. XLVII;
+S.e. P. 216, L. XLVII
+Pirelli Ye. SpA y otroS
+
+
+
+
+         71-79) Y de la experiencia anterior de alz,<>unas de las empresas participantes con el
+         régimen de control de concentraciones de la ley 25.156 (id., párrafos 87-91), el plazo
+         de la demora (id., párrafos 65-70), y factores particulares relacionados con la inter-
+         vención de cada una de las empresas involucradas ~d., párrafos 115-153).
+
+                                                La decisión apelada enunció parcialmente esos criterios y,
+         sin efectuar un análisis concreto con relación a los hechos del caso ni a las valora-
+         ciones efectuadas por la Secretaria de Comercio Interior al respecto, consideró que
+         la sanción era excesiva. En este sentido, la decisión luce dogmática y desprovista de
+         fundamentos, por lo que no puede ser reputada como un acto jurisdiccional válido
+         y, en este punto, debe ser dejada sin efecto en virtud de la doctrina de la arbitrarie-
+         dad (Fallos: 312:683; 329:5424, entre muchos otros).
+
+                                                A su vez, la sentencia adopta una interpretación errada del
+         articulo 46, inciso d, de la ley 25.156, que dispone que los sujetos que no cumplan
+         con la notificación previa dispuesta en el articulo 8 serán pasibles de una multa de
+         hasta un millón de pesos ($ 1.000.000) diarios, contados desde el vencimiento de la
+         obligación de notificar los proyectos de concentración económica.
+
+                                                El monto de la multa originalmente impuesta había sido
+         determinado, en parte, tomando en consideración el tiempo durante el que se ex-
+         tendió el incumplimiento del deber de notificación, que, en el caso de Telefónica
+         SA, la CNDC había fijado en trescientos dias hábiles (cE. CNDC, Dictamen nO 775,
+         del 6 de enero de 2010, párrafos 65-79). Ese período comprende todo el tiempo que
+         medió entre el vencimiento del plazo de una semana desde el cierre de la "Opera-
+         ción Telco" hasta el dia en el que la empresa notificó en legal forma la transacción,
+
+
+
+
+                                                              -15-
+el 21 de enero de 2009, tras ser intimada por la CNDC mediante la resolución nO
+4/2009.
+
+                          En el sub lite, el tribunal a quo sostuvo que no era atinente
+considerar todo el tiempo que demoró el cumplimiento de la notificación desde que
+se celebró la transacción. Sin embargo, de acuerdo con el régimen del capítulo III de
+la ley 25.156 y su reglamentación ---decreto 89/2001-, toda empresa que intervie-
+ne en una operación de concentración económica debe notificarla a la autoridad de
+aplicación. Tal como lo sostuvo la Corte Suprema en el precedente de Fallos:
+329:972, sólo cuenta como notificación aquélla que se realiza de conformidad con la
+reglamentación vigente, mediante la presentación de los formularios y documentos
+especificamente requeridos para esos fines. Cualquier otra transmisión de informa-
+ción relacionada con la transacción que la empresa haga a la autoridad de aplicación
+no es suficiente para dar por satisfecho el deber de notificar, y la empresa no puede
+valerse del silencio de la autoridad para inferir lo contrario.
+
+                           En el caso en examen, las empresas involucradas en la
+"Operación Telco" no se sometieron voluntariamente al procedimiento de notifica-
+ción, ni peticionaron en su favor la suspensión del plazo pertinente, por ejemplo
+demandando formalmente una opinión consultiva o requiriendo una decisión expre-
+sa en el sentido de que la diligencia preliminar iniciada por la CNDC habria de tener
+los mismos efectos. La participación de las empresas en la diligencia preliminar
+promovida de oficio por la CNDC, y no a instancia de las partes, sobre quienes pe-
+saba el deber de informar y promover el control previo, no puede suplir el cumpli-
+miento de sus deberes formales. En efecto, la satisfacción de los fines del régimen
+
+
+
+
+                                           -16-
+S.e. P. 208, L. XLVII; S.e. P. 209, L. XLVII;
+S.e. P. 216,L. XLVII
+Pirelli y C. SpA y otros
+
+
+
+
+         de notificación previa depende en parte del adecuado cumplimiento de esos deberes
+         fonuales por parte de los protagonistas de una concentración económica.
+
+                                                En autos, el incumplimiento del deber de infonuar se veri-
+         ficó una semana después del cierre de la "Operación Telco" y se perpetúo hasta el
+         21 de enero de 2009, cuando la empresa notificó formalmente la operación. Es irre-
+         levante el tiempo que insumió al organismo la culminación de la diligencia prelimi-
+         nar, pues nada impidió que las empresas intervinientes cumplieran, durante ese lap-
+         so, el deber de notificación, o requirieran una declaración expresa de suspensión del
+         plazo o de equiparación del procedimiento en marcha con un pedido de opinión
+         consultiva. Más aún, según reporta la CNDC en su dictamen nO 775, así lo han he-
+         cho, en efecto, en otras jurisdicciones: antes del cierre de la "Operación Telco", las
+         empresas participantes realizaron una consulta de interpretación ante la Dirección
+         General de la Competencia de la Comisión Europea y notificaron la transacción
+         ante las autoridades de defensa de la competencia de la República Federativa de Bra-
+         sil y la República Federal de Alemania (cE. CNDC, dictamen 775, del 6 de enero de
+         2010, párrafos 68-69).
+
+                                                Por ello, concluyo que corresponde dejar sin efecto la deci-
+         sión de la cámara en la medida en que modificó el monto de la multa impuesta a
+         Telefónica SA sobre la base de la estimación errónea del plazo relevante del incum-
+         plimiento, y sin efectuar una análisis fundado de los restantes criterios que determi-
+         naron el monto de la sanción en los términos del artículo 49 de la ley 25.156.
+
+
+
+
+                                                              -17-
+                                          -VIII-
+
+                         Finalmente, el Estado Nacional impugna la resolución del a
+quo en cuanto revocó la imposición de multas a Mediobanca SpA, Intesa San Paolo
+SpA, Assicurazioni Generali SpA, Sintonia SA y Pirelli SpA. La cámara fundó su
+decisión en el hecho de que, según entendió, la omisión de estas empresas de some-
+terse al procedimiento de notificación obedeció a un error excusable.
+
+                         El Estado Nacional controvierte la procedencia de la de-
+fensa de error excusable en el marco de la ley 25.156, lo que configura un agravio de
+carácter federal, en tanto se encuentran en juego las condiciones de aplicación del
+sistema sancionatorio del régimen de defensa de la competencia, que tiene naturale-
+za federal (punto III del dictamen de este Ministerio Público en ''Yacirnientos Pe-
+trolíferos Fiscales SA s/Iey 22.262 - Comisión Nacional de Defensa de la Compe-
+tencia - Secretaría de Comercio e Industria").
+
+                         Cabe destacar que esa Corte Suprema ha reiterado recien-
+temente (Fallos 335:1089) que los principios y reglas del derecho penal son aplica-
+bles en el ámbito de las sanciones administrativas (Fallos: 289:336; 329:3666, entre
+muchos otros), en la medida en que resulten compatibles con el régimen juridico
+diseñado por las normas especiales (Fallos: 311:2453) y siempre que la solución no
+esté prevista en el ordenamiento juridico específico (doctrina de Fallos: 335:1089).
+Esa doctrina concuerda con el propio artículo 56 de la ley 25.156, que prevé la apli-
+cación supletoria de las normas del Código Penal de la Nación. De este modo, la
+defensa de error excusable (artículo 34, inciso 1, Código Penal de la Nación) es, en
+principio, aplicable al ámbito de la defensa de la competencia en la medida en que
+resulte compatible con ese régimen juridico.
+
+
+
+
+                                        -18-
+S.e. P. 208,L. XLVII; S.e. P. 209, L. XLVTI;
+S.e. P. 216, L. XLVTI
+Pirelli Y e. SpA y ottos
+
+
+
+
+                                           Tal como ha interpretado esa Corte Suprema, la proceden-
+         cia de la defensa de error excusable exige acreditar fehacientemente que el sujeto, a
+         pesar de haber actuado con la debida diligencia, no tuvo la posibilidad real y efectiva
+         de comprender el carácter antijuridico de su conducta (Fallos: 211:1344; 292:195;
+         entre otros). En el marco de! régimen de la ley 25.156, e! análisis de la procedencia
+         de esta defensa debe ser particularmente estricto, en atención a los bienes protegidos
+        --el bienestar general, el correcto funcionamiento del mercado, y, en definitiva, los
+         derechos de los usuarios y consumidores-, y a la diligencia que le es exigible a los
+         agentes económicos que actúan en e! mercado y cuyos actos tienen capacidad de
+         afectar o distorsionar la competencia. De otro modo, e! mero desconocimiento de!
+         marco regulatorio y de los deberes que la ley impone a los actores de! mercado po-
+         dría desbaratar el funcionamiento de la ley 25.156 y neutralizar sus preceptos.
+
+                                               En e! caso, la decisión recurrida luce arbitraria en cuanto
+         eximió de responsabilidad a las cinco empresas aquí en cuestión con la sola referen-
+         cia a que era verosímil que sociedades constituidas en el extranjero que celebraron
+         una transacción financiera o bursátil pudieran haber incurrido en error respecto de
+         los recaudos impuestos por la autoridad argentina que regula la defensa de la com-
+         petencia. En ese sentido, la decisión luce dogmática y desprovista de fundamentos,
+         por lo que no puede ser reputada como un acto jurisdiccional válido y, en este pun-
+         to, debe ser dejada sin efecto por aplicación de la doctrina de la arbitrariedad (Fallos:
+         312:683; 329:5424, entre muchos otros).
+
+                                               En efecto, los elementos señalados por el tribunal a quo no
+         alcanzan para tener por configurada la prueba fehaciente de que, aun actuando con
+         la debida diligencia, las empresas en cuestión no habrían tenido la posibilidad real y
+
+
+
+
+                                                             -19-
+efectiva de comprender el carácter antijurídico de su conducta. Aun tratándose de
+empresas extranjeras, la debida diligencia para la realización de una operación eco-
+nómica de gran trascendencia e impacto económico exigía el conocimiento de las
+normas de nuestro país, donde esa operación también tendría efectos. Específica-
+mente, demandaba el conocimiento del marco regulatorio de la defensa de la com-
+petencia, máxime cuando esas empresas extranjeras tenían conocimiento de que la
+"Operación Telco" podía tener impacto en el correcto funcionamiento del mercado,
+lo que las llevó a consultar a las autoridades de contralor de otras jurísdicciones -a
+saber, la Dirección General de la Competencia de la Comisión Europea y las autori-
+dades de defensa de la competencia de la República Federativa de Brasil y la Repú-
+blica Federal de Alemania (cE. CNDC, dictamen 775, del 6 de enero de 2010, párra-
+fos 68-69)-.
+
+                          El carácter de sociedad de inversión no puede eximir a la
+empresa de conocer las normas que regulan la actividad comercial en la que invier-
+ten. Por el contrario, la profesionalidad que cabe atribuir a esas empresas, en su rol
+de grupos empresarios internacionales, así como también la envergadura de las ope-
+raciones que realizan, requieren que actúen con prudencia y pleno conocimiento de
+las normas, entre las que se encuentran los artículos 6 y 8 de la ley 25.156, el artículo
+8 del decreto 89/2001 y la "Guía para la Notificación de Operaciones de Concen-
+tración Económica", aprobada por la Resolución 40/2001 de la Secretaria de De-
+fensa de la Competencia y de! Consumidor. Esas normas determinan qué operacio-
+nes deben ser notificadas a la autoridad de control y quiénes deben efectuar esa noti-
+ficación. A su vez, e! régimen prevé un mecanismo de consulta, al que podrían haber
+recurrido las empresas intervinientes para plantear, de buena fe, las cuestiones que
+
+
+
+
+                                          -20-
+S.e. P. 208, L. XLVII; S.e. P. 209, L. XLVII;
+S.e. P. 216, L. XLVII
+P¡"elli Y e. SpA y otros
+
+
+
+
+         estimaran pertinentes sobre e! alcance de sus deberes frente a la autoridad local (re-
+         solución 26/2006 de la Secretaria de Coordinación Técnica).
+
+                                                Por las razones expuestas, entiendo que la decisión recurri-
+         da debe ser dejada sin efecto en la medida que estimó procedente la defensa de!
+         error excusable.
+
+                                                                  -IX-
+
+                                                Por último, con relación a la empresa Mediobanca SpA, e!
+         a quo fundó la revocación de la multa en la procedencia de la exención del artículo
+         10, inciso c, de la ley 25.156, según e! cual no han de someterse al procedimiento de
+         notificación de! artículo 8 "las adquisiciones de una única empresa por parte de una
+         única empresa extranjera que no posea previamente activos o acciones de otras em-
+         presas en la Argentina".
+
+                                                Sin embargo, esa interpretación de la norma en cuestión es
+         errada en tanto entiende que e! citado artículo 10, inciso e, exime de! deber de notifi-
+         cación a "las empresas extranjeras que no posean activos en e! pais", cuando lo que
+         la regla exceptúa son ciertas transacciones en las que partícipa una única empresa
+         extranjera sin activos previos en la Argentina. Las transacciones exceptuadas por
+         esta cláusula son aquéllas por las cuales una única empresa extranjera sin activos en
+         el pais o acciones de otras empresas en la Argentina adquiere otra empresa que sí los
+         tiene. La "Operación T elco" no es una transacción de esta clase, sino un caso en e!
+         que un conjunto de empresas, la mayoría de las cuales poseen activos en e! pais o
+         acciones de sociedades en Argentina, adquirieron un capital accionario de una em-
+         presa italiana que controla empresas en Argentina. Todos los que participaron en esa
+
+
+
+
+                                                               -21-
+operación no exceptuada por el artículo 10, inciso c, de la ley 25.156 tenían el deber
+de someterse al procedimiento de control previo del capítulo III de la ley, incluida
+Medíobanca SpA.
+
+                         En ese aspecto, la decisión de la cámara se funda en una
+errónea interpretacióh de la ley federal en cuestión y debe ser revocada en ese pun-
+to.
+
+                                            -x-
+                         Por las razones expuestas, entiendo que corresponde con-
+finnar la decisión en cuanto estimó procedente la sanción a Telefónica SA, y dejarla
+sin efecto en cuanto redujo la multa fijada a esa sociedad y en cuanto revocó las san-
+ciones aplicadas a Assicurazioni Generalí SpA, Intesa San Paolo SpA, Medíobanca
+SpA, Sintonia SA, y Pirelli SA.
+
+                                  Buenos Aires,   ~~        de noviembre de 2013.
+
+ES COPIA                    ALEJANDRA MAGDALENA GILS CARBÓ
+
+
+
+
+                                                               {\ )
+                                                               ')      y
+                                                  ,;urilANA ' f NlARCH.ISIO
+                                                     ProsecretariaAdministrativa
+                                                   ~eneralde laNacW!l
+                                         -22-
+
