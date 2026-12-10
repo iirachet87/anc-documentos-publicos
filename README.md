@@ -1,6 +1,6 @@
 # Documentos públicos de la CNDC y la ANC
 
-Índice y texto de los dictámenes, resoluciones y disposiciones que la Comisión Nacional de Defensa de la Competencia (CNDC) y la Autoridad Nacional de la Competencia (ANC) de Argentina publican en su [buscador oficial](https://cndc.produccion.gob.ar/buscador). Incluye concentraciones económicas, conductas anticompetitivas, investigaciones de mercado y opiniones consultivas.
+Índice y texto de los dictámenes, resoluciones y disposiciones que la Comisión Nacional de Defensa de la Competencia (CNDC) y la Autoridad Nacional de la Competencia (ANC) de Argentina publican en el sitio [cndc.produccion.gob.ar](https://cndc.produccion.gob.ar/): el buscador de dictámenes y resoluciones (que incluye diligencias preliminares y solicitudes de opinión del art. 28) y la sección de fallos judiciales. Incluye concentraciones económicas, conductas anticompetitivas, investigaciones de mercado, opiniones consultivas y sentencias.
 
 El objetivo es poder buscar en el texto completo de los precedentes. El buscador oficial busca sobre todo por carátula y número, y los PDF escaneados no se pueden buscar.
 
@@ -10,12 +10,21 @@ El objetivo es poder buscar en el texto completo de los precedentes. El buscador
 
 | Ruta | Qué tiene |
 |---|---|
-| `datos/indice.csv` | Una fila por documento: `id` (número de nodo del sitio oficial), `tipo`, `caratula`, `dictamen`, `resolucion`, `fecha`, `pdf_url` (PDF oficial), `pdf_bytes`, `paginas`, `metodo_texto` (`pdftotext` u `ocr`), `palabras`, `actualizado` |
+| `datos/indice.csv` | Una fila por documento (no por expediente). Columnas: `id` (número de nodo del sitio oficial; en fallos, `fallo-` y el nombre del PDF), `tipo`, `caratula`, `dictamen`, `resolucion`, `fecha`, `pdf_url` (PDF oficial), `pdf_bytes`, `paginas`, `metodo_texto` (`pdftotext`, `ocr` o `duplicado_de:<id>`), `palabras`, `actualizado`, `expediente` (normalizado: CONC n, COND n, OPI n, IM n, DP n, RP n; "C. n" se lee como COND n), `industria` y `tipo_concentracion` (clasificación del buscador avanzado oficial), `fuentes`, `sha1` (huella del PDF) y `nota` |
 | `texto/<tipo>/<id>.txt` | Texto completo del documento, con una cabecera que indica carátula, dictamen, resolución, fecha y enlace al PDF oficial |
 | `scripts/actualizar.py` | Proceso que recorre el buscador oficial y extrae los textos |
+| `scripts/importar_navegador.py` | Incorpora el relevamiento del buscador avanzado y de la sección de fallos hecho desde un navegador |
 | `.github/workflows/actualizar.yml` | Programación automática del proceso |
 
 Los PDF no se copian, para no duplicar los archivos oficiales y para mantener el repositorio liviano.
+
+## Cómo se evitan los duplicados
+
+- Un registro por documento; la clave es el id de nodo del sitio oficial.
+- Los documentos de un mismo expediente (dictamen, resolución, sentencia) se vinculan por `expediente`, no se fusionan.
+- 129 fallos que el buscador lista como documentos sin tipo y sin PDF se fusionaron con la fila correspondiente de la sección de fallos (`fuentes` indica ambos orígenes).
+- Si dos registros enlazan un PDF idéntico (mismo `sha1`), el texto se guarda una sola vez y el otro queda como `duplicado_de:<id>`, con una `nota`. Caso detectado: CONC 1985 (Newsan) enlaza el PDF de CONC 1983 (Amber Equityco); el documento de CONC 1985 no está publicado.
+- Se excluyó una entrada ajena al sitio cargada en el buscador ("Sektor Pertanian Indonesia").
 
 ## Cómo buscar
 
@@ -25,7 +34,7 @@ Los PDF no se copian, para no duplicar los archivos oficiales y para mantener el
 
 ## Actualización
 
-**Estado al 10/12/2026:** el índice está completo (4.183 documentos al 5/12/2026; 25 sin PDF). Los textos se cargan por lotes de unos 250 MB de PDF, del más reciente al más antiguo; la columna `metodo_texto` vacía indica que ese documento todavía no tiene texto.
+**Estado al 10/12/2026:** el índice está completo: 4.410 documentos (2.134 concentraciones, 1.560 conductas, 493 opiniones consultivas, 154 fallos, 42 diligencias preliminares, 19 investigaciones de mercado, 7 solicitudes de opinión del art. 28 y 1 sin clasificar); 25 sin PDF. Los textos se cargan por lotes de unos 250 MB de PDF, del más reciente al más antiguo; la columna `metodo_texto` vacía indica que ese documento todavía no tiene texto.
 
 El sitio de la CNDC rechaza los pedidos que llegan desde GitHub Actions (HTTP 403), por eso la actualización automática está suspendida. Mientras tanto, los PDF se bajan desde un navegador común, un pedido por vez y con 3 segundos de pausa, y el texto se extrae con `python3 scripts/actualizar.py --desde-carpeta <carpeta>`, donde la carpeta tiene la forma `<tipo>/<id>.pdf`. Los PDF no se suben al repositorio.
 

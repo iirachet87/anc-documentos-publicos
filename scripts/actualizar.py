@@ -38,6 +38,7 @@ TEXTO = RAIZ / "texto"
 CAMPOS = [
     "id", "tipo", "caratula", "dictamen", "resolucion", "fecha", "pdf_url",
     "pdf_bytes", "paginas", "metodo_texto", "palabras", "actualizado",
+    "expediente", "industria", "tipo_concentracion", "fuentes", "sha1", "nota",
 ]
 PAUSA = float(os.environ.get("PAUSA_SEGUNDOS", "3"))
 UA = "anc-documentos-publicos (indice de documentos publicos; contacto: github.com/iirachet87)"
@@ -172,8 +173,6 @@ def textos(indice: dict[str, dict], maximo: int, minutos: float) -> int:
         if time.time() > limite:
             print("  se alcanzó el tiempo máximo de la corrida; sigue en la próxima")
             break
-        destino = TEXTO / fila["tipo"] / f"{fila['id']}.txt"
-        destino.parent.mkdir(parents=True, exist_ok=True)
         try:
             r = pedir(fila["pdf_url"])
         except RuntimeError as e:
@@ -184,23 +183,33 @@ def textos(indice: dict[str, dict], maximo: int, minutos: float) -> int:
             tmp.write(r.content)
             tmp.flush()
             txt, paginas, metodo = extraer_texto(Path(tmp.name))
-        cabecera = (
-            f"# {fila['caratula']}\n# Tipo: {fila['tipo']} | Dictamen: {fila['dictamen']} | "
-            f"Resolución: {fila['resolucion']} | Fecha: {fila['fecha']}\n# PDF oficial: {fila['pdf_url']}\n"
-            f"# Texto extraído automáticamente ({metodo}); puede contener errores. Citar siempre el PDF oficial.\n\n"
-        )
-        destino.write_text(cabecera + txt, encoding="utf-8")
-        fila.update({
-            "paginas": paginas, "metodo_texto": metodo,
-            "palabras": len(re.findall(r"\w+", txt)), "pdf_bytes": fila.get("pdf_bytes") or len(r.content),
-            "actualizado": time.strftime("%Y-%m-%d"),
-        })
+            _guardar_texto(indice, fila, _sha1(Path(tmp.name)), txt, paginas, metodo, len(r.content))
         hechos += 1
         if hechos % 25 == 0:
             escribir_indice(indice)
             print(f"  {hechos} textos extraídos")
     escribir_indice(indice)
     return hechos
+
+
+def _sha1(ruta: Path) -> str:
+    import hashlib
+    return hashlib.sha1(ruta.read_bytes()).hexdigest()
+
+
+def _guardar_texto(indice: dict[str, dict], fila: dict, sha1: str, txt: str, paginas: int, metodo: str,
+                   pdf_bytes: int) -> None:
+    """Guarda el texto salvo que el mismo PDF (mismo sha1) ya esté en otro registro."""
+    previo = next((r["id"] for r in indice.values() if r.get("sha1") == sha1 and r["id"] != fila["id"]), None)
+    fila.update({"sha1": sha1, "paginas": paginas, "pdf_bytes": fila.get("pdf_bytes") or pdf_bytes,
+                 "actualizado": time.strftime("%Y-%m-%d")})
+    if previo:
+        fila.update({"metodo_texto": f"duplicado_de:{previo}", "palabras": ""})
+        return
+    destino = TEXTO / fila["tipo"] / f"{fila['id']}.txt"
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(_cabecera(fila, metodo) + txt, encoding="utf-8")
+    fila.update({"metodo_texto": metodo, "palabras": len(re.findall(r"\w+", txt))})
 
 
 def _cabecera(fila: dict, metodo: str) -> str:
@@ -226,15 +235,7 @@ def textos_locales(indice: dict[str, dict], carpeta: Path, procesos: int = 2) ->
     hechos = 0
     with ProcessPoolExecutor(max_workers=procesos) as ex:
         for (fila, pdf), (txt, paginas, metodo) in zip(tareas, ex.map(extraer_texto, [t[1] for t in tareas])):
-            destino = TEXTO / fila["tipo"] / f"{fila['id']}.txt"
-            destino.parent.mkdir(parents=True, exist_ok=True)
-            destino.write_text(_cabecera(fila, metodo) + txt, encoding="utf-8")
-            fila.update({
-                "paginas": paginas, "metodo_texto": metodo,
-                "palabras": len(re.findall(r"\w+", txt)),
-                "pdf_bytes": fila.get("pdf_bytes") or pdf.stat().st_size,
-                "actualizado": time.strftime("%Y-%m-%d"),
-            })
+            _guardar_texto(indice, fila, _sha1(pdf), txt, paginas, metodo, pdf.stat().st_size)
             hechos += 1
             if hechos % 25 == 0:
                 escribir_indice(indice)
