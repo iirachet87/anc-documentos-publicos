@@ -1,0 +1,541 @@
+# (CONC 2018) HELMERICH & PAYNE, INC. S/NOTIFICACIÓN ART. 9 DE LA LEY N° 27.442
+# Tipo: concentraciones | Dictamen: 7171565 | Resolución: 8 | Fecha: 2026-01-20
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/conc%202018.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                            República Argentina - Poder Ejecutivo Nacional
+
+
+                                              Disposición
+
+Número: DI-2026-8-APN-SCE#ANC
+
+                                                                           CIUDAD DE BUENOS AIRES
+                                                                              Martes 20 de Enero de 2026
+
+Referencia: Conc. 2018 - Disposición PROSUM SCE [aprueba]
+
+
+
+VISTO
+
+El expediente EX-2025-08183876- -APN-DR#CNDC, caratulado “HELMERICH & PAYNE, INC. S/
+NOTIFICACIÓN ART.9 DE LA LEY 27.442 (CONC. 2018)".
+
+El Informe Técnico de la Dirección Nacional de Concentraciones Económicas emitido en la fecha 20 de
+enero de 2026.
+
+Y CONSIDERANDO QUE:
+
+Determinadas operaciones de concentración económica se ven alcanzadas por la obligación de notificación
+prevista en el artículo 9° de la Ley 27.442 (LDC) ante la SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS (SCE) de la AUTORIDAD NACIONAL DE LA COMPETENCIA (ANC), organismo
+descentralizado en el ámbito del MINISTERIO DE ECONOMÍA, ello, en virtud de lo dispuesto en los
+artículos 7° a 18, 31 y 32 de dicha ley.
+
+De acuerdo con lo dispuesto en el tercer párrafo del artículo 10 de la LDC, se establece un
+PROCEDIMIENTO SUMARIO (PROSUM) para las concentraciones económicas que, a criterio de la
+ANC, presentan menor probabilidad de estar alcanzadas por la prohibición del artículo 8° de la precitada
+ley.
+
+Dicho procedimiento fue reglamentado, entre otras normas, mediante la Resolución 905/2023 de la ex
+SECRETARÍA DE COMERCIO y la Disposición 156/2024 de la ex COMISIÓN NACIONAL DE
+DEFENSA DE LA COMPETENCIA (ex CNDC).
+
+El expediente citado en el VISTO fue iniciado el 24 de enero de 2025 cuando la ex CNDC recibió la
+notificación de una concentración económica que consiste en la adquisición del control exclusivo sobre
+KCA DEUTAG INTERNATIONAL LIMITED (“KCAD”) por parte de HP GLOBAL HOLDINGS
+LIMITED (“HP GLOBAL”), subsidiaria de HELMERICH & PAYNE, INC. (“H&P”), mediante un
+Acuerdo de Compraventa del 25 de julio de 2024.
+
+La operación presenta dos relaciones horizontales en: (i) servicios de perforación en tierra, resultando en
+un 20-30% de participación conjunta para el año 2024, con una variación conjunta de los índices
+Herfindahl-Hirschman inferior a 150 puntos y (ii) servicios de plataforma de perforación, resultando en un
+0-2% de participación conjunta para el mismo año. Por otro lado, también se detectan efectos verticales
+entre los servicios de plataforma de perforación aguas arriba -menor a 30% en el año 2024- y los servicios
+de perforación en tierra aguas abajo- menor a 2%.
+
+En cuanto al mercado geográfico, éste se considera de alcance nacional.
+
+El instrumento de la operación no contiene cláusulas de restricción accesoria a la competencia.
+
+La operación notificada encuadra en el artículo 3°, inc. d) y e), del ANEXO I de la Disposición CNDC
+156/2024 (publicada en el B.O. 03/01/2025) y no presenta ninguno de los elementos enunciados en el
+artículo 4° de la misma disposición, por lo que califica para el Procedimiento Sumario (PROSUM).
+
+La DIRECCIÓN NACIONAL DE CONCENTRACIONES ECONÓMICAS (DNCE), emitió un Informe
+Técnico el 20 de enero de 2026, en el cual recomendó a esta SCE que, en uso de las facultades previstas en
+el artículo 31, inc. b), de la LDC autorice la operación de concentración económica notificada, que
+consiste en la adquisición del control exclusivo sobre KCAD por parte de HP GLOBAL, subsidiaria de
+H&P, en virtud de lo establecido en el artículo 14, inc. a), de la Ley 27.442.
+
+Esta SCE comparte los fundamentos y conclusiones contenidos en el Informe Técnico de la DNCE y, a fin
+de evitar repeticiones innecesarias, adopta expresamente dichos fundamentos como parte integrante de la
+motivación de la presente disposición, remitiéndose a ese documento para todo aquello que no se
+reproduce de manera expresa en este acto.
+
+La notificante solicitó la confidencialidad del valor de los activos transferidos, así como cualquier dato
+sobre sus ventas, y las participaciones de mercado para la prestación de servicios de perforación petrolífera
+en tierra y servicios de ingeniería en Argentina para el período 2022/2024 incluidas las presentaciones
+realizadas el 28 de febrero de 2025 y el 25 de abril de 2025, justificando que dichos datos son información
+privada de relevancia para el negocio de las partes del acuerdo, no disponible para el público en general y
+que se obtuvo sobre la base de sus actividades comerciales.
+
+A su vez, la notificante solicitó la exención de presentar la traducción pública y completa respecto de: a) el
+Acuerdo “Sale and Purchase Agreement”; b) la documentación que acredita la fecha de cierre; c) la
+cláusula de confidencialidad; d) el informe anual y estados contables consolidados de KCAD para el 2023;
+e) informe anual y estados contables consolidados de H&P para el 2023.
+
+Esta SCE considera suficientes la información no confidencial, así como las traducciones simples
+presentadas para el análisis de la operación notificada y considera que debe otorgarse la confidencialidad y
+la dispensa de traducción en los términos solicitados. La presente medida se dicta en virtud de lo
+establecido en los artículos 31, inc. b) y f), 32, inciso d) y 13 de la Ley 27.442, en el artículo 13 del
+Decreto 480/2018 y sus modificatorios, y el Decreto 50/2019 y sus modificatorios.
+
+Por ello,
+
+                  LA SECRETARÍA DE CONCENTRACIONES ECONÓMICAS
+                                     DISPONE:
+
+ARTÍCULO 1°. - Califíquese la operación notificada bajo el PROCEDIMIENTO SUMARIO dispuesto en
+el artículo 10 de la Ley 27.442.
+
+ARTÍCULO 2°. - Autorícese la operación de concentración económica notificada, que consiste en la
+adquisición del control exclusivo sobre KCA DEUTAG INTERNATIONAL LIMITED (“KCAD”) por
+parte de HP GLOBAL HOLDINGS LIMITED (“HP GLOBAL”), subsidiaria de HELMERICH &
+PAYNE, INC. (“H&P”), en virtud de lo establecido en el artículo 14, inc. a), de la Ley 27.442.
+
+ARTÍCULO 3°.- Concédase la confidencialidad solicitada respecto del valor de los activos transferidos,
+así como cualquier dato sobre sus ventas, y las participaciones de mercado para la prestación de servicios
+de perforación petrolífera en tierra y servicios de ingeniería en Argentina para el período 2022/2024
+incluidas las presentaciones realizadas el 28 de febrero de 2025 y el 25 de abril de 2025, considerando
+suficientes los resúmenes no confidenciales de los mismos.
+
+ARTÍCULO 4°.- Concédanse las dispensas de traducción respecto del a) el Acuerdo “Sale and Purchase
+Agreement”; b) la documentación que acredita la fecha de cierre; c) la cláusula de confidencialidad; d) el
+informe anual y estados contables consolidados de KCAD para el 2023; e) informe anual y estados
+contables consolidados de H&P para el 2023, considerando suficientes las traducciones presentadas para el
+análisis económico y legal de la presente operación.
+
+ARTÍCULO 5°.- Considérese como parte integrante de la presente Disposición al Informe Técnico IF-
+2025-07171565-APN-DNCE#CNDC        emitido     por     la    DIRECCIÓN        NACIONAL        DE
+CONCENTRACIONES ECONÓMICAS de esta SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS.
+
+ARTÍCULO 6°.- Comuníquese al TRIBUNAL DE DEFENSA DE LA COMPETENCIA.
+
+ARTÍCULO 7°.- Notifíquese a HELMERICH & PAYNE, INC.
+
+ARTÍCULO 8°.- Publíquese la presente Disposición de la SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS en el sitio web de la AUTORIDAD NACIONAL DE LA COMPETENCIA.
+
+ARTÍCULO 9°.- Archívese.
+Digitally signed by Germán Augusto Zamorano
+Date: 2026.01.20 16:55:45 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Germán Augusto Zamorano
+Secretario
+Secretaría de Concentraciones Económicas
+Autoridad Nacional de la Competencia
+
+
+
+
+                                              Digitally signed by GESTION DOCUMENTAL
+                                              ELECTRONICA - GDE
+                                              Date: 2026.01.20 16:57:04 -03:00
+                          República Argentina – Poder Ejecutivo Nacional
+                                         Informe DNCE
+
+
+
+A LA SECRETARÍA DE CONCENTRACIONES ECONÓMICAS:
+
+Elevamos para su consideración el presente informe, referido a la operación de concentración
+económica que tramita bajo el expediente EX-2025-08183876 -APN-DR#CNDC, caratulado
+“HELMERICH & PAYNE, INC. S/ NOTIFICACIÓN ART.9 DE LA LEY 27.442 (CONC. 2018)".
+
+I    DESCRIPCIÓN DE LA OPERACIÓN Y ACTIVIDAD DE LAS PARTES
+
+1.   La operación notificada consiste en la adquisición del control exclusivo sobre KCA
+     DEUTAG INTERNATIONAL LIMITED (“KCAD”) por parte de HP GLOBAL
+     HOLDINGS LIMITED (“HP GLOBAL”), subsidiaria de HELMERICH & PAYNE, INC.
+     (“H&P”).
+2.   La transacción se implementó por medio de un Acuerdo de Compraventa del 25 de
+     julio de 2024.
+3.   H&P presta servicios de perforación por contrato para empresas de Estados Unidos,
+     donde fue constituida, como así también para la industria internacional de petróleo y
+     gas por medio de sus unidades de perforación terrestres y marítimas. Se encuentra
+     listada y comercializa sus acciones ordinarias en la Bolsa de Valores de Nueva York
+     (“NYSE”). El GRUPO H&P está activo en Argentina a través de la HELMERICH &
+     PAYNE (ARGENTINA) DRILLING CO., SUCURSAL ARGENTINA (“H&P
+     ARGENTINA”).
+4.   KCAD es un socio de perforación, ingeniería y tecnología en los mercados energéticos
+     mundiales, que está activa en Argentina a través de la siguiente empresa:
+     INTERNATIONAL ENERGY SERVICES SOUTH AMERICA LTD. (“IESSA”), que es
+     una entidad constituida en Jersey con sucursal en Argentina.
+5.   Los vendedores se agrupan en vendedores de mayoría que poseían el 60,581% de las
+     acciones, distribuido en cincuenta y cinco (55) fondos y sociedades diversas, y el
+     vendedor gestor, que es una persona humana que poseía la participación accionaria
+     restante.
+6.   El perfeccionamiento de la transacción se produjo el 16 de enero de 2025, y su
+     notificación a la (ex) COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA
+     (ex CNDC) se realizó el 24 de enero de 2025.
+
+II   ENCUADRAMIENTO JURÍDICO Y PROCEDIMIENTO
+
+7.   El 24 de enero de 2025, H&P notificó la operación de concentración económica
+     mediante la presentación del formulario F0-F1. La notificación fue realizada en tiempo
+     y forma, de acuerdo con lo estipulado en los artículos 9º y 84 de la Ley 27.442.
+8.   La operación notificada constituye una concentración económica en los términos del
+     artículo 7º, inc. c), de la Ley 27.442 de Defensa de la Competencia (LDC).
+9.   La obligación de efectuar la notificación obedece a que el volumen de negocios de las
+     firmas afectadas supera la suma correspondiente a cien millones (100.000.000) de
+     unidades móviles —monto que, al momento del cierre de la operación, equivalía a
+     PESOS CINCUENTA MIL SEISCIENTOS DIECINUEVE MILLONES (AR$
+     50.619.000.000)—, lo cual se encuentra por encima del umbral establecido en el artículo
+
+
+
+                                                                    IF-2026-07171565-APN-DNCE#CNDC
+
+
+                                                                    Página 1 de 7
+      9° de la LDC, y la transacción no encuadra en ninguna de las excepciones previstas en
+      dicha norma.1
+10.   El 31 de enero de 2025 —y tras analizar la presentación efectuada—, esta DIRECCIÓN
+      NACIONAL DE CONCENTRACIONES ECONÓMICAS (DNCE) consideró que la
+      información aportada se hallaba incompleta, formulando observaciones y
+      comunicando a la parte notificante que el plazo previsto en el artículo 14 de la LDC no
+      comenzaría a correr hasta tanto no diera cumplimiento a lo solicitado.2
+11.   El 19 de enero de 2026, la parte notificante dio respuesta a lo solicitado, teniéndose por
+      completo el formulario F0 acompañado.
+12.   El plazo estipulado en el artículo 14 de la LDC comenzó a correr el día hábil posterior a
+      la fecha mencionada.
+
+III   EFECTOS DE LA OPERACIÓN NOTIFICADA
+
+III.1. Naturaleza de la operación
+
+13.   La operación notificada consiste en la adquisición del control exclusivo sobre KCAD
+      por parte de HP GLOBAL, subsidiaria de H&P.
+14.   A continuación, se presentan las empresas afectadas y la actividad que desarrolla cada
+      una en el país:
+
+                           Tabla 1 │ Actividades de las empresas afectadas
+                                     en la República Argentina
+
+                     Empresa                                         Actividad económica
+
+                                                 Grupo comprador
+
+
+          HELMERICH & PAYNE                               Servicios de plataforma de perforación.
+
+
+
+ 1    La Ley 27.442 establece en su artículo 85 que “A los efectos de la presente ley defínase a la unidad móvil como
+      unidad de cuenta. El valor inicial de la unidad móvil se establece en veinte (20) pesos, y será actualizado
+      automáticamente cada un (1) año utilizando la variación del índice de precios al consumidor (IPC) que publica el
+      Instituto Nacional de Estadística y Censos (INDEC) o el indicador de inflación oficial que lo reemplace en el futuro.
+      La actualización se realizará al último día hábil de cada año, entrando en vigencia desde el momento de su
+      publicación. La Autoridad Nacional de la Competencia publicará el valor actualizado de la unidad móvil en su página
+      web”. El 23 de enero de 2024, la Secretaría de Comercio dictó la Resolución SC 48/2024, que estableció el
+      valor de la unidad móvil en PESOS QUINIENTOS SEIS CON DIECINUEVE CENTAVOS (AR$ 506,19).
+ 2    El 17 de noviembre de 2025, mediante Decreto PEN 810/2025, fue constituida la AUTORIDAD
+      NACIONAL DE LA COMPETENCIA (ANC) con el nombramiento de su Presidente, de dos vocales del
+      Tribunal de Defensa de la Competencia, y de los Secretarios Instructores de Conductas Anticompetitivas y
+      de Concentraciones Económicas. Ahora bien, en lo que es pertinente, el Decreto PEN 480/2025 establece en
+      su artículo 6º que “[h]asta tanto la estructura organizativa de la AUTORIDAD NACIONAL DE LA
+      COMPETENCIA cuente con plena operatividad, la ex COMISIÓN NACIONAL DE DEFENSA DE LA
+      COMPETENCIA continuará actuando… con su estructura actual…”.
+
+
+
+                                                                               IF-2026-07171565-APN-DNCE#CNDC
+
+
+                                                                               Página 2 de 7
+           (ARGENTINA) DRILLING CO.,
+              SUCURSAL RGENTINA                        Servicios de perforación petrolífera en tierra.
+
+                                                        Objeto
+
+
+            INTERNATIONAL ENERGY                          Servicios de plataforma de perforación.
+           SERVICES SOUTH AMERICA
+                     LTD.                              Servicios de perforación petrolífera en tierra.
+                          Fuente: DNCE en base a información aportada por la parte notificante.
+
+15.        Según las actividades descriptas, la operación presenta dos relaciones horizontales en:
+           (i) servicios de perforación en tierra y (ii) servicios de plataforma de perforación,
+           ambas actividades previamente analizadas por la ex CNDC3 y cuyo alcance geográfico
+           es considerado nacional.
+16.        Por otro lado, también se detectan efectos verticales entre los servicios de plataforma
+           de perforación aguas arriba y los servicios de perforación en tierra aguas abajo, para cada
+           una de las empresas involucradas.
+III.2.     EFECTOS DE LA OPERACIÓN NOTIFICADA
+III.2.1.     Efectos horizontales
+III.2.1.1.    Servicios de perforación en tierra
+17.        Los servicios de perforación en tierra engloban un conjunto de actividades que se
+           ofrecen a las compañías petroleras. Las características particulares del pozo o
+           yacimiento a ser explotado determinan las diferentes tareas a realizar entre las que se
+           encuentran: fluidos de perforación, brocas de taladro y escariadores, evaluación de la
+           formación por palpación, electrobombas sumergibles, sistemas multilaterales y
+           soportes de revestimientos; productos y servicios de intervención de pozos,
+           perforación, herramientas de acabado y servicios, productos químicos especiales,
+           control de arena, servicios de cementación, servicios de tubos espirales, fracturación
+           hidráulica, bombeo de nitrógeno y acidificación.
+18.        En Argentina, las actividades de H&P ARGENTINA e IESSA se centran en la provisión
+           de equipos de perforación, principalmente plataformas y accesorios asociados a cada
+           plataforma. Los servicios de perforación prestados por dichas empresas incluyen: (i)
+
+
+
+  3        La ex CNDC caracterizó estas actividades en el Dictamen CNDC - IF-2021-61307191-APN-CNDC#MDP
+           de fecha 8 de julio de 2021, parte integrante de la Resolución RESOL-2021-713-APN-SCI#MDP, emitidas
+           en el marco del expediente EX-2020-59930226- -APN-DR#CNDC caratulado: “CONC. 1567 - NABORS
+           INDUSTRIES LTD. Y TESCO CORPORATION S/NOTIFICACIÓN ART. 8 DE LA LEY 25.156”.
+           Asimismo, existen antecedentes de los segmentos en PRIDE INTERNATIONAL LTD. Y ALMERIA
+           AUSTRAL S.A. S/ NOTIFICACIÓN ART. 8° LEY N° 25.156, Conc. 264/2001; WINFIRST
+           INTERNATIONAL PETROLEUM SPAIN S.A; TIPTOP ENERGY LIMITED Y VINTAGE
+           PETROLEUM SOUTH AMERICA HOLDINGS INC. S/NOTIFICACION ARTICULO 7 DE LA LEY
+           25.156, Conc. 883/2014, entre otras.
+
+
+
+                                                                              IF-2026-07171565-APN-DNCE#CNDC
+
+
+                                                                              Página 3 de 7
+      brocas de taladro4 y escariadores5 y (ii) sistemas multilaterales y soportes de
+      revestimiento.6
+19.   A continuación, en la Tabla 2, se presentan las participaciones de mercado en rangos
+      para la provisión de servicios de perforación en tierra en Argentina, durante el período
+      2022-2024 remitidas por la parte notificante.
+
+ Tabla 2 | Participaciones de mercado de servicios de perforación en tierra en Argentina,
+                          expresadas en rangos. Años 2022-2024
+
+                                 Empresa                              2022        2023        2024
+
+
+                          H&P ARGENTINA                             10-20%       10-20% 10-20%
+
+
+                                  IESSA                              0-10%       0-10%       0-10%
+
+                        Participación conjunta                      10-20%       10-20% 20-30%
+
+                    DLS ARGENTINA LIMITED                          20-30% /
+                                                                                 30-40% 20-30%
+                     SUCURSAL ARGENTINA                             30-40%
+
+                    NABORS INTERNATIONAL
+                                                                    10-20%       10-20% 20-30%
+                         ARGENTINA S.R.L.
+
+                    ENSIGN ARGENTINA S.A.                           10-20%       0-10%       0-10%
+
+                 PAN AMERICAN ENERGY, S.L.,                          0-10%       0-10%       0-10%
+
+
+ 4    Las brocas de taladro se utilizan en la industria del petróleo y el gas en operaciones de perforación para
+      crear agujeros generalmente cilíndricos (pozos) o para triturar o cortar rocas con el fin de extraer
+      hidrocarburos. Las brocas deben cumplir dos objetivos fundamentales: maximizar la velocidad de
+      penetración de la formación y proporcionar una larga vida operativa. Para ello, se deben tener en cuenta
+      varios factores, como el diámetro del pozo, su uso previsto, el tipo de formación que se va a perforar, el
+      entorno operativo en la profundidad, las capacidades del equipo utilizado en la operación y el ángulo del
+      pozo.
+ 5    Los escariadores son componentes esenciales en la industria del petróleo y gas, reconocidas por su
+      precisión y eficacia para ampliar los agujeros de perforación hasta el tamaño deseado. Estas herramientas
+      están diseñadas específicamente para ampliar y optimizar el pozo, garantizando un perfil liso y uniforme.
+      Los escariadores vienen en varios diseños, cada uno adaptado para cumplir determinados desafíos y
+      objetivos en las operaciones de perforación.
+ 6    Los sistemas multilaterales y los soportes de revestimiento comprenden aquellas actividades relativas al
+      revestimiento de los pozos petrolíferos una vez perforados y rodean a los pozos por completo. Dicho
+      revestimiento suele consistir en una serie de tubos de acero huecos que se introducen en un pozo
+      petrolífero perforado para estabilizarlo, mantener los contaminantes y el agua fuera del flujo de petróleo,
+      evitar que el petróleo se filtre hacia las aguas subterráneas y transportar los fluidos fuera del pozo tras su
+      tratamiento.
+
+
+
+                                                                           IF-2026-07171565-APN-DNCE#CNDC
+
+
+                                                                           Página 4 de 7
+                                  Empresa                              2022        2023        2024
+                       SUCURSAL ARGENTINA
+
+                           PLUSPETROL S.A.                            0-10%        0-10%      0-10%
+
+
+                             PETREVEN S.A.                            0-10%        0-10%      0-10%
+
+
+                QUINTANA E&P ARGENTINA S.R.L.                         0-10%        0-10%      0-10%
+
+
+               SAN ANTONIO INTERNACIONAL S.A.                         0-10%        0-10%      0-10%
+
+                                                                     0-10% /      0-10% /
+                                   OTROS                                                      0-10%
+                                                                     10-20%       10-20%
+
+                                    Total                             100%         100%        100%
+
+                Fuente: DNCE en base a información aportada por la parte notificante y Baker Hughes.7
+
+20.     Se observa que la participación conjunta que obtendría la compradora respecto de los
+        servicios de perforación en tierra alcanzaría un porcentaje entre 10-20% en 2022 y 2023,
+        mientras que en 2024 sería entre 20-30% del mercado relevante. El total de plataformas
+        activas en Argentina al 31 de diciembre de cada año fue menor de noventa (90) en los
+        primeros dos años considerados y menor a setenta (70) en 2024.
+21.     Asimismo, las variaciones de los índices Herfindahl-Hirschman (“HHI”) serían
+        inferiores a los 150 puntos durante todo el período analizado por lo que, considerando
+        los “Lineamientos para el Control de las Concentraciones Económicas”8, la concentración en
+        este segmento no despierta preocupación desde el punto de vista de la defensa de la
+        competencia, ya que dicha variación se encuentra por debajo del umbral estipulado.
+III.2.1.2.   Servicios de plataforma de perforación
+22.     Los servicios de plataforma de perforación comprenden una serie de actividades que
+        tienen como objetivo mejorar la performance en las operaciones de perforación. Estos
+        servicios son típicamente provistos a las compañías que operan con equipamiento y
+        tecnologías más antiguas, que no poseen sistemas de software o equipamiento
+        específico.
+23.     Los servicios en cuestión incluyen: personalización de plataformas, sistemas
+        energéticos y sistemas de control, software de optimización, servicios de alquiler de
+        equipos y servicios de postventa.
+
+
+  7     Empresa de tecnología energética que elabora estadísticas sobre las plataformas de extracción de petróleo
+        y gas. “Baker Hughes Rig Count Report” disponible en https://rigcount.bakerhughes.com/intl-rig-count.
+  8     Aprobados por la Resolución SC N° 208/2018 de fecha 11 de abril de 2018.
+
+
+
+                                                                            IF-2026-07171565-APN-DNCE#CNDC
+
+
+                                                                            Página 5 de 7
+24.        Según fuera informado por la parte notificante, H&P ARGENTINA e IESSA prestan un
+           número limitado de servicios de plataforma de perforación únicamente en relación con
+           las plataformas que suministran a los proyectos de cualquiera de sus clientes y facturan
+           dichos servicios junto a los de perforación.
+25.        Las partes indican que no prestan servicios no relacionados o adicionales separados del
+           suministro de plataformas de perforación y que no brindan ningún servicio de
+           plataforma de perforación en plataformas que sean propiedad u operadas por
+           cualquiera de sus competidores.
+26.        H&P ARGENTINA e IESSA ofrecen algunos servicios tecnológicos que se centran en
+           mejorar la eficiencia y la precisión de las operaciones de perforación, así como la
+           calidad y la localización de los pozos.
+27.        La participación conjunta de las partes en este segmento, según estimaciones de la
+           notificante, estaría entre 0-2% del mercado argentino, para el período 2022-2024. En
+           consecuencia, la concentración en este mercado tampoco genera preocupación desde el
+           punto de vista de la competencia.
+III.2.2.    Efectos verticales
+28.        Los servicios de plataforma de perforación ya detallados anteriormente conforman un
+           segmento aguas abajo de los servicios de perforación en tierra.
+29.        Como se analizó en el apartado anterior, la participación conjunta de H&P
+           ARGENTINA e IESSA post-operación en los servicios de perforación en tierra se
+           encontraría en un rango entre 10-30% y menor a 2% en los servicios de plataforma de
+           perforación, ambos para todo el período analizado.
+30.        Según los Lineamientos, “… una concentración entre empresas cuyas cuotas de mercado
+           resulten relativamente reducidas no es susceptible de generar problemas de competencia que
+           impliquen un perjuicio para el interés económico general. Por ello puede considerarse que una
+           concentración entre un proveedor y un cliente cuyas participaciones son ambas menores al 30%
+           (como oferente y como demandante del producto involucrado, respectivamente) no debería
+           generar preocupación en términos de reducción de la competencia”.
+31.        En consecuencia, atento a que las participaciones de mercado, tanto aguas arriba como
+           aguas abajo, no superan el 30% en ningún segmento de la relación vertical analizada,
+           puede concluirse que no hay posibilidad de que se generen daños a la competencia
+           originados en el cierre anticompetitivo de los mercados afectados.
+32.        De acuerdo con todo lo expuesto en las secciones precedentes y considerando los
+           Lineamientos, la operación bajo análisis no es susceptible de generar problemas de
+           competencia que impliquen un perjuicio para el interés económico general y tampoco
+           tiene entidad suficiente para generar efectos anticompetitivos, ni horizontales ni
+           verticales, por lo que no despierta preocupación desde el punto de vista de la defensa
+           de la competencia.
+33.        Por lo tanto, esta DNCE considera que la concentración bajo análisis no despierta
+           preocupación desde el punto de vista de la competencia.
+34.        La operación notificada encuadra en el artículo 3º, inc. d) y e), del ANEXO I de la
+           Disposición (ex) CNDC 156/2024 y no se verifican ninguno de los criterios técnicos de
+           exclusión previstos en el artículo 4º de la misma disposición, por lo que califica para el
+           PROCEDIMIENTO SUMARIO (PROSUM).
+
+
+                                                                     IF-2026-07171565-APN-DNCE#CNDC
+
+
+                                                                     Página 6 de 7
+III.3. Cláusulas de restricciones accesorias a la competencia
+
+35.   Esta DNCE no advierte la presencia de cláusulas potencialmente restrictivas de la
+      competencia en la documentación contractual acompañada por la parte notificante.
+
+IV    CONCLUSIONES
+
+36.   Esta DIRECCIÓN NACIONAL DE CONCENTRACIONES ECONÓMICAS considera
+      que la operación analizada califica para el PROCEDIMIENTO SUMARIO (PROSUM),
+      al encuadrar en el criterio técnico previsto en el artículo 3º, inc. d) y e), del ANEXO I de
+      la Disposición (ex) CNDC 156/2024, referido a “[L]as Concentraciones horizontales, si la
+      participación de mercado conjunta en cada uno de los mercados relevantes afectados por la
+      transacción notificada resulta inferior al CINCUENTA POR CIENTO (50%), y el aumento del
+      IHH es menor a 150 puntos” y “[L]as Concentraciones verticales, si las participaciones
+      individuales en cada mercado verticalmente vinculado resultan inferiores al TREINTA POR
+      CIENTO (30%)”, y no presenta ninguno de los elementos enunciados en el artículo 4º
+      de la misma disposición.
+37.   Asimismo, esta DIRECCIÓN NACIONAL DE CONCENTRACIONES ECONÓMICAS
+      concluye que la operación de concentración económica notificada no infringe el
+      artículo 8º de la Ley 27.442, al no restringir o distorsionar la competencia, de modo que
+      pueda resultar perjuicio al interés económico general.
+38.   Por ello, se recomienda al SECRETARIO DE CONCENTRACIONES ECONÓMICAS,
+      en uso de la facultad prevista en el artículo 31, inc. b), de la Ley 27.442, autorizar la
+      operación de concentración económica notificada, que consiste en la adquisición del
+      control exclusivo sobre KCA DEUTAG INTERNATIONAL LIMITED por parte de HP
+      GLOBAL HOLDINGS LIMITED, subsidiaria de HELMERICH & PAYNE, INC., en
+      virtud de lo establecido en el artículo 14, inc. a), de la misma norma.
+
+
+
+
+                                                               IF-2026-07171565-APN-DNCE#CNDC
+
+
+                                                               Página 7 de 7
+                                                    República Argentina - Poder Ejecutivo Nacional
+
+
+                                                              Hoja Adicional de Firmas
+                                                           Informe gráfico firma conjunta
+
+Número: IF-2026-07171565-APN-DNCE#CNDC
+
+                                                                                                                  CIUDAD DE BUENOS AIRES
+                                                                                                                     Martes 20 de Enero de 2026
+
+Referencia: Conc. 2018- Informe Técnico PROSUM [aprueba]
+
+
+El documento fue importado por el sistema GEDO con un total de 7 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE                    Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2026.01.20 15:44:43 -03:00                                            Date: 2026.01.20 15:45:06 -03:00
+
+
+María Micaela Perez Moreno                                                  Diego ORIBE
+Directora                                                                   Director Nacional
+Dirección Nacional de Concentraciones Económicas                            Dirección Nacional de Concentraciones Económicas
+Comisión Nacional de Defensa de la Competencia                              Comisión Nacional de Defensa de la Competencia
+
+
+
+
+                                                                                                                    Digitally signed by GESTION DOCUMENTAL
+                                                                                                                    ELECTRONICA - GDE
+                                                                                                                    Date: 2026.01.20 15:45:07 -03:00
+

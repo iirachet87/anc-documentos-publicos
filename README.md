@@ -25,7 +25,9 @@ Los PDF no se copian, para no duplicar los archivos oficiales y para mantener el
 
 ## Actualización
 
-Un proceso de GitHub Actions corre cada 4 horas y extrae los textos pendientes. Los lunes, además, recorre el buscador completo para incorporar documentos nuevos. Hace un pedido por vez al sitio oficial, con una pausa de 3 segundos entre pedidos. La carga inicial, de unos 4.200 documentos, se completa en varios días.
+**Estado al 10/12/2026:** el índice está completo (4.183 documentos al 5/12/2026; 25 sin PDF). Los textos se cargan por lotes de unos 250 MB de PDF, del más reciente al más antiguo; la columna `metodo_texto` vacía indica que ese documento todavía no tiene texto.
+
+El sitio de la CNDC rechaza los pedidos que llegan desde GitHub Actions (HTTP 403), por eso la actualización automática está suspendida. Mientras tanto, los PDF se bajan desde un navegador común, un pedido por vez y con 3 segundos de pausa, y el texto se extrae con `python3 scripts/actualizar.py --desde-carpeta <carpeta>`, donde la carpeta tiene la forma `<tipo>/<id>.pdf`. Los PDF no se suben al repositorio.
 
 ## Alcance
 

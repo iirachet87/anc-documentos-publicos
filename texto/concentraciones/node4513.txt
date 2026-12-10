@@ -1,0 +1,1444 @@
+# (CONC 2015) MATBA ROFEX S.A. S/NOTIFICACION ART. 9 DE LA LEY 27.442
+# Tipo: concentraciones | Dictamen: 105036733 | Resolución: 61 | Fecha: 2026-10-28
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/conc2015.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                                República Argentina - Poder Ejecutivo Nacional
+                                         Año de la Grandeza Argentina
+
+                                            Resolución firma conjunta
+
+Número: RESFC-2026-61-APN-TDC#ANC
+
+                                                                                    CIUDAD DE BUENOS AIRES
+                                                                                   Miércoles 28 de Octubre de 2026
+
+Referencia: Conc. 2015 | Resolución TDC | Art. 14, inc. (a), Ley 27.442
+
+
+
+VISTO:
+
+El expediente EX-2025-01508976- -APN-DR#CNDC, caratulado “MATBA ROFEX S.A. S/ NOTIFICACIÓN
+ART. 9 DE LA LEY 27.442” (Conc. 2015).
+
+La presentación de fecha 6 de enero de 2025 mediante la cual MATBA ROFEX S.A. notificó la operación de
+concentración económica consistente en la fusión por absorción de MERCADO ABIERTO ELECTRÓNICO
+S.A. por parte de MATBA ROFEX S.A.
+
+El Dictamen de la Secretaría de Concentraciones Económicas de la Autoridad Nacional de la Competencia (RE-
+2026-105036733-APN-SCE#ANC), emitido el 28 de octubre de 2026.
+
+El Reglamento para la Notificación de Operaciones de Concentración Económica, aprobado por Resolución (ex)
+SC 905/2023.
+
+Los Lineamientos para el Control de las Concentraciones Económicas, aprobados por Resolución (ex) SC
+208/2018.
+
+Lo dispuesto en los artículos 7º, 8º, 9º, 14, y 28, incs. b) e i), de la Ley 27.442 y del Decreto PEN 480/2018.
+
+Y CONSIDERANDO:
+
+I. La operación notificada y las partes intervinientes
+
+La operación notificada consiste en la fusión por absorción de MERCADO ABIERTO ELECTRÓNICO S.A.
+(“MAE”) por parte de MATBA ROFEX S.A. (“MTR”). La entidad combinada, a partir de la fecha efectiva de
+fusión, se denomina A3 MERCADOS S.A.
+
+Se instrumentó mediante una Oferta Irrevocable enviada por MAE a MTR, para llevar adelante la suscripción del
+acuerdo definitivo de fusión conforme el artículo 82 y concordantes de la Ley 19.550, que MTR aceptó el 30 de
+diciembre de 2024.
+
+MAE y MTR son sociedades anónimas constituidas de conformidad con las leyes de la República Argentina,
+registradas como mercados autorizados ante la COMISIÓN NACIONAL DE VALORES (“CNV”). Se
+desempeñan como mercados de negociación de valores negociables en los cuales los agentes registrados pueden
+operar dichos valores.
+
+MTR opera como mercado de futuros y opciones agropecuarios y financieros, y presta servicios de liquidación y
+garantía de cumplimiento de operaciones físicas de granos. Por parte de la sociedad absorbente actúan también,
+entre otras, ARGENTINA CLEARING Y REGISTRO S.A. (“ACYRSA”), cámara compensadora y agente de
+custodia, registro y pago, y NEXO AGENTE DE LIQUIDACIÓN Y COMPENSACIÓN INTEGRAL (“NEXO
+ALYC”). MAE opera como mercado de negociación de títulos de renta fija, divisas, operaciones de pases y
+futuros sobre monedas y tasas de interés.
+
+La notificación se realizó en tiempo y forma, de conformidad con lo dispuesto en los artículos 9º y 84 de la Ley
+27.442. La operación constituye una concentración económica en los términos del artículo 7°, inc. a), de dicha
+ley.
+
+II. El Dictamen elaborado por la Secretaría de Concentraciones Económicas
+
+La Secretaría de Concentraciones Económicas ha realizado un análisis técnico riguroso de la operación
+notificada, evaluando si la fusión por absorción de MAE por parte de MTR infringe el artículo 8º de la Ley
+27.442.
+
+El Dictamen concluye que la operación no restringe ni distorsiona la competencia de modo que pueda resultar en
+perjuicio al interés económico general, y recomienda su autorización conforme al artículo 14, inc. a), de la Ley
+27.442.
+
+La operación integra dos de los mercados de negociación de valores. MTR se especializa en futuros y opciones
+sobre productos agropecuarios y financieros; MAE, en la operatoria spot de productos de renta fija.
+
+Pese a esa especialización, la Secretaría identificó una relación horizontal en la negociación de futuros de divisas,
+en particular de futuros de dólar. Identificó también una relación horizontal en el registro de derivados over the
+counter (OTC), que no profundizó por efectuarse fuera del ámbito de negociación del mercado.
+
+La operación refuerza, además, dos efectos verticales: la comercialización de productos financieros, aguas arriba,
+con la actividad de compensación, custodia, registro y pago de ACYRSA y con la de liquidación y compensación
+integral de NEXO ALYC, ambas aguas abajo. La Secretaría no profundizó en ellos, porque ambas actividades
+están reguladas por la CNV, las cámaras compensadoras deben prestar sus servicios de manera no discriminatoria
+y la liquidación y compensación se encuentra atomizada, con más de doscientos agentes operativos.
+
+Al momento de la notificación existen cuatro mercados autorizados por la CNV: MTR, MAE, MERCADO
+ARGENTINO DE VALORES S.A. (“MAV”) y BOLSAS Y MERCADOS ARGENTINOS S.A. (“BYMA”).
+Cada uno se dedica a un segmento específico: MTR, a los futuros y opciones; MAE, a la renta fija spot; BYMA, a
+la renta variable; y MAV, a los instrumentos de financiamiento PYME.
+
+Según la parte notificante, esa especialización deriva del mandato de interconexión de mercados de la versión
+original de la Ley de Mercado de Capitales, que se eliminó en la reforma de 2018. Algunos convenios de
+interconexión se mantuvieron vigentes. Entre ellos, el acuerdo de MTR y ACYRSA con MAE, de 2015, alcanzó
+solo el 0,002% del volumen de las colocaciones primarias de MAE durante 2024.
+
+Para definir el mercado relevante, la Secretaría recordó que las regulaciones aplicables a los contratos de futuros y
+a los de opciones difieren. Citó, en sentido concordante, los precedentes de la Comisión Europea Intercontinental
+Exchange / NYSE Euronext (M.6873) y Deutsche Börse / NYSE Euronext (M.6166), y el de la Comisión de
+Comercio Justo de Japón Tokyo Stock Exchange Group / Osaka Securities Exchange. De ellos extrajo que los
+mercados pueden delimitarse por tipo de contrato y por activo subyacente.
+
+Sobre esa base, dejó abierta la definición precisa y evaluó el mercado relevante en la negociación de futuros de
+divisas, en particular de futuros de dólar, instrumento que ofrecen tanto el grupo comprador como la empresa
+objeto. A fines expositivos, añadió el análisis de los efectos de la operación en el mercado general de capitales.
+
+Para delimitar la dimensión geográfica, la Secretaría atendió a que la CNV fiscaliza la oferta pública de valores
+negociables en todo el territorio nacional, a que la demanda de futuros de dólar proviene de actores privados y
+públicos del ámbito nacional, y a que las plataformas digitales eliminaron las barreras geográficas. Analizó los
+efectos en un mercado de alcance nacional, sin expedirse sobre una definición exacta.
+
+La Secretaría constató una tendencia mundial hacia la integración de mercados bursátiles, impulsada por la
+eficiencia de costos, la tecnología y la necesidad de competir con otros mercados globales. Recordó, entre otros,
+los casos de Brasil, Colombia, Euronext, Nasdaq/OMX, el London Stock Exchange Group y el Japan Exchange
+Group, así como las iniciativas regionales MILA y NUAM.
+
+Destacó que el CADE aprobó de manera condicionada la creación de B3, por las barreras a la entrada en el acceso
+a la infraestructura de depósito central. Destacó también que la autoridad japonesa aprobó con condiciones la
+integración de las bolsas de Tokio y Osaka, por sus efectos en los futuros sobre índices bursátiles.
+
+La operación involucra al segundo (MTR) y al tercer jugador (MAE) del mercado de capitales, y reduce de cuatro
+a tres la cantidad de competidores. El mercado se encuentra altamente concentrado.
+
+Medida por ingresos operativos, la participación conjunta de MTR y MAE descendió del 65,8% en 2022 al 38,9%
+en 2024. Medida por volumen negociado, descendió del 70,01% al 26,65% en igual período. En 2024, el HHI
+posterior a la operación fue de 4.574 con una variación de 723 puntos por ingresos, y de 2.844 con una variación
+de 188 puntos por volumen. La parte notificante atribuyó estas fluctuaciones a la salida del default de 2020, a las
+intervenciones cambiarias estatales y al crecimiento relativo de BYMA, impulsado por la renta variable.
+
+En la negociación de futuros de dólar, en cambio, la participación conjunta alcanzó el 99,8% en 2024 (MTR,
+90,0%; MAE, 9,8%), con un HHI posterior a la operación de 9.960 y una variación de 1.766 puntos. BYMA tiene
+aprobada la operatoria de un contrato de futuro de dólar, pero no registró actividad en el período. La Secretaría
+concluyó que la operación fortalece de manera sustancial el poder de mercado de la entidad fusionada en este
+segmento, de características cuasi monopólicas, por lo que correspondía evaluar la probabilidad de una práctica
+anticompetitiva por abuso de posición dominante.
+
+La Secretaría ponderó que la CNV tiene la facultad de fijar los aranceles máximos que perciben los mercados y
+las demás entidades que supervisa, de modo que puede disciplinar un eventual abuso de posición dominante. La
+sola existencia de esa facultad, y la posibilidad de su ejercicio, constituye un factor disuasorio frente a conductas
+anticompetitivas de la entidad resultante.
+Consideró también que ningún mercado está jurídicamente impedido de incorporar nuevos productos, y que
+MAV, como competidor potencial, puede ingresar al segmento mediante la aprobación de la CNV, trámite que la
+parte notificante estima en entre 120 y 180 días. Valoró, asimismo, los beneficios invocados: una oferta más
+amplia de productos, la ejecución, garantía y liquidación centralizadas, menores costos transaccionales, mayor
+inversión en tecnología y mayor liquidez.
+
+A partir de estos elementos, de la tendencia mundial de integración y de los contratos asociativos preexistentes
+entre MTR y MAE, la Secretaría concluyó que la operación no genera preocupaciones desde el punto de vista de
+la defensa de la competencia. Consideró, no obstante, oportuno que la CNV refuerce la supervisión, fiscalización
+y monitoreo de la operatoria de futuros de dólar en el ámbito de los mercados bajo su órbita, dada la estructura de
+mercado resultante. En consecuencia, aconsejó recomendarlo a la CNV, en los términos del artículo 28, inc. i), de
+la Ley 27.442.
+
+La Secretaría no advirtió la existencia de cláusulas potencialmente restrictivas de la competencia en la
+documentación contractual acompañada por la parte notificante.
+
+III. Análisis y conclusión del Tribunal
+
+Tras examinar los antecedentes del expediente, este Tribunal comparte el análisis y las conclusiones alcanzadas
+por la Secretaría de Concentraciones Económicas en su Dictamen del 28 de octubre de 2026.
+
+En consecuencia, este Tribunal concluye que la operación de concentración económica notificada no infringe el
+artículo 8º de la Ley 27.442, al no restringir o distorsionar la competencia de modo que pueda resultar perjuicio al
+interés económico general.
+
+Por lo tanto, corresponde autorizar la operación de concentración económica notificada conforme a lo establecido
+en el artículo 14, inc. a), de la Ley 27.442.
+
+Este Tribunal comparte, asimismo, la recomendación formulada por la Secretaría respecto de la operatoria de
+futuros de dólar.
+
+Corresponde, por ello, recomendar a la COMISIÓN NACIONAL DE VALORES que, en su carácter de regulador
+sectorial del mercado de valores y a la luz de la estructura de mercado resultante de la operación, arbitre las
+medidas necesarias para reforzar la supervisión, fiscalización y monitoreo de la operatoria de futuros de dólar, en
+el ámbito de los mercados bajo su órbita, en los términos del artículo 28, inc. i), de la Ley 27.442.
+
+Por ello,
+
+                          EL TRIBUNAL DE DEFENSA DE LA COMPETENCIA
+                                          RESUELVE:
+
+Artículo 1°.- Autorizar la operación de concentración económica consistente en la fusión por absorción de
+MERCADO ABIERTO ELECTRÓNICO S.A. por parte de MATBA ROFEX S.A., de conformidad con lo
+establecido en el artículo 14, inc. a), de la Ley 27.442.
+
+Artículo 2°.- Recomendar a la COMISIÓN NACIONAL DE VALORES que, en su carácter de regulador
+sectorial del mercado de valores y a la luz de la estructura de mercado resultante de la operación, arbitre las
+medidas necesarias para reforzar la supervisión, fiscalización y monitoreo de la operatoria de futuros de dólar, en
+el ámbito de los mercados bajo su órbita, en los términos del artículo 28, inc. i), de la Ley 27.442.
+
+Artículo 3°.- Notifíquese a MATBA ROFEX S.A. la presente y el Dictamen de la SECRETARÍA DE
+CONCENTRACIONES ECONÓMICAS (RE-2026-105036733-APN-SCE#ANC).
+
+Artículo 4°.- Líbrese nota de estilo a la SECRETARÍA DE CONCENTRACIONES ECONÓMICAS y a la
+COMISIÓN NACIONAL DE VALORES.
+
+Artículo 5°.- Publíquese el presente y el Dictamen de la SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS en el sitio web de la Autoridad Nacional de la Competencia.
+
+
+
+
+Digitally signed by Marcelo D'Amore                           Digitally signed by Lucas TREVISANI VESPA
+Date: 2026.10.28 17:38:28 ART                                 Date: 2026.10.28 22:34:56 ART
+Location: Ciudad Autónoma de Buenos Aires                     Location: Ciudad Autónoma de Buenos Aires
+Marcelo D'Amore                                               Lucas TREVISANI VESPA
+Vocal                                                         Vocal
+Tribunal de Defensa de la Competencia                         Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia                          Autoridad Nacional de la Competencia
+
+
+
+
+Digitally signed by Eduardo Rodolfo Montamat
+Date: 2026.10.28 23:07:06 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Eduardo Rodolfo Montamat
+Presidente
+Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                          Digitally signed by GESTION DOCUMENTAL
+                                                                                                          ELECTRONICA - GDE
+                                                                                                          Date: 2026.10.28 23:07:58 -03:00
+AL TRIBUNAL DE DEFENSA DE LA COMPETENCIA :
+
+La SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (SCE) eleva para su consideración el
+presente dictamen relativo a la operación de concentración económica en trámite por expediente EX-
+2025-01508976- -APN-DR#CNDC, caratulado: "MATBA ROFEX S.A. S/NOTIFICACION ART. 9 DE LA
+LEY 27.442. (CONC. 2015)".
+
+I       DESCRIPCIÓN DE LA OPERACIÓN Y ACTIVIDAD DE LAS PARTES
+
+1.      La operación notificada consiste en la fusión de MERCADO ABIERTO ELECTRÓNICO S.A.
+        (“MAE”) con MATBA ROFEX S.A. (“MTR”). La entidad combinada, a partir de la fecha efectiva
+        de fusión, se denomina A3 MERCADOS S.A.
+2.      La operación se instrumentó mediante una Oferta Irrevocable enviada por MAE a MTR, para
+        llevar adelante la suscripción del acuerdo definitivo de fusión conforme el artículo 82 y
+        concordantes de la Ley 19.550, la que fue aceptada por MTR el 30 de diciembre de 2024.
+3.      MAE y MTR son sociedades anónimas constituidas de conformidad con las leyes de la
+        República Argentina, registradas como mercados autorizados ante la Comisión Nacional de
+        Valores (CNV), que se desempeñan como mercados de negociación de valores negociables en
+        los cuales los agentes registrados en los mismos pueden operar dichos valores.
+4.      La notificación de la operación de concentración económica se realizó ante la ex COMISIÓN
+        NACIONAL DE DEFENSA DE LA COMPETENCIA (ex CNDC) el 6 de enero de 2025.
+
+II      ENCUADRAMIENTO JURÍDICO Y PROCEDIMIENTO
+
+5.      El 6 de enero de 2025, MTR notificó la operación de concentración económica mediante la
+        presentación del formulario F0 + F1. La notificación fue realizada en tiempo y forma, de acuerdo
+        a lo estipulado en los artículos 9° y 84 de la Ley 27.442 (LDC).
+6.      La operación notificada constituye una concentración económica en los términos del artículo 7°,
+        inc. a), de la LDC.
+7.      La obligación de efectuar la notificación obedece a que el volumen de negocios de las firmas
+        afectadas supera la suma correspondiente a cien millones (100.000.000) de unidades móviles —
+        monto que, al momento del cierre de la operación, equivale a PESOS CINCUENTA MIL
+        SEISCIENTOS DIECINUEVE MILLONES (AR$ 50.619.000.000)—, lo cual se encuentra por
+        encima del umbral establecido en el artículo 9° de la Ley 27.442, y la transacción no encuadra en
+        ninguna de las excepciones previstas en dicha norma.1
+
+    1   La Ley 27.442 establece en su artículo 85 que “A los efectos de la presente ley defínase a la unidad móvil como unidad
+        de cuenta. El valor inicial de la unidad móvil se establece en veinte (20) pesos, y será actualizado automáticamente cada un
+        (1) año utilizando la variación del índice de precios al consumidor (IPC) que publica el Instituto Nacional de Estadística y
+                                                                                        RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                        Página 1 de 24
+8.    El 8 de enero de 2025, luego de analizar la documentación acompañada, la ex CNDC consideró
+      que la parte notificante debía adecuar el formulario F0 + F1 a los requerimientos establecidos en
+      la Resolución (ex) SC 905/2023 y que la información se hallaba incompleta, formulando
+      observaciones y comunicándole que, hasta tanto no adecuara el formulario, no comenzaría a
+      correr el plazo previsto en el artículo 14 de la LDC.
+9.    En virtud de lo establecido en el artículo 17 de la LDC, el 8 de enero de 2025, se le solicitó a la
+      CNV su intervención en relación a la operación notificada. Dicho organismo se expidió el 3 de
+      febrero de 2025, sin formular objeciones a la operación notificada.
+10.   El 14 de octubre de 2026, la parte notificante realizó una presentación cumpliendo con la
+      totalidad de los requerimientos efectuados, teniéndose por completo el Formulario F0+F1.
+11.   El plazo estipulado en el artículo 14 de la LDC, comenzó a correr el día hábil posterior a la fecha
+      mencionada.
+
+III   EFECTOS DE LA OPERACIÓN NOTIFICADA
+
+III.1. Naturaleza de la operación
+
+12.   La transacción notificada consiste en la fusión por absorción de MAE por parte de MTR pasando
+      a ser controlados en forma exclusiva por A3 MERCADOS S.A.
+13.   A continuación, se detallan las empresas involucradas junto con una descripción concisa de las
+      actividades que desarrolla cada una en el país:
+
+                 Tabla 1 | Actividades desarrolladas por las empresas involucradas
+                                    en la República Argentina
+
+                   Empresa                                              Actividad
+
+                                               Por la sociedad absorbente
+                           Mercado de negociación de valores negociables, en particular
+                           de futuros y opciones agropecuarios y financieros.
+           MATBA ROFEX S.A Servicios de liquidación y garantía de cumplimiento de
+               (“MTR”)     operaciones físicas de granos.
+                           Calcula y publica diferentes índices de referencia tanto
+                           financieros como agropecuarios.
+                           Ofrece servicios de registración compensación, liquidación,
+             ARGENTINA     garantía y custodia de valores negociables y contratos over the
+             CLEARING Y    counter.
+            REGISTRO S.A.  Se encuentra registrada en CNV como Cámara
+             (“ACYRSA”)    Compensadora y como Agente de Custodia, Registro y Pago
+                           (“ACRyP”).
+
+
+
+
+      Censos (INDEC) o el indicador de inflación oficial que lo reemplace en el futuro. La actualización se realizará al último día
+      hábil de cada año, entrando en vigencia desde el momento de su publicación. La Autoridad Nacional de la Competencia
+      publicará el valor actualizado de la unidad móvil en su página web”. El 23 de enero de 2024 la ex Secretaría de
+      Comercio dictó la Resolución RESOL-2024-48-APN-SC#MEC que estableció el valor de la unidad móvil en
+      PESOS QUINIENTOS SEIS CON DIECINUEVE CENTAVOS ($ 506,19).
+                                                                                      RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                      Página 2 de 24
+                Empresa                                           Actividad
+                                    Ofrece mecanismos y soluciones a distintos participantes del
+                                    sistema para ampliar el mercado de capitales y facilitar el
+                                    acceso a nuevas personas.
+                                    Presta servicios de consultoría y programación informática.
+                                    Desarrolla tecnología de alta performance para mercados y
+              PRIMARY
+                                    sus participantes, incluyendo acceso, negociación, gestión de
+           ARGENTINA S.A
+                                    riesgo, procesos de back office y gestión post-trade para brokers,
+            (“PRIMARY”)
+                                    Agentes de Liquidación y Compensación Integral (ALYCS) y
+                                    Sociedades Gerentes de Fondos comunes de Inversión.
+                                    Es un Agente de Liquidación y Compensación Integral
+                                    (ALYC) y Agente de Colocación y Distribución Integral
+          NEXO AGENTE DE
+                                    (ACDI).
+           LIQUIDACIÓN Y
+          COMPENSACIÓN
+                                    Presta servicios de administración y liquidación de
+              INTEGRAL
+                                    operaciones a los Agentes de Negociación.
+            ("NEXO ALYC")
+                                    Opera principalmente futuros agropecuarios (Futuros de
+                                    maíz, trigo y soja).
+             LUMINA                 Desarrollo de software y soluciones tecnológicas para la
+           AMERICAS SAU.            industria financiera, principalmente a clientes mexicanos.
+
+                                               Sociedad absorbida
+                           Mercado de negociación de valores negociables en el que se
+                           transan títulos de renta fija (públicos y privados), divisas,
+                           operaciones de pases y se concretan operaciones de futuros
+                           con monedas y tasas de interés. Está basado en una plataforma
+             MERCADO
+                           electrónica modular a partir de soportes informáticos
+              ABIERTO
+                           específicos.
+          ELECTRÓNICO S.A.
+                           Complementariamente, este soporte tecnológico es utilizado
+              (“MAE”)
+                           en las licitaciones de letras y bonos del Banco Central de la
+                           República Argentina (BCRA) y en la colocación primaria de
+                           valores negociables de entes estatales y empresas del sector
+                           privado.
+              Fuente: SCE sobre información aportada por la parte notificante en el presente expediente.
+
+14.   Conforme se desprende de la tabla anterior, la operación consiste fundamentalmente en la
+      integración de dos mercados de negociación de valores (los “Mercados”). En el caso de MTR,
+      su operatoria se especializa en futuros y opciones sobre productos agropecuarios y financieros,
+      mientras que MAE lo hace en la operatoria spot de productos de renta fija (caución, letras, bonos,
+      obligaciones negociables).
+
+
+
+
+                                                                               RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                               Página 3 de 24
+15.        Si bien, tal como se desarrollará posteriormente, se presenta cierta especialización a nivel de los
+           Mercados, la operación notificada presenta una relación económica de tipo horizontal en la
+           negociación de futuros de divisas, en particular, futuros de dólar.2
+16.        Asimismo, también se presenta una relación horizontal en el registro de derivados o contratos
+           over the counter (OTC). No obstante, este servicio de registro de operaciones es efectuado fuera
+           del ámbito de negociación del mercado por lo que no se profundizará en el análisis de este
+           efecto.
+17.        Por otra parte, la operación presenta dos efectos verticales producto del refuerzo de la
+           integración entre la comercialización de productos financieros, aguas arriba, y: i) la actividad de
+           compensación, custodia, registro y pago que realiza ACYRSA, aguas abajo y, ii) la actividad de
+           liquidación y compensación integral (ALyC) que realiza NEXO, aguas abajo.
+18.        Sin embargo, no se profundizará en el análisis de dichos refuerzos verticales en virtud de que
+           ambas actividades, aguas abajo, se encuentran reguladas por la CNV. En particular, conforme lo
+           establece la normativa del organismo, los servicios que prestan las cámaras compensadoras,
+           tienen la obligación de prestar los mismos de manera no discriminatoria3. Asimismo, respecto
+           de la actividad liquidación y compensación cabe agregar que se encuentra muy atomizada con
+           más de 200 agentes operativos.
+III.2. Efectos económicos de la operación sobre la competencia
+
+III.2.1.    Introducción al mercado de capitales argentino
+19.        El mercado de capitales es el ámbito donde se ofrecen públicamente valores negociables u otros
+           instrumentos, a través de la negociación de los agentes habilitados con el objetivo de canalizar
+           el ahorro hacia la inversión productiva.
+20.        El mercado de valores se organiza sobre distintos mercados o ámbitos de negociación
+           especializados. De conformidad con el artículo 2° de la Ley 26.831 de Mercado de Capitales y
+           modificatorias (LMC), los Mercados son sociedades anónimas autorizadas por la CNV con el
+           objeto principal de organizar las operaciones con valores negociables que cuenten con oferta
+           pública, quedando bajo competencia del citado organismo las actividades afines y
+           complementarias compatibles con el desarrollo de ese fin.4
+21.        Al momento de la notificación de esta operación, son cuatro los mercados autorizados por la
+           CNV: MAE, MTR, Mercado Argentino de Valores S.A. (“MAV”) y Bolsas y Mercados
+           Argentinos S.A. (“BYMA”), que, al contar con la matrícula otorgada por la CNV, pueden
+           negociar cualquier tipo de valor negociable.
+22.        A continuación, se presenta un esquema simplificado con los distintos participantes del
+           mercado de capitales argentino.
+
+
+
+
+  2        Si bien también se presenta una relación horizontal en la operatoria de futuro de yuan, en los últimos tres años
+           MAE no estuvo activo en dicha moneda y, por otro lado, el futuro de dólar representó más del 99% de la
+           operatoria de futuros y opciones financieras a nivel nacional.
+  3        Véase CNV, Normas (N.T. 2013 y mod.), Título VI, Capítulo II, Secciones VIII (“Derechos y Aranceles”) y IX
+           (“Membresías”). https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/219405/norma.htm
+  4        En el año 2018, la sanción de la Ley N° 27.440 (Ley de Financiamiento Productivo) modifica la original Ley N°
+           26.831 del Mercado de Capitales del año 2012.
+                                                                                   RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                   Página 4 de 24
+               Figura 1 | Esquema simplificado del mercado de capitales argentino
+
+
+
+
+                       Fuente: Elaborado la parte notificante en el marco del presente expediente
+
+23.   Así, la estructura del mercado de capitales argentino está conformada por distintos actores:
+      a) El organismo regulador (CNV);
+      b) Los distintos mercados (MTR, MAE, BYMA y MAV), cámaras compensadoras (las
+           cuales efectúan actividades de compensación y liquidación solamente para los
+           ALYCS) y entidades de depósito y custodia de valores negociables (Caja de Valores
+           S.A.5);
+      c)   los ALYCS, que son agentes intermediarios de valores negociables (compensación y
+           liquidación, de negociación, etc.)6 y,
+      d) los agentes de administración y custodia de fondos comunes de inversión (FCI).
+24.   Los agentes habilitados por la CNV para operar en el mercado de capitales son, por un lado, los
+      Agentes de Negociación (“AN”) los cuales intervienen en la negociación de valores negociables en
+
+
+
+ 5    Es la única depositaria del país que bajo la figura del depósito colectivo efectúa la custodia de valores
+      negociables tanto públicos como privados, facilitando las transacciones de los mismos en el marco de seguridad
+      y privacidad exigido por la Ley 20.643 y normas complementarias bajo el control de la CNV. En particular, se
+      encuentran reservadas a su actuación la custodia colectiva y desmaterializada de valores negociables
+      escriturales; el registro electrónico centralizado de titularidad y transferencias; la compensación y liquidación
+      de operaciones concertadas en mercados autorizados; la distribución de beneficios y la ejecución de eventos
+      corporativos (dividendos, amortizaciones, suscripciones, canjes, etc.).
+ 6    Cabe aclarar que los ALYCS realizan actividades de compensación y liquidación entre los Mercados y los
+      clientes finales.
+                                                                                RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                Página 5 de 24
+      mercados autorizados y requieren de un convenio con un ALyC para la compensación y
+      liquidación de operaciones.
+25.   Por su parte, un ALyC interviene en la negociación, compensación y liquidación de valores
+      negociables en mercados autorizados. Puede a su vez actuar como Agente de Colocación y
+      Distribución Integral de FCI (“ACDI”), el cual actúa en la suscripción y rescate de FCI, en función
+      de un acuerdo marco celebrado por una sociedad gerente y una sociedad depositaria de FCI con
+      un mercado autorizado; o como un Agente de Colocación y Distribución de Fondos Comunes de
+      Inversión (“ACD”), que interviene en la colocación y distribución de FCI para una sociedad
+      gerente de FCI.
+26.   Por otro lado, el Agente Productor (“AP”) interviene en la captación de órdenes de clientes y el
+      Agente Asesor Global de Inversiones (“AAGI”) se encarga del asesoramiento y gestión de órdenes.
+      En ambos casos requieren de un convenio con un AN o ALYC para la ejecución de operaciones.
+27.   En el esquema expuesto, los Mercados otorgan membresías a los ALYCS que los habilita a
+      ingresar operaciones, es decir, a comercializar valores negociables en el sistema de negociación
+      electrónico. Por su parte, los ALyCS registran operaciones en los Mercados por cuenta propia y
+      por cuenta de sus comitentes.
+28.   En el marco de la LMC también se establece que los mercados deben contar en su ámbito con
+      un tribunal arbitral permanente, al cual quedarán sometidas en forma obligatoria las entidades
+      cuyos valores negociables se negocien dentro de su ámbito, en sus relaciones con los accionistas
+      e inversores (artículo 46).
+29.   Asimismo, en el artículo 32 de la LMC se detallan las funciones principales de los mercados, de
+      acuerdo a las características de su actividad y aquellas otras que determine la reglamentación
+      de la CNV.
+           Figura 2 | Mapa de Mercados y servicios complementarios en Argentina
+
+
+
+
+                      Fuente: Elaboración de las partes en el marco del presente expediente
+
+30.   Cabe indicar que uno de los objetivos estratégicos de la versión original de la LMC aprobada en
+      2012 fue la interconexión de mercados, que consistía en el mandato de que todos los mercados
+
+
+                                                                             RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                             Página 6 de 24
+      de valores del país debían estar interconectados para garantizar un acceso equitativo a la
+      negociación de instrumentos financieros.
+31.   El objetivo de esta disposición era facilitar las operaciones bursátiles y las liquidaciones de las
+      mismas en un mismo ámbito, para fomentar la transparencia, eficiencia y liquidez del mercado
+      de capitales, evitando la fragmentación. Con esto también se apuntó a un mercado único, con
+      un precio único para proteger al inversor.
+32.   A partir de la sanción de la LMC, los mercados debían constituirse como sociedades anónimas
+      y cotizar sus acciones bajo el régimen de oferta pública.
+33.   También buscaba garantizar que los inversores pudieran acceder a la mejor oferta y demanda
+      disponibles sin importar en qué mercado operaran. De esta forma, la interconexión implicaba
+      que todas las órdenes de compra y venta de valores negociables debían ser accesibles,
+      independientemente de la plaza bursátil donde se originaran. Esto significaba que un agente
+      que operara en un mercado determinado podía ejecutar operaciones en otros mercados
+      interconectados, asegurando una mayor integración del sistema financiero.
+34.   La parte notificante indica que la mencionada obligación de “interconexión de mercados”
+      derivó en la especialización por parte de los mercados en aquellos productos que venían
+      negociando y ofreciendo. El hecho de que los instrumentos dejaran de estar “cautivos” en un
+      mercado específico hizo que los incentivos bajo los cuales operaban se vean modificados, en la
+      medida que dejó de ser eficiente que cada mercado hiciera “todo”. Así, cada uno de los
+      mercados se especializó en instrumentos particulares de acuerdo a los segmentos donde tenían
+      ventajas, con la finalidad de mejorar la eficiencia al evitar la duplicidad de infraestructuras y
+      productos.
+35.   Si bien la obligación de “interconexión de mercados” fue eliminada en la reforma de la LMC en
+      2018 con la sanción de la Ley 27.440, permitiendo que los mercados compitieran sin la exigencia
+      de estar conectados entre sí, de acuerdo a lo señalado en el expediente por la parte notificante,
+      las bases se habían asentado para que los mercados que operaban en aquel momento se
+      mantuvieran mayormente especializados.
+36.   En consecuencia, en el escenario bajo análisis —previo a la concentración— hay cuatro (4)
+      mercados autorizados por la CNV: MTR, MAE, MAV y BYMA, cada uno dedicado a un
+      segmento específico.
+37.   MTR se especializa en la operatoria de futuros y opciones sobre productos agropecuarios y
+      financieros, como índices, bonos y tasas de interés, energía y metales. En concreto, opera futuros
+      y opciones financieras sobre: dólar, yuan, BTC, ROFEX20, GGAL, PAMP, YPF, TXAR, oro, WTI;
+      y futuros y opciones agropecuarias sobre soja, soja Chicago, maíz, maíz Chicago, trigo, cebada,
+      sorgo y girasol.
+38.   A su vez, organiza las operaciones con valores negociables que cuentan con oferta pública y/u
+      otros instrumentos financieros o activos autorizados, y realiza el registro de los contratos de
+      disponible, entrega inmediata, a término, de futuros y opciones sobre productos y subproductos
+      de origen animal, mineral o vegetal, activos digitales y/u otros activos, monedas, instrumentos
+      o índices representativos u otros valores negociables con oferta pública autorizados por la CNV.
+39.   Adicionalmente, MTR brinda servicios de liquidación y garantía de cumplimiento de
+      operaciones físicas de granos, ya sea derivadas del vencimiento de un contrato de futuros de
+      soja, maíz, trigo, etc., como por la realización de operaciones de contado (que no son valores
+      negociables y no están sujetas a contralor de CNV) sobre dichos productos agropecuarios.
+
+                                                                     RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                     Página 7 de 24
+40.   Complementariamente, en MTR se calculan y publican diferentes índices de referencia tanto
+      financieros como agropecuarios.
+41.   Por su parte, MAE se especializa fundamentalmente en operatorias spot de productos de renta
+      fija (caución, letras, bonos, obligaciones negociables), pero también divisas, operaciones de
+      pases y se concretan operaciones de futuros con monedas y tasas de interés. Su operatoria está
+      basada en una plataforma electrónica modular a partir de soportes informáticos específicos,
+      donde se transan títulos de renta fija (públicos y privados), divisas, operaciones de pases y se
+      concretan operaciones de futuros con monedas y tasas de interés. Complementariamente, este
+      soporte tecnológico es utilizado en las licitaciones de letras y bonos del BCRA y en la colocación
+      primaria de valores negociables de entes estatales y empresas del sector privado.
+42.   Asimismo, MAE realiza por sí misma las actividades de compensación y liquidación de las
+      operaciones que garantiza.
+43.   Por su parte, BYMA se especializa en el segmento de instrumentos de renta variable. De
+      conformidad con lo expuesto en el sitio web7, se negocian principalmente: acciones, Certificados
+      de Depósito Argentinos (CEDEARS), títulos públicos, obligaciones negociables, valores de corto
+      plazo, valores fiduciarios de fideicomisos financieros y fondos comunes de inversión cerrados.
+44.   Cabe destacar que BYMA es el resultado de un proceso de reorganización societaria de Mercado
+      de Valores de Buenos Aires S.A., impulsado a partir de la entrada en vigencia de la LMC. Hasta
+      antes de ello, había una división entre la Bolsa de Comercio y los mercados. Los agentes
+      bursátiles eran autorizados y regidos por el BCRA, mientras que los agentes extra bursátiles
+      eran autorizados por la CNV y regulados por ella. En la constitución de la nueva entidad
+      (BYMA) se incorporó a la Bolsa de Comercio de Buenos Aires como accionista. A su vez BYMA
+      tiene una participación del 99,96% en Caja de Valores S.A., único agente depositario central de
+      valores negociables autorizado a administrar el sistema de depósito colectivo de valores en la
+      Argentina. Como consecuencia de este proceso, BYMA es el principal mercado del país,
+      mientras que otras bolsas regionales perdieron relevancia.8
+45.   Por último, MAV especializa su actividad en la comercialización de instrumentos de
+      financiamiento PYME. Al igual que BYMA, nace en 2013 con la LMC, de una fusión entre el
+      Mercado de Valores de Rosario y el Mercado de Valores de Mendoza. Según el sitio web5, este
+      mercado se especializa en productos no estandarizados, orientado a las empresas PyMES y a las
+      economías regionales.
+
+
+
+
+ 7    https://www.byma.com.ar/servicios/negociacion/
+ 8    De acuerdo a lo informado por las partes, el hecho de que BYMA controle CAJA DE VALORES S.A. implica
+      que un solo participante en el mercado de valores ejerce el control del único agente depositario central de valores
+      negociables y, por lo tanto, el único autorizado a administrar el sistema de depósito colectivo de valores en
+      Argentina. Esto fue resultado del diseño institucional que tuvo el mercado de capitales argentino y requerirá su
+      revisión en el futuro a fin de arbitrar los medios para que CAJA DE VALORES S.A, como depositaria central de
+      valores e infraestructura de mercado, opere en forma independiente de los distintos mercados autorizados.
+      Según lo indicado por las partes, las funciones que cumple CAJA DE VALORES S.A. constituyen un monopolio
+      legal de carácter institucional, y resultan exclusivas e insustituibles por cualquier otro actor del mercado,
+      incluyendo emisores, Agentes de Liquidación y Compensación (ALyCs), Agentes de Negociación, mercados
+      autorizados o entidades registradas bajo otras categorías regulatorias.
+
+
+                                                                                RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                Página 8 de 24
+46.   Entre los principales productos que operan se destacan: cheque diferido, “echeq”, pagarés
+      bursátiles, ON PYME y facturas de crédito. Cabe indicar que de la misma fuente surge que tanto
+      MTR como BYMA son socios estratégicos de MAV.
+47.   Asimismo, tanto BYMA como MAV pueden realizar colocaciones primarias y negociación
+      secundaria de renta fija y variable, y operaciones de caución como MAE.
+48.   Conforme lo descripto previamente, y a pesar de no ser obligatoria la interconexión, algunos
+      convenios se mantuvieron vigentes por parte de algunos mercados respecto de los segmentos
+      de operatorias especializadas.
+49.   El acuerdo MTR–ACyRSA con MAV se firmó el 11 de febrero de 2014, y permitió que ambos
+      mercados interconectaran sus plataformas de negociación y liquidación para que los agentes
+      miembros de cada uno puedan negociar los productos del otro en igualdad de condiciones. Este
+      acuerdo se completó con otro firmado el 28 de marzo de 2017 en el cual se incorpora la
+      posibilidad de que los agentes MTR puedan participar en las colocaciones primarias que se lleve
+      a cabo en MAV en igualdad de condiciones con los agentes de este último mercado. Conforme
+      indicó la parte notificante, el mismo no registró actividad en el último año.
+50.   El acuerdo de interconexión de colocaciones primarias MTR-ACyRSA con MAE data del 23 de
+      junio de 2015. Permitió a los agentes MTR participar de las colocaciones y licitaciones primarias
+      de instrumentos públicos/privados que se llevan a cabo a través de MAE, en igualdad de
+      condiciones que los agentes de este último, sin necesidad de obtener una membresía. De
+      acuerdo a lo detallado por la parte notificante, solo el 0,002% del volumen de las colocaciones
+      primarias de MAE fueron alcanzadas por este acuerdo durante el año 2024.
+51.   Conforme indica la parte notificante, el plazo de vigencia del acuerdo es de dos años contados
+      a partir del 23 de junio de 2025, prorrogable de forma automática por periodos anuales, a menos
+      que cualquiera de las partes involucradas comunique a la otra, por medio fehaciente y con una
+      antelación no menor a 60 días, su voluntad de dar por finalizado el mismo.
+52.   El acuerdo MTR–ACyRSA con MAV se firmó el 14 de octubre de 2024 con el fin de facilitar el
+      registro OTC de operaciones con facturas de crédito electrónicas efectuadas en Plataformas de
+      Financiamiento MiPymes. Conforme indicó la parte notificante, el mismo no se encuentra
+      operativo.
+53.   Vale remarcar que el plazo de vigencia de dicho acuerdo es de cinco años contados a partir de
+      su celebración con una renovación automática y sucesiva a su vencimiento en iguales términos,
+      a menos que alguna de las partes manifieste lo contrario. Las partes podrán rescindir
+      anticipadamente el acuerdo referido siempre y cuando se notifique con una anticipación no
+      menor a 6 meses. La parte notificante aclara que este acuerdo no se encuentra operativo.
+54.   Por otro lado, según lo indicado por la parte notificante, la principal característica de los últimos
+      años del mercado de capitales es la fuerte inversión e incorporación de tecnología.
+      Históricamente, los mercados facilitaban “recintos” para que los Agentes asistieran a la rueda
+      de negociación. Esto fue cambiando significativamente en los últimos 25 años, pasando a una
+      operatoria totalmente electrónica y descentralizada.
+55.   En particular, en los últimos 3 años se ha visto una incorporación acelerada de herramientas
+      algorítmicas en la operatoria. Este tipo de tecnología —también conocida como “robots de
+      trading”— consiste en software que, en forma autónoma —respondiendo a instrucciones
+      impartidas en su codificación o parametría—, realiza operaciones de compra y de venta,
+      aprovecha arbitrajes, entre otras funciones.
+
+                                                                       RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                       Página 9 de 24
+56.        Según la parte notificante, la demanda creciente de este tipo de herramientas por parte de los
+           usuarios del mercado tiene como efecto positivo el aumento de los volúmenes negociados y la
+           mayor profundidad del mercado, pero acarrea también, exigencias crecientes en la performance
+           de los sistemas de negociación, monitoreo de riesgo y liquidación.
+57.        En cuanto a los precios en concepto de los servicios que prestan los Mercados, cabe indicar que
+           los principales ingresos operativos de los Mercados están compuestos principalmente por el
+           rubro “derechos de registro”, que son los aranceles que cobra cada Mercado, y en el caso de
+           Caja de Valores, los “derechos por servicio de depositaria”.
+58.        Por otra parte, los aranceles de los Mercados deben mantenerse permanentemente actualizados
+           en la Autopista de la Información Financiera de la CNV y en el sitio web institucional de cada
+           Mercado. 9
+59.        Asimismo, de acuerdo a lo establecido en el artículo 19 de la LMC, entre las funciones de la
+           CNV se encuentra la de “… fijar los aranceles máximos que podrán percibir los mercados,
+           cámaras compensadoras, entidades de registro de operaciones de derivados y agentes
+           registrados teniendo en cuenta, entre otros aspectos, la competitividad del mercado de capitales
+           de la región en relación con los aranceles fijados en otros países...” en los casos en que, a criterio
+           del organismo, la situación particular así lo requiera.
+60.        Por otro lado, los derechos de registro y aranceles que cobran los mercados, cuyos máximos son
+           aprobados por la CNV, contemplan la posibilidad de bonificaciones que constituyen decisiones
+           de carácter comercial. Dichas bonificaciones no se encuentran dirigidas a agentes en forma
+           particular, sino que pueden aplicarse sobre determinados productos, teniendo en cuenta las
+           modalidades de operatoria y/o volúmenes de negociación, como incentivos para fomentar la
+           liquidez de ciertos productos y/o segmentos de la operatoria.
+III.2.2.    Definición de mercado relevante
+61.        De acuerdo a lo descripto, la operación consiste en la fusión de dos de los cuatro mercados o
+           ámbitos de negociación de valores negociables existentes.
+62.        Un valor negociable es un activo financiero que puede ser comprado o vendido en un mercado
+           de valores. Estos instrumentos representan una inversión y otorgan derechos económicos a
+           quien los demanda.
+63.        En general, los valores negociables se clasifican por el tipo de contrato o el tipo de inversión que
+           se busca. Una primera clasificación tipifica a los instrumentos en categorías como renta fija
+           (bonos, obligaciones negociables —ONs—) que ofrecen pagos predecibles y menor riesgo, y
+           renta variable (acciones).
+64.        Como se detalló, MAE se especializa en la operatoria al contado (spot) de productos de renta
+           fija, mientras que MTR se especializa en la operatoria de futuros y opciones sobre productos
+           agropecuarios y financieros.10
+
+
+
+  9        Es la plataforma digital principal de la CNV diseñada para que los emisores y agentes financieros presenten
+           información financiera relevante.
+  10       Cabe aclarar que opera bajo la supervisión conjunta de la CNV (por tratarse de un mercado de capitales) y del
+           BCRA (por involucrar instrumentos sobre el tipo de cambio). En particular, la CNV regula la estructura del
+           mercado (mercados, agentes, cámaras), mientras que el BCRA regula la operatoria cambiaria y el riesgo
+           sistémico vinculado al dólar.
+                                                                                 RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                 Página 10 de 24
+65.   Por “operatoria spot” se entiende que el precio se forma en ese momento, a diferencia de
+      operatorias con contratos “a término” o de operatorias de valores “futuros”, que son derivados
+      financieros.
+66.   Los productos derivados son instrumentos financieros cuyo valor deriva de la evolución de los
+      precios de otro activo denominado activo subyacente; por ejemplo, divisas, una materia prima,
+      una acción, un instrumento de renta fija o un índice bursátil. Los principales instrumentos
+      dentro de esta clasificación son los futuros y opciones.
+67.   Desde el punto de vista de la oferta, cabe destacar que las regulaciones11 que aplican para
+      operaciones con contratos de opciones y las de futuros difieren. Estas diferencias refieren a los
+      activos subyacentes permitidos para cada instrumento12, a los requisitos para la autorización y
+      a las exigencias adicionales para el caso de contratos de futuro con liquidación por entrega física
+      (delivery) del producto subyacente.
+68.   Un futuro es un instrumento financiero bajo la forma de contrato, cuyas condiciones están
+      preestablecidas o estandarizadas en cantidad y calidad, en el cual las partes se obligan a la compra
+      o venta de un activo subyacente en una determinada fecha futura.
+69.   En concreto, el futuro es un contrato a plazo negociado en un mercado organizado, por el que
+      las partes acuerdan la compraventa de una cantidad concreta de un valor (activo subyacente)
+      en una fecha futura predeterminada (fecha de liquidación), a un precio convenido de antemano
+      (precio de futuro).13
+70.   De esta manera, el mercado de negociación de futuros implica la concertación, registro y
+      liquidación de operaciones a término sobre distintos tipos de activos subyacentes, tales como
+      divisas, tasas, commodities e índices, en las que la modalidad de negociación implica que no
+      habrá entrega del subyacente (delivery) al momento de la liquidación, sino que ésta se realiza
+      mediante el pago en efectivo de la diferencia entre el precio a término pactado en la operación
+      y el precio del subyacente en la fecha de liquidación.
+71.   Independientemente del activo subyacente del que se trate, los contratos de futuros permiten a
+      los participantes cubrirse frente a la incertidumbre sobre la evolución de precios futuros.
+72.   Los principales demandantes de los contratos futuros varían según el activo subyacente. En los
+      futuros agropecuarios, predominan actores de la cadena productiva y exportadora; en los
+      futuros de dólar se destaca la presencia de empresas expuestas al riesgo cambiario y en el resto
+      de los futuros financieros (acciones, índices, bonos) la mayor parte de la operatoria está en
+      manos de inversores particulares.
+
+ 11   Las Resoluciones Generales y las Normas forman la legislación que le posibilita a la CNV ejercer sus funciones
+      de regulador en el mercado de capitales argentino. Las Normas CNV contemplan la reglamentación de la Ley
+      Nº 27.440 y la Ley Nº 26.831, entre otras Leyes, así como su Decreto Reglamentario N° 471/2018.
+ 12   Por ejemplo, en lo referido a los activos subyacentes, la CNV regula que las operaciones a plazo del tipo
+      contratos de opciones podrán realizarse sobre valores negociable, contratos de futuros o un índice basado en
+      activos reglamentados por la CNV, entendiéndose por tales a aquellos valores comprendidos en la definición
+      de valores negociables prevista en el artículo 2° de la Ley N° 26.831, con excepción de los contratos o
+      instrumentos derivados. Mientras que, las operaciones a plazo del tipo contratos de futuros son aquéllas en las
+      que las partes se comprometen a intercambiar valores negociables, activos financieros, tasas de interés e índices
+      financieros o activos no financieros (productos agrícolas, materias primas, metales, minerales u otros
+      commodities), a un precio determinado (cierto) y en una fecha futura preestablecida al concertarse el contrato de
+      futuros.
+ 13   Ver https://www.cnmv.es/DocPortal/Publicaciones/Infografias/Infografia_opcionesyfuturos.pdf
+                                                                              RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                              Página 11 de 24
+73.   Particularmente, en los futuros agropecuarios intervienen en forma predominante empresas
+      privadas vinculadas a la cadena de producción y comercialización de granos (exportadores,
+      industrias aceiteras y molineras, cooperativas, acopios y productores agropecuarios) y en menor
+      medida los fondos comunes de inversión e inversores particulares, que se cubren frente a
+      variaciones en el precio de los granos.
+74.   Respecto de los futuros sobre títulos públicos, índices y acciones, los demandantes principales
+      son inversores minoristas que operan estos contratos como una alternativa de inversión o
+      cobertura de carteras y, de manera más marginal, se suman los fondos comunes de inversión,
+      aunque con un peso menor en comparación con los inversores individuales.
+75.   En el caso de futuros de divisas el mercado funciona como un espacio de encuentro entre oferta
+      y demanda, donde distintos participantes negocian contratos estandarizados que permiten fijar
+      un precio para la compra o venta de un activo en una fecha futura.
+76.   Estos contratos son utilizados principalmente para cubrir riesgos de precios o de tipo de cambio
+      y, en menor medida, con fines especulativos o de inversión. Cabe destacar que en los futuros de
+      dólar intervienen tanto actores privados como públicos.
+77.   En antecedentes internacionales, se han estudiado previamente estos mercados. En el caso
+      INTERCONTINENTAL EXCHANGE / NYSE EURONEXT (M.6873), la Comisión Europea (CE)
+      destacó que las opciones y futuros están sujetos a regímenes regulatorios distintos, así como a
+      licencias de propiedad intelectual independientes, arribando a la conclusión de que las opciones
+      y futuros sobre índices bursátiles de EE.UU. no pertenecían al mismo mercado relevante.
+78.   En lo referido a otras clases de activos subyacentes, sostuvo que la cuestión de si las opciones y
+      los futuros formaban parte del mismo mercado podía dejarse abierta ya que la operación no
+      planteaba problemas bajo cualquier definición.
+79.   No obstante, siguiendo con el antecedente DEUTSCHE BÖRSE / NYSE EURONEX (M.6166) en
+      el cual se definieron mercados de productos diferentes para los distintos activos subyacentes, la
+      autoridad consideró mercados separados por activo subyacente para algunos derivados sobre
+      materias primas y derivados de divisas, dejando las restantes definiciones abiertas.
+80.   En esta misma línea, la JAPANESE FAIR TRADE COMISSION (JTC)14 en el caso TOKYO STOCK
+      EXCHANGE GROUP, INC./ OSAKA SECURITIES EXCHANGE CO identificó que las
+      transacciones de futuros y las transacciones de opciones constituyen alcances de servicio
+      diferentes, ya que los beneficios económicos no son idénticos para muchos usuarios,
+      especialmente en fines de cobertura de riesgos.
+81.   Además, la autoridad japonesa consideró que el alcance del servicio para las transacciones de
+      derivados con activos subyacentes de índices bursátiles del país eran diferentes al de las
+      transacciones de derivados con otros tipos de activos subyacentes, debido a la falta de
+      sustituibilidad en términos de cobertura de riesgos y especulación.
+82.   Asimismo, reconoce que las transacciones de derivados de mercado y las transacciones de
+      derivados extrabursátiles (OTC) constituyen alcances de servicio diferentes debido a diferencias
+      fundamentales en el riesgo de contraparte, la transparencia de precios y los mecanismos de
+      ejecución.
+
+
+
+
+ 14   Ver “Results of the Review on the Proposed Business Combination between Tokyo Stock Exchange Group, Inc. and Osaka
+      Securities Exchange Co., Ltd”- https://www.jftc.go.jp/en/pressreleases/yearly-2012/jul/individual-000490.html.
+                                                                               RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                               Página 12 de 24
+83.        De acuerdo a lo expuesto y teniendo en cuenta los antecedentes internacionales, considerando
+           las características existentes en relación al tipo de contrato (futuros y opciones), los activos
+           subyacentes (acciones, divisas, índices bursátiles, productos agrícolas, etc.) y el entorno de
+           ejecución (OTC o en bolsa), esta SCE entiende que, si bien la definición precisa de mercado
+           puede quedar abierta, el mercado relevante se avaluará en la negociación de futuro de divisas,
+           en particular en la operatoria de contratos de futuros de dólar.
+84.        En función de todo lo expuesto, se analizará desde un punto de vista restringido, el mercado
+           relevante de negociación de contratos de futuros de dólar, atento a que tanto el grupo
+           comprador como la empresa objeto ofrecen dicho instrumento financiero. Además, a fines
+           expositivos se adicionará el análisis de los efectos de la operación en el mercado general de
+           capitales.
+III.2.3.    Mercado geográfico
+85.        A efectos de determinar la dimensión geográfica del mercado de producto definido, cabe tener
+           en cuenta que la CNV fiscaliza la oferta pública de valores negociables en todo el territorio
+           argentino.
+86.        De esta manera, en el marco de la negociación de instrumentos financieros en el mercado de
+           capitales —incluyendo los futuros de dólar— se establece el vínculo entre las empresas que
+           requieren financiamiento con los inversores, canalizando el ahorro privado doméstico hacia la
+           inversión productiva real en el país.
+87.        En la operatoria de futuros de dólar intervienen tanto actores privados como públicos del
+           ámbito nacional: bancos, empresas e inversores particulares los demandan para administrar su
+           exposición al tipo de cambio y/o como un instrumento de inversión.
+88.        Cabe destacar que el uso de plataformas digitales ha eliminado barreras geográficas,
+           permitiendo que los agentes de negociación operen desde cualquier punto del país.
+89.        Por lo expuesto, esta SCE no se expedirá sobre una definición exacta del mercado geográfico
+           relevante y analizará los efectos sobre la competencia en el mercado de negociación de contratos
+           de futuros de dólar como de alcance nacional.
+III.2.4.    Tendencias y antecedentes internacionales
+90.        En las últimas décadas, el sistema financiero mundial ha ido experimentado una creciente
+           tendencia hacia la integración de los mercados bursátiles. Los factores impulsores de estos
+           procesos de fusiones son la eficiencia de costos (fundamentalmente en tecnología), y la
+           necesidad de competir con otros mercados globales.
+91.        En particular, la parte notificante destaca que los factores impulsores son los siguientes:
+           a) globalización y competencia: la creciente competencia entre las bolsas y mercados de
+                derivados llevó a que para sobrevivir muchos mercados busquen aumentar su
+                tamaño y alcance a través de fusiones;
+           b) eficiencia y reducción de costos: la consolidación de plataformas de negociación,
+                sistemas de compensación y liquidación, y otras infraestructuras de mercado pueden
+                generar ahorros significativos y optimizar la utilización de recursos;
+           c)   tecnología: la negociación electrónica y la automatización, han facilitado la
+                integración de mercados;
+
+
+
+                                                                          RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                          Página 13 de 24
+      d) regulación: las regulaciones más estrictas sobre la compensación y liquidación de
+          derivados, por ejemplo, pueden incentivar la consolidación de cámaras de
+          compensación para cumplir con los requisitos de capital y gestión de riesgos.
+      e) demanda de los inversores: los inversores, especialmente los institucionales, buscan
+          acceder a mercados más líquidos y diversificados, con menores costos de transacción
+          y mayor eficiencia en la ejecución de órdenes. Las fusiones pueden crear mercados
+          más atractivos para estos inversores, aumentando la liquidez y reduciendo los costos.
+92.   Con la finalidad de ilustrar esta tendencia, la parte notificante cita un estudio que hace
+      referencia al antecedente español de integración de bolsas: “… atento a lo dispuesto por la Ley
+      24/1988, las cuatro bolsas de valores (Barcelona, Bilbao, Madrid y Valencia) crearon la Sociedad de Bolsas
+      —en cuyo capital participan las bolsas en partes iguales— con el objetivo de contar con una plataforma
+      única de negociación de renta variable en el país. Actualmente, la Sociedad de Bolsas integra el holding
+      BOLSAS Y MERCADOS ESPAÑOLES, y es la encargada de la gestión y funcionamiento del Sistema
+      de Interconexión Bursátil (SIBE), plataforma técnica de contratación del mercado de valores español y
+      donde reside el libro de órdenes.”15
+93.   Estos procesos de integración consisten en la conexión operativa y tecnológica entre diferentes
+      mercados bursátiles, permitiendo concentrar operaciones en un solo ámbito de negociación, en
+      algunos casos, incluso a escala internacional, ofreciendo —en este último caso— a inversionistas
+      la posibilidad de operar en varios países con mayor facilidad, transparencia y eficiencia.
+94.   Asimismo, la parte notificante señala que la conformación de mercados más amplios y
+      consolidados implica una mayor diversificación de instrumentos financieros, lo que se traduce
+      en mayores oportunidades en beneficio de los inversores. Agrega que “… desde el punto de vista
+      de los emisores, la integración implica una reducción del costo de financiamiento ya que aumenta la
+      cantidad de potenciales inversores interesados en la compra de una colocación de un activo rentable.
+      Además, al aumentar la disponibilidad de agentes que potencialmente pueden negociar un título y
+      pudiendo estos comercializarse a menores costos, tiende a aumentarse el volumen de negociación en los
+      diferentes títulos. El beneficio para los corredores de bolsa y para las bolsas responde a que los mayores
+      volúmenes de transacción implican mayores ingresos y, dada la reducción de costos operativos y
+      comerciales mencionados, repercutirá en un aumento de beneficios. Además, se incrementa la capacidad
+      de competir por nuevos emisores e inversión extranjera frente a otras grandes bolsas”16.
+95.   Sostiene que las razones por los cuales esta integración ocurre y, de hecho, es buscada en
+      determinados países, responde justamente a los beneficios que estas estructuras consolidadas
+      aportan al sistema financiero de un país o de una región.
+96.   En esta línea, otro caso relevante a tener en consideración es el de Brasil. En 2007 se llevó a cabo
+      la fusión entre BOVESPA HOLDING S.A. y BM&F S.A. que dio origen a BM&F – BOVESPA
+      S.A. – Bolsa de Valores, Mercadorias e Futuros, considerada la tercer mayor operación de fusión
+      de bolsas de valores del mundo.
+97.   Al respecto, la parte notificante cita un informe publicado en la Bolsa de Comercio de Córdoba
+      en el que se señala que, conforme el criterio de varios analistas del mercado de valores brasilero,
+      “la fusión respondió a un mecanismo de defensa, ya que existía cierta competencia entre las bolsas debido
+      a que ofrecían productos y servicios similares. Además, se planteaba que la fusión traería sinergias y
+
+ 15   “La integración de los mercados bursátiles. Experiencias y reflexiones”. - Elvira María Schamann – public. Revista de
+      la Bolsa de Comercio de Rosario. Link: https://www.bcr.com.ar/sites/default/files/schamann.pdf
+ 16   Delia Ruiz y Claudia Alvarado, “La integración regional de las bolsas y las condiciones de competencia en el
+      mercado de valores”, Investigaciones CeCo (diciembre 2023).
+                                                                                 RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                 Página 14 de 24
+       encontraría a la bolsa mejor preparada para enfrentar en un escenario de consolidación de las bolsas
+       mundiales.”17
+98.    Años más tarde, en 2016, se produjo la concentración entre la sociedad anteriormente
+       mencionada, BM&F BOVESPA S.A. – Bolsa de Valores, Mercadorias e Futuros y CETIP SA –
+       Mercados Organizados, que dio origen a B3 S.A. la cual fue aprobada de manera condicionada
+       por el CADE dado que se identificaron elevadas barreras a la entrada, principalmente en lo que
+       respecta al acceso a la infraestructura de los Servicios Centrales de Depósito (SCD).
+99.    El CADE entendió que este mercado presentaba características de monopolio natural, lo que
+       hacía ineficiente la existencia de otro SCD en el país. Sin embargo, para aprobar la transacción,
+       las empresas se comprometieron a garantizar el acceso de terceros a su infraestructura en
+       condiciones justas, transparentes y no discriminatorias.
+100.   Otro caso destacable es el de Colombia. En 2001, tres bolsas tradicionales (Bogotá, Occidente y
+       Medellín) se integraron para dar origen a la BOLSA DE VALORES DE COLOMBIA (BVC).
+       Según cita la parte notificante: “el diagnóstico daba cuenta que tener tres mercados de poco tamaño
+       significaba continuar rezagados frente a las demás bolsas del continente, con objetivos comunes que no
+       podrían alcanzarse de continuar cada una por su lado”18.
+101.   En tal sentido, un estudio de las consecuencias de la fusión de los mercados bursátiles en
+       Colombia citado por la parte notificante da cuenta sobre los grandes beneficios que esta
+       operatoria trajo para el sistema de dicho país. Dicho estudio destaca que “… la actividad bursátil
+       del mercado accionario colombiano ha crecido en forma dramática en los últimos años. Su medida en valor
+       transado se incrementó en un factor de 3,8 entre 1998 y 2006, mientras que la medida en número de
+       operaciones aumentó en un actor de 4,2 en ese mismo período, recuperando el terreno perdido entre 1998
+       y 2000. Sin duda, uno de los grandes responsables de dicho comportamiento fue el importante mercado
+       alcista que se presentó desde 2002 hasta principios de 2006, lo que atrajo una gran cantidad de nuevos
+       agentes, tanto personas nacionales como extranjeras (Agudelo, 2007). Sin embargo, cuando el análisis se
+       concentra en un período de dos años alrededor de la fusión de las bolsas, se encuentra suficiente evidencia
+       para ver que la fusión está relacionada con un incremento estadísticamente significativo en el número de
+       operaciones en el mercado como un todo y en buena parte de las acciones más activamente transadas. Si
+       bien, no es posible asegurar que dicho comportamiento se debió a la fusión de las bolsas, dicha aseveración
+       es consistente con las implicaciones de la teoría y la evidencia empírica en Euronext, la bolsa que integró
+       tres mercados financieros europeos en septiembre de 2000.”19
+102.   Por otro lado, en los últimos años se han planteado iniciativas para integrar las Bolsas de
+       Santiago de Chile (BCS), Colombia (BVC) y Lima (GBVL). Primero, en el año 2011, con el
+       proyecto del Mercado Integrado Latinoamericano (MILA) cuyo fin era la negociación de títulos de
+       renta variable entre las bolsas antes mencionadas de los tres países y donde también se integró
+       la Bolsa de Valores de México (BVM) en el año 2014. En el año 2024, las bolsas de Chile, Perú y
+       Colombia avanzaron con la materialización del proyecto NUAM EXCHANGE para operar una
+       plataforma bursátil regional que contribuiría a mejorar la eficiencia, liquidez y competitividad
+       en los mercados financieros.
+
+
+
+
+ 17    Ver https://bolsacba.com.ar/buscador/?p=1910
+ 18    Ob. Cit nota 8
+ 19    Diego Alonso Agudelo Rueda. 2009. “Actividad bursátil en los mercados accionarios colombianos. Determinantes y
+       evolución 1997-2007”.
+                                                                              RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                              Página 15 de 24
+103.   Otra de las integraciones de grandes bolsas bursátiles a nivel global, ha sido la fusión NYSE/
+       EURONEXT, en la que se concentraron la empresa propietaria de la bolsa de Wall Street,
+       INTERCONTINENTAL EXCHANGE ("ICE"), con EURONEXT, una sociedad que había
+       surgido a su vez de la integración de las bolsas de París, Ámsterdam y Bruselas. Posteriormente,
+       EURONEXT añadió a la Bolsa de Lisboa y más adelante, al mercado de derivados de Londres
+       (LIFFE).
+104.   Otro de los casos relevantes que involucró entidades europeas y estadounidenses es el de
+       NASDAQ/ OMX, el cual reunió a los mercados de Dinamarca, Estonia, Finlandia, Islandia,
+       Letonia, Lituania, Suecia, Estados Unidos y, recientemente, Dubai.
+105.   Por su parte, otro ejemplo de un grupo bursátil integrado y diversificado es el London Stock
+       Exchange Group (LSEG) que incluye a la bolsa italiana, el proveedor de datos financieros
+       Refinitiv y la cámara de compensación LCH. Esta diversificación buscó crear una plataforma
+       integral para los participantes del mercado, que abarque la negociación, la compensación, la
+       información y la gestión de riesgos.
+106.   En Asia, un hito relevante fue la integración de la Bolsa de Valores de Tokio y la Bolsa de Osaka,
+       proceso que culminó en 2013 con la creación del JAPAN EXCHANGE GROUP (JPX). Esta fusión
+       buscó fortalecer la estructura del mercado financiero japonés mediante la consolidación de sus
+       plataformas de negociación de valores y derivados. En la actualidad, el JPX se destaca como uno
+       de los principales operadores bursátiles a nivel global, desempeñando un papel clave en el
+       desarrollo y la dinámica de los mercados asiáticos.
+107.   Esta fusión representó un punto de inflexión en la historia de los mercados financieros
+       japoneses: su objetivo estratégico fue consolidar operaciones y ofrecer servicios integrados de
+       negociación, compensación y liquidación para diversos productos financieros, con la finalidad
+       de aumentar la eficiencia y la competitividad global en un entorno financiero cada vez más
+       interconectado.
+108.   Cabe destacar, que la autoridad de competencia japonesa encontró que la fusión podría
+       restringir la competencia en los servicios relacionados con la negociación de futuros sobre
+       índices bursátiles. De esta manera, las partes involucradas propusieron remedios relativos a la
+       licencia de TOPIX, centrados en la extensión del horario de negociación de los futuros del
+       referido índice que mide la tendencia general del mercado bursátil y se utiliza como referencia
+       para la inversión en acciones japonesas. Esta propuesta permitió disipar las preocupaciones de
+       la autoridad reguladora, la cual aprobó la operación de manera condicionada.
+109.   En conclusión, a partir de los casos evaluados y lo planteado por la parte notificante,
+       efectivamente se observa que la integración de los mercados es una tendencia tanto a nivel
+       nacional como mundial; es decir, ya sea integrando bolsas dentro de un mismo país, o
+       conectando mercados entre distintos países, con el objetivo común de aumentar la eficiencia,
+       reducir costos, atraer más inversores y facilitar el acceso al financiamiento.
+110.   En tal sentido, América Latina es parte de este proceso. Así, la parte notificante destaca el caso
+       de NUAM EXCHANGE que involucra a Chile, Colombia y Perú como ejemplo de cómo se
+       puede trabajar en conjunto para lograr un mercado más fuerte y competitivo, así como el caso
+       de Brasil que optó por unificar sus bolsas en una sola institución, logrando una plataforma
+       sólida a nivel nacional.
+
+
+
+
+                                                                      RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                      Página 16 de 24
+III.3. Análisis de los efectos económicos de la operación
+
+111.   El mercado de capitales argentino se encuentra altamente concentrado. En el mismo participan
+       cuatro mercados habilitados por la CNV: MTR, MAE, BYMA y MAV.
+112.   A continuación, se presenta la participación del grupo MTR, MAE y empresas competidoras en
+       el mercado de capitales, considerando los ingresos operativos, compuestos principalmente por
+       los aranceles, denominados derechos de registro.
+
+  Tabla 2 | Participaciones en el mercado de negociación de valores negociables y servicios
+       complementarios, en millones de pesos a valores históricos. Período 2022-2024
+               Empresas            2022            %         2023             %           2024             %
+                MTR                4.941       28,9%        10.134           21,4%       23.120           15,4%
+                MAE                6.322       36,9%        14.432           30,4%       35.273           23,5%
+            % conjunta            11.263       65,8%        24.566           51,8%       58.393           38,9%
+                BYMA               4.963       29,0%        19.891           41,9%       82.589           55,0%
+                MAV                 886        5,2%         2.973            6,3%        9.188            6,1%
+          Total nacional          17.112       100%         47.430           100%       150.170           100%
+       HHI pre-operación                   3.067                     3.180                        3.851
+       HHI post- operación                 5.200                     4.481                        4.574
+            Var HHI                        2.134                     1.300                         723
+               Fuente: SCE sobre información aportada por la parte notificante en el presente expediente.
+113.   Por otro lado, si bien la facturación refleja los ingresos generados por cada mercado, el volumen
+       negociado constituye un factor determinante para evaluar la relevancia y el peso de cada
+       participante en el mercado de valores.
+114.   En este sentido, el volumen negociado refleja la cantidad de instrumentos financieros que se
+       transan en cada mercado, por lo tanto, a continuación, también se presenta el volumen
+       negociado como un indicador más preciso y representativo de la participación de mercado de
+       cada actor.
+
+               Tabla 3 | Participaciones general de capitales, en volúmenes operados
+                     (millones de pesos), a nivel nacional. Período 2022–2024.
+                                    Mercado de capitales general
+
+               Empresa           2022 (MM$)            %    2023 (MM$)            %     2024 (MM$)          %
+       MTR                          28.142         12,96%     69.834          6,30%       143.200          4,18%
+       MAE                         123.886         57,05%     301.327         27,19%      770.596         22,48%
+       % conjunta                  152.028         70,01%     371.161         33,49%      913.796         26,65%
+       BYMA                         65.107         29,98%     363.266         32,78%     1.583.482        46,19%
+       MAV                            20           0,01%       2.660          0,24%        17.400          0,51%
+       Total                       217.154         100%      1.108.248         100%      3.428.475         100%
+       HHI pre-operación                   4.322                     1.853                        2.656
+       HHI post-operación                  5.800                     2.196                        2.844
+
+
+                                                                                  RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                  Página 17 de 24
+       Var HHI                               1.479                           343                           188
+           Valores redondeados al millón de pesos más cercano. HHI y variaciones no se expresan en unidades monetarias.
+                Fuente: SCE sobre información aportada por la parte notificante en el presente expediente.
+
+115.   La operación notificada involucra al segundo (MTR) y tercer jugador (MAE) del mercado de
+       capitales, de modo que, como consecuencia de la concentración, la cantidad de competidores
+       pasaría de CUATRO (4) a TRES (3).
+116.   Conforme surge de las tablas anteriores, la participación conjunta de MTR y MAE tiene una
+       tendencia descendente en el período analizado.
+117.   Respecto de la fluctuación en las participaciones de mercado, la parte notificante explica que la
+       salida del default de Argentina en 2020 y la subsecuente normalización del mercado de deuda,
+       mientras que en simultáneo se daban intervenciones estatales, como los programas de "dólar
+       soja" y las políticas cambiarias (incluyendo el crawling peg), redujeron el incentivo de los
+       inversores a tomar cobertura en mercados de futuros, impactando negativamente en los
+       ingresos de MTR y, en menor medida, en los de MAE por los futuros de dólar. Por otra parte,
+       indica que en este período se produce un aumento del peso relativo de la facturación de BYMA,
+       lo cual se explica principalmente por factores de mercado.
+118.   En el año 2023, la significativa ampliación de la brecha cambiaria y el aumento del riesgo país
+       provocaron un crecimiento notable en la negociación de CEDEARS, que representan la renta
+       variable operada en BYMA. Este incremento se dio simultáneamente con una reducción de la
+       negociación en otros mercados.
+119.   Posteriormente, en el año 2024, la parte notificante indica que la renta variable continuó siendo
+       un motor clave del crecimiento, impulsada por la fuerte actividad en acciones argentinas tras el
+       cambio de gobierno. Asimismo, dado que tanto CEDEARS como acciones argentinas tienen
+       comisiones más altas, se amplificó el impacto del aumento en el volumen de negociación sobre
+       la facturación de BYMA.
+120.   A continuación, se presentan las participaciones de mercado en la negociación de contratos de
+       futuros de dólar a nivel nacional para el período 2022- 2024.20
+
+ Tabla 4 | Participaciones de mercado en la negociación de contratos de futuros de dólar, en
+        volúmenes operados (millones de pesos), a nivel nacional. Período 2022–2024
+                     Futuros Financieros DÓLAR (en millones de pesos)
+
+                Empresa              2022 (MM$)             %     2023 (MM$)             %     2024 (MM$)             %
+
+         MTR                             25.276        85,8%          65.020        90,0%         128.409        90,0%
+
+         MAE                              3.196        10,9%          6.585          9,1%         14.001          9,8%
+
+         % conjunta                      28.472        96,7%          71.605        99,2%         142.411        99,8%
+
+         BYMA                              980          3,3%           602           0,8%           286           0,2%
+
+
+
+ 20    La CNV ha aprobado a BYMA (Bolsas y Mercados Argentinos S.A.) la operatoria de un contrato de futuro de
+       dólar, conforme los arts. 21 y 22, Cap. V, Título VI de las Normas de la CNV (t.o. 2013 y mod.). Sin perjuicio de
+       ello, durante el período analizado (2022-2024) no se registra operatoria activa de BYMA en dicho contrato, lo
+       que relativizaría su incidencia competitiva en el corto plazo.
+                                                                                       RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                       Página 18 de 24
+           Total                        29.452       100%         72.208        100%        142.697       100%
+
+           HHI pre-operación            7.494                        8.192                   8.194
+
+           HHI post-operación           9.357                        9.835                   9.960
+
+           Var HHI                      1.863                        1.642                   1.766
+       Valores redondeados al millón de pesos más cercano. HHI y variaciones no se expresan en unidades monetarias.
+            Fuente: SCE sobre la base de información aportada por las partes en el marco del presente expediente.
+
+121.    Tal como surge de la tabla anterior, y aplicando un análisis estándar al presente caso, la
+        operatoria de contratos de futuros de dólar ya se encontraba altamente concentrada previo a la
+        operación de marras ya que el HHI pre- transacción superaba ampliamente los 2.500 puntos,
+        situación que se profundiza en el escenario post operación.
+122.    Al evaluar la variación de HHI, considerando los estándares generales,21 se puede afirmar que
+        la presente operación fortalecería el poder de mercado de forma sustancial de la empresa
+        fusionada, ya que el mercado se encuentra altamente concentrado con incrementos del HHI
+        muy superiores a los 200 puntos, pasando los 1.700 puntos.
+123.    Asimismo, la participación conjunta presupone el fortalecimiento de una porción significativa
+        en la negociación de contratos de futuros de dólar, por lo que corresponde evaluar la
+        probabilidad de ocurrencia de una práctica anticompetitiva por abuso de la posición de
+        dominio.
+124.    Teniendo en cuenta las características cuasi monopólicas en este mercado, cumple un rol esencial
+        la CNV en la regulación de los precios (aranceles) dado que el organismo tiene la facultad de
+        fijar los valores máximos que perciben los mercados, entre otros agentes,22 en concepto de
+        derechos de registro y otros servicios cobrados.23
+125.    La CNV tendría así la facultad para disciplinar cualquier intento de abuso de posición
+        dominante fijando los aranceles máximos que cobran los Mercados.
+126.    Por otro lado, la parte notificante indica que los mercados registrados están facultados para
+        organizar la negociación de valores negociables de diversas características, sin que existan
+        restricciones normativas que impidan la incorporación de nuevos instrumentos a su ámbito
+        operativo.
+127.    En consecuencia, sostiene que, si bien es cierto que los mercados pueden, en función de su
+        estrategia institucional, infraestructura técnica y modelo de negocios, abocarse a determinadas
+        clases de instrumentos —acciones, bonos, derivados, operaciones de financiamiento, etc.— lo
+
+
+
+ 21     Los Lineamientos para fusiones horizontales del Departamento de Justicia y la Comisión Federal del Comercio
+        de Estados Unidos indican que son mercados altamente concentrados aquellos que post-operación presenta un
+        HHI por encima de los 1.800 puntos y una variación del mismo superior a los 100 puntos; o bien cuando el
+        market share post operación es superior al 30% y la variación en el HHI es superior a los 100 puntos. Ver
+        “Horizontal Merger Guidelines” del Departamento de Justicia y de la Federal Trade Commission de Estados Unidos, del
+        18                 de                 diciembre                 2023,                 disponible                en
+        https://www.ftc.gov/system/files/ftc_gov/pdf/2023_merger_guidelines_final_12.18.2023.pdf
+ 22     Incluyendo también cámaras compensadoras, entidades de registro de operaciones de derivados y agentes
+        registrados.
+ 23     Ver Ley de Mercado de capitales N° 26.831, art. 19 inc. x)
+                                                                                  RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                  Página 19 de 24
+           cierto es que ninguno de ellos se encuentra jurídicamente impedido de incorporar a su
+           operatoria productos que actualmente no ofrecen.
+128.       En tal sentido, indica que MAV —competidor potencial— cuenta con la capacidad jurídica y
+           operativa para competir con la entidad combinada en relación con los productos que ofrecen,
+           pudiendo ingresar a dicho segmento mediante el cumplimiento de los requisitos normativos
+           correspondientes.24
+129.       Cabe señalar que si bien no existe un plazo máximo legalmente establecido para la tramitación
+           de este procedimiento, la parte notificante señala que en la práctica los plazos de aprobación
+           pueden oscilar entre 120 y 180 días, dependiendo del tipo de producto involucrado, su
+           complejidad técnica, y el grado de adecuación de la presentación efectuada e incluso al tratarse
+           de instrumentos estandarizados o ya operados en otros mercados autorizados, los plazos
+           pueden verse acotados.
+130.       Por su parte, los plazos de puesta en producción por parte del Mercado una vez obtenida la
+           autorización de la CNV, depende de cuestiones operativas / tecnológicas y/o decisiones
+           comerciales o coyunturales de mercado.
+III.3.1.    Otras consideraciones relevantes
+131.       Cabe señalar que esta operación se inserta en un contexto mundial de integración de los
+           mercados de valores y derivados, tal como se desarrolló en la Sección III.2.4.
+132.       En tal sentido, la parte notificante indica que los mercados de valores modernos son altamente
+           intensivos en el uso de tecnología y, de la fusión propuesta, surgen oportunidades de optimizar
+           desarrollos y herramientas tecnológicas para el mercado en sus fases de negociación (trading),
+           compensación (clearing) y manejo del riesgo (risk management) con la de los intermediarios,
+           administradores de activos (asset managers) y usuarios finales de los mismos, posibilitando el
+           aumento de los volúmenes y la captura de mayor flujo de órdenes.
+III.3.2.    Beneficios de la operación
+133.       La parte notificante sostiene que los mayores beneficios de la operación notificada son, por un
+           lado, el incremento de los beneficios para los agentes que operan en los mercados. Por ejemplo,
+           para aquellos agentes que negocian productos solamente en MTR o MAE accederían a una
+           oferta más amplia de productos del mercado de capitales. Adicionalmente aquellos que ya
+           accedían a ambos mercados, podrían hacerlo en forma más simple, ejecutando sus operaciones,
+           garantizándolas y liquidándolas en forma centralizada, lo cual redundaría en una disminución
+           de costos transaccionales.
+134.       Por otro lado, menciona que la tendencia a la consolidación en un único mercado de capitales
+           conlleva mayores inversiones en tecnología, aspecto fundamental en cuanto a los potenciales
+           beneficios derivados de una mayor disponibilidad de acceso a una oferta más amplia de
+           tecnología y por la estandarización de procesos e interfaces.
+
+
+
+  24       Conforme lo establece el Título VI - Mercados, Capítulo II – Requisitos generales, artículo 30 y ss. de las Normas
+           CNV, todo mercado que pretenda incorporar a la negociación un nuevo tipo de valor negociable deberá someter
+           a aprobación previa de la CNV los reglamentos y/o normas internas aplicables a dicho instrumento, como así
+           también cualquier normativa complementaria que resulte pertinente (ejemplo, reglamento del producto,
+           derecho de registro aplicables, límites a las posiciones abiertas, márgenes requeridos, etc.).
+
+
+                                                                                    RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                                    Página 20 de 24
+135.       Asimismo, al consolidar las actividades comerciales, la presente operación podría generar un
+           entorno más atractivo permitiendo alcanzar un grupo más amplio y diversificado de emisores
+           e inversionistas (incluyendo capitales extranjeros, inversores institucionales y actores locales
+           que actualmente no operan).
+136.       De esta manera, el mercado integrado resultante podría experimentar volúmenes de
+           negociación más elevados posibilitando una mayor liquidez. Este incremento de la liquidez
+           contribuirá a mejorar la cotización de los valores negociables al reducir los márgenes existentes
+           entre su oferta y demanda, disminuyendo así los costos de transacción.
+137.       En función de los beneficios potenciales previamente identificados, las competencias y
+           facultades establecidas por la LMC que contemplan un rol determinante de la CNV como
+           organismo regulador del mercado de capitales, la tendencia mundial de integración de los
+           mercados y los contratos asociativos entre MATBA y MAE que implicaban la actuación conjunta
+           previa, esta SCE entiende que la concentración económica notificada no genera preocupaciones
+           desde el punto de vista de defensa de la competencia.
+138.       No obstante, teniendo en cuenta la tendencia potencial hacia la integración de los mercados en
+           Argentina y la situación cuasi monopólica en la operatoria de contratos de futuros de dólar, esta
+           SCE considera oportuno que la CNV, a la luz de la estructura de mercado resultante de la
+           operación, contemple específicamente la actividad de negociación de instrumentos financieros
+           —en particular, en la operatoria de contratos de futuros de dólar— en el ejercicio de sus
+           facultades de supervisión, regulación, inspección, fiscalización y sanción
+III.3.3.    CNV
+139.       La CNV es un organismo autárquico del Estado Nacional cuya función es la promoción,
+           supervisión y control del mercado de capitales. Fue creada por la Ley de Oferta Pública Ley
+           17.811, y actualmente se rige por el marco normativo conferido por la LMC.
+140.       Su misión primaria está orientada a proteger a las inversoras y a los inversores y crear un marco
+           normativo capaz de contribuir al fomento del desarrollo de un mercado de capitales federal,
+           transparente, inclusivo y sustentable que propenda a canalizar el ahorro hacia la inversión.
+141.       En ese sentido, corresponde al organismo velar por la transparencia de los mercados, la correcta
+           formación de precios en los mismos y la protección y prevención de abusos.
+142.       Asimismo, conforme el marco normativo mencionado, el Organismo busca promover un
+           mercado de capitales equitativo, eficiente y transparente, favorecer la participación de todo tipo
+           de inversores, minimizar el riesgo sistémico, fomentar una sana y libre competencia y generar
+           mecanismos que permitan garantizar la asignación eficaz del ahorro hacia la inversión.
+143.       Conforme surge del artículo 19 de la LMC, la CNV tiene las funciones que se detallan a
+           continuación:
+           a) En forma directa e inmediata, supervisar, regular, inspeccionar, fiscalizar y sancionar
+               a todas las personas humanas y/o jurídicas que, por cualquier causa, motivo o
+               circunstancia, desarrollen actividades relacionadas con la oferta pública de valores
+               negociables, otros instrumentos, operaciones y actividades contempladas en la
+               presente ley y en otras normas aplicables, que por su actuación queden bajo
+               competencia de la CNV. El organismo podrá requerir a los mercados y cámaras
+               compensadoras que ejerzan funciones de supervisión, inspección y fiscalización sobre
+               sus miembros participantes. Dicho requerimiento no implicará una delegación de
+               facultades a los mercados y cámaras compensadoras por parte de la CNV;
+
+                                                                          RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                          Página 21 de 24
+b) Llevar el registro, otorgar, suspender y revocar la autorización de oferta pública de
+     valores negociables y otros instrumentos y operaciones;
+c)   Llevar el registro de todos los sujetos autorizados para ofertar y negociar
+     públicamente valores negociables, y establecer las normas a las que deban ajustarse
+     los mismos y quienes actúen por cuenta de ellos;
+d) Llevar el registro, otorgar, suspender y revocar la autorización para funcionar de los
+     mercados, cámaras compensadoras, los agentes registrados y las demás personas
+     humanas y/o jurídicas que, por sus actividades vinculadas al mercado de capitales, y
+     a criterio de la CNV queden comprendidas bajo su competencia. El registro será
+     público y estará a cargo del mencionado organismo y en él se inscribirán todos los
+     mercados, cámaras compensadoras, agentes y las demás personas humanas y/o
+     jurídicas que, por sus actividades vinculadas al mercado de capitales, y a criterio de
+     la CNV queden comprendidas bajo su competencia;
+e) Aprobar los estatutos, reglamentos y toda otra normativa de carácter general dictada
+     por los mercados y cámaras compensadoras y revisar sus decisiones, de oficio o a
+     petición de parte, en cuanto se tratare de medidas vinculadas a la actividad regulada
+     que prestan o que pudieren afectar su prestación;
+f)   Cumplir las funciones delegadas por la ley 22.169 y sus modificaciones respecto de
+     las personas jurídicas alcanzadas por dicha ley en materia de control societario;
+g) Dictar las reglamentaciones que deberán cumplir las personas humanas y/o jurídicas
+     y las entidades autorizadas en los términos del inciso d), desde su inscripción y hasta
+     la baja del registro respectivo;
+h) Dictar las reglamentaciones que se deberán cumplir para la autorización de los
+     valores negociables, instrumentos y operaciones del mercado de capitales, y hasta su
+     baja del registro, contando con facultades para establecer las disposiciones que fueren
+     necesarias para complementar las que surgen de las diferentes leyes y decretos
+     aplicables a éstos, así como resolver casos no previstos e interpretar las normas allí
+     incluidas dentro del contexto económico imperante, para el desarrollo del mercado
+     de capitales;
+i)   Declarar irregulares e ineficaces, a los efectos administrativos los actos sometidos a su
+     fiscalización cuando sean contrarios a esta ley, a las demás leyes aplicables, a las
+     reglamentaciones dictadas por la CNV, a los estatutos, a las disposiciones dictadas
+     por entidades y aprobadas por el organismo;
+j)   Promover la defensa de los intereses de los inversores;
+k) Establecer normas mínimas de capacitación, acreditación y registro para el personal
+     de los agentes registrados o para personas humanas y/o jurídicas que desempeñen
+     tareas vinculadas con el asesoramiento al público inversor;
+l)   Determinar los requisitos mínimos a los que deberán ajustarse quienes presten
+     servicios de auditoría a las personas sujetas a su supervisión;
+m) Propender al desarrollo y fortalecimiento del mercado de capitales creando o, en su
+     caso, propiciando la creación de productos que se consideren necesarios a ese fin;
+n)    Organizar y administrar archivos y antecedentes relativos a la actividad de la propia
+     CNV o datos obtenidos en el ejercicio de sus funciones para la recuperación de la
+     información relativa a su misión, pudiendo celebrar acuerdos y contratos con
+     organismos nacionales, internacionales y extranjeros a fin de integrarse en redes
+     informativas de tal carácter, para lo que deberá tenerse en cuenta como condición
+                                                              RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                 Página 22 de 24
+            necesaria y efectiva la reciprocidad conforme las previsiones establecidas en los
+            artículos 25 y 26 de la presente ley;
+       o)   Fijar los requerimientos patrimoniales que deberán acreditar las personas humanas
+            y jurídicas sometidas a su fiscalización;
+       p)    Dictar normas complementarias en materia de prevención de lavado de dinero y de
+            la financiación del terrorismo, siguiendo la normativa dictada por la Unidad de
+            Información Financiera, organismo autárquico actuante en el ámbito del Ministerio
+            de Finanzas, aplicable al mercado de capitales y fiscalizar su cumplimiento; ello, sin
+            perjuicio del deber de dar a la citada unidad la debida intervención que le compete
+            en materia sancionatoria y de proporcionar a ésta la colaboración exigida por la ley
+            25.246 y sus modificatorias. La CNV reglamentará la forma en que se difundirán las
+            sanciones que aplique la Unidad de Información Financiera en materia de prevención
+            de lavado de activos y de la financiación del terrorismo, respecto de los sujetos que
+            actúan bajo la órbita de la competencia de dicho organismo;
+       q) Regular la forma en que se efectivizará la información y fiscalización exigidas en la
+            presente ley, pudiendo requerir a los entes sujetos a su jurisdicción la implementación
+            de aquellos mecanismos que estime convenientes para un control más efectivo de las
+            conductas descriptas en la presente ley;
+       r)   Establecer regímenes de información y requisitos para la oferta pública diferenciados;
+       s)   Determinar las condiciones bajo las cuales los agentes registrados, que revisten el
+            carácter de personas jurídicas, podrán estar habilitados para llevar a cabo más de una
+            actividad bajo competencia de la CNV, previa inclusión de las mismas dentro de su
+            objeto social, a los fines de su inscripción en los registros respectivos a cargo del
+            organismo;
+       t)   Fiscalizar el cumplimiento objetivo y subjetivo de las normas legales, estatutarias y
+            reglamentarias en lo referente al ámbito de aplicación de la presente ley;
+       u) Ejercer todas las demás funciones que le otorguen las leyes, decretos y los reglamentos
+            aplicables;
+       v) Fijar los requisitos de idoneidad, integridad moral, probidad y solvencia que deberán
+            cumplir quienes aspiren a obtener autorización de la CNV para actuar como
+            mercados, cámaras compensadoras y agentes registrados así como los integrantes de
+            sus órganos de administración y fiscalización, según corresponda;
+       w) Crear nuevas categorías de agentes registrados y modificar las existentes, así como
+            también eliminar las que sean creadas por su propia normativa;
+       x) Fijar los aranceles máximos que podrán percibir los mercados, cámaras
+            compensadoras, entidades de registro de operaciones de derivados y agentes
+            registrados teniendo en cuenta, entre otros aspectos, la competitividad del mercado
+            de capitales de la región en relación con los aranceles fijados en otros países. Esta
+            facultad se ejercerá en los casos en que —a criterio de la CNV— situaciones especiales
+            así lo requieran;
+       y) Dictar normas tendientes a promover la transparencia e integridad de los mercados
+            de capitales y a evitar situaciones de conflictos de intereses en los mismos; y
+       z) Evaluar y dictar regulaciones tendientes a mitigar situaciones de riesgo sistémico.
+144.   Por lo expuesto, en el cumplimiento de sus funciones, la CNV realiza actividades de regulación,
+       autorización, registro, supervisión, fiscalización, inspección, y aplica sanciones, en el ámbito de
+
+                                                                       RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                       Página 23 de 24
+       su competencia, respecto de todos los sujetos, entidades e instrumentos que intervienen en el
+       mercado de capitales y las personas humanas y/o jurídicas inscriptas en los registros que lleva
+       el organismo.
+145.   Asimismo, tal como se expuso en apartados anteriores, tiene la potestad de establecer los
+       aranceles máximos que pueden cobrar los mercados y demás agentes, considerando, entre otros
+       factores, la competitividad del mercado de capitales de la región en relación a las tarifas
+       aplicadas en otros países.
+146.   En conclusión, la CNV se consolida como un organismo fundamental para la integridad del
+       mercado de capitales, interviniendo de manera directa en la regulación de la competencia, en la
+       protección de los intereses del público inversor y en el funcionamiento adecuado del sistema.
+147.   Las facultades reseñadas —en especial, la de fijar los aranceles máximos que perciben los
+       mercados y la de dictar normas tendientes a promover la transparencia e integridad de los
+       mercados de capitales— adquieren particular relevancia frente a la estructura de mercado
+       resultante de la operación, caracterizada por una situación cuasi monopólica en la operatoria de
+       futuro de dólar. La sola existencia de estas facultades —y la posibilidad de su ejercicio—
+       constituye un factor disuasorio frente a potenciales conductas anticompetitivas de la entidad
+       resultante.
+148.   Por ello, esta SCE estima conveniente que, en el marco de la conclusión del presente dictamen,
+       se recomiende a la CNV que, en el ejercicio de sus facultades, refuerce la supervisión,
+       fiscalización y el monitoreo de la operatoria de futuro de dólar, en el ámbito de los mercados
+       bajo su órbita.
+III.4. Cláusulas de restricciones accesorias a la competencia
+
+149.   Esta SCE no advierte la existencia de cláusulas potencialmente restrictivas de la competencia en
+       la documentación contractual acompañada por la parte notificante.
+
+IV     CONCLUSIONES
+
+150.   Por lo expuesto, esta SECRETARÍA DE CONCENTRACIONES ECONÓMICAS, conforme lo
+       dispuesto por el artículo 31, inc. c), de la Ley 27.442, concluye que la operación de concentración
+       económica notificada no infringe el artículo 8º de la Ley 27.442, al no restringir o distorsionar la
+       competencia, de modo que pueda resultar perjuicio al interés económico general.
+151.   Por ello, aconseja al TRIBUNAL DE DEFENSA DE LA COMPETENCIA autorizar la operación
+       notificada, consistente en la fusión entre MERCADO ABIERTO ELECTRÓNICO S.A. y MATBA
+       ROFEX S.A., en virtud de lo establecido en el artículo 14, inc. a), de la Ley 27.442.
+152.   Asimismo, en los términos del artículo 28, inc. i), de la Ley 27.442, aconseja recomendar a la
+       COMISIÓN NACIONAL DE VALORES que, en su carácter de regulador sectorial del mercado
+       de valores en la República Argentina, y a la luz de la estructura de mercado resultante de la
+       operación, arbitre las medidas necesarias para reforzar la supervisión, fiscalización y el
+       monitoreo de la operatoria de futuros de dólar, en el ámbito de los mercados bajo su órbita.
+153.   Elévese el presente Dictamen al TRIBUNAL DE DEFENSA DE LA COMPETENCIA, a sus
+       efectos.
+
+
+
+
+                                                                       RE-2026-105036733-APN-SCE#ANC
+
+
+                                                                       Página 24 de 24
+                                                    República Argentina - Poder Ejecutivo Nacional
+                                                            Año de la Grandeza Argentina
+
+                                                             Hoja Adicional de Firmas
+                                                                Dictamen Técnico
+
+Número: RE-2026-105036733-APN-SCE#ANC
+
+                                                                                                      CIUDAD DE BUENOS AIRES
+                                                                                                     Miércoles 28 de Octubre de 2026
+
+Referencia: Conc. 2015 - Dictamen SCE [aprueba]
+
+
+El documento fue importado por el sistema GEDO con un total de 24 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2026.10.28 15:47:20 -03:00
+
+
+Germán Augusto Zamorano
+Secretario
+Secretaría de Concentraciones Económicas
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                       Digitally signed by GESTION DOCUMENTAL
+                                                                                                       ELECTRONICA - GDE
+                                                                                                       Date: 2026.10.28 15:47:21 -03:00
+

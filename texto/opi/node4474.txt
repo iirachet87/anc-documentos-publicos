@@ -1,0 +1,1138 @@
+# (OPI 394) LATCEM LLC, S/ OPINION CONSULTIVA ART. 10º DE LA LEY 27.442
+# Tipo: opi | Dictamen: 67087882 | Resolución: 51 | Fecha: 2026-08-24
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/Opi394.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                              República Argentina - Poder Ejecutivo Nacional
+                                       Año de la Grandeza Argentina
+
+                                         Resolución firma conjunta
+
+Número: RESFC-2026-51-APN-TDC#ANC
+
+                                                                              CIUDAD DE BUENOS AIRES
+                                                                                 Lunes 24 de Agosto de 2026
+
+Referencia: OPI 394 | Resolución TDC | Art. 10, primer párrafo, Ley 27.442
+
+
+
+VISTO:
+
+El expediente EX-2026-34211122- -APN-DR#CNDC, caratulado: “LATCEM LLC, S/ OPINIÓN CONSULTIVA
+ART. 10º DE LA LEY 27.442” (OPI 394).
+
+La presentación del 7 de abril de 2026, mediante la cual LATCEM LLC solicitó opinión consultiva en los
+términos del artículo 10 de la Ley 27.442 respecto de la adquisición del 38,73% del capital de INTERCEMENT
+PARTICIPAÇÕES S.A.
+
+El Dictamen de la SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (RE-2026-67087882-APN-
+SCE#ANC), del 8 de julio de 2026, elevado a este Tribunal en los términos del artículo 31, inc. a), de la Ley
+27.442.
+
+La presentación titulada «Formulan Consideraciones» de LATCEM LLC (RE-2026-67443363-APN-DTD#JGM),
+del 10 de julio de 2026.
+
+La Disposición TDC 23/2026 (DISFC-2026-23-APN-TDC#ANC), del 17 de julio de 2026, mediante la cual este
+Tribunal suspendió por diez (10) días hábiles administrativos el plazo para emitir la opinión consultiva.
+
+La Disposición TDC 24/2026 (DISFC-2026-24-APN-TDC#ANC), del 31 de julio de 2026, mediante la cual este
+Tribunal amplió ese plazo por quince (15) días hábiles administrativos adicionales.
+
+Las «Normas de Procedimiento Aplicables a las Solicitudes de Opiniones Consultivas», aprobadas por
+Resolución (ex) SCT 26/2006.
+
+Lo dispuesto en los artículos 7º, 9º, 10, primer párrafo, y 28, inc. r), de la Ley 27.442 y en el Decreto PEN
+480/2018.
+
+Y CONSIDERANDO:
+I. La operación sujeta a consulta y las partes intervinientes
+
+LATCEM LLC (“LATCEM”) es una sociedad constituida en Delaware, Estados Unidos, como vehículo de
+inversión en el proceso de recuperación judicial de INTERCEMENT PARTICIPAÇÕES S.A. (“ICP”) que
+tramita ante el Juzgado de Quiebras y Recuperaciones Judiciales de San Pablo, República Federativa de Brasil.
+
+Sus accionistas co-controlantes son LAGO ESCONDIDO HOLDINGS Ltd., titular del 50%, y un pool de
+inversores liderado por Marcos Marcelo MINDLIN (“MMM”), quien ocupa los cargos de manager y presidente
+de LATCEM.
+
+ICP es una compañía brasileña con actividad en el sector cementero y operaciones internacionales. En la
+Argentina es accionista controlante indirecto de LOMA NEGRA COMPAÑÍA INDUSTRIAL ARGENTINA
+S.A. (“LOMA”), de la que posee aproximadamente el 52,14% del capital.
+
+LOMA es una empresa líder en la producción y comercialización de cemento en el país; sus acciones y American
+Depositary Shares cotizan en BYMA y en la Bolsa de Nueva York, y controla a COFESUR S.A.U., FERROSUR
+ROCA S.A. y RECYCOMB S.A.U.
+
+Con anterioridad a esta operación, ICP atravesó un período de dificultades financieras que, según surge del
+«Plan», obedecieron a cambios en el escenario macroeconómico y sectorial que comprometieron la estructura de
+capital que había construido mediante endeudamiento en los mercados financiero y de capitales, tanto en Brasil
+como en el exterior. A mediados de 2023 inició la renegociación de ese pasivo con sus acreedores, y en julio de
+2024 una serie de procedimientos de insolvencia en distintas jurisdicciones desembocó en el Proceso de
+Recuperación Judicial ante la justicia brasileña.
+
+El 10 de diciembre de 2025, el juzgado brasileño homologó un plan de recuperación judicial (el «Plan»), que
+contempló la potencial venta de las acciones de LOMA y el ingreso de un grupo de acreedores como titulares de
+acciones de ICP. El «Plan» previó el canje de créditos de causa anterior por dos clases de instrumentos:
+participaciones accionarias de ICP y nuevos títulos de deuda, con y sin recurso contra el emisor, algunos de los
+cuales podrían convertirse en acciones en determinados supuestos. El cierre de la capitalización de deuda ocurrió
+el 6 de abril de 2026.
+
+Como consecuencia, LATCEM recibió en dación en pago de sus créditos acciones representativas del 38,73% del
+capital de ICP. El resto quedó distribuido entre REDWOOD CAPITAL MANAGEMENT (“REDWOOD”), con
+el 26,75%; MONEDA ASSET MANAGEMENT (“MONEDA”), con el 23,98%; CIGNA HEALTH AND LIFE
+INSURANCE COMPANY, con el 4,91%; y otros acreedores, con el 5,64%. Ninguno de esos accionistas tiene
+relación con LATCEM (¶14).
+
+II. El Dictamen de la Secretaría de Concentraciones Económicas
+
+El Dictamen de la SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (SCE), emitido el 8 de julio de
+2026 en los términos del artículo 31, inc. a), de la Ley 27.442, opinó que la operación traída a consulta se
+encuentra sujeta a la obligación de notificación establecida en el artículo 9º de esa ley (¶63).
+
+El Dictamen reseña en detalle el planteo de la parte consultante. LATCEM había sostenido que su participación
+del 38,73% es de carácter no controlante, en tanto no le otorga los votos necesarios para formar la voluntad social
+en asambleas ordinarias ni extraordinarias, ni para elegir o revocar la mayoría de los directores de ICP o de sus
+subsidiarias (¶15). Informó que no existe acuerdo de accionistas y que no cuenta con derechos de veto
+contractuales, derechos de designación de directores ni prerrogativas estatutarias diferenciadas (¶18–¶19).
+
+Explicó que el «Plan» previó un «Comité Especial de Acreedores Financieros» integrado por tres miembros
+—LATCEM, MONEDA y REDWOOD—, cuyas resoluciones requieren el voto afirmativo de al menos dos de
+ellos, y entre cuyas funciones están nominar a los miembros del Directorio Inicial de ICP y designar al CEO, sin
+que ningún miembro pueda imponer esas designaciones por sí solo (¶20).
+
+Señaló que el Directorio Inicial de ICP se compone de siete miembros titulares con sus suplentes, con mandato
+unificado de un año, y decide por mayoría de los presentes (¶21).
+
+Sobre las mayorías agravadas, LATCEM detalló que el estatuto de ICP reserva ciertas materias ordinarias al voto
+de dos tercios de las acciones ordinarias y ciertas materias extraordinarias al voto del 75% (¶22).
+
+Sostuvo que unas y otras son de naturaleza defensiva y protectiva de la inversión, y que ninguna refiere a la
+estrategia competitiva (¶23). Reconoció que su participación le permite impedir la aprobación de esas materias,
+dado que sin su voto el máximo alcanzable es el 61,27%, pero entendió que la capacidad de bloqueo sobre
+materias protectivas no configura influencia sustancial (¶25).
+
+Analizó además las combinaciones posibles de accionistas y concluyó que ninguna de dos accionistas principales
+alcanza los dos tercios, y que las materias extraordinarias exigen la concurrencia de los tres bloques principales
+(¶24).
+
+Afirmó que las decisiones de relevancia competitiva —presupuesto anual, designación y remoción de ejecutivos,
+y estrategia comercial y de precios— las adopta el Directorio por mayoría simple, sin intervención de la asamblea
+y sin veto ni conformidad de accionista alguno (¶26–¶27).
+
+La SCE no opuso a esos extremos una versión distinta de los hechos. Su conclusión se apoyó en el principio de
+realidad económica y en una circunstancia posterior al cierre: que MMM, director y presidente de LATCEM,
+pasó a integrar el Directorio Inicial de ICP y fue designado presidente del directorio de LOMA, conforme la
+nominación del «Comité Especial de Acreedores Financieros», del que LATCEM forma parte (¶44–¶45).
+
+Para fundar la relevancia competitiva de esa circunstancia, el Dictamen invocó el punto 37 de la Opinión
+Consultiva 124, según el cual el poder de participar en las decisiones relativas a la estructura del personal
+directivo confiere a su titular “... el poder de ejercer una influencia decisiva sobre la política comercial de una
+empresa...”, y el documento de trabajo de la ex COMISIÓN NACIONAL DE DEFENSA DE LA
+COMPETENCIA (ex CNDC) sobre el concepto de control, en cuanto admite que una persona puede tener
+influencia sustancial sin llegar a configurar el control (¶46–¶47).
+
+Sostuvo que la facultad de designación en cargos directivos es un factor clave para determinar la existencia de
+influencia, y que si bien la influencia sustancial ha sido analizada desde la perspectiva de quién tiene el poder de
+nombrar, la posición de quien ejerce como administrador o encargado del gerenciamiento constituye un vínculo
+directo de gestión que otorga relevancia competitiva (¶48–¶49).
+
+El Dictamen examinó luego las actas del directorio de LOMA del 6 y del 23 de abril de 2026. De ellas surge que
+MMM presidió ambas reuniones y que en ellas se resolvieron la aceptación y distribución de cargos del
+Directorio, la integración del Comité de Auditoría con fijación del número de sus miembros, y la designación del
+experto financiero (¶50–¶54). La SCE destacó que las propuestas del presidente fueron receptadas en su totalidad
+y aprobadas por unanimidad, y que ello denota —a criterio de SCE— un alcance mayor que el de un simple
+accionista inversor minoritario (¶55–¶57, ¶59).
+
+Ponderó además que la conducción del proceso de una eventual enajenación de la participación controlante de
+ICP en LOMA, hasta el 30 de septiembre de 2028, estaría a cargo del Directorio Inicial de ICP, y que LATCEM
+cuenta bajo el «Plan» con un derecho de primera oferta, circunstancia que a su juicio evidencia una mejor
+posición en una eventual adquisición (¶58). Dejó constancia, por último, de que el mandato como presidente de
+LOMA es de un año y de que su análisis se limita a los hechos verificados a la fecha de emisión del Dictamen
+(¶60).
+
+Concluyó que la operación constituye un acto que en los hechos otorga a la parte consultante influencia sustancial
+en la adopción de decisiones de administración sobre LOMA, encuadra en el supuesto del artículo 7º, inc. c), de la
+Ley 27.442 y, en consecuencia, se encuentra sujeta a la obligación de notificación del artículo 9º (¶62).
+
+III. La presentación de LATCEM posterior a la emisión del Dictamen de la SCE
+
+La parte consultante tomó conocimiento del Dictamen a través de la plataforma de Trámites a Distancia (TAD),
+que permite a quien reviste carácter de parte en un expediente electrónico visualizar y acceder al contenido de la
+totalidad de los documentos agregados y vinculados a él, sin haber sido previa y formalmente notificada de esos
+actos. Entonces, y de manera anticipada a la notificación formal, LATCEM formuló las consideraciones que se
+reseñan a continuación.
+
+Mediante el escrito titulado «Formulan Consideraciones», del 10 de julio de 2026, LATCEM solicitó a este
+Tribunal que declare que la operación no constituye una concentración económica en los términos del artículo 7º
+de la Ley 27.442 y, por lo tanto, no está sujeta a la obligación de notificación.
+
+La parte consultante sostuvo que el Dictamen no objeta ni controvierte los hechos informados ni las
+argumentaciones desarrolladas durante la instrucción respecto de los aspectos que, conforme la práctica de esta
+Autoridad, determinan la existencia o inexistencia de control o de influencia sustancial, y enumeró los extremos
+que a su entender quedaron fuera de discusión.
+
+Agregó un dato adicional sobre la composición del directorio de LOMA: de sus siete directores titulares, dos
+fueron designados a instancia del miembro del «Comité Especial de Acreedores Financieros» correspondiente a
+LATCEM, dos a instancia de REDWOOD y dos a instancia de MONEDA, permaneciendo el restante en
+continuidad de la gestión anterior. Sobre esa base planteó que la cuestión sometida al Tribunal es única y de puro
+derecho.
+
+En cuanto al régimen legal de la presidencia, LATCEM sostuvo que la administración de la sociedad anónima
+corresponde al directorio como órgano colegiado, que forma su voluntad por deliberación y mayoría (artículo 255
+de la Ley 19.550 de Sociedades Comerciales), y que el presidente representa a la sociedad y ejecuta lo que el
+órgano resuelve (artículo 268), mientras que la gestión operativa corresponde a los gerentes (artículo 270).
+
+Invocó doctrina y jurisprudencia comercial conforme a las cuales el presidente del directorio, individualmente
+considerado, “... no es órgano de administración, sino exclusivamente de representación...”.
+
+Señaló que el estatuto de LOMA confirma el carácter institucional del cargo, al prever que el Directorio
+distribuya los cargos en su primera reunión posterior a la asamblea y que el Vicepresidente reemplace al
+Presidente en caso de ausencia, impedimento o excusación.
+Afirmó que ni en ICP ni en LOMA el presidente del directorio ejerce función ejecutiva, y que el gerente general y
+los demás ejecutivos principales de LOMA ocupan sus cargos desde antes de la reestructuración de los pasivos de
+ICP. Aclaró, además, que el término manager en una limited liability company (LLC) de Delaware designa al
+integrante del órgano de administración y no a un gerente ejecutivo.
+
+Respecto de las actas relevadas por el Dictamen, sostuvo que reflejan el funcionamiento normal de un órgano
+colegiado, que los actos allí resueltos son de cumplimiento reglado de las Normas de la Comisión Nacional de
+Valores (CNV), de la Securities and Exchange Commission (SEC), de la Bolsa de Nueva York y de la Ley
+Sarbanes-Oxley, y que la unanimidad evidencia el consenso de los representantes de todos los accionistas y no la
+subordinación a uno de ellos. LOMA se encuentra sometida a la jurisdicción de esas normas en virtud de la
+cotización de sus American Depositary Shares (ADS) en esa plaza.
+
+Sobre el punto 37 de Ente Provincial Regulador Eléctrico de Mendoza (OPI 124), planteó que ese pasaje se
+inscribe en el análisis de los derechos de veto que pueden configurar control conjunto y alude a la titularidad de
+un derecho de voto o veto sobre la decisión de nombramiento, no a la situación de quien resulta designado.
+
+Agregó que la presidencia no integra el conjunto de derechos que la operación le confirió, que es lo que el
+artículo 7º, inc. c), somete a examen, y que la designación fue un acto de órganos sociales posterior al cierre, con
+mandato de un año y revocable por el mismo órgano que lo confirió.
+
+En cuanto a la práctica de la ex CNDC y de esta Autoridad, sostuvo que la influencia sustancial se ha
+determinado siempre en función de los votos, vetos y demás derechos que la operación otorga sobre las
+decisiones competitivamente sensibles, y citó, entre otros, Grupo Clarín/GS Capital Partners (OPI 9), Grupo
+Clarín/Vistone (OPI 108), American Airlines (OPI 350), Dell/Silver Lake (OPI 239), y Pan American
+Energy/YPF (OPI 377).
+
+Afirmó que no existe un solo precedente en el que la influencia sustancial se haya fundado en la circunstancia de
+que una persona ocupe un cargo en el órgano de administración de la empresa objeto, y que en los casos en que sí
+se la encontró en participaciones minoritarias el fundamento fue invariablemente la titularidad de un derecho, con
+cita de Tiptop Energy (Conc. 683), de Oleoductos del Valle (Conc. 1666) y Nova/Gasco (OPI 251).
+
+Sobre el derecho de «primera oferta», señaló que no confiere injerencia sobre las decisiones competitivas ni
+sobre la conducción del proceso de venta, que su ejercicio le impide votar en contra de ofertas competidoras en
+efectivo, y que se trata de un mecanismo que restringe al oferente antes que de uno que le otorgue poder.
+
+Formuló, por último, consideraciones sobre la previsibilidad del régimen de control de concentraciones. Advirtió
+que si la sola asunción del cargo de presidente configurara la adquisición de influencia sustancial, cada
+distribución anual de cargos en el directorio de una sociedad cuyos accionistas superen los umbrales del artículo
+9º podría constituir una concentración notificable, con la consiguiente exposición al régimen sancionatorio del
+artículo 55, sin base normativa ni criterio uniforme que permita anticiparlo.
+
+IV. Análisis y conclusiones del Tribunal
+
+IV.1. Aclaración preliminar
+
+La Ley 27.442, en su Capítulo IV, crea la AUTORIDAD NACIONAL DE LA COMPETENCIA (ANC),
+organismo descentralizado y autárquico en el ámbito del Poder Ejecutivo nacional. Dentro de ella funcionan tres
+órganos: este Tribunal, la SCE y la Secretaría de Instrucción de Conductas Anticompetitivas. El Tribunal es
+colegiado (artículo 28); la SCE y la Secretaría de Instrucción de Conductas Anticompetitivas son unipersonales
+(artículos 30 y 31 de la Ley 27.442).
+
+La Ley 27.442 reparte funciones diferenciadas en materia de opiniones consultivas. A la SCE le corresponde
+recibir, tramitar e instruir las solicitudes y opinar sobre la eventual procedencia de la notificación, conforme el
+artículo 31, inc. a), de esa ley. A este Tribunal le corresponde emitir la opinión consultiva, conforme los artículos
+10, primer párrafo, y 28, inc. r), de esa ley.
+
+La autonomía técnica de la SCE procura que su opinión se forme con independencia. Pero no vincula al Tribunal,
+que debe apreciar el análisis efectuado y formar su propia convicción, sea para coincidir con él o para apartarse de
+él. Este Tribunal se aparta, por las razones que siguen, de la conclusión del Dictamen del 8 de julio de 2026.
+
+Esta opinión consultiva reconoce como único sustento fáctico las circunstancias relatadas en las presentaciones de
+la consultante y la documentación agregada durante la instrucción. Cualquier omisión o variación que implique
+una modificación de las condiciones consideradas tornará inaplicables los conceptos aquí vertidos.
+
+IV.2. La cuestión sometida al Tribunal
+
+El Dictamen de la SCE expone en detalle el análisis de gobernanza de la parte consultante sin controvertirlo con
+una versión distinta de los hechos. No concede esos extremos en términos expresos, pero tampoco los discute:
+funda su conclusión en que, conforme el principio de realidad económica y “... en los hechos...”, la operación
+otorgó influencia sustancial.
+
+Ninguno de ellos aparece, sin embargo, controvertido, y este Tribunal los tiene por acreditados: que la
+participación del 38,73% no otorga a LATCEM los votos para formar la voluntad social ni para elegir o revocar la
+mayoría de los directores; que no existe acuerdo de accionistas; que LATCEM no cuenta con derechos de veto
+contractuales, derechos individuales de designación de directores ni prerrogativas estatutarias diferenciadas; que
+ninguna combinación de dos accionistas principales alcanza los dos tercios exigidos para las materias reservadas
+ordinarias; y que las decisiones de relevancia competitiva las adopta el Directorio por mayoría simple, sin veto ni
+conformidad de accionista alguno. Esos extremos descartan el control, exclusivo o conjunto, de LATCEM sobre
+ICP y, en consecuencia, sobre LOMA.
+
+La conclusión del Dictamen reposa entonces sobre una circunstancia posterior al cierre de la operación: que
+MMM fue designado presidente del Directorio Inicial de ICP y presidente del directorio de LOMA. La
+designación en LOMA consta en las actas 2654 y 2655, del 6 y del 23 de abril de 2026; la designación en ICP fue
+informada por LATCEM el 20 de abril de 2026 (RE-2026-39472279-APN-DTD#JGM). El Dictamen invoca
+además, como refuerzo de esa posición, el derecho de primera oferta que el «Plan» reconoce a LATCEM para una
+eventual enajenación de la participación de ICP en LOMA (¶58).
+
+La cuestión que este Tribunal debe resolver es de puro derecho: si el conjunto de circunstancias de la operación
+—entre ellas, que una persona ocupe la presidencia de un órgano de administración colegiado— permite inferir la
+existencia de influencia sustancial en los términos del artículo 7º, inc. c), de la Ley 27.442.
+
+IV.3. El estándar de influencia sustancial
+
+El artículo 7º, inc. c), de la Ley 27.442 define como concentración económica la adquisición de derechos sobre
+acciones o participaciones de capital “... cuando tal adquisición otorgue al adquirente el control de, o la
+influencia sustancial sobre sí misma”.
+Conforme los antecedentes de la ex CNDC, «control» e «influencia sustancial» no son conceptos equivalentes. La
+ex CNDC los distinguió por primera vez en Telefónica de España, Olimpia y otros (DP 29): son “... dos ideas
+distintas; y el sentido que corresponde otorgarles a ambos términos procede de su intensidad, o si se quiere de su
+relación género – especie... El control es la noción básica (y máxima)...: la influencia sustancial podrá
+eventualmente lograr intensidad suficiente para transformarse en una influencia ‘controlante’ o ‘de control’...”.
+
+Que la influencia sustancial sea un grado menor de intensidad que el control no la convierte en una categoría
+residual que capture toda forma de gravitación sobre una empresa. Es un umbral, y debe ser exigente. Y esto
+porque la obligación de notificar es una carga cuyo incumplimiento se sanciona, de modo que su presupuesto
+tiene que poder verificarse con certeza suficiente a partir de circunstancias objetivas, y no depender de una
+apreciación difusa.
+
+El documento de trabajo de la ex CNDC sobre el concepto de control formula el estándar así: una persona goza de
+influencia sustancial cuando “... aun cuando se puede conjeturar un escenario donde ella no puede adoptar las
+decisiones competitivamente sensibles por sí sola, tal escenario es altamente improbable y las circunstancias
+hacen suponer que, salvo en casos excepcionales, su adhesión o falta de oposición a un determinado curso de
+acción será necesaria para adoptarlas”.
+
+Esa formulación describe dos situaciones, y en ninguna de las dos exige certeza absoluta: alcanza con que el
+escenario contrario sea altamente improbable. La primera es aquella en que, salvo en casos excepcionales, la
+conformidad de la persona examinada resultará necesaria para determinar la política competitiva de la empresa.
+La segunda es aquella en que esa persona puede reunir con razonable facilidad la mayoría que la determina,
+porque las combinaciones que permitirían decidir sin ella son remotas o exigen la coordinación de todos los
+demás participantes. En los dos casos, la empresa no puede, en los hechos, definir su política competitiva sin
+contar con esa persona.
+
+El umbral se satisface cuando el conjunto de circunstancias de la operación permite inducir con certeza suficiente
+que se verifica una u otra situación. No alcanza con que se verifique alguna forma difusa de presencia o de
+gravitación sobre la empresa examinada. Tampoco es necesario probar que ejerza efectivamente esa posición:
+basta con que las circunstancias, tomadas en conjunto, la acrediten.
+
+La segunda situación es la que se verificó en SoftBank/WeWork (OPI 335). Allí el adquirente había alcanzado la
+mayoría absoluta de las acciones —aproximadamente el 51%— con derechos de voto limitados al 49,99%,
+designaba la mitad del directorio, carecía de voto de desempate y no era titular de derecho de veto alguno. La ex
+CNDC concluyó de todos modos que había influencia sustancial, por la concurrencia de cuatro circunstancias: la
+mayoría accionaria; la atomización del resto del capital, donde ninguna participación superaba el 15%, de modo
+que oponerse al adquirente “... demandaría la combinación de todos los demás accionistas...”; su posición de
+acreedor financiero principal de la empresa adquirida, sin par en magnitud, con asistencia proyectada a futuro; y
+su experiencia en la gestión de unidades empresariales. Lo decisivo no fue ninguna de ellas por separado, sino
+que juntas volvían prácticamente inviable bloquearlo.
+
+Extender la influencia sustancial a toda forma de presencia o gravitación en los órganos sociales le quitaría al
+artículo 7º, inc. c), un límite determinable. Cualquier accionista relevante de cualquier empresa quedaría
+alcanzado, y la obligación de notificar dejaría de depender de hechos verificables que permitan inducir, con
+certeza suficiente, la existencia de influencia sustancial, para depender de una apreciación difusa.
+
+IV.4. La presidencia no integra los derechos que la adquisición otorgó a LATCEM
+El artículo 7º, inc. c), de la Ley 27.442 exige que sea la adquisición la que otorgue al adquirente el control o la
+influencia sustancial. El examen recae sobre el conjunto de derechos que la operación transfiere, no sobre
+cualquier circunstancia sobreviniente que afecte a la empresa objeto.
+
+La operación consultada no asignó a LATCEM derecho alguno sobre la presidencia de los directorios de ICP o de
+LOMA. El marco de gobernanza resultante del «Plan», descripto en el Dictamen y no controvertido, no le
+confirió a LATCEM derechos individuales de designación de directores, de veto contractual ni prerrogativas
+estatutarias diferenciadas.
+
+La designación de MMM fue un acto de órganos sociales posterior al cierre, que requirió la concurrencia de
+voluntades ajenas a LATCEM. Su nominación al Directorio Inicial de ICP exigió el voto afirmativo de al menos
+dos de los tres miembros del «Comité Especial de Acreedores Financieros», de modo que ningún miembro puede
+imponerla por sí solo. La distribución de cargos en el directorio de LOMA la resolvió el propio Directorio por
+unanimidad, conforme el artículo 11 de su estatuto.
+
+El mandato es de un año y revocable por el mismo órgano que lo confirió. El estatuto de LOMA refuerza el
+carácter institucional del cargo: prevé que el Vicepresidente reemplace al Presidente en caso de ausencia,
+impedimento o excusación, temporarias o definitivas, y que la representación legal corresponda a cualquiera de
+los dos en ejercicio de la presidencia. Un cargo que el órgano colegiado redistribuye cada ejercicio, y cuya
+función representativa el propio estatuto declara sustituible, no es un derecho del adquirente.
+
+Este Tribunal no extrae de lo anterior una regla general sobre la duración de los mandatos de directorio, que la
+Ley 19.550 hace en todos los casos temporarios y renovables. Lo relevante no es que el cargo sea revocable, sino
+quién puede revocarlo: la permanencia de la posición de MMM depende de la voluntad de órganos donde
+LATCEM no reúne mayoría.
+
+IV.5. El directorio es un órgano colegiado y la presidencia no confiere poder decisorio propio
+
+El control en defensa de la competencia es un concepto autónomo, gobernado por el principio de realidad
+económica. Ente Provincial Regulador Eléctrico de Mendoza (OPI 124) es explícito en que para determinar la
+existencia de una relación de control “... no corresponde atenerse a los criterios...” de la ley de sociedades. Este
+Tribunal no resuelve, entonces, por aplicación del derecho societario.
+
+La Ley 19.550 importa aquí por una razón distinta. El Dictamen funda su conclusión en una premisa sobre qué
+hace un presidente de directorio, y esa premisa es verificable: la administración corresponde al directorio como
+órgano colegiado (artículo 255), el presidente convoca y preside las reuniones, ejecuta lo que el órgano resuelve y
+representa a la sociedad frente a terceros (artículo 268), y la gestión operativa corresponde a los gerentes (artículo
+270). Fuera de esas funciones, el presidente es un director más y su voto vale lo mismo que el de cualquier otro.
+
+La premisa del Dictamen es que el presidente sería el “... administrador o encargado del gerenciamiento...”, que
+“... el presidente y el personal directivo son quienes ejecutan las estrategias comerciales...” y que le competen
+“... la planificación y ejecución de sus fines comerciales...”.
+
+Esa premisa tampoco se verifica en los hechos del caso. El directorio y la alta dirección son órganos distintos, y la
+distinción es particularmente relevante en una sociedad con oferta pública, donde las normas de gobierno
+corporativo separan la función de supervisión que ejerce el directorio de la función ejecutiva que ejerce la alta
+dirección. Ni en ICP ni en LOMA el presidente del directorio integra la alta dirección ni ejerce función ejecutiva.
+El gerente general de LOMA y los demás ejecutivos principales —que sí son la alta dirección— ocupan sus
+cargos desde antes de la reestructuración de los pasivos de ICP, no fueron propuestos por ningún accionista actual
+y su continuidad fue ratificada por el Directorio. En ICP, la designación inicial de los ejecutivos correspondió al
+«Comité Especial de Acreedores Financieros» por el voto de al menos dos de sus tres miembros.
+
+El Dictamen asimila los términos “... Presidente, Director o Manager...” como expresiones de una misma
+función de gerenciamiento. En una limited liability company de Delaware como LATCEM, el manager integra el
+órgano de administración —el Board of Managers— y equivale funcionalmente al director, no al gerente
+ejecutivo.
+
+La conclusión sería distinta si la presidencia del directorio coincidiera en la misma persona con el máximo cargo
+ejecutivo de la sociedad. Este Tribunal no necesita pronunciarse sobre esa hipótesis, porque no es la del caso.
+
+IV.6. La posición de LATCEM en el capital y en los órganos de administración
+
+El Directorio de LOMA se compone de siete directores titulares. Dos fueron designados a instancia del miembro
+del «Comité Especial de Acreedores Financieros» correspondiente a LATCEM, dos a instancia de REDWOOD y
+dos a instancia de MONEDA; el restante permaneció en continuidad de la gestión anterior. LATCEM cuenta con
+dos de siete voluntades en el órgano que adopta las decisiones competitivamente sensibles.
+
+El Directorio Inicial de ICP se compone también de siete miembros titulares con sus suplentes, con mandato
+unificado de un año, y decide por mayoría de los miembros presentes. Sus integrantes fueron nominados por el
+«Comité Especial de Acreedores Financieros» con el voto de al menos dos de sus tres miembros. En ese comité
+LATCEM es uno de tres, y REDWOOD y MONEDA pueden resolver sin ella.
+
+La estructura accionaria conduce al mismo resultado. Frente al 38,73% de LATCEM se alzan dos bloques de
+magnitud comparable —REDWOOD, con el 26,75%, y MONEDA, con el 23,98%— que, sumados, alcanzan el
+50,73% y forman la mayoría absoluta sin ella. Ninguna combinación de dos accionistas principales llega a los dos
+tercios exigidos para las materias reservadas ordinarias, y las extraordinarias requieren la concurrencia de los tres
+bloques.
+
+En Ente Provincial Regulador Eléctrico de Mendoza (OPI 124) se describe este escenario al tratar los supuestos
+en que no median derechos de veto ni pactos de voto: “... [e]n caso de que no existan intereses compartidos..., la
+probable variabilidad de las alianzas entre accionistas minoritarios descarta la existencia de control en común.
+Dado que no existe una mayoría estable en el procedimiento de toma de decisiones, sino que esta se forma en
+cada ocasión concreta a partir de las varias combinaciones posibles entre accionistas minoritarios...”.
+
+Vale remarcar que ese pasaje descarta el control conjunto entre minoritarios y no la influencia sustancial de uno
+solo, y por eso este Tribunal lo invoca por su descripción de la estructura de decisión y no como fundamento
+autónomo: lo que interesa es que en ICP la mayoría se forma en cada ocasión concreta, y que existe al menos una
+combinación —REDWOOD con MONEDA— que la forma sin LATCEM.
+
+LATCEM sí tiene capacidad de bloqueo sobre dos materias sujetas a mayoría agravada: la modificación de la
+composición de los órganos de administración o de los mecanismos de elección del Directorio, al 75%, y las
+inversiones fuera del giro principal de negocios, a dos tercios.
+
+Junto con las restantes materias agravadas —enajenaciones y adquisiciones por encima de ciertos montos,
+acuerdos sobre contingencias, liquidación o disolución y modificación del estatuto para reducir mayorías—, son
+cláusulas de protección típicas del inversor minoritario. Preservan el equilibrio de gobierno pactado, sin permitir a
+LATCEM designar, remover ni condicionar a director alguno bajo las reglas vigentes. Tampoco alcanzan la
+política de inversiones del giro ordinario, que el Directorio resuelve por mayoría simple.
+
+Ninguna recae sobre el presupuesto, el plan de negocios, la designación de ejecutivos o la política comercial y de
+precios, que es donde la Opinión Consultiva 124 y la «Comunicación Consolidada de la Comisión Europea sobre
+cuestiones jurisdiccionales en materia de concentraciones» (2008/C 95/01) sitúan los vetos que confieren control.
+
+Aplicado el estándar del apartado IV.3, el resultado es el mismo por las dos vías. La conformidad de LATCEM
+no es necesaria para determinar la política competitiva: en LOMA dos de siete directores responden a su instancia
+y el órgano decide por mayoría; en ICP el directorio decide también por mayoría de presentes y su integración
+depende de un comité donde LATCEM necesita el voto de un tercero. Y LATCEM no está en posición de reunir
+con razonable facilidad la mayoría que determina esa política: la oposición no es remota ni exige la coordinación
+de todos los demás, porque basta con que REDWOOD y MONEDA coincidan, y esos dos bloques suman por sí
+solos la mayoría absoluta del capital.
+
+Por el contrario, SoftBank/WeWork (OPI 335) es un caso donde el conjunto de circunstancias no dejaba un
+margen razonable para negar la existencia de influencia sustancial. En opinión de este Tribunal, las circunstancias
+de este caso no reúnen ese estándar.
+
+Allí el adquirente tenía la mayoría absoluta de las acciones; aquí LATCEM tiene el 38,73%. Allí el resto del
+capital estaba atomizado en participaciones inferiores al 15%; aquí hay dos bloques que la equiparan en peso.
+
+Allí el adquirente designaba la mitad del directorio —cinco de diez miembros—, con el voto de desempate en
+manos de un director ajeno a él; aquí LATCEM designa dos de los siete directores de LOMA, y otros dos
+corresponden, respectivamente, a REDWOOD y a MONEDA. Allí bloquear al adquirente exigía la coalición de
+todos los demás accionistas; aquí basta con que dos de los tres bloques coincidan.
+
+En SoftBank/WeWork, la oposición era virtualmente imposible. En opinión de este Tribunal, acá es una alternativa
+razonablemente viable dentro del funcionamiento societario.
+
+Corresponde una precisión sobre la posición de LATCEM como acreedora, que en SoftBank/WeWork (OPI 335)
+fue una de las circunstancias ponderadas. Aquí la situación difiere en un punto decisivo.
+
+Allí el adquirente era el principal acreedor financiero de la empresa objeto, sin par en magnitud, con asistencia
+proyectada hacia el futuro inmediato. Aquí LATCEM conservó, además de sus acciones, una porción de los
+nuevos instrumentos de deuda que el «Plan» emitió a cambio de los créditos previos —la mayor entre los
+acreedores participantes: el 65% de los Títulos sin Recurso y el 39% de los Títulos con Recurso—. Esa tenencia
+puede gravitar sobre ICP, pero no reproduce la posición de SoftBank/WeWork: no envuelve un compromiso de
+asistencia financiera futura, sino instrumentos con términos y vencimientos fijados por el «Plan».
+
+IV.7. El derecho de designar, no la posición del designado
+
+El Dictamen invoca como fundamento el punto 37 de Ente Provincial Regulador Eléctrico de Mendoza (OPI 124,
+¶47), según el cual “... [e]l poder de participar en las decisiones relativas a la estructura de dicho personal
+confiere al titular el poder de ejercer una influencia decisiva sobre la política comercial de una empresa...”.
+
+Ese pasaje se inscribe en el análisis de los derechos de veto que pueden configurar control conjunto. Alude al
+poder de participar en la decisión de nombramiento —esto es, a la titularidad de un derecho de voto o de veto
+sobre esa decisión— y no a la situación de quien resulta designado. El documento de trabajo de la ex CNDC lo
+confirma al parafrasear el mismo pasaje dentro de su tratamiento de los derechos de veto.
+
+El razonamiento del Dictamen da un paso adicional. Del principio de que quien tiene el poder de nombrar al
+personal directivo adquiere influencia, deriva que quien resulta nombrado también la adquiere. Son proposiciones
+distintas, y la segunda no se sigue necesariamente de la primera.
+
+Examinado el poder de designar, que es lo que el punto 37 manda examinar, LATCEM no lo tiene en ninguna de
+las dos sociedades. En LOMA el derecho de designar y remover a los directores reside en el Directorio como
+órgano colegiado, conforme el artículo 11 de su estatuto, que lo ejerció por unanimidad de directores designados
+a propuesta de todos los accionistas de ICP.
+
+En ICP el poder de nominar a los siete miembros del Directorio Inicial y de designar al CEO reside en el «Comité
+Especial de Acreedores Financieros», donde LATCEM es uno de tres miembros y la regla es el voto afirmativo
+de dos.
+
+Es un derecho compartido, no un derecho de LATCEM adquirido por la operación: no puede ejercerlo sin la
+conformidad de otro titular de la misma prerrogativa, y cualquiera de los otros dos puede formar la mayoría sin
+ella. Dell/Silver Lake (OPI 239) resolvió un supuesto más exigente que este y llegó a la misma conclusión:
+descartó el control y la influencia sustancial pese a que el adquirente tenía la facultad de designar más de la mitad
+de los miembros del órgano de administración, porque los directores designados no contaban con los votos
+suficientes para conducir la política competitiva de la empresa. Si designar a la mayoría del directorio no basta
+cuando esa mayoría no decide, no puede bastar concurrir con otros dos a nominarlo.
+
+La práctica confirma la distinción. En los casos en que se encontró influencia sustancial en participaciones
+minoritarias, el fundamento fue siempre la titularidad de un derecho. En Tiptop Energy (Conc. 683) se sostuvo
+que “... otorgar a un accionista minoritario el derecho de veto sobre materias tales como estrategias de
+inversión, políticas de dividendos, designar, remover y establecer la remuneración de los directores de las
+firmas, le otorgan a éste una influencia sustancial sobre la empresa”. En Oleoductos del Valle (Conc. 1666) el
+fundamento fue el derecho contractual a designar al gerente general. Y en Nova/Gasco (OPI 251) fue el derecho,
+nacido de un acuerdo de accionistas, a designar al presidente de los directorios de las sociedades operadoras
+mientras se mantuviera una participación no inferior al 20%.
+
+Este último precedente marca la diferencia con nitidez. Allí lo relevante fue el derecho a designar al presidente,
+adquirido por contrato y estable mientras se conservara la participación. Aquí no hay tal derecho, y la presidencia
+depende de decisiones anuales de órganos donde LATCEM no reúne mayoría.
+
+IV.8. Los actos relevados en las actas y el derecho de «primera oferta»
+
+El Dictamen también apoya su conclusión en tres decisiones adoptadas en las reuniones de directorio de LOMA
+del 6 y del 23 de abril de 2026 (¶50–¶54): la distribución de cargos del Directorio, la conformación del Comité de
+Auditoría y la designación del experto financiero.
+
+El Dictamen lee la unanimidad con que se aprobaron esas decisiones como evidencia de gravitación. Ese hecho
+admite otra explicación. El presidente somete los puntos del orden del día a consideración del cuerpo; el cuerpo
+resuelve. Que decisiones se resuelvan sin disenso evidencia consenso entre los representantes de todos los
+accionistas, no subordinación a uno de ellos. La unanimidad en actos que no admiten alternativa razonable no
+prueba influencia.
+Resta el derecho de primera oferta que el «Plan» reconoce a LATCEM y a MMM para una eventual enajenación
+de la participación de ICP en LOMA hasta el 30 de septiembre de 2028. El Dictamen lo describe como un
+derecho de primera oferta para igualar otras ofertas, y aclara que no es un derecho de preferencia (¶30, ¶58); la
+parte consultante lo describe como derecho de primera oferta sin preferencia para igualar ofertas de terceros.
+
+La diferencia no altera el análisis, porque en ninguna de las dos versiones el derecho confiere injerencia sobre las
+decisiones competitivas ni sobre la conducción del proceso de venta, que permanece a cargo del Directorio. Su
+ejercicio, además, impide a LATCEM votar en contra de ofertas competidoras en efectivo. Es un mecanismo que
+restringe al oferente y neutraliza su conflicto de interés, no uno que le otorgue poder sobre el proceso o su
+resultado.
+
+IV.9. La previsibilidad del régimen
+
+La conclusión precedente se apoya en el análisis del caso. Este Tribunal coincide, además, con la apreciación de
+LATCEM, reseñada en el apartado III, sobre la proyección que el criterio del Dictamen tendría más allá de él.
+
+Es práctica habitual en las sociedades anónimas argentinas, incluidas las que están en el régimen de oferta
+pública, que la presidencia del directorio recaiga en directores propuestos por accionistas relevantes. Si la sola
+asunción de ese cargo configurara la adquisición de influencia sustancial, cada distribución anual de cargos en el
+directorio de una sociedad podría constituir una concentración económica notificable, y su omisión quedaría
+alcanzada por el régimen sancionatorio del artículo 55.
+
+Ese resultado carecería de base normativa y de precedente que permitiera a los administrados anticiparlo. La
+obligación de notificar es una carga cuyo incumplimiento se sanciona y sus límites deben ser determinables de
+antemano.
+
+IV.10. Conclusiones
+
+A criterio de este Tribunal, la operación consultada no otorgó a LATCEM el control ni la influencia sustancial
+sobre ICP ni sobre LOMA.
+
+A juicio de este Tribunal, las circunstancias de la operación, ponderadas en su conjunto, no reúnen los extremos
+necesarios para considerar que otorgan a LATCEM influencia sustancial sobre ICP ni sobre LOMA.
+
+La operación traída a consulta no constituye una concentración económica en los términos del artículo 7º de la
+Ley 27.442 y, en consecuencia, no se encuentra sujeta a la obligación de notificación prevista en el artículo 9º de
+dicha ley.
+
+V. Disidencia del Vocal Marcelo D'AMORE
+
+Este Vocal adhiere al análisis y al criterio propuesto por la SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS en su Dictamen del 8 de julio de 2026, a cuyos fundamentos corresponde remitirse en honor a la
+brevedad y que este Vocal hace suyos, en cuanto sostienen que la operación traída a consulta otorgó a LATCEM
+influencia sustancial sobre ICP y sobre LOMA en los términos del artículo 7º, inc. c), de la Ley 27.442.
+
+Así vota el Vocal Marcelo D'AMORE, en disidencia.
+
+Por ello,
+                                               EL TRIBUNAL DE DEFENSA DE LA COMPETENCIA
+                                                               RESUELVE:
+
+Artículo 1º.- Hacer saber a LATCEM LLC que la operación traída a consulta, consistente en la adquisición del
+TREINTA Y OCHO COMA SETENTA Y TRES POR CIENTO (38,73%) del capital social de INTERCEMENT
+PARTICIPAÇÕES S.A., no constituye una concentración económica en los términos del artículo 7º de la Ley
+27.442 y, en consecuencia, no se encuentra sujeta a la obligación de notificación prevista en el artículo 9º de
+dicha ley.
+
+Artículo 2º.- Hacer saber a LATCEM LLC que la presente opinión consultiva se emite valorando como sustento
+fáctico la descripción realizada en los escritos presentados en el expediente citado en el VISTO, por lo que si los
+hechos relatados fueran falsos o incompletos ello tornaría inaplicables los conceptos aquí vertidos.
+
+Artículo 3º.- Dejar constancia de que la presente se adopta por mayoría, con la disidencia del Vocal Marcelo
+D'AMORE.
+
+Artículo 4º.- Notifíquese a LATCEM LLC la presente resolución y el Dictamen de la SECRETARÍA DE
+CONCENTRACIONES ECONÓMICAS del 8 de julio de 2026.
+
+Artículo 5º.- Notifíquese a la SECRETARÍA DE CONCENTRACIONES ECONÓMICAS.
+
+Artículo 6º.- Publíquese la presente resolución y el Dictamen de la SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS del 8 de julio de 2026 en el sitio web de la AUTORIDAD NACIONAL DE LA
+COMPETENCIA.
+
+
+
+
+Digitally signed by Marcelo D'Amore                                  Digitally signed by Lucas TREVISANI VESPA
+Date: 2026.08.24 17:12:08 ART                                        Date: 2026.08.24 17:17:01 ART
+Location: Ciudad Autónoma de Buenos Aires                            Location: Ciudad Autónoma de Buenos Aires
+Marcelo D'Amore                                                      Lucas TREVISANI VESPA
+Vocal                                                                Vocal
+Tribunal de Defensa de la Competencia                                Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia                                 Autoridad Nacional de la Competencia
+
+
+
+
+Digitally signed by Eduardo Rodolfo Montamat
+Date: 2026.08.24 17:23:49 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Eduardo Rodolfo Montamat
+Presidente
+Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                                 Digitally signed by GESTION DOCUMENTAL
+                                                                                                                 ELECTRONICA - GDE
+                                                                                                                 Date: 2026.08.24 17:24:30 -03:00
+AL TRIBUNAL DE DEFENSA DE LA COMPETENCIA:
+
+La SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (SCE) eleva para su consideración
+el presente dictamen, elaborado en el marco de las actuaciones que tramitan bajo el expediente
+EX-2026-34211122-APN-DR#CNDC, caratulado “LATCEM LLC, S/ OPINION CONSULTIVA ART.
+10º DE LA LEY 27.442” (OPI 394) iniciado en virtud de la consulta promovida en los términos del
+artículo 10 de la Ley 27.442 (LDC) por parte de LATCEM LLC (“LATCEM”).
+
+I       OPERACIÓN SUJETA A CONSULTA Y LOS SUJETOS INTERVINIENTES
+1.      La operación consiste en la adquisición del 38,73% de las acciones de INTERCEMENT
+        PARTICIPAÇÕES S.A. (“ICP”) por parte de LATCEM.
+2.      ICP es una compañía constituida bajo las leyes de la República Federativa de Brasil, con
+        actividad en el sector cementero y operaciones internacionales. En Argentina, es accionista
+        controlante indirecto de LOMA NEGRA COMPAÑÍA INDUSTRIAL ARGENTINA S.A.
+        (“LOMA NEGRA”) en la que posee aproximadamente el 52,14% de las acciones que junto a
+        los ADSs (American Depositary Shares) cotizan en BYMA y NYSE, respectivamente. Tiene
+        como subsidiarias las empresas COFESUR S.A.U., FERROSUR ROCA S.A. y RECYCOMB
+        S.A.U.
+3.      ICP se encuentra en un proceso de recuperación judicial tramitado ante el Juzgado de
+        Quiebras y Recuperaciones Judiciales de San Pablo, República Federativa de Brasil (el
+        “Proceso de Recuperación Judicial”). El 10 de diciembre de 2025, el Juzgado homologó un plan
+        de recuperación judicial (el “Plan”), que incluía la potencial venta de las acciones de LOMA
+        NEGRA y el ingreso de un grupo de acreedores como titulares de las acciones de ICP.
+4.      LOMA NEGRA es una empresa argentina líder en producción y comercialización de
+        cemento y sus derivados, así como también la extracción de recursos minerales que son
+        utilizados en el proceso productivo. Actualmente, posee ocho (8) fábricas de cemento en las
+        provincias de Buenos Aires, Neuquén, San Juan y Catamarca y plantas hormigoneras
+        móviles que se adaptan a los proyectos de construcción de sus clientes.1
+5.      Por medio de su subsidiaria COFESUR S.A.U., controla a FERROSUR ROCA S.A.,
+        dedicada a operar la red de cargas ferroviaria del Ferrocarril Roca y dar servicios
+        ferroviarios. También controla RECYCOMB S.A.U. dedicada al tratamiento y reciclado de
+        residuos industriales para su utilización como combustible o materia prima.2
+6.      LATCEM es una compañía constituida en Delaware, EE.UU., como vehículo de inversión
+        en el marco del Proceso de Recuperación Judicial de ICP, sus accionistas co–controlantes
+        son (i) LAGO ESCONDIDO HOLDINGS Ltd. (con la titularidad del 50%), una empresa
+        constituida en Bahamas, controlada por un trust, sin actividades operativas en Argentina, y
+        (ii) por un pool de inversores liderado por Marcelo MINDLIN quien además ocupa el cargo
+
+
+    1   https://investors.lomanegra.com/es/results-center/2025 - Estados Financieros cerrados al 31 de diciembre
+        de 2025 (página 7)
+    2   https://investors.lomanegra.com/es/results-center/2025 Idem nota al pie anterior.
+
+
+
+                                                                           RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                           Página 1 de 9
+       de Director (Manager) y presidente de LATCEM (el “presidente de LATCEM” y, junto a sus
+       afiliadas, el “GRUPO MINDLIN”).3
+7.     El GRUPO MINDLIN opera en Argentina principalmente a través de PAMPA ENERGÍA
+       S.A. y sus controladas, en los sectores de generación, transmisión y distribución de energía
+       eléctrica, transporte de gas, y exploración y producción de petróleo y gas. Asimismo,
+       controla a SACDE SOCIEDAD ARGENTINA DE CONSTRUCCIÓN Y DESARROLLO
+       ESTRATÉGICO S.A. la que, junto con sus controladas, se dedica a brindar servicios de
+       ingeniería y construcción, realizando proyectos integrales en los segmentos de gas y
+       petróleo, energía, minería, infraestructura de transporte e infraestructura civil.4
+
+II     PROCEDIMIENTO
+8.     El 7 de abril de 2026, LATCEM efectuó una presentación a fin de solicitar una opinión
+       consultiva de acuerdo a lo dispuesto en el artículo 10 de la LDC, respecto a la necesidad de
+       notificar la operación.
+9.     El 16 de abril de 2026, el 8 y 29 de mayo de 2026, y el 19 de junio de 2026, esta Dirección
+       Nacional de Concentraciones Económicas (DNCE) efectuó requerimientos a LATCEM.
+10.    El 26 de junio de 2026, LATCEM efectuó una presentación, dando cumplimiento formal a
+       todos los requerimientos.
+11.    El dictamen de la SCE de la AUTORIDAD NACIONAL DE LA COMPETENCIA (ANC) se
+       emite en función de lo dispuesto en el artículo 31, inc. a) de la LDC, que dispone entre las
+       funciones y facultades de la SCE "[r]ecibir, tramitar e instruir las solicitudes de opiniones
+       consultivas previstas en el segundo párrafo del artículo 10 de la presente ley y opinar sobre la
+       eventual procedencia de las notificaciones de operaciones de concentraciones económicas…".
+
+III    CUESTIÓN PLANTEADA Y SU ANÁLISIS
+
+III.1. El planteo de la parte consultante
+
+12.    La parte consultante entiende que la operación no se encuentra sujeta a la obligación de
+       notificación prevista en el artículo 9° de la LDC porque no constituye una concentración
+       económica notificable en los términos del artículo 7° de la LDC, en tanto la misma no
+       implica toma de control ni adquisición de influencia sustancial sobre ICP ni sobre sus
+       subsidiarias, incluyendo LOMA NEGRA y sus subsidiarias, COFESUR S.A.U., FERROSUR
+       ROCA S.A. y RECYCOMB S.A.U.
+13.    En ese sentido LATCEM relata que, en el marco del Proceso de Recuperación Judicial, el Plan
+       homologado contempla, entre otras medidas, el canje de créditos de causa previa al Plan
+       contra ICP por (i) participaciones accionarias de la sociedad (la “Capitalización”) y (ii)
+       nuevos títulos de deuda con y sin recurso emitidos por las entidades del grupo. El cierre de
+       la Capitalización ocurrió en el día 6 de abril de 2026.
+14.    Como consecuencia de las transacciones contempladas bajo el Plan, LATCEM recibió
+       acciones representativas del 38,73% del capital social de ICP, como dación en pago de
+       créditos a su favor. El resto de las participaciones se distribuye entre otros accionistas
+       ajenos a LATCEM, a saber: REDWOOD (26,75%), MONEDA (23,98%), CIGNA HEALTH
+
+ 3     El Grupo Mindlin controla LATCEM a través de Grupo Emes S.A., una sociedad argentina controlada por
+       Marcos Marcelo Mindlin.
+ 4    https://www.sacde.com.ar/
+
+
+
+                                                                     RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                     Página 2 de 9
+      AND LIFE INSURANCE COMPANY (4,91%) y otros acreedores (5,64%). La parte
+      consultante informa que ninguno de estos accionistas tiene relación alguna con LATCEM.
+15.   Afirma entonces que esa participación del 38,73% es de carácter no controlante, en tanto no
+      le otorga a LATCEM, ni de hecho ni de derecho, los votos necesarios para formar la
+      voluntad social en asambleas ordinarias ni extraordinarias, o para elegir o revocar la
+      mayoría de los directores de ICP o de cualquiera de sus subsidiarias, incluyendo LOMA
+      NEGRA y sus subsidiarias, y que ningún accionista es titular, individualmente, de una
+      posición de control en ICP.
+16.   Explica que el Plan contempla dos categorías de títulos de deuda emitidos por ICP, los (i)
+      Títulos sin recurso contra el emisor y (ii) Títulos con recurso contra el emisor, que en
+      determinados supuestos podrían convertirse en acciones, detalla sus características y los
+      porcentajes de participación accionaria que podrían adjudicarse a los accionistas,
+      concluyendo que aún en esos casos ni LATCEM ni el resto de los accionistas tendrían la
+      capacidad de imponer unilateralmente decisiones que afecten el destino de los activos de
+      ICP.
+17.   Aclara que la operación fue notificada y autorizada por el Consejo Administrativo de
+      Defensa Económica de Brasil (CADE) debido a que la legislación brasileña impone la
+      obligación de notificar adquisiciones de participaciones accionarias que igualen o superen
+      el 20% del capital o los votos de la sociedad objeto cuando la empresa adquirente o su
+      grupo económico operen en mercados vertical u horizontalmente relacionados, criterio que
+      difiere de la ley argentina en materia de notificación obligatoria.
+18.   Respecto de la estructura de gobernanza de ICP con posterioridad a la operación,
+      manifiesta que no existe acuerdo de accionistas entre LATCEM, REDWOOD, MONEDA ni
+      ningún otro accionista respecto de la gobernanza de ICP o sus subsidiarias.
+19.   Afirma entonces que LATCEM no cuenta con derechos de veto contractuales, derechos de
+      designación de directores ni prerrogativas especiales y tampoco el estatuto de ICP le
+      confiere derechos de gobernanza diferenciados respecto de los demás accionistas.
+20.   Explica que el Plan prevé la constitución de un Comité Especial de Acreedores Financieros,
+      compuesto por tres miembros (LATCEM, MONEDA y REDWOOD), cuyas resoluciones
+      requieren el voto afirmativo de al menos dos de sus tres miembros, y entre sus funciones,
+      nomina a los miembros del Directorio Inicial de ICP y designa al CEO afirmando que
+      ningún miembro individual del Comité —incluyendo LATCEM— puede imponer estas
+      designaciones unilateralmente.
+21.   Informa entonces que el Directorio Inicial de ICP se compone de siete (7) miembros
+      titulares y sus respectivos suplentes, con mandato unificado de un (1) año, las decisiones se
+      adoptan por mayoría de votos de los miembros presentes, por lo que LATCEM no podría
+      determinar por sí sola ninguna decisión del órgano de administración de ICP.
+22.   Sobre las materias sujetas a mayoría agravada, detalla que en materias reservadas
+      ordinarias,5 el estatuto de ICP establece que requieren el voto de dos tercios (2/3) de las
+
+
+
+
+ 5     Enajenación de activos por monto igual o superior a US$ (…); adquisiciones por monto igual o superior a
+      US$ (…); inversiones fuera del giro principal de negocios; y acuerdos sobre contingencias superiores a R$
+      (…).
+
+
+
+                                                                        RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                        Página 3 de 9
+      acciones ordinarias y las materias extraordinarias6 requieren el voto favorable del 75% de
+      las acciones ordinarias.
+23.   Aclara que las materias sujetas a mayoría agravada, respecto de las cuales LATCEM (al
+      igual que REDWOOD) tiene derecho de bloqueo dada su participación accionaria, son de
+      naturaleza defensiva y protectiva de la inversión de los accionistas y ninguna de ellas está
+      referida a la estrategia competitiva de ICP o de sus subsidiarias (plan de negocios,
+      presupuesto, política comercial, designación de ejecutivos o gerencia).
+24.   Analiza las diferentes combinaciones de accionistas para formar la voluntad social
+      concluyendo que ninguna combinación de dos accionistas principales alcanza el umbral de
+      2/3 para aprobar las materias reservadas ordinarias y para las materias extraordinarias
+      (75%), se requiere la concurrencia de al menos los tres bloques principales.
+25.   Asimismo, reconoce que la participación de LATCEM (38,73%) le otorga la posibilidad de
+      impedir la aprobación de decisiones que requieran de dos tercios (2/3) o 75% (dado que sin
+      su voto el máximo alcanzable es 61,27%), pero entiende que conforme la jurisprudencia y
+      antecedentes de la ANC, esta capacidad de bloqueo sobre materias protectivas no
+      constituye influencia sustancial.
+26.   Detalla que las decisiones “de relevancia competitiva” no están en el presente caso sujetas a
+      mayoría agravada, a veto ni a la conformidad de ningún accionista.
+27.   En este sentido afirma que tanto el presupuesto anual; la designación y remoción de
+      ejecutivos; y la estrategia comercial y de precios de ICP y LOMA NEGRA y sus
+      subsidiarias son adoptadas por el Directorio por mayoría simple, sin intervención de la
+      asamblea de accionistas y sin que LATCEM (ni ningún otro accionista individual) tenga
+      derecho de veto, conformidad o participación directa.
+28.   Seguidamente analiza el proceso de toma de decisiones para una eventual enajenación de
+      la participación controlante indirecta de ICP en LOMA NEGRA —principal activo de ICP
+      en Argentina— explicando que el procedimiento contempla múltiples mecanismos que
+      impiden que un único accionista pueda determinar unilateralmente la forma en que se
+      lleve a cabo dicha enajenación.
+29.   Explica que la conducción del proceso de aprobación de una eventual venta de LOMA
+      NEGRA —enajenación de la participación controlante indirecta de titularidad de ICP—
+      hasta el 30 de septiembre de 2028 estará a cargo del Directorio de ICP y tras su disolución,
+      quedará a cargo del Directorio Inicial que LATCEM no controla ni puede imponer sus
+      decisiones unilateralmente.
+30.   Informa que, en ese proceso de eventual venta de acciones de LOMA NEGRA, LATCEM o
+      su presidente Marcelo MINDLIN (como parte relacionada de LATCEM), cuentan bajo el
+      Plan con un derecho de primera oferta para igualar otras ofertas —pero no de
+      preferencia— y en el supuesto de ofertar, quedaría impedido de votar en contra de otras
+      ofertas competidoras en efectivo.
+31.   Analiza el marco normativo vigente y cita el artículo 7º, inc. c), de la LDC que define como
+      concentración económica la adquisición de acciones “cuando tal adquisición otorgue al
+      adquirente el control de, o la influencia sustancial sobre” y menciona el artículo 9º del Decreto
+
+
+
+ 6    Liquidación o disolución de ICP o controladas significativas; modificación del Estatuto para reducir
+      mayorías requeridas; y modificación de la composición de los órganos de administración o los
+      mecanismos de elección del Directorio.
+
+
+
+                                                                     RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                     Página 4 de 9
+      PEN 480/2018 que define la “materialización de la toma de control” como los actos que
+      “otorguen influencia sustancial al adquirente [...] sobre el objeto de la operación”.
+32.   Hace énfasis en que una adquisición de acciones que no confiera control ni influencia
+      sustancial no constituye concentración económica y, por lo tanto, no está sujeta a la
+      obligación de notificación.
+33.   Menciona jurisprudencia y doctrina de la ex COMISIÓN NACIONAL DE DEFENSA DE
+      LA COMPETENCIA (ex CNDC) y esta ANC, donde se describen las distintas formas de
+      injerencia de una persona sobre las decisiones competitivamente sensibles de una empresa
+      (control exclusivo, el control conjunto e influencia sustancial) mencionando que todas
+      refieren a la capacidad de gravitar sobre las decisiones que constituyen la estrategia
+      competitiva de una empresa.
+34.   Desarrolla y descarta que exista control exclusivo o conjunto sobre ICP por parte de
+      LATCEM.
+35.   Relata que esta ANC ha puntualizado que las decisiones que poseen relevancia competitiva
+      pueden ser las referidas a la designación de personal gerencial, la aprobación del
+      presupuesto anual y el plan de negocios.
+36.   Afirma que LATCEM, como titular del 38,73% del capital social de ICP, no puede designar
+      a la mayoría de los miembros del Directorio ni determinar las decisiones de la asamblea de
+      accionistas por sí sola, que además no existe acuerdo de accionistas de ninguna naturaleza
+      y que las decisiones de gobierno son adoptadas por el Directorio por mayoría simple, sin
+      intervención de la asamblea ni de ningún accionista individual.
+37.   Precisa que la estructura accionaria de ICP configura un escenario de “mayorías cambiantes”
+      donde las resoluciones asamblearias pueden ser adoptadas por distintas combinaciones de
+      accionistas sin que ningún accionista individual sea indispensable para formar la mayoría
+      necesaria, citando jurisprudencia de esta ANC.
+38.   Analiza el concepto y criterios de configuración de influencia sustancial y desarrolla
+      fundamentos con relación a los criterios de la Opinión Consultiva 124/2001 (la “OPI 124”),7
+      refiriendo que los derechos de veto sobre decisiones estratégicas confieren control y los
+      derechos protectivos de la inversión, no.
+39.   Cita precedentes de esta ANC y, en el mismo sentido , la Comunicación Consolidada de la
+      Comisión Europea sobre cuestiones jurisdiccionales en materia de concentraciones (2008/C
+      95/01) —distinguiendo los derechos de veto estratégicos (presupuesto anual, plan de
+      negocios y designación de ejecutivos) y derechos de veto defensivos (modificación
+      estatutaria, aumento de capital, liquidación o disolución) que constituyen “protección
+      normal de los derechos del accionista minoritario” y no confieren control.
+40.   Asevera que la influencia sustancial se configura por la concurrencia de múltiples
+      circunstancias y que esta ANC entendió en sus precedentes, la dispersión del capital
+      restante como habilitante de la influencia sustancial, citando la doctrina de las mayorías
+      cambiantes como exclusión de influencia sustancial.
+41.   Concluye finalmente, luego de su extenso análisis de normas y antecedentes de esta ANC,
+      que LATCEM no puede injerir en decisiones de relevancia competitiva de ICP y LOMA
+
+ 7    Opinión Consultiva N° 124 de fecha 6 de julio de 2001 - Expediente 064-010372/2000, caratulado: “ENTE
+      PROVINCIAL REGULADOR ELÉCTRICO DE MENDOZA S/ CONSULTA INTERPRETACIÓN LEY 25.156.”
+      https://cndc.produccion.gob.ar/node/1752
+
+
+
+
+                                                                     RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                     Página 5 de 9
+      NEGRA, que las materias sujetas a mayoría agravada son exclusivamente de naturaleza
+      protectiva, que la estructura accionaria configura mayorías cambiantes que permiten
+      formar la voluntad social con diferentes combinaciones de accionistas sin requerir el voto
+      de uno determinado, y que la posición de la consultante como principal acreedor de ICP no
+      se traduce en una mayor capacidad de influir unilateralmente en las decisiones sobre sus
+      activos ni sobre la venta de LOMA NEGRA.
+III.2. El análisis de la cuestión planteada
+
+42.   Preliminarmente, corresponde aclarar que el dictamen de esta SCE se funda en las
+      circunstancias fácticas expuestas en las sucesivas presentaciones efectuadas y la
+      documentación agregada durante la instrucción del expediente. En consecuencia, cualquier
+      omisión o variación respecto de dichas presentaciones que implique una modificación de
+      las condiciones consideradas tornará inaplicable la presente al caso bajo análisis.
+43.   El artículo 7° de la LDC establece que "A los efectos de esta ley se entiende por concentración
+      económica la toma de control de una o varias empresas, a través de […]", inciso c) "La adquisición
+      de la propiedad o cualquier derecho sobre acciones o participaciones de capital o títulos de deuda que
+      den cualquier tipo de derecho a ser convertidos en acciones o participaciones de capital o a tener
+      cualquier tipo de influencia en las decisiones de la persona que los emita cuando tal adquisición
+      otorgue al adquirente el control de, o la influencia sustancial sobre sí misma”.
+44.   Sin perjuicio del desarrollo de la consultante sobre la aplicación en este caso de los distintos
+      criterios y antecedentes de la ex CNDC y esta ANC, conforme el principio de realidad
+      económica y de acuerdo a la documentación agregada en las actuaciones, esta SCE entiende
+      que la transacción consultada supone, al menos, la adquisición de influencia sustancial por
+      parte de LATCEM sobre ICP y LOMA NEGRA.
+45.   Se considera a los efectos de este análisis que el director y presidente de LATCEM es, luego
+      de la operación consultada, director titular del Directorio Inicial de ICP y presidente de
+      LOMA NEGRA,8 todo ello conforme la nominación del Comité Especial de Acreedores, del
+      que LATCEM forma parte.
+46.   Tal como se ha referido en el documento de trabajo elaborado por la ex CNDC “(…) una
+      persona puede tener influencia sustancial sobre una empresa sin que necesariamente tenga el control
+      en sentido estricto sobre ella”.9
+47.   La OPI 124, analizada extensamente por la parte consultante, explica la razón por la que los
+      votos y vetos sobre la designación de personal gerencial, como puede ser —entre otros— el
+      presidente y/o el director de una empresa, poseen relevancia competitiva ya que “(…) El
+      poder de participar en las decisiones relativas a la estructura de dicho personal confiere al titular el
+      poder de ejercer una influencia decisiva sobre la política comercial de una empresa (…)”.10
+48.   La facultad de designación en cargos directivos es un factor clave para determinar la
+      existencia de influencia sobre una empresa, esto se debe a que el personal directivo es
+      quien ejecuta y define el marco exacto de las actividades y negocios de la firma,
+      participando de manera directa, lo que le permite a la persona humana designada, influir
+      directamente en el funcionamiento de una empresa.
+
+ 8    Informado por LATCEM en su presentación realizada mediante RE-2026-39472279-APN-DTD#JGM de
+      fecha 20 de abril de 2026.
+ 9    https://www.argentina.gob.ar/sites/default/files/control_en_defensa_de_la_competencia_f.pdf            -
+      https://www.argentina.gob.ar/documentos-de-trabajo
+ 10   Punto 37, OPI 124.
+
+
+
+                                                                       RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                       Página 6 de 9
+49.   En resumen, si bien la influencia sustancial ha sido analizada en varias oportunidades por
+      la ex CNDC desde la perspectiva de quién tiene el poder de nombrar a las personas que
+      ocuparán los cargos de presidente o directores, la posición de quien ejerce como
+      administrador o encargado del gerenciamiento (rol que desempeña justamente un
+      Presidente, Director o Manager ), es considerada como un vínculo directo de gestión y
+      administración que otorga una posición de relevancia competitiva en la adopción de
+      decisiones a los efectos de la LDC.
+50.   En referencia a los efectos en Argentina de la operación consultada, se observa en las actas
+      públicas de las asambleas del directorio de LOMA NEGRA —celebradas en abril de este
+      año—11 que el presidente de LATCEM fue designado como presidente de LOMA NEGRA,
+      y en esas asambleas presididas por él, se tomaron decisiones estratégicas y de gestión como
+      (i) la distribución de cargos del Directorio, (ii) la conformación del Comité de Auditoría y
+      (iii) la designación del experto financiero.
+51.   En la asamblea celebrada el 6 de abril de 2026, con relación a la distribución de cargos del
+      Directorio, se observa que “… Preside la reunión el Sr. Marcos Marcelo Mindlin, quien pone a
+      consideración el primer punto del Orden del Día: 1°) ACEPTACIÓN Y DISTRIBUCIÓN DE
+      CARGOS DEL DIRECTORIO. Atento a la designación de miembros del Directorio resuelta en la
+      reunión de Comisión Fiscalizadora de la Sociedad celebrada en el día de la fecha corresponde
+      distribuir los cargos en el Directorio. Luego de una breve deliberación, el Directorio RESUELVE por
+      unanimidad designar al Sr. Marcos Marcelo Mindlin como Presidente y al Sr. (…) como
+      Vicepresidente de la Sociedad. En consecuencia, el Directorio quedará compuesto de la siguiente
+      manera: Presidente: Marcos Marcelo Mindlin, Vicepresidente: (…), Directores Titulares: (…),
+      Directores Suplentes: (…)”.
+52.   A su turno y con relación a la conformación del Comité de Auditoría y la designación de
+      experto financiero, el acta textualmente dice “(…) Seguidamente se pasa a considerar el segundo
+      punto del Orden del Día: 2º) DESIGNACIÓN E INTEGRACIÓN DEL COMITÉ DE
+      AUDITORÍA. FIJACIÓN DEL NÚMERO DE SUS INTEGRANTES. DESIGNACIÓN DE
+      EXPERTO FINANCIERO. De acuerdo con lo dispuesto por las Normas de la Comisión Nacional
+      de Valores (T.O. 2013) (las “Normas de la CNV”), corresponde que el Directorio proceda a designar
+      a los integrantes del Comité de Auditoría hasta la Asamblea General Ordinaria a celebrarse el 23 de
+      abril de 2026. Según dichas normas, la mayoría de los integrantes del Comité de Auditoría deberán
+      revestir la condición de “independientes” de acuerdo con los criterios establecidos para ello de
+      conformidad con las mismas, y además deberán contar con versación en temas empresarios,
+      financieros o contables. Señala el Sr. Presidente que todos los miembros del Comité de
+      Auditoría deben igualmente revestir el carácter de independiente de acuerdo con los criterios
+      establecidos por las normas de la Comisión de Valores de los Estados Unidos de América (Securities
+      and Exchange Commission o “SEC”) y de la New York Stock Exchange (“NYSE”). Señala
+      también que conforme con lo dispuesto en la Sección 407 de la Sarbanes Oxley Act, por lo menos
+      un miembro del Comité de Auditoría deber ser un experto financiero, quien debe contar con los
+      atributos y experiencia requeridos por dicha norma (Audit Committee Financial Expert o “Experto
+      Financiero”), y de acuerdo con las normas de la SEC corresponde también al Directorio designar al
+      Experto Financiero. Continuando en el uso de la palabra el Sr. Presidente propone que, de
+      conformidad con el artículo 16 del estatuto social, se fije en 3 (tres) el número de miembros
+      titulares del Comité de Auditoría y no se designen suplentes, y que se designen para
+      integrarlo a los Sres. (…) como miembros titulares, quienes revisten el carácter de
+
+ 11     Acta N° 2654 - Sesión del día 6 de abril de 2026 y Acta N° 2655 - Sesión del día 23 de abril de 2026,
+      agregadas en los órdenes 63 y 62, respectivamente, de las actuaciones.
+
+
+
+                                                                      RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                      Página 7 de 9
+      “independientes” de acuerdo con los criterios establecidos en las Normas de la CNV, SEC y NYSE
+      y que además son versados en temas empresarios, financieros o contables. Asimismo, se
+      deja constancia que el Sr. (…) reviste la calidad de Experto Financiero. En consecuencia y
+      luego de un intercambio de ideas, el Directorio por unanimidad RESUELVE: (i) fijar en 3
+      (tres) el número de miembros titulares y no designar miembros suplentes del Comité de
+      Auditoría; (ii) aprobar que el Comité de Auditoría quede integrado de la siguiente manera:
+      (…) titulares, todos con mandato vigente hasta la Asamblea General Ordinaria a celebrarse el 23 de
+      abril de 2026 dejándose constancia que finalizado dicho período permanecerán en el cargo hasta la
+      designación de sus reemplazantes; (iii) dejar constancia que el Sr. (…) reviste el carácter de
+      Experto Financiero del Comité de Auditoría (Audit Committee Financial Expert) de acuerdo
+      con el criterio establecido por la SEC y la NYSE; y (iv) dejar constancia que los Sres. (…) revisten el
+      carácter de “independientes” conforme a las Normas de la CNV y a las normas de la SEC y de la
+      NYSE referidas anteriormente, por cuanto dichos Directores no tienen ninguna relación material
+      con la Sociedad (ni directa ni como socio, accionista, director o ejecutivo de alguna organización que
+      tenga relación con la Sociedad) que pudiera perjudicar su independencia, y además son todos
+      versados en temas financieros de acuerdo con el criterio de la NYS (…)”.
+53.   De los fragmentos que se transcriben surge que el presidente de LATCEM fue designado
+      presidente de LOMA NEGRA y en ese carácter, propuso la distribución de cargos del
+      Directorio, la conformación y número de miembros del Comité de Auditoría, junto con la
+      designación del experto financiero de dicha empresa. Si bien lo hace conforme la normativa
+      vigente, resulta receptado en su totalidad y aceptado de manera unánime por el resto de
+      los accionistas.
+54.   Asimismo en la asamblea de LOMA NEGRA celebrada el 23 de abril de 2026, se reúnen los
+      directores de la sociedad y se replican y ratifican los términos de la anterior, esto es, el
+      presidente de LATCEM es ratificado como presidente de LOMA NEGRA y en ése carácter
+      preside la reunión, señala y realiza consideraciones sobre la designación e integración del
+      Comité de Auditoría, fijación del número de sus integrantes y designación del experto
+      financiero, ratificando a los miembros designados el 6 de abril de 2026.
+55.   Dado que el presidente y el personal directivo son quienes ejecutan las estrategias
+      comerciales, es evidente que aquel que tiene el poder de nombrarlos como quien reviste en
+      persona ese carácter, posee una herramienta de control determinante sobre la empresa.
+56.   En el análisis de defensa de la competencia, distinto al análisis societario, ocupar el cargo
+      de presidente de una empresa adquiere relevancia por ser la figura central en la
+      administración de la sociedad, su designación asegura que la conducción operativa
+      responda a los intereses de quien posee esa facultad de nombramiento o quien la ejerce de
+      manera personal.
+57.   Concretamente se observa que, en los hechos, para el nombramiento del personal directivo
+      de LOMA NEGRA la palabra del presidente de LATCEM en ejercicio de la presidencia de
+      LOMA NEGRA fue considerada por los representantes de los otros accionistas en forma
+      unánime, tanto al momento de decidir en la primera asamblea como al ratificarlos en la
+      segunda.
+58.   En este punto de análisis debe considerarse también que la conducción del proceso de una
+      eventual venta de la participación accionaria controlante de ICP en LOMA NEGRA hasta el
+      30 de septiembre de 2028 (en los próximos dos años), estaría a cargo del Directorio Inicial
+      de ICP conformado el 6 de abril de 2026, cuyo presidente es el presidente de LATCEM,
+      empresa que cuenta —junto a su presidente— bajo los términos del Plan, con un derecho
+      de primera oferta para igualar otras ofertas, no siendo relevante que no sea un derecho de
+
+
+
+                                                                      RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                      Página 8 de 9
+      preferencia, porque todas las circunstancias hasta aquí mencionadas, evidenciarían una
+      mejor posición de LATCEM en la eventual adquisición de LOMA NEGRA.
+59.   No escapa a esta SCE que la parte consultante indica detalladamente las razones por la que
+      el porcentaje de participación accionaria del 38,73% de LATCEM en el capital social de ICP
+      no le permitiría designar a los miembros del Directorio ni determinar las decisiones de la
+      asamblea de accionistas por sí sola, pero en los hechos, el presidente de LATCEM, ocupa el
+      cargo de presidente tanto de ICP como de LOMA NEGRA y, conforme el contenido de las
+      actas de asamblea que se mencionaron, ejerce de manera activa el máximo cargo en los
+      órganos de administración de las empresas referidas y su incidencia en la composición del
+      directorio y en la designación de sus miembros, denotan que su alcance e influencia es
+      mayor que el de un simple accionista inversor minoritario.
+60.   Finalmente, si bien el plazo de duración del mandato como presidente de LOMA NEGRA
+      es, conforme lo informado por la parte consultante, de un (1) año, en esta instancia
+      consultiva solo se consideran los hechos que hasta la fecha de emisión de este dictamen se
+      verifican, sin perjuicio de las decisiones que efectivamente se tomen durante la vigencia del
+      resto del mandato.
+61.   Por ello, considerando que forma parte de las funciones del presidente de una empresa la
+      supervisión y gobierno corporativo, como la planificación y ejecución de sus fines
+      comerciales, esta SCE entiende que, en materia de defensa de la competencia, las
+      circunstancias mencionadas otorgan al presidente de LATCEM, en su carácter de
+      presidente de LOMA NEGRA, una evidente influencia sustancial sobre la política
+      comercial de la empresa cementera, que implican eventuales efectos en el mercado
+      respectivo. Esta circunstancia refuerza la necesidad de que la operación sea sometida a
+      revisión de esta ANC, con todos los elementos necesarios para evaluar sus efectos sobre la
+      competencia.
+62.   Por todo lo expuesto, esta SCE entiende que la operación consultada, constituye un acto
+      que en los hechos le otorga influencia sustancial a la parte consultante en la adopción de
+      decisiones de administración sobre LOMA NEGRA, que encuadra en el supuesto previsto
+      en el artículo 7º, inc. c), de la LDC y, en consecuencia, se encuentra sujeta a la obligación de
+      notificación prevista en el artículo 9° de la LDC.
+
+IV    CONCLUSIONES
+63.   En base a las consideraciones expuestas, esta SECRETARÍA DE CONCENTRACIONES
+      ECONÓMICAS opina que la operación traída a consulta se encuentra sujeta a la obligación
+      de notificación establecida en el artículo 9° de la Ley 27.442.
+64.   Asimismo, se recomienda comunicar a la parte consultante que la opinión consultiva fue
+      emitida valorando como sustento fáctico la descripción realizada en los escritos obrantes en
+      el expediente de referencia; por lo que, si los hechos relatados fueran falsos o incompletos,
+      ello tornaría inaplicables los conceptos aquí vertidos.
+65.   Elévese el presente dictamen al TRIBUNAL DE DEFENSA DE LA COMPETENCIA, a sus
+      efectos.
+
+
+
+
+                                                                  RE-2026-67087882-APN-SCE#ANC
+
+
+                                                                  Página 9 de 9
+                                                    República Argentina - Poder Ejecutivo Nacional
+                                                            Año de la Grandeza Argentina
+
+                                                             Hoja Adicional de Firmas
+                                                                Dictamen Técnico
+
+Número: RE-2026-67087882-APN-SCE#ANC
+
+                                                                                                     CIUDAD DE BUENOS AIRES
+                                                                                                       Miércoles 8 de Julio de 2026
+
+Referencia: OPI 394 | Dictamen SCE [notifica]
+
+
+El documento fue importado por el sistema GEDO con un total de 9 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2026.07.08 13:16:04 -03:00
+
+
+Germán Augusto Zamorano
+Secretario
+Secretaría de Concentraciones Económicas
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                      Digitally signed by GESTION DOCUMENTAL
+                                                                                                      ELECTRONICA - GDE
+                                                                                                      Date: 2026.07.08 13:16:05 -03:00
+

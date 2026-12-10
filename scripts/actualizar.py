@@ -203,6 +203,46 @@ def textos(indice: dict[str, dict], maximo: int, minutos: float) -> int:
     return hechos
 
 
+def _cabecera(fila: dict, metodo: str) -> str:
+    return (
+        f"# {fila['caratula']}\n# Tipo: {fila['tipo']} | Dictamen: {fila['dictamen']} | "
+        f"Resolución: {fila['resolucion']} | Fecha: {fila['fecha']}\n# PDF oficial: {fila['pdf_url']}\n"
+        f"# Texto extraído automáticamente ({metodo}); puede contener errores. Citar siempre el PDF oficial.\n\n"
+    )
+
+
+def textos_locales(indice: dict[str, dict], carpeta: Path, procesos: int = 2) -> int:
+    """Extrae el texto de PDF ya descargados (por ejemplo, un lote bajado desde un navegador).
+
+    La carpeta debe tener la forma <tipo>/<id>.pdf, con los mismos valores que el índice.
+    """
+    from concurrent.futures import ProcessPoolExecutor
+
+    tareas = []
+    for pdf in sorted(carpeta.glob("*/*.pdf")):
+        fila = indice.get(pdf.stem)
+        if fila and fila["tipo"] == pdf.parent.name and not fila.get("metodo_texto"):
+            tareas.append((fila, pdf))
+    hechos = 0
+    with ProcessPoolExecutor(max_workers=procesos) as ex:
+        for (fila, pdf), (txt, paginas, metodo) in zip(tareas, ex.map(extraer_texto, [t[1] for t in tareas])):
+            destino = TEXTO / fila["tipo"] / f"{fila['id']}.txt"
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            destino.write_text(_cabecera(fila, metodo) + txt, encoding="utf-8")
+            fila.update({
+                "paginas": paginas, "metodo_texto": metodo,
+                "palabras": len(re.findall(r"\w+", txt)),
+                "pdf_bytes": fila.get("pdf_bytes") or pdf.stat().st_size,
+                "actualizado": time.strftime("%Y-%m-%d"),
+            })
+            hechos += 1
+            if hechos % 25 == 0:
+                escribir_indice(indice)
+                print(f"  {hechos}/{len(tareas)} textos extraídos", flush=True)
+    escribir_indice(indice)
+    return hechos
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--listar", action="store_true", help="recorre el buscador y actualiza el índice")
@@ -210,12 +250,16 @@ def main() -> None:
     ap.add_argument("--textos", action="store_true", help="descarga PDF pendientes y extrae el texto")
     ap.add_argument("--max", type=int, default=300, help="máximo de textos por corrida")
     ap.add_argument("--minutos", type=float, default=300, help="tiempo máximo de extracción por corrida")
+    ap.add_argument("--desde-carpeta", type=Path, default=None,
+                    help="extrae el texto de PDF ya descargados en <carpeta>/<tipo>/<id>.pdf")
     a = ap.parse_args()
     indice = leer_indice()
     if a.listar:
         print(f"Documentos nuevos en el índice: {listar(indice, a.paginas)}")
     if a.textos:
         print(f"Textos extraídos en esta corrida: {textos(indice, a.max, a.minutos)}")
+    if a.desde_carpeta:
+        print(f"Textos extraídos desde {a.desde_carpeta}: {textos_locales(indice, a.desde_carpeta)}")
     pend = sum(1 for r in indice.values() if r.get("pdf_url") and not r.get("metodo_texto"))
     print(f"Total en el índice: {len(indice)} | textos pendientes: {pend}")
 

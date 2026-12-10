@@ -1,0 +1,156 @@
+# (COND. 1892) GUIDO ROMAN FRIEDLANDER S/SOLICITUD DE INTERVENCION LEY 27.442
+# Tipo: conductas | Dictamen:  | Resolución: 6 | Fecha: 2026-03-19
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/COND.%201892.pdf
+# Texto extraído automáticamente (ocr); puede contener errores. Citar siempre el PDF oficial.
+
+A
+República Argentina - Poder Ejecutivo Nacional
+Año de la Grandeza Argentina
+Disposición
+
+Número: DI-2026-6-APN-SICAFHANC
+
+CIUDAD DE BUENOS AIRES
+Jueves 19 de Marzo de 2026
+
+Referencia: Cond. 1892 - Disposición SICA
+
+VISTO el expediente EX-2025-88389792- -APN-DGDMDP+MEC, caratulado "C. 1892 — GUIDO ROMÁN
+FRIEDLANDER S/ SOLICITUD DE INTERVENCIÓN LEY 27.442”
+
+Y CONSIDERANDO QUE:
+
+El 12 de agosto de 2025 el señor Guido Román FRIEDLANDER (el “Denunciante”), comerciante de electrodomésticos y
+de productos de cafetería como cafeteras, tazas, cápsulas de café, etc., pertenecientes a la marca “Nespresso” presentó una
+denuncia contra MERCADOLIBRE S.R.L (“MELI ARG”).
+
+La denuncia expone un presunto abuso de posición dominante por parte de MELTI, derivado de su actuación como agente
+de recaudación de impuestos de distintos regímenes, a partir de lo cual habría aplicado percepciones y retenciones fiscales
+sobre una facturación acumulada que no refleja la situación fiscal real del denunciante.
+
+Los hechos que motivaron la denuncia se originan tras un cambio de titularidad en la cuenta del Denunciante, luego del
+cual MELI no habría separado correctamente las operaciones previas, lo que generó un “arrastre” indebido de facturación
+atribuida erróneamente al nuevo titular.
+
+El Denunciante sostuvo que la empresa estaría sumando ingresos de contribuyentes con CUITs distintos al suyo debido a
+la conservación de la “memoria” histórica de la cuenta. Consideró que esta situación genera una base inflada de
+facturación acumulada que impacta directamente en su situación fiscal, pudiendo ocasionar retenciones impositivas
+indebidas.
+
+El Denunciante advirtió que este monto inflado podría implicar la aplicación errónea de retenciones de IVA y
+percepciones especiales del 7% sobre sus ventas mensuales, reducir significativamente sus ganancias y colocarlo en una
+posición desventajosa frente a sus competidores.
+
+Informó que ha realizado insistentes reclamos ante la Denunciada sin solución de lo planteado.
+
+Según el Denunciante, esta práctica ocasiona la aplicación de cargas fiscales que no le corresponden, afectando la
+transparencia, la equidad y la libre competencia en el mercado digital.
+
+El día 19 de septiembre de 2025 se realizó la audiencia de ratificación de conformidad con el artículo 35 de la LDC.
+
+En dicho acto, el Denunciante sostuvo que MELI acumula las ventas de dos contribuyentes distintos, cada uno con su
+respectivo Código Único de Identificación Tributaria (CUIT), a efectos del cálculo del límite máximo de percepción de
+IVA para el régimen de monotributo.
+
+Sostuvo que por ello debió abrir otra cuenta en MELL, pero dado el costo de publicidad adicional, necesita utilizar la
+misma cuenta objeto de controversia, en virtud del reconocimiento y reputación ya adquirida por ésta.
+
+Aclaró que, a partir de esta situación, se ve obligado a limitar los montos vendidos, para evitar superar los límites
+máximos del monotributo y el consecuente cambio compulsivo de régimen de retención.
+
+Afirmó que realizó presentaciones por estos hechos ante “defensa del consumidor” y la Agencia de Recaudación y
+Control Aduanero (ARCA).
+
+Planteados los principales puntos de la denuncia, y atento al estado de las presentes actuaciones, corresponde que esta
+SECRETARÍA DE INSTRUCCIÓN DE CONDUCTAS ANTICOMPETITIVAS (SICA) se expida respecto de la
+pertinencia de la denuncia en los términos del artículo 38 de la Ley 27.442 (LDC) que dispone que: “Si el Secretario
+Instructor de Conductas Anticompetitivas estimare, según su sana discreción, que la denuncia es pertinente, correrá
+traslado por quince (15) días al presunto responsable para que dé las explicaciones que estime conducentes . "
+
+La denuncia plantea un abuso de posición dominante de tipo exclusorio tendiente a impedir la permanencia en el mercado
+del denunciante.
+
+El Denunciante basa su argumentación en que MELI no discrimina entre los diversos CUIT que facturan a través de una
+misma cuenta de su plataforma, a efectos de su actuación como agente de retención impositivo, lo cual le genera un
+potencial sobrecosto que limita las posibilidades de incrementar sus ventas.
+
+De acuerdo a los hechos, el Denunciante comercializa productos de cafetería, mientras que MELI es una plataforma de
+comercio electrónico. En otras palabras, operan en mercados distintos.
+
+Para que pueda existir una conducta exclusoria de las características de la aquí mencionada encuadrable en la LDC,
+resulta necesario que la Denunciada se encuentre operando simultáneamente aguas arriba y aguas abajo, a fin de que la
+presunta conducta que se le atribuye tenga racionalidad económica en tanto práctica con fines anticompetitivos.
+
+No existiendo competencia directa entre ambas empresas, no surgen indicios que demuestren la racionalidad de la
+conducta denunciada. En efecto, la forma en que la MELI computa los impuestos no implica en las presentes actuaciones
+un comportamiento exclusorio. Más aún, los incentivos de MELI van en línea con que la Denunciante incremente sus
+ventas y maximice sus ingresos, puesto que los beneficios de la plataforma que administra dependen directamente del
+éxito comercial de las empresas que venden sus productos a través de dicha plataforma.
+
+Por otro lado, la Denunciante acompañó una respuesta brindada por MELI ante sus reclamos en la cual un representante
+de atención al cliente de la empresa le responde lo siguiente: “... tal como indican nuestros términos y condiciones y la
+normativa vigente que aplicamos como agentes de retención, el cálculo de percepciones se realiza sobre facturación
+acumulada de la cuenta, incluso si hubo cambios de titularidad. Este criterio se aplica para cumplir con las disposiciones
+impositivas y evitar maniobras que puedan implicar evasión fiscal, ya que si se reiniciara el acumulado con cada cambio
+de titularidad, se perdería trazabilidad de las operaciones”.
+
+Como puede advertirse, el Denunciante suscribió estas condiciones al momento de abrir su cuenta en la plataforma.
+
+Conforme a lo expuesto en los párrafos precedentes, cabe concluir que no existen indicios que demuestren la racionalidad
+económica de la conducta denunciada ni razones que excedan el interés privado de las partes para que proceda la
+investigación en curso.
+
+No se evidencia una conducta que pueda estar limitando, restringiendo, falseando o distorsionando la competencia o el
+acceso al mercado, o que constituyan abuso de una posición dominante.
+
+Por otra parte, la ex COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA (ex CNDC) ha sostenido en
+reiteradas ocasiones que para determinar si una práctica configura una conducta sancionable a la luz de la entonces Ley
+25.156, resulta necesario analizar tres aspectos básicos: a) Que se trate de actos o conductas relacionados con el
+intercambio de bienes o servicios; b) Que dichos actos o conductas impliquen una limitación, restricción, falseamiento o
+distorsión de la competencia, o un abuso de posición dominante; y c) Que de tales circunstancias pueda resultar un
+perjuicio al interés económico general.
+
+La actual LDC fue sancionada en fecha 9 de abril de 2018 y publicada en el Boletín Oficial del 15 de mayo de 2018
+manteniéndose en lo que respecta al artículo 1? el criterio antes expuesto para determinar la configuración de una práctica
+anticompetitiva.
+
+En síntesis, y en virtud de todo lo expuesto, y analizadas las conductas traídas a estudio, esta SECRETARÍA DE
+INSTRUCCIÓN DE CONDUCTAS ANTICOMPETITIVAS considera que no se encuentran reunidos en las presentes
+actuaciones los elementos necesarios para considerar que la denuncia es pertinente en los términos del artículo 38 de la
+LDC, el cual hace referencia a la sana discreción en cuanto a la pertinencia de la denuncia.
+
+En este sentido el artículo 30 de la LDC establece que la SECRETARÍA DE INSTRUCCIÓN DE CONDUCTAS
+ANTICOMPETITIVAS (SICA) es el área de la AUTORIDAD NACIONAL DE LA COMPETENCIA (ANC) con
+competencia y autonomía técnica y de gestión para recibir y tramitar los expedientes en los que cursa la etapa de
+investigación de las infracciones a la presente ley.
+
+La presente medida se dicta en virtud de lo establecido en la Ley 27.442, en los Decretos Nros. 480 de fecha 23 de mayo
+de 2018 y su modificatorio,
+
+Por ello,
+LA SECRETARÍA DE INSTRUCCIÓN
+DE CONDUCTAS ANTICOMPETITIVAS
+DISPONE:
+
+ARTÍCULO 1". - No correr el traslado previsto en los términos del artículo 38 de la Ley 27.442 a la denunciada y en
+consecuencia no dar curso a la presente denuncia en función de los argumentos expuestos en la presente disposición.
+
+ARTÍCULO 2>. - Notifíquese al presentante.
+
+ARTÍCULO 3". - Comuníquese la presente la TRIBUNAL DE DEFENSA DE LA COMPETENCIA mediante nota de
+estilo.
+
+Digitally signed by Ana Julia Parente
+Date: 2026.03.19 16:04:19 ART.
+Location: Ciudad Autónoma de Buenos Aires
+
+Ana Julia Parente
+
+Secretaria
+
+Secretaría de Instrucción de Conductas Anticompetitivas
+Autoridad Nacional de la Competencia
+
+Digitally signed by GESTION DOCUMENTAL
+ELECTRONICA - GDE
+Date: 2026.03.19 16:05:22 -03:00

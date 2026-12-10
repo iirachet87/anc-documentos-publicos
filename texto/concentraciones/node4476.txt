@@ -1,0 +1,795 @@
+# (CONC 2067) INDUSTRIA AUSTRAL DE TECNOLOGÍA S.A.U. S/ NOTIFICACION ART. 9 DE LA LEY 27.442
+# Tipo: concentraciones | Dictamen: 85044939 | Resolución: 54 | Fecha: 2026-09-03
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/conc2067.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                               República Argentina - Poder Ejecutivo Nacional
+                                        Año de la Grandeza Argentina
+
+                                           Resolución firma conjunta
+
+Número: RESFC-2026-54-APN-TDC#ANC
+
+                                                                                   CIUDAD DE BUENOS AIRES
+                                                                                   Jueves 3 de Septiembre de 2026
+
+Referencia: Conc. 2067 | Resolución TDC | Art. 14, inc. a), Ley 27.442
+
+
+
+VISTO:
+
+El expediente EX-2025-113974552- -APN-DR#CNDC, caratulado "INDUSTRIA AUSTRAL DE TECNOLOGÍA
+S.A.U. S/ NOTIFICACIÓN ART. 9 DE LA LEY 27.442" (CONC. 2067).
+
+La presentación de fecha 14 de octubre de 2025 mediante la cual INDUSTRIA AUSTRAL DE TECNOLOGÍA
+S.A.U. notificó la operación de concentración económica consistente en la adquisición del control exclusivo sobre
+SYNA S.A.
+
+El Dictamen de la Secretaría de Concentraciones Económicas de la Autoridad Nacional de la Competencia (RE-
+2026-85044939-APN-SCE#ANC), emitido el 2 de septiembre de 2026.
+
+El Reglamento para la Notificación de Operaciones de Concentración Económica, aprobado por Resolución (ex)
+SC 905/2023.
+
+Los Lineamientos para el Control de las Concentraciones Económicas, aprobados por Resolución (ex) SC
+208/2018.
+
+La Disposición (ex) CNDC 156/2024 (B.O. 03/01/2025).
+
+Lo dispuesto en los artículos 7º, 8º, 9º, 14, 28 inc. b), y 84 de la Ley 27.442 y del Decreto PEN 480/2018.
+
+Y CONSIDERANDO:
+
+I. La operación notificada y las partes intervinientes
+
+La operación notificada consiste en la adquisición del control exclusivo sobre SYNA S.A. ("SYNA"), que
+pertenecía a Pablo José PARGA, Marcelo José NAVARRO e Ignacio Martín AIRD, por parte de INDUSTRIA
+AUSTRAL DE TECNOLOGÍA S.A.U. ("IATEC"). Se instrumentó mediante una Oferta Irrevocable de Compra
+dirigida a IATEC, aceptada por ésta el 7 de octubre de 2025, por medio de la cual IATEC adquirió el 60% de las
+acciones de SYNA, permaneciendo los vendedores con el 40% de participación accionaria restante.
+
+SYNA es una sociedad constituida en la provincia de Córdoba, dedicada a la comercialización de productos
+electrónicos y electrodomésticos bajo la marca comercial Riiing. IATEC es subsidiaria de "Grupo MIRGOR",
+grupo empresario activo en la fabricación de productos electrónicos, la fabricación de equipos de climatización y
+otros dispositivos electrónicos para el sector automotriz, la comercialización de productos electrónicos y teléfonos
+celulares, el diseño de dispositivos médicos, la explotación hotelera, la actividad inmobiliaria, la fabricación de
+autopartes, y la importación y comercialización de aceros para la industria, entre otras actividades.
+
+El perfeccionamiento de la transacción se produjo el 7 de octubre de 2025 y su notificación ante la (ex) Comisión
+Nacional de Defensa de la Competencia se realizó el 14 de octubre de 2025, mediante la presentación del
+formulario F0. La notificación fue realizada en tiempo y forma, de conformidad con lo dispuesto en los artículos
+9º y 84 de la Ley 27.442. La operación constituye una concentración económica en los términos del artículo 7°,
+inc. c), de dicha ley, en tanto el volumen de negocios de las firmas afectadas supera el umbral de cien millones
+(100.000.000) de unidades móviles previsto en el artículo 9° —monto que, al momento del cierre de la operación,
+equivalía a pesos ciento diez mil doscientos veintiocho millones (AR$ 110.228.000.000)—, sin que la transacción
+encuadre en ninguna de las excepciones allí contempladas.
+
+El 21 de octubre de 2025, tras analizar la presentación efectuada, la Secretaría de Concentraciones Económicas
+formuló observaciones al formulario F0 por entender que la información se hallaba incompleta, haciéndose saber
+a la parte notificante que el plazo previsto en el artículo 14 de la Ley 27.442 quedaría suspendido hasta tanto se
+diera cumplimiento a dichas observaciones. Posteriormente se verificó que la operación no calificaba para el
+Procedimiento Sumario (PROSUM), por no cumplir con el criterio técnico de inclusión establecido en el artículo
+3°, inc. e), del ANEXO I de la Disposición (ex) CNDC 156/2024 —que exige que las participaciones individuales
+en cada mercado verticalmente vinculado resulten inferiores al treinta por ciento (30%)—, por lo que el 21 de
+abril de 2026 se solicitó a IATEC la presentación del Formulario F1, formulándose asimismo nuevas
+observaciones al Formulario F0. El 29 de junio de 2026 IATEC dio respuesta a lo solicitado, teniéndose por
+completo el formulario F0+F1 acompañado, y el plazo estipulado en el artículo 14 de la Ley 27.442 comenzó a
+correr el día hábil posterior a esa fecha.
+
+II. El Dictamen elaborado por la Secretaría de Concentraciones Económicas
+
+La Secretaría de Concentraciones Económicas realizó un análisis técnico riguroso de la operación notificada,
+evaluando si la adquisición del control exclusivo de SYNA por parte de IATEC infringe el artículo 8º de la Ley
+27.442. La operación da lugar a relaciones horizontales en la comercialización minorista de productos
+electrónicos y electrodomésticos entre GMRA S.A.U. y BRIGHTSTAR FUEGUINA S.A.U. —sociedades
+controladas por el Grupo MIRGOR— y SYNA, y refuerza relaciones verticales preexistentes entre IATEC,
+MIRGOR S.A.C.I.F.I.A. y BRIGHTSTAR FUEGUINA, fabricantes de estos productos aguas arriba, y el Grupo
+MIRGOR y SYNA en el mercado minorista, aguas abajo.
+
+En cuanto al mercado relevante, la Secretaría —siguiendo antecedentes de la ex CNDC— consideró que cada
+electrodoméstico y dispositivo electrónico constituye un mercado relevante individual, dado que presentan
+funciones, características y procesos productivos insustituibles entre sí, y que los distintos canales de
+comercialización —tiendas físicas, marketplaces y plataformas online propias— resultan sustitutos entre sí desde
+el punto de vista de la demanda, con condiciones de comercialización homogéneas en todo el territorio nacional.
+Sobre esa base, analizó el mercado de comercialización de cada producto involucrado de manera individual y con
+alcance nacional.
+De las participaciones calculadas sobre unidades vendidas en 2024, la participación conjunta de MIRGOR y
+SYNA no supera el 20% en ninguno de los mercados analizados, y la participación de SYNA se ubica en todos
+los casos por debajo del 3%, por lo que su presencia resulta marginal y sin capacidad significativa de incidir en la
+dinámica competitiva. La Secretaría concluyó que la operación no genera preocupación desde el punto de vista de
+la competencia en los mercados de comercialización minorista examinados.
+
+Respecto de las relaciones verticales, evaluadas en seis productos —televisores, celulares, sistemas de audio,
+monitores, notebooks y tablets—, la Secretaría examinó el abastecimiento de cada uno en función de la relación
+entre producción nacional e importaciones, considerando la particularidad del régimen especial de Tierra del
+Fuego, que permite computar como producción nacional bienes ensamblados con alta proporción de componentes
+importados. Constató que ningún producto presenta simultáneamente una posición significativa del Grupo
+MIRGOR aguas arriba y un reforzamiento relevante de SYNA aguas abajo: en notebooks y tablets, donde el
+Grupo MIRGOR concentra la totalidad de la producción nacional, el aporte de SYNA a la participación conjunta
+minorista es marginal; en monitores, SYNA no aporta participación adicional; y en celulares, donde el
+reforzamiento minorista resulta más significativo, la posición del Grupo MIRGOR aguas arriba (35%) no le
+confiere capacidad de exclusión frente a NEWSAN, competidor de escala equivalente o superior en los años
+previos a la operación. A ello se suma la elevada penetración importadora y la existencia de numerosos
+importadores activos en sistemas de audio, monitores, notebooks y tablets, que constituyen una barrera disuasoria
+frente a cualquier intento de cierre de mercado.
+
+Sobre esa base, la Secretaría descartó tanto una estrategia de cierre del mercado del insumo (input foreclosure)
+—en tanto la posición del grupo comprador aguas arriba no es dominante, y una negativa de abastecimiento se
+traduciría en una pérdida neta de beneficios en el eslabón de fabricación— como una estrategia de cierre del
+mercado del producto final (customer foreclosure) —dado que la relación comercial es preexistente en celulares y
+notebooks, y existen fuentes de abastecimiento nacional e importado alternativas, reforzadas por el acceso de los
+consumidores a plataformas de importación personal y al régimen simplificado de importación de pequeños
+envíos desde Tierra del Fuego—. Tampoco advirtió la existencia de cláusulas potencialmente restrictivas de la
+competencia en la documentación contractual acompañada por la parte notificante.
+
+Sobre la base de todo lo expuesto, el Dictamen concluye que la operación de concentración económica notificada
+no infringe el artículo 8º de la Ley 27.442, al no restringir o distorsionar la competencia de modo que pueda
+resultar en perjuicio al interés económico general, y recomienda su autorización conforme al artículo 14, inc. a),
+de la Ley 27.442.
+
+III. Análisis y conclusión del Tribunal
+
+Tras examinar los antecedentes del expediente, este Tribunal comparte el análisis y las conclusiones alcanzadas
+por la Secretaría de Concentraciones Económicas en su Dictamen del 2 de septiembre de 2026.
+
+En consecuencia, este Tribunal concluye que la operación de concentración económica notificada no infringe el
+artículo 8º de la Ley 27.442, al no restringir o distorsionar la competencia de modo que pueda resultar perjuicio al
+interés económico general.
+
+Por lo tanto, corresponde autorizar la operación de concentración económica notificada conforme a lo establecido
+en el artículo 14, inc. a), de la Ley 27.442.
+
+Por ello,
+                                               EL TRIBUNAL DE DEFENSA DE LA COMPETENCIA
+                                                               RESUELVE:
+
+Artículo 1°.- Autorizar la operación de concentración económica consistente en la adquisición del control
+exclusivo sobre SYNA S.A. por parte de INDUSTRIA AUSTRAL DE TECNOLOGÍA S.A.U., de conformidad
+con lo establecido en el artículo 14, inc. a), de la Ley 27.442.
+
+Artículo 2°.- Notifíquese a INDUSTRIA AUSTRAL DE TECNOLOGÍA S.A.U. la presente y el Dictamen de la
+SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (RE-2026-85044939-APN-SCE#ANC).
+
+Artículo 3°.- Líbrese nota de estilo a la SECRETARÍA DE CONCENTRACIONES ECONÓMICAS.
+
+Artículo 4°.- Publíquese el presente y el Dictamen de la SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS en el sitio web de la Autoridad Nacional de la Competencia.
+
+
+
+
+Digitally signed by Marcelo D'Amore                                  Digitally signed by Lucas TREVISANI VESPA
+Date: 2026.09.02 16:37:25 ART                                        Date: 2026.09.03 15:29:43 ART
+Location: Ciudad Autónoma de Buenos Aires                            Location: Ciudad Autónoma de Buenos Aires
+Marcelo D'Amore                                                      Lucas TREVISANI VESPA
+Vocal                                                                Vocal
+Tribunal de Defensa de la Competencia                                Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia                                 Autoridad Nacional de la Competencia
+
+
+
+
+Digitally signed by Eduardo Rodolfo Montamat
+Date: 2026.09.03 15:45:31 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Eduardo Rodolfo Montamat
+Presidente
+Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                                 Digitally signed by GESTION DOCUMENTAL
+                                                                                                                 ELECTRONICA - GDE
+                                                                                                                 Date: 2026.09.03 15:46:13 -03:00
+AL TRIBUNAL DE DEFENSA DE LA COMPETENCIA:
+
+La SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (SCE) eleva para su consideración
+el presente dictamen, referido a la operación de concentración económica que tramita bajo el
+expediente EX-2025-113974552- -APN-DR#CNDC caratulado «INDUSTRIA AUSTRAL DE
+TECNOLOGÌA S.A.U. S/ NOTIFICACION ART. 9 DE LA LEY N° 27.442. (CONC. 2067)».
+
+I       DESCRIPCIÓN DE LA OPERACIÓN Y ACTIVIDAD DE LAS PARTES
+1.      La operación de concentración económica notificada consiste en la adquisición del control
+        exclusivo sobre SYNA S.A. (“SYNA”), que pertenecía a Pablo José PARGA, Marcelo José
+        NAVARRO e Ignacio Martín AIRD, por parte de INDUSTRIA AUSTRAL DE
+        TECNOLOGÍA S.A.U. (“IATEC”).
+2.      La operación fue instrumentada mediante una Oferta irrevocable de Compra dirigida a
+        IATEC, que fue aceptada por ésta el 7 de octubre de 2025. Por medio de dicho instrumento,
+        IATEC adquirió el 60% de las acciones de SYNA, permaneciendo los vendedores con el
+        40% de participación accionaria.
+3.      SYNA es una sociedad constituida en la provincia de Córdoba, que se dedica a la
+        comercialización de productos electrónicos y electrodomésticos.
+4.      IATEC es una subsidiaria de «Grupo MIRGOR». Este grupo empresario está activo en la
+        fabricación de productos electrónicos (televisores, teléfonos celulares, equipos de
+        información y entretenimiento automotriz), fabricación de equipos de climatización y otros
+        dispositivos electrónicos para el sector automotriz, comercialización de productos
+        electrónicos y teléfonos celulares, diseño de dispositivos médicos, explotación hotelera,
+        actividad inmobiliaria, fabricación de autopartes, importación y comercialización de aceros
+        para la industria, turismo.
+5.      El perfeccionamiento de la transacción se produjo el 7 de octubre 20251 y su notificación
+        ante la (ex) Comisión Nacional de Defensa de la Competencia (ex CNDC) se realizó el 14 de
+        octubre de 2025.
+
+II      ENCUADRE JURÍDICO Y PROCEDIMIENTO
+6.      El 14 de octubre de 2025, IATEC notificó la operación de concentración económica
+        mediante la presentación del formulario F0. La notificación fue realizada en tiempo y
+        forma, de acuerdo a lo estipulado en los artículos 9° y 84 de la Ley 27.442 (LDC).
+7.      La operación notificada constituye una concentración económica en los términos del
+        artículo 7°, inc. c) de la LDC.
+8.      La obligación de efectuar la notificación obedece a que el volumen de negocios de las
+        firmas afectadas supera la suma correspondiente a cien millones (100.000.000) de unidades
+
+    1   Acreditado con las Notas emitidas conforme el art. 215 de la Ley General de Sociedades 19.550 (orden 5, 12
+        y 13).
+
+
+
+                                                                          RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                          Página 1 de 11
+      móviles establecido en el artículo 9° de la Ley 27.442 —monto que, al momento del cierre
+      de la operación, equivalía a PESOS CIENTO DIEZ MIL DOSCIENTOS VEINTIOCHO
+      MILLONES (AR$ 110.228.000.000,00)—, y la transacción no encuadra en ninguna de las
+      excepciones previstas en dicha norma.2
+9.    El 21 de octubre de 2025 —y tras analizar la presentación efectuada— la SCE consideró que
+      la parte notificante debía adecuar el formulario F0 a los requerimientos establecidos en la
+      Resolución 905/2023 y que la información se hallaba incompleta, formulando observaciones
+      y comunicándole que hasta tanto no adecuara el formulario, no comenzaría a correr el
+      plazo previsto en el artículo 14 de la LDC y que dicho plazo quedaría suspendido.
+10.   Atento a que, en base a la información provista posteriormente en las presentaciones de la
+      parte notificante, se verificó que la operación en análisis no calificaba para el Procedimiento
+      Sumario, por no cumplir con el criterio técnico de inclusión establecido en el artículo 3°, inc.
+      e), del Anexo I a la Disposición 156/2024 (B.O. 3/1/2025) ―que dispone para tramitar bajo el
+      PROSUM debe tratarse concentraciones verticales en las que las participaciones
+      individuales en cada mercado verticalmente vinculado resultan inferiores al TREINTA
+      POR CIENTO (30%)―, el 21 de abril de 2026 se solicitó a IATEC que presente el Formulario
+      F1 a la vez que se formularon observaciones al Formulario F0.
+11.   El 29 de junio de 2026, IATEC dio respuesta a lo solicitado, teniéndose por completo el
+      formulario F0+F1 acompañado.
+12.   El plazo estipulado en el artículo 14 de la LDC comenzó a correr el día hábil posterior al 29
+      de junio de 2026.
+
+III   EFECTOS DE LA OPERACIÓN NOTIFICADA
+
+III.1. Naturaleza de la operación
+
+13.   La operación consiste en la adquisición del 60% de las acciones de SYNA S.A., propiedad
+      de Pablo José PARGA, Marcelo José NAVARRO, e Ignacio Martín AIRD, por parte de
+      IATEC. Mediante la operación notificada, IATEC toma el control de SYNA S.A.
+14.   A continuación, se presentan cada una de las empresas afectadas en el país junto con una
+      descripción de sus actividades económicas:
+
+
+
+
+ 2    La Ley 27.442 establece en su artículo 85 que "A los efectos de la presente ley defínase a la unidad móvil como
+      unidad de cuenta. El valor inicial de la unidad móvil se establece en veinte (20) pesos, y será actualizado
+      automáticamente cada un (1) año utilizando la variación del índice de precios al consumidor (IPC) que publica el
+      Instituto Nacional de Estadística y Censos (INDEC) o el indicador de inflación oficial que lo reemplace en el futuro.
+      La actualización se realizará al último día hábil de cada año, entrando en vigencia desde el momento de su
+      publicación. La Autoridad Nacional de la Competencia publicará el valor actualizado de la unidad móvil en su página
+      web". El 25 de febrero de 2025, se publicó en el Boletín Oficial la Resolución 21/2025 emitida por la
+      Secretaría de Industria y Comercio, que estableció el valor de la unidad móvil en PESOS MIL CIENTO
+      DOS CON VEINTIOCHO CENTAVOS (AR$ 1.102,28).
+
+
+
+                                                                               RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                               Página 2 de 11
+        Tabla 1 | Actividades de las empresas afectadas en la República Argentina
+
+
+                Empresas                                     Actividad Económica
+
+                                  Grupo Comprador - MIRGOR3
+
+
+                                                Fabrica productos electrónicos: televisores y
+                  IATEC                        teléfonos celulares y equipos de información y
+                                                        entretenimiento automotriz.
+
+
+                                                 Fabrica equipos de climatización y otros
+         MIRGOR S.A.C.I.F.I.A.
+                                             dispositivos electrónicos para el sector automotriz
+
+
+              CAPDO S.A.                            Dedicada a la actividad inmobiliaria.
+
+
+                                                    Comercializa productos electrónicos y
+              GMRA S.A.U.
+                                                      electrodomésticos al por menor.
+
+
+                                              Fabrica módulos de control electrónicos para la
+                                              industria automotriz, equipos de información y
+       FAMAR FUEGUINA S.A.
+                                              entretenimiento automotriz y módulos de fibra
+                                                         óptica para conexión wifi.
+
+
+                                              Fabrica y comercializa teléfonos celulares de las
+    BRIGHTSTAR FUEGUINA S.A.U.                marcas Samsung y LG bajo el régimen de la Ley
+                                                                Nº 19.640.
+
+
+                                             Importa, fracciona, procesa y comercializa aceros
+                                                para la industria (aceros correspondientes a
+      ONTEC FORTINOX S.A.U.
+                                             familias de aceros inoxidables, aceros especiales y
+                                                          aceros de alta resistencia).
+
+
+        MIRGOR AGRO S.A.U
+      (anteriormente denominada                 Dedicada a la actividad agrícola y ganadera.
+            SAUCECO S.A.)
+
+
+                                              Produce y comercializa derivados transformados
+             MALTEN S.A.
+                                                de la cebada, el trigo, el centeno y el lúpulo.
+
+
+3   Las partes informan que MTRA S.A.U. es una empresa que desarrolla actividades logísticas y turísticas,
+    pero que en la actualidad no realiza ninguna actividad, y que COMPAÑÍA INVERSORA ARGENTINA
+    PARA LA EXPORTACIÓN S.A. es una holding en proceso de liquidación.
+
+
+
+                                                                    RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                    Página 3 de 11
+              INNOVA LOGISTIC S.A.                                    Brinda servicios logísticos.
+
+
+             NEO RODAS MERCO S.A.                                         Fabrica autopartes.
+
+                                                            Desarrolla actividades vinculadas con la
+                      HACU S.A.                         construcción y explotación de un establecimiento
+                                                       hotelero en la ciudad de Ushuaia Tierra del Fuego.
+
+
+                   OMBUMED S.A.                            Dedicada al diseño de dispositivos médicos.
+
+                                                    Empresa Objeto
+
+
+                       SYNA S.A.                              Comercializa productos electrónicos y
+                                                        electrodomésticos bajo la marca comercial Riiing.
+
+                      Fuente: SCE en base aportados por las partes en el marco del presente expediente.
+
+15.        De la tabla anterior surge que la operación da lugar a una serie de relaciones horizontales
+           en la comercialización de productos electrónicos y electrodomésticos en forma minorista
+           entre GMRA S.A.U. (“GMRA”) y BRIGHTSTAR FUEGUINA S.A.U. (“BRIGHTSTAR
+           FUEGUINA”), sociedades controladas por el Grupo MIRGOR, y SYNA, la empresa objeto.
+16.        Del mismo modo, se produce el reforzamiento de relaciones verticales entre IATEC,
+           MIRGOR y BRIGHTSTAR FUEGUINA, aguas arriba, fabricantes de algunos de los
+           productos electrónicos que comercializa, y aguas abajo, con el Grupo MIRGOR y SYNA en
+           el mercado minorista.
+III.2. Efectos económicos de la operación notificada
+
+III.2.1.     Efectos horizontales
+III.2.1.1.    Comercialización minorista de productos electrónicos y electrodomésticos
+17.        El Grupo MIRGOR, a través de GMRA y BRIGHTSTAR FUEGUINA, se superpone con
+           SYNA en la comercialización minorista de una variedad de productos electrónicos y
+           electrodomésticos.
+18.        Conforme con los antecedentes de la ex CNDC, los electrodomésticos constituyen bienes
+           que, desde el punto de vista de la demanda, no se sustituyen entre sí, dado que cada uno
+           cumple funciones específicas, y presenta características físicas, propiedades y usos
+           claramente diferenciados. A su vez, desde el lado de la oferta, su fabricación requiere
+           procesos industriales particulares según del artefacto que se trate.4
+
+
+
+  4        Véase la RSC 83 de fecha 9 de junio de 2014, Dictamen 1057 de fecha 6 de junio de 2014, correspondiente al
+           Expediente S01:0349849/2011 “AKTIEBOLAGET ELECTROLUX, SIGDO KOPPERS SA Y GRUPO
+           EXTENDIDO S/NOTIFICACIÓN ART. 8 DE LA LEY 25.156 (CONC. 937)”. y - RESOL-2025-426-APN-
+           SIYC#MEC de fecha 23 de octubre de 2025, Dictamen IF-2025-110311607-APN-CNDC#MEC de fecha 3 de
+
+
+
+                                                                                RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                                Página 4 de 11
+19.   Para mayor precisión, la ex CNDC señaló que las distintas variantes de un mismo
+      electrodoméstico, aun cuando presenten diferencias en el precio, deben entenderse como
+      parte de un único mercado siempre que compartan la misma finalidad de uso, y que los
+      componentes y la tecnología esencial empleados en su fabricación sean prácticamente
+      equivalentes.5
+20.   Estos criterios también son aplicables en el caso de los dispositivos electrónicos6 como
+      tablets, notebooks, celulares, impresoras, sistemas de audio —excluyendo los de
+      automotores—,7 entre otros, cuyas funcionalidades, usos y procesos productivos
+      específicos, los hacen insustituibles entre sí.
+21.   En cuanto a los canales de comercialización minorista de estos productos, en la actualidad
+      resulta prácticamente indiferente para el consumidor adquirirlos en tiendas físicas (offline),
+      en marketplaces —como Mercado Libre, OLX o Facebook Marketplace— o en las plataformas
+      online propias de las marcas o cadenas. Si bien cada canal ofrece una experiencia
+      diferenciada —la presencialidad y el asesoramiento en el local, la variedad y la
+      comparación de precios en el marketplace, o la comodidad de la compra directa online—,
+      desde el punto de vista de la demanda ninguna de estas alternativas modifica la
+      funcionalidad del producto adquirido.
+22.   Asimismo, las condiciones de comercialización son homogéneas entre los distintos canales
+      y en todo el territorio nacional.
+23.   En consecuencia, esta SCE analizará el mercado de comercialización de productos
+      electrónicos y electrodomésticos considerando cada producto involucrado de manera
+      individual y con alcance nacional. Este enfoque se adopta en concordancia con la
+      jurisprudencia vigente, sin que existan en la presente investigación elementos que
+      justifiquen apartarse de ese criterio.
+24.   Con base en las unidades comercializadas de cada producto involucrado, se calcularon las
+      participaciones de mercado, presentadas a continuación.
+
+
+
+
+      octubre de 2025, correspondiente a EX-2024-129415110- -APN-DR#CNDC – “NEWSAN S.A. (Whirlpool)
+      S/NOTIFICACIÓN ART. 9 DE LA LEY N° 27.442, (CONC 2006)”.
+ 5    Véase RESOL-2016-24-E-APN-SECCMP de fecha 30 de agosto de 2016, Dictamen 1296 del Expediente
+      S01:0243140/2014 “FINELDO S.P.A., VITTORIO MERLONI, FRANCA CARLONI, ARISTIDE MERLONI,
+      ANDREA MERLONI, MARÍA PAOLA MERLONI, ANTONELLA MERLONI, ESTER MERLONI, FINES
+      S.P.A. Y WHIRPOOL CORPORATION S/NOTIFICACIÓN ART.8 DE LA LEY 25.156 (CONC. 1179)”.
+ 6    Con el advenimiento de las nuevas tecnologías, los electrodomésticos actuales incorporan componentes
+      electrónicos para procesar, almacenar, recibir, transmitir o transformar información o señales en y desde
+      dispositivos electrónicos como los analizados.
+ 7    Véase RESOL-2024-408-APN-SIYC#MEC de fecha 5 de noviembre de 2024, dictamen IF-2024-116246481-
+      APN-CNDC#MEC de fecha 23 de octubre de 2024, correspondiente al EX-2022-41356825--APN-DR#CNDC
+      caratulado: "MIRGOR S.A.C.I.F.I.A. Y HOLDCAR S.A. S/ NOTIFICACIÓN ART. 9 DE LA LEY 27.442"
+      (CONC.1851). En este dictamen la definición alcanza exclusivamente a la variedad para autos.
+
+
+
+                                                                        RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                        Página 5 de 11
+ Tabla 2 |Participaciones de las partes en cada uno de los mercados de comercialización de
+productos electrónicos y electrodomésticos. Porcentajes calculados sobre unidades vendidas.
+              Canales online, tiendas físicas -offline- y marketplace. Año 2024
+
+
+
+                  Producto               MIRGOR        SYNA S.A.      MIRGOR+SYNA S.A.
+    Altavoces mini/bluetooth               7,42%          1,89%                 9,31%
+    Smartphones                            5,94%          2,45%                 8,40%
+    Altavoces                              6,23%          0,11%                 6,34%
+    Dispositivos wearables                 2,40%          2,14%                 4,54%
+    Headsets                               1,89%          1,54%                 3,43%
+    Monitores8                             3,43%          0,00%                 3,43%
+    Tablets                                2,65%          0,78%                 3,43%
+    Notebooks                              3,15%          0,11%                 3,27%
+    Televisores                            2,09%          0,07%                 2,16%
+    Consolas de videojuegos                0,59%          0,34%                 0,92%
+    Dispositivos apuntadores               0,33%          0,16%                 0,49%
+    Dispositivos de radio                  0,15%          0,28%                 0,43%
+    Sistemas de audio                      0,37%          0,01%                 0,38%
+    Teclados                               0,16%          0,19%                 0,35%
+    Cafeteras                              0,22%          0,04%                 0,25%
+    Hornos eléctricos                      0,21%          0,01%                 0,22%
+    Computadoras de escritorio             0,04%          0,13%                 0,18%
+    Exprimidores/jugueras eléctricas       0,12%          0,05%                 0,17%
+    Auriculares                            0,14%          0,02%                 0,16%
+    Aires acondicionados                   0,15%          0,00%                 0,15%
+    Preparadoras de alimentos              0,10%          0,04%                 0,14%
+    Tostadoras                             0,09%          0,05%                 0,14%
+    Hornos de microondas                   0,09%          0,03%                 0,12%
+    Sandwicheras/waffleras/parrillas       0,09%          0,02%                 0,11%
+    Aspiradoras                            0,06%          0,04%                 0,10%
+    Calefacción eléctrica                  0,09%          0,01%                 0,10%
+    Heladeras                              0,08%          0,01%                 0,09%
+
+
+8    MIRGOR vendió 7532 monitores, 15 freidoras eléctricas y 23 cocinas, mientras que SYNA S.A., 2
+     monitores, 12 freidoras y 9 cocinas.
+
+
+
+                                                               RE-2026-85044939-APN-SCE#ANC
+
+
+                                                               Página 6 de 11
+       Lavadoras                                        0,07%            0,01%                   0,08%
+       Pavas eléctricas                                 0,03%            0,04%                   0,08%
+       Cámaras                                          0,04%            0,03%                   0,07%
+       Ventiladores eléctricos                          0,05%            0,00%                   0,06%
+       Planchas                                         0,03%            0,02%                   0,05%
+       Afeitadoras                                      0,01%            0,01%                   0,02%
+       Freidoras eléctricas                             0,00%            0,00%                   0,01%
+       Cocinas                                          0,00%            0,00%                   0,00%
+                  Fuente: SCE en base a información provista por las partes sobre la base de datos de GFK.
+
+25.        Conforme surge de la Tabla 2, las participaciones conjuntas de mercado no superan el 20%
+           en ninguno de los mercados involucrados y, en todos los casos, la participación de la firma
+           objeto se ubica por debajo del 3%. Ello permite concluir que SYNA S.A. tiene una presencia
+           marginal en los mercados considerados,9 sin capacidad significativa para influir en la
+           dinámica competitiva.
+26.        En consecuencia, la operación bajo análisis no genera preocupación desde el punto de vista
+           de la competencia en los mercados de comercialización minorista de los productos
+           electrodomésticos y electrónicos previamente examinados.
+III.2.2.    Efectos verticales
+27.        Tal como se señaló, la operación refuerza diversas relaciones verticales dentro del grupo
+           comprador. A la relación preexistente entre IATEC, MIRGOR y BRIGHTSTAR FUEGUINA
+           —dedicadas a la fabricación y comercialización mayorista de productos electrónicos y
+           electrodomésticos, aguas arriba— y GMRA —comercializadora fundamentalmente
+           minorista, aguas abajo—,10 se suma ahora la relación entre aquellas firmas aguas arriba y
+           SYNA, aguas abajo, activa en la comercialización minorista de estos productos, bajo la marca
+           Riiing.
+28.        Durante el período analizado, estas relaciones verticales se verifican en los siguientes
+           productos: televisores (smart tv), celulares (smartphones), sistemas de audio, monitores,
+           computadoras portátiles y tablets.
+29.        La actividad de fabricación del grupo comprador se desarrolla principalmente en sus
+           plantas de Río Grande, provincia de Tierra del Fuego, bajo el régimen especial vigente en
+           dicha provincia,11 que otorga beneficios fiscales y aduaneros tales como la exención de los
+           derechos de importación y exportación, del Impuesto a las Ganancias y del IVA. Como
+           consecuencia, numerosos productos electrónicos y electrodomésticos se ensamblan en
+
+
+  9        Incluso, durante 2022 y 2023, las participaciones de la firma objeto en cada uno de los mercados
+           involucrados mencionados no excede el 7%.
+  10       Las partes informan que GMRA abasteció al mercado de comercialización minorista de computadoras
+           portátiles y tablets.
+  11       Ley 19640 – Nuevo régimen especial fiscal y aduanero para el territorio nacional de la Tierra del Fuego,
+           Antártida e Islas del Atlántico Sud. Fecha de promulgación, 16 de mayo de 1972. En la actualidad el
+           ingreso de nuevas empresas a este beneficio no es posible. El beneficio de este régimen venció en 2012,
+           luego se extendió hasta el 2023, y actualmente está vigente hasta el año 2038.
+
+
+
+                                                                                RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                                Página 7 de 11
+      Tierra del Fuego y se comercializan en el resto del país como bienes nacionales, pese a la
+      elevada proporción de componentes importados que incorporan.
+30.   En virtud de esta particularidad, los productos electrónicos ensamblados en el Área
+      Aduanera Especial por las subsidiarias del Grupo MIRGOR —así como los ensamblados
+      por sus competidores bajo este mismo régimen— se computan como producción nacional,
+      aun cuando incorporen una alta proporción de componentes importados.
+31.   A continuación, se evaluará la relación vertical por sus efectos sobre el abastecimiento de
+      los productos para su comercialización minorista y sobre la competencia de las empresas
+      productoras del grupo comprador.
+32.   La siguiente tabla muestra las principales variables del mercado de cada uno de los
+      productos involucrados.
+
+  Tabla 3 | Principales variables de mercado por producto involucrado: producción nacional,
+  comercio exterior y compras del Grupo MIRGOR y SYNA S.A. En unidades y porcentajes.
+                                          Año 2024.
+                               Celulares
+                 Televisores               Sistemas                 Computadoras
+  Concepto                      (smart                 Monitores                    Tablets
+                  (smart tv)               de audio                   portátiles
+                                phones)
+ Producción
+   Grupo
+                   206.847     2.048.508    5.685       42.033           12.881     26.699
+  MIRGOR
+ (unidades)
+  % Grupo
+  MIRGOR
+    sobre           10%          35%         36%         38%             100%        100%
+ producción
+  nacional
+ Producción
+nacional total    2.048.508    5.727.619    15.673      110.457          12.881     26.699
+ (unidades)
+
+Importaciones
+                    900         264.994    1.348.342    98.960          713.507     34.097
+  (unidades)
+
+
+Exportaciones
+                     3          15.263       527          42             1.099        3
+ (unidades)
+
+ Penetración
+ importadora       0,04%        4,43%       98,89%      47,26%           98,4%      56,1%
+   (M/CA)
+   Principal
+                                            China       China                       China
+ origen de las       —            —                                   China 89,2%
+                                            87,2%       91,8%                       99,5%
+importaciones
+
+ Compras de
+                   37.479       243.263      232         7532            15.537      9484
+   GMRA
+
+
+
+                                                                   RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                   Página 8 de 11
+ Compras de
+                        1.218         100.523           4              2              557             2770
+ SYNA S.A.
+
+      Fuente: SCE en base a información del Ministerio de Producción y Ambiente de Tierra del Fuego AIAS, datos de
+                          producción en continente estimados por las partes y Sistema MARÍA.
+
+33.      Del análisis de la Tabla 3 surge que el abastecimiento de los productos involucrados
+         presenta tres situaciones diferenciadas. Los televisores y los teléfonos celulares dependen
+         casi exclusivamente de la producción nacional, con penetraciones importadoras del 0,04% y
+         4,43%, respectivamente. Los monitores se abastecen en proporciones similares de
+         producción nacional e importaciones (penetración importadora del 47,3%). En cambio, los
+         sistemas de audio, las computadoras portátiles y las tablets se nutren mayoritariamente de
+         importaciones (98,89%, 98,4% y 56,1%, respectivamente). En todos los casos, las
+         exportaciones resultan marginales.
+34.      En los smart tv, el Grupo MIRGOR registra una participación aguas arriba del 10%.
+         Cualquier demandante aguas abajo puede abastecerse del 90% restante de la producción
+         nacional, en manos de competidores ajenos a las partes —NEWSAN, RADIO VICTORIA,
+         FAPESA, SOLNIK, BGH, ELECTROFUEGUINA, entre otros—. La demanda de SYNA por
+         este producto representó menos del 1% de la producción del grupo comprador.
+35.      En el mercado de teléfonos celulares,12 la participación del Grupo MIRGOR alcanzó el 35%
+         de la producción nacional, de modo que los competidores de SYNA y GMRA disponen del
+         65% restante, provisto por otros fabricantes entre los que se destaca NEWSAN —de escala
+         equivalente o superior a la del Grupo MIRGOR—,13 además de RADIO VICTORIA,
+         SOLNIK y otros de menor tamaño relativo. Si bien las compras de SYNA representaron
+         cerca del 4,9% de la producción celular del grupo comprador, dicha relación vertical es
+         preexistente a la operación.
+36.      En los sistemas de audio, el 99% del abastecimiento interno proviene de importaciones.
+         Asimismo, la fuente consultada registra más de 900 importadores activos en este negocio.
+37.      En los monitores —donde la producción nacional y las importaciones se reparten el
+         abastecimiento en proporciones similares (penetración importadora del 47,3%)—, la fuente
+         consultada registra más de 170 importadores, entre ellos cadenas minoristas orientadas al
+         consumidor final como BAZAR AVENIDA S.A. (controlante de RED MEGATONE),
+         FRÁVEGA S.A., NALDO LOMBARDI S.A. (tiendas NALDO), CETROGAR y COPPEL,
+         entre otras.
+38.      En las computadoras portátiles, aunque el Grupo MIRGOR concentra el 100% de la
+         producción nacional, ésta resulta marginal frente a la oferta importada: el 98,4% del
+         abastecimiento interno proviene de importaciones, con 1.365 importadores activos en 2024.
+         Tanto es así que, del cruce de la información aportada por las partes con las bases del
+
+
+ 12      La ex CNDC subordinó la adquisición de BRIGHTSTAR ARGENTINA Y BRIGHTSTAR FUEGINA por el
+         Grupo MIRGOR, al cumplimiento de una serie de medidas conductuales relacionadas a mantener la
+         competencia en la comercialización de celulares. Las mismas vencen a finales del presente año. Véase IF-
+         2021-118453255-APN-CNDC#MDP de fecha 6 de diciembre de 2021.
+ 13      En 2024, el Grupo MIRGOR contribuyó con un 35% de la oferta nacional de teléfonos celulares, después de
+         dos años con participaciones del 54% en promedio. NEWSAN, el segundo competidor mantiene su
+         participación en alrededor del 38% para los tres años anteriores a la operación. Si bien, las importaciones
+         se multiplican por 20 en 2024, apenas llegan a abastecer el 5% del mercado.
+
+
+
+                                                                             RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                             Página 9 de 11
+      Sistema MARÍA, surge que la propia GMRA debió recurrir a la importación para
+      abastecerse.
+39.   En las tablets ocurre algo análogo: pese a que el Grupo MIRGOR concentra el 100% de la
+      producción nacional, las importaciones abastecieron el 56,1% del consumo aparente, con 58
+      importadores activos. La demanda de SYNA por este producto equivale al 10,4% de la
+      producción del grupo comprador.
+40.   En estos productos, la elevada penetración importadora y la gran cantidad de
+      importadores activos constituyen, por sí mismas, una barrera disuasoria frente a cualquier
+      intento de cierre de mercado aguas abajo.
+41.   Cabe señalar que, en el caso de una potencial estrategia de cierre, ningún producto
+      presenta simultáneamente una posición significativa del Grupo MIRGOR aguas arriba y un
+      reforzamiento relevante de SYNA aguas abajo. En efecto, en los productos donde el Grupo
+      MIRGOR concentra toda o la mayor parte de la producción nacional —notebooks (100%) y
+      tablets (100%)—, el aporte de SYNA a la participación conjunta minorista es marginal (0,11
+      y 0,78 puntos porcentuales, respectivamente, según la Tabla 2), por lo que un eventual
+      cierre de mercado aguas abajo no generaría ganancias apreciables para el grupo comprador.
+42.   En monitores (38% de participación aguas arriba), SYNA no aporta participación adicional
+      alguna, dado que sus ventas de este producto son prácticamente nulas. Por el contrario, en
+      celulares, donde el reforzamiento minorista es el más significativo (2,45 puntos
+      porcentuales, llevando la participación conjunta al 8,40%), la posición del Grupo MIRGOR
+      aguas arriba (35%) no le confiere capacidad de exclusión: NEWSAN, su principal
+      competidor en la fabricación nacional, alcanzó una participación equivalente o superior en
+      los años previos a la operación (54% en promedio en 2022-2023, frente al 35% de MIRGOR
+      en 2024), de modo que los competidores de SYNA y GMRA cuentan con una fuente de
+      abastecimiento nacional alternativa de escala comparable.
+43.   En consecuencia, la relación inversa entre la magnitud de la posición aguas arriba y la del
+      reforzamiento aguas abajo permite descartar, en los seis productos analizados, que la
+      operación modifique los incentivos del Grupo MIRGOR para adoptar una estrategia de
+      cierre en el mercado del insumo (“input foreclosure”).
+44.   Una estrategia de input foreclosure no resultaría rentable para el grupo comprador. Su
+      participación aguas arriba no resulta dominante, de modo que cualquier intento de negar la
+      provisión de insumos a sus competidores aguas abajo se traduciría en una pérdida neta de
+      beneficios en el eslabón de fabricación que no podría compensarse con las ventas de sus
+      tiendas propias.
+45.   Del mismo modo, una estrategia de cierre del mercado del mercado del producto final
+      (“customer foreclosure”) queda descartada. Por un lado, la relación comercial es preexistente
+      en los teléfonos celulares y las computadoras portátiles (SYNA ya era cliente de GMRA
+      antes de la operación). Por otro, la gran cantidad de importadores —entre ellos cadenas
+      minoristas competidoras de las partes— garantiza la demanda de los productos de otros
+      fabricantes nacionales y, en última instancia, el aprovisionamiento desde el exterior.
+46.   A ello se suma que, en la actualidad, los consumidores finales pueden adquirir los
+      productos involucrados a través de portales como Mercado Libre, TiendaMia, eBay o
+      Amazon, bajo el régimen de importación personal. En la mayoría de los casos, los precios
+      publicados incluyen el transporte y no requieren el pago de aranceles adicionales —dado
+      que la oferta internacional suele estar nacionalizada—, u ofrecen calculadoras para su
+      cómputo automático.
+
+
+
+
+                                                                RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                Página 10 de 11
+47.        Asimismo, desde 2025 la Agencia de Recaudación y Control Aduanero (ARCA)
+           implementó un régimen simplificado de importación de pequeños envíos del Área
+           Aduanera Especial, que permite a los consumidores argentinos adquirir productos
+           electrónicos y electrodomésticos fabricados en Tierra del Fuego directamente desde la isla,
+           libres de impuestos nacionales e IVA. El régimen alcanza a todos los productos
+           involucrados en las relaciones verticales, con excepción de los celulares. De este modo, los
+           beneficios del régimen especial de Tierra del Fuego se trasladan de manera más directa al
+           consumidor final, en competencia con las importaciones y prescindiendo de intermediarios
+           o cadenas de distribución.
+48.        En virtud de lo expuesto, esta SCE considera que la concentración bajo análisis no genera
+           preocupación desde el punto de vista de la competencia en ninguno de los mercados
+           relevantes vinculados a las relaciones verticales identificadas.
+III.2.3.    Cláusulas restrictivas de la competencia
+49.        Esta SCE no advierte la presencia de cláusulas potencialmente restrictivas de la
+           competencia, luego de analizada la documentación contractual acompañada por la parte
+           notificante.
+
+IV         CONCLUSIÓN
+50.        Por lo expuesto, esta SECRETARÍA DE CONCENTRACIONES ECONÓMICAS, conforme
+           lo dispuesto por el artículo 31, inc. d), de la Ley 27.442, opina que la operación de
+           concentración económica notificada no infringe el artículo 8° de la norma citada, al no
+           disminuir, restringir o distorsionar la competencia de modo que pueda resultar perjuicio al
+           interés económico general.
+51.        En virtud de ello, esta SECRETARÍA DE CONCENTRACIONES ECONÓMICAS opina que
+           corresponde autorizar la operación de concentración económica que consiste en la
+           adquisición de control exclusivo de SYNA S.A. por parte de INDUSTRIA AUSTRAL DE
+           TECNOLOGÍA S.A. todo ello en virtud de lo establecido en el artículo 14, inc. a), de la Ley
+           27.442.
+52.        Elévese el presente Dictamen al TRIBUNAL DE DEFENSA DE LA COMPETENCIA, a sus
+           efectos.
+
+
+
+
+                                                                    RE-2026-85044939-APN-SCE#ANC
+
+
+                                                                    Página 11 de 11
+                                                    República Argentina - Poder Ejecutivo Nacional
+                                                            Año de la Grandeza Argentina
+
+                                                             Hoja Adicional de Firmas
+                                                                Dictamen Técnico
+
+Número: RE-2026-85044939-APN-SCE#ANC
+
+                                                                                                   CIUDAD DE BUENOS AIRES
+                                                                                                 Miércoles 2 de Septiembre de 2026
+
+Referencia: Conc. 2067 - Dictamen SCE [aprueba]
+
+
+El documento fue importado por el sistema GEDO con un total de 11 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2026.09.02 14:12:40 -03:00
+
+
+Germán Augusto Zamorano
+Secretario
+Secretaría de Concentraciones Económicas
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                     Digitally signed by GESTION DOCUMENTAL
+                                                                                                     ELECTRONICA - GDE
+                                                                                                     Date: 2026.09.02 14:12:40 -03:00
+

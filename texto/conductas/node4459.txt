@@ -1,0 +1,960 @@
+# (COND 1779) TECPLATA S.A. S/SOLICITUD DE INTERVENCION
+# Tipo: conductas | Dictamen: 64137700 | Resolución: 48 | Fecha: 2026-08-03
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/cond%201779.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                               República Argentina - Poder Ejecutivo Nacional
+                                        Año de la Grandeza Argentina
+
+                                          Resolución firma conjunta
+
+Número: RESFC-2026-48-APN-TDC#ANC
+
+                                                                                 CIUDAD DE BUENOS AIRES
+                                                                                    Lunes 3 de Agosto de 2026
+
+Referencia: C1779 | Resolución TDC | Art. 38, Ley 27.442
+
+
+
+VISTO:
+
+El expediente EX-2021-112236775-APN-DGD#MDP, caratulado "C.1779 - TECPLATA S.A. S/ SOLICITUD DE
+INTERVENCIÓN" (C.1779).
+
+La denuncia presentada por TECPLATA S.A. ("TECPLATA") contra TERMINALES RÍO DE LA PLATA S.A.
+("TRP"), TERMINAL 4 S.A. ("T4") y BUENOS AIRES CONTAINER TERMINAL SERVICES S.A.
+("BACTSSA"), por la presunta comisión de prácticas restrictivas de la competencia en el Puerto Nuevo de
+Buenos Aires.
+
+El Dictamen de la Secretaría de Instrucción de Conductas Anticompetitivas de la Autoridad Nacional de la
+Competencia (RE-2026-64137700-APN-SICA#ANC), emitido el 30 de junio de 2026.
+
+Lo dispuesto en los artículos 1°, 2°, incs. a) y c), 3°, 38, 40 y concordantes de la Ley 27.442 y del Decreto PEN
+480/2018.
+
+Y CONSIDERANDO:
+
+I. Los hechos denunciados y las partes intervinientes
+
+TECPLATA es una firma cuya actividad principal es brindar servicios de explotación de infraestructura para el
+transporte marítimo y derecho de puerto, actividad que desarrolla en el Puerto de La Plata.
+
+TRP y T4 son sociedades dedicadas a brindar servicios complementarios para el transporte marítimo no
+clasificados previamente (N.C.P.), como actividad principal, al igual que BACTSSA, cuya concesión en el Puerto
+Nuevo de Buenos Aires se encuentra vencida.
+
+También resultó afectada a la denuncia la ex ADMINISTRACIÓN GENERAL DE PUERTOS SOCIEDAD DEL
+ESTADO (ex AGP), organismo que administraba el Puerto Buenos Aires y que, tras su disolución y liquidación
+dispuesta por el Decreto de Necesidad y Urgencia 3/2025, fue reemplazado en sus funciones por la actual
+AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN (ANPYN).
+
+TECPLATA denunció la existencia de una serie de actos que, analizados en conjunto, configurarían conductas
+prohibidas por los artículos 1°, 2° y 3° de la Ley 27.442, que desde hace tiempo restringirían la competencia en el
+Puerto Nuevo de Buenos Aires.
+
+Señaló que, con la actual participación activa de sólo dos concesionarios —cuando en el pasado existían hasta
+seis terminales—, se estaría produciendo un proceso de concentración económica a espaldas de la autoridad de
+aplicación, mediante sucesivas prórrogas parciales y precarias a contratos de concesión vencidos, que en el caso
+de T4 fueron incluso suscriptas por TRP y BACTSSA.
+
+Sostuvo que TRP y T4 conformaron una "comisión de trabajo" o "grupo de trabajo" para acordar, ante la
+inminente finalización del contrato de concesión de BACTSSA, el reparto de la superficie de la Terminal 5
+—hasta entonces asignada a BACTSSA— y de sus clientes, así como la distribución de su personal y el pago de
+una gratificación extraordinaria al gremio que sólo debía haber sido afrontada por BACTSSA. Indicó, asimismo,
+que TRP y T4 comparten y operan en forma conjunta sus muelles y plazoletas, en contravención a la prohibición
+de cooperación entre terminales y al deber de desarrollar sus actividades operacionales en forma independiente
+previstos en sus respectivas concesiones.
+
+Denunció también una concertación en la fijación de precios, consistente en un recargo del 160% aplicado
+simultáneamente por TRP, T4 y BACTSSA sobre las tarifas máximas reguladas por la operación de contenedores
+"high-cube", pese a que estos contenedores presentan una diferencia de altura mínima respecto de los
+contenedores estándar y no requieren inversión ni equipamiento adicional. Citó, en tal sentido, una acción
+colectiva iniciada por la Cámara de Importadores de la República Argentina contra TRP, T4 y BACTSSA.
+
+Por último, señaló la existencia de una integración vertical entre el grupo MAERSK y T4 —de cuyo grupo forma
+parte T4—, que se traduciría en una supuesta venta atada y en el desvío de tráfico marítimo hacia esa terminal en
+desmedro de sus competidores. Sobre esa base, solicitó la apertura de una investigación de mercado respecto de la
+actividad en el Puerto Nuevo de Buenos Aires.
+
+La denuncia fue ratificada por el apoderado de TECPLATA el 13 de diciembre de 2021. En el marco de las
+medidas previstas en el artículo 35 de la Ley 27.442, la ex CNDC requirió información a la ex AGP, que fue
+respondida en dos presentaciones de fecha 5 de octubre y 1° de diciembre de 2022, y celebró una audiencia
+testimonial con el apoderado de TECPLATA el 20 de noviembre de 2024, quien ratificó los hechos denunciados
+y acompañó documentación adicional el 4 de diciembre de 2024.
+
+II. El Dictamen elaborado por la Secretaría de Instrucción de Conductas Anticompetitivas
+
+La Secretaría de Instrucción de Conductas Anticompetitivas analizó la conducta denunciada a fin de determinar si
+constituye una práctica anticompetitiva en los términos de la Ley 27.442.
+
+En cuanto al mercado relevante, la Secretaría lo definió, en su faz de producto, como el de los servicios de carga y
+descarga de mercaderías y su almacenamiento prestados por las terminales portuarias a barcos portacontenedores,
+en el que la competencia se desarrolla, básicamente, por la captación de las líneas navieras, que a su vez tienen
+como clientes a los cargadores de mercaderías. Circunscribió el mercado geográfico al Puerto de Buenos Aires y
+su área de influencia (hinterland), que se extiende desde la localidad de Lima al norte hasta la zona franca de La
+Plata al sur, siguiendo el criterio adoptado en precedentes de la ex CNDC (CONC.786, CONC.1562, COND.1406
+y COND.1688).
+En lo referido al marco regulatorio, la Secretaría señaló que la operatoria de las firmas denunciadas se rige por el
+Pliego de Condiciones Generales de la Licitación Pública Nacional e Internacional 6/93, aprobado por la
+Resolución 669/93 del ex MINISTERIO DE ECONOMÍA Y OBRAS Y SERVICIOS PÚBLICOS, cuyos
+artículos 56 y 57 prohíben la distribución de tráfico y la fijación conjunta de precios entre concesionarios,
+quedando sujeto el juzgamiento de estas conductas al organismo de control -entonces la ex AGP, actualmente la
+ANPYN-. Destacó, asimismo, que las tarifas de los concesionarios están sujetas a una estructura homogénea,
+reservándose la autoridad de aplicación la facultad de fijar tarifas máximas, incluyendo el recargo aplicable a los
+contenedores fuera de medida estándar.
+
+Al analizar la conducta denunciada, y en cuanto a la validez de las sucesivas prórrogas de los contratos de
+concesión, la Secretaría señaló que el Decreto 870/18 delegó en el entonces MINISTERIO DE TRANSPORTE la
+facultad de prorrogarlos mientras se llevara a cabo el proceso de selección de un nuevo operador, extremo
+consistente con la necesidad -documentada en la Memoria de Gestión 2019-2023 de la ex AGP- de mantener
+operativo el Puerto Nuevo de Buenos Aires hasta la adjudicación de las nuevas licitaciones. Respecto de la
+similitud en las presentaciones de las firmas denunciadas al solicitar dichas prórrogas, recordó que en el
+precedente COND.1406 la ex CNDC ya había concluido que es probable que haya sido la propia ex AGP la que,
+al hacer público su interés en modernizar el puerto, promoviera esas presentaciones.
+
+En lo que respecta a las tarifas, la Secretaría destacó que se trata de una tarifa regulada -extremo reconocido por
+el propio denunciante en otras actuaciones- y que el recargo del 160% sobre los contenedores high-cube fue
+expresamente convalidado por la Resolución 65/2018 de la ex AGP -en su carácter de organismo de control- por
+entender que la mayor cantidad de esos contenedores ocasionaba mayores remanejos y una mayor inversión en
+equipos, habiéndose además actualizado el cuadro tarifario mediante la Resolución 43/2023.
+
+En cuanto al reparto de activos mediante la conformación de "grupos de trabajo", la Secretaría señaló que la
+propia ex AGP manifestó desconocer la conformación de tales grupos, y que, de haber existido algún
+acercamiento entre las firmas denunciadas, éste habría sido propiciado por el propio organismo regulador -a
+través de la convocatoria a mesas de trabajo con intervención del Ministerio de Trabajo- con el objeto de
+garantizar la continuidad operativa de la Terminal 5 y resguardar las fuentes laborales, en línea con lo instruido
+por el Decreto 299/23. Sobre esta base, recordó que el ordenamiento de defensa de la competencia no tiene por
+objeto el conocimiento y juzgamiento de actos dictados por organismos públicos en ejercicio de una competencia
+pública de administración, regulación o control de la actividad económica, los cuales deben ser sometidos al
+contralor administrativo o judicial que específicamente determina el ordenamiento jurídico vigente.
+
+Finalmente, en cuanto a la hipótesis de integración vertical entre MAERSK y T4 y a la supuesta venta atada, la
+Secretaría observó que los elementos aportados en autos no refieren a ninguna práctica o indicio concreto pasible
+de instrucción, y recordó que en las concentraciones CONC.1562 y CONC.213, y en la causa COND.1688, ya se
+había concluido que dicha integración vertical no tenía, desde el punto de vista estructural, potencialidad
+suficiente para afectar la competencia, dada la relativamente baja participación de T4 en los servicios de
+terminales de contenedores.
+
+Sobre esa base, el Dictamen concluye que corresponde aconsejar el archivo de las presentes actuaciones, de
+conformidad con el artículo 38 de la Ley 27.442 a contrario sensu y el artículo 38 del Decreto PEN 480/2018, así
+como desestimar el pedido de apertura de una investigación de mercado sobre la actividad portuaria del Puerto de
+Buenos Aires, sin perjuicio del criterio de este Tribunal en ejercicio de las competencias establecidas en el
+artículo 28, incs. h) e i), de la misma ley.
+III. Análisis y conclusión del Tribunal
+
+Tras examinar los antecedentes del expediente, este Tribunal comparte el análisis y las conclusiones alcanzadas
+por la Secretaría de Instrucción de Conductas Anticompetitivas en su Dictamen del 30 de junio de 2026.
+
+La Ley 27.442 tiene por objeto la protección del interés económico general. Las prórrogas de los contratos de
+concesión, la determinación de las tarifas aplicables a los contenedores high-cube y los eventuales acercamientos
+entre las firmas denunciadas con motivo de la finalización de la concesión de BACTSSA fueron llevados a cabo
+por el organismo de control del Puerto Nuevo de Buenos Aires en ejercicio de sus competencias regulatorias,
+cuyo juzgamiento excede las atribuciones de este Tribunal. Tampoco se ha acreditado la existencia de indicios
+concretos de concertación entre las firmas denunciadas para el reparto de mercados o clientes, ni de una
+integración vertical con potencialidad para afectar la competencia en el mercado relevante.
+
+Por lo tanto, corresponde disponer el archivo de las presentes actuaciones, de conformidad con lo establecido en
+el artículo 38 de la Ley 27.442, y desestimar el pedido de apertura de una investigación de mercado sobre la
+actividad portuaria en el Puerto Nuevo de Buenos Aires, sin perjuicio de las facultades de este Tribunal
+establecidas en el artículo 28, incisos h) e i), de la misma ley.
+
+Por ello,
+
+                          EL TRIBUNAL DE DEFENSA DE LA COMPETENCIA
+                                          RESUELVE:
+
+Artículo 1°.- Disponer el archivo de las actuaciones tramitadas bajo el expediente EX-2021-112236775-APN-
+DGD#MDP, caratulado "C.1779 - TECPLATA S.A. S/ SOLICITUD DE INTERVENCIÓN" (C.1779), de
+conformidad con lo establecido en el artículo 38 de la Ley 27.442.
+
+Artículo 2°.- Desestimar el pedido de apertura de una investigación de mercado sobre la actividad portuaria en el
+Puerto Nuevo de Buenos Aires, sin perjuicio de las facultades de este Tribunal establecidas en el artículo 28,
+incisos h) e i), de la Ley 27.442.
+
+Artículo 3°.- Notifíquese a TECPLATA S.A. la presente y el Dictamen de la SECRETARÍA DE
+INSTRUCCIÓN DE CONDUCTAS ANTICOMPETITIVAS (RE-2026-64137700-APN-SICA#ANC).
+
+Artículo 4°.- Líbrese nota de estilo a la SECRETARÍA DE INSTRUCCIÓN DE CONDUCTAS
+ANTICOMPETITIVAS.
+
+Artículo 5°.- Publíquese el presente y el Dictamen de la SECRETARÍA DE INSTRUCCIÓN DE CONDUCTAS
+ANTICOMPETITIVAS en el sitio web de la Autoridad Nacional de la Competencia.
+Digitally signed by Marcelo D'Amore            Digitally signed by Lucas TREVISANI VESPA
+Date: 2026.07.31 19:12:58 ART                  Date: 2026.08.03 13:46:41 ART
+Location: Ciudad Autónoma de Buenos Aires      Location: Ciudad Autónoma de Buenos Aires
+Marcelo D'Amore                                Lucas TREVISANI VESPA
+Vocal                                          Vocal
+Tribunal de Defensa de la Competencia          Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia           Autoridad Nacional de la Competencia
+
+
+
+
+Digitally signed by Eduardo Rodolfo Montamat
+Date: 2026.08.03 13:51:46 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Eduardo Rodolfo Montamat
+Presidente
+Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                           Digitally signed by GESTION DOCUMENTAL
+                                                                                           ELECTRONICA - GDE
+                                                                                           Date: 2026.08.03 13:53:48 -03:00
+AL TRIBUNAL DE DEFENSA DE LA COMPETENCIA:
+La SECRETARÍA DE INSTRUCCIÓN DE CONDUCTAS ANTICOMPETITIVAS (SICA) eleva para
+su consideración el presente dictamen, referido a las actuaciones que tramitan en el expediente EX-2021-
+112236775-APN-DGD#MDP                          C.1779 - TECPLATA S.A. S/ SOLICITUD DE
+INTERVENCIÓN
+
+
+         I.        SUJETOS INTERVINIENTES.
+
+
+         I.1. Denunciante
+1.     TECPLATA S.A.
+       explotación de infraestructura para el transporte marítimo y derecho de puerto. Su actividad se
+       desarrolla en el Puerto de La Plata1.
+
+
+       I.2. Los denunciados
+2.     TERMINALES RÍO DE LA PLATA
+       complementarios para el transporte marítimo no clasificados previamente (N.C.P.), como actividad
+       principal2.
+3.
+       transporte marítimo N.C.P., como actividad principal3.
+4.
+       dedicada a brindar servicios complementarios para el transporte marítimo N.C.P., como actividad
+       principal4.
+5.     Por su parte, también se encuentra afectada a la denuncia la ex ADMINISTRACIÓN GENERAL
+
+       Puerto Buenos Aires, único puerto nacional del país, así como el Sistema de Navegación Troncal
+       y las tareas de mantenimiento, dragado y balizamiento de los canales de acceso al puerto. También
+       brinda asistencia técnica y logística para obras de infraestructura portuaria en toda la Argentina5.
+
+1 Fuente consultada: AFIP    CUIT nro. 30-71058605-1
+2 Fuente consultada: AFIP    CUIT nro. 30-67819180-5
+3 Fuente consultada: AFIP    CUIT nro. 30-67819616-5
+4 Fuente consultada: AFIP    CUIT nro. 30-67816723-8
+5 Fuente consultada: https://www.argentina.gob.ar/administracion-general-de-puertos-se.
+
+
+
+
+                                                                                      RE-2026-64137700-APN-SICA#ANC
+                                                                                                                  1
+
+                                                                                      Página 1 de 17
+       II.        HECHOS DENUNCIADOS.
+6.    En su escrito inicial6, el denunciante señaló la existencia de
+      conjunto, ponían en evidencia conductas graves y prohibidas por los arts. 1, 2 y 3 de la Ley de Defensa de la
+      Competencia Nro. 27.422 por las cuales desde hace tiempo tal como fuera advertido por Tecplata en su momento
+      en el expediente 14067 se está restringiendo la competencia en el Puerto Nuevo de Buenos Aires, lo que hace
+      necesario la urgente intervención de las autoridades para evitar que dichas conductas continúen ocasionando graves
+                                                             (sic).
+7.    Recordó que,                                      el Puerto Nuevo de Buenos Aires y con la actual participación activa
+      de dos concesionarios (antes eran tres) se está produciendo una situación particular de sucesivas prórrogas parciales y
+      precarias a contratos de concesión vencidos, que tenían plazos superiores a veinte (20) años y en los que no estaba
+      prevista la prórroga. Las terminales que actualmente tienen una concesión reconocida por la autoridad portuaria,
+      han constituido comisiones de trabajo bajo las cuales se reparten la superficie del Puerto Nuevo de Buenos Aires que
+      antes pertenecía a otra terminal, lo cual implica el otorgamiento de nuevas concesiones sin licitación, se transfieren
+      persona[s]l que antes prestaban servicio a una terminal competidora y todo ello bajo la invocación y abusiva
+      interpretación de un decreto que en realidad NO los habilita a prorrogar las concesiones. Es claro entonces que se
+      está produciendo un proceso de concentración económica a espaldas de la autoridad que defiende a la competencia y al
+      interés económico general. La grave situación del Puerto Nuevo de Buenos Aires, ha motiv[ad]o que una
+
+                                                                                    concesionarias del Puerto Nuevo de
+      Buenos Aires, realizara una serie de manifestaciones y advertencias ante la Justicia sobre el trato discriminatorio,
+                                                                      (sic).
+8.    Agregó que se suma el
+      que se está produciendo en el Puerto Nuevo de Buenos Aires. En efecto, sostuvo que en el punto
+      48 del Dictamen de la Concentración 223 del 5 de marzo de 2001, se hizo referencia a que en el
+      Puerto Nuevo de Buenos Aires funcionaban desde el inicio del nuevo marco regulatorio de
+      servicios portuarios seis (6) terminales. Entendió que si en aquel momento, en el que existía una
+      mayor cantidad de terminales, se advirtió sobre la necesidad de profundizar el análisis del mercado
+      de servicios portuarios, con más razón hoy se hacía indispensable un nuevo y profundo análisis del
+      mercado ante esta nueva realidad, en la que en el Puerto Nuevo de Buenos Aires sólo hay dos (2)
+      terminales de contenedores que prestan servicios de cargas a terceros.
+
+
+6IF-2021-112256649-APN-DR#CNDC.
+7
+
+              .
+
+
+
+
+                                                                                RE-2026-64137700-APN-SICA#ANC
+                                                                                                                           2
+
+                                                                                Página 2 de 17
+9.    Entendió que incluso podría estarse en una situación en la cual existen, además, una verdadera
+      concentración vertical entre una línea marítima y una de esas dos terminales.
+10.   Aseguró que existen actos o conductas realizados por las empresas denunciadas, que además de
+      constituir una concentración económica improcedente, en realidad un reparto consensuado de
+      activos y negocios, tienen por objeto o efecto limitar, restringir y/o distorsionar la competencia o
+      el acceso al mercado de servicios de terminales portuarias de contenedores.
+11.   Indicó que hay graves indicios de que habría concertación entre algunas de esas terminales en orden
+      a lograr un reparto en forma horizontal de zonas, mercados y clientes.
+12.   Además, expuso que habría una concertación o control en los precios de los servicios y para las
+      inversiones necesarias para la prestación de los servicios portuarios en el Puerto Nuevo de Buenos
+      Aires tendientes a obstaculizar, impedir o dificultar que terceros competidores puedan entrar o
+      permanecer en el mercado de servicios de terminales portuarias de contenedores en dicho puerto.
+13.   Recordó que desde que se diseñó en los años 90 el modelo que rige actualmente a las concesiones
+      en el Puerto Nuevo de Buenos Aires, se previó claramente la necesidad de que los distintos muelles
+      del puerto fueran operados por múltiples operadores.
+14.   De esta forma, afirmó que en la resolución 669/93 del ex-MINISTERIO DE ECONOMÍA Y
+      OBRAS Y SERVICIOS PÚBLICOS por la cual se aprobaron los pliegos de la licitación para la
+      elección de los concesionarios se previó expresamente que
+      competencia entre las Terminales de Puerto Nuevo, así como en aquellas que en el futuro puedan establecerse en
+      Puerto Sur, Dock Sud u                                                                                 (sic).
+15.   Asimismo, sostuvo que la modalidad adoptada salvaguarda los intereses de los usuarios,
+      garantizando la transparencia de la operación de los concesionarios, mediante la prohibición de
+      cooperación entre terminales para impedir acciones oligopólicas que afecten la libre competencia.
+16.   Expresó que el artículo 56 del Pliego de Bases y Condiciones por el cual se licitaban las distintas
+      terminales del Puerto Nuevo de Buenos Aires, expresamente dispuso que cada Terminal deberá
+      desarrollar sus actividades operacionales y comerciales en forma independiente.
+17.   Por lo tanto, señaló que es claro que el régimen que se aplica a los actuales concesionarios del
+      Puerto Nuevo de Buenos Air
+18.   La denuncia asegura que, en la actualidad, no se cumplen estos supuestos porque, según surgen de
+                                                                  Buenos Aires Container Terminal Services
+      S.A. c/ ENM de Transporte de la Nación y Otro s/ Contrato Administrativo             12823/20) se
+      observa que:                                                                     ellas una serie de
+      cuestiones con motivo de la terminación del contrato de concesión de BACTSSA y que TRP y T4
+
+
+
+
+                                                                          RE-2026-64137700-APN-SICA#ANC
+                                                                                                                  3
+
+                                                                          Página 3 de 17
+      se distribuyeron los empleados de BACTSSA.
+19.   Además, aseguró, sin la firma de BACTSSA, dichas terminales acordaron con el gremio una
+      gratificación extraordinaria por traspaso que debía pagar BACTSSA, a pesar de que no se había
+      comprometido a ello.
+20.   Explicó que ante la inminente terminación del Contrato de BACTSSA, TRP y T4 se distribuyeron
+      la superficie que había sido concesionada a BACTSSA y también sus clientes. Con relación a esto
+      último, las manifestaciones de BACTSSA realizadas en el expediente judicial sobre el manejo que
+      hizo TRP para quedarse con su carga, a su criterio, no dejan lugar a dudas sobre la violación a las
+      normas de defensa de la competencia.
+21.   Además y con relación a la prohibición de cooperación entre las terminales y al deber de desarrollar
+      las actividades operacionales en forma independiente expresamente previstos en las respectivas
+      concesiones, afirmó que es sabido que en el Puerto de Buenos Aires y para algunos servicios, TRP
+      y T4 comparten y operan en forma conjunta sus instalaciones, compartiendo parcialmente y según
+      las circunstancias sus muelles y plazoletas ante la pasividad de la AGP, por entonces autoridad de
+      aplicación de los contratos de concesión.
+22.   En otra sección de la denuncia, afirmó que
+
+      existen dos (2) concesionarios, TRP y T4. Decimos esto, porque BACTSSA tiene su contrato de concesión vencido
+      en base a actos administrativos que tienen presunción de legitimidad y, si bien fueron impugnados, sólo cuenta con
+      una medida cautelar y por tanto precaria para operar por un plazo de seis meses. Esta realidad contraria a los
+      objetivos buscados es evidente para todo el mercado, menos para la AGP.
+23.   Ahora bien, esa realidad muestra que actualmente las Terminales portuarias 1, 2 y 3 son operadas por TRP que
+
+      desconoce. Incluso se desconoce si tienen relaciones con otras actividades logísticas, portuarias o marítimas. Por su
+      parte, la Terminal portuaria 4 estaría siendo operada por T4, que estaría a su vez controlada por Maersk, una de
+                                                                                                                   (sic).
+24.   La denuncia también se ocupó de señalar la existencia de una concertación de precios en el Puerto
+      Nuevo de Buenos Aires y el abuso de posición dominante.
+25.   Al respecto, el denunciante asegura haber tomado conocimiento sobre la existencia de una acción
+      colectiva que habría iniciado la Cámara de Importadores de la República Argentina (en adelante
+                                                              Cámara de Importadores de la República Argentina
+      c/Terminales Río de la Plata S.A. y otros s/ Proceso de Conocimiento
+      Juzgado de Primera Instancia en lo Civil y Comercial Federal Nro. 5, Secretaría Nro. 9, contra TRP,
+      T4 y BACTSSA.
+
+
+
+                                                                              RE-2026-64137700-APN-SICA#ANC
+                                                                                                                         4
+
+                                                                              Página 4 de 17
+26.   Señaló que, tal como se desprende de esa demanda, en los últimos años se ha generalizado el uso
+                            high-cube              pies de largo pero que tienen 9,6 pies de alto, en
+      comparación con los 8,6 pies que tenían los contenedores antiguos.
+27.   Según surge de esa demanda, los cuadros de los contratos establecen tarifas máximas y operación
+                                                                                           high-cube el
+      contenedor standard de la actualidad, es improcedente -además de irrazonable- el aumento que
+      dispusieron aplicar simultáneamente TRP, T4 y BACTSSA.
+28.   A todo esto, explicó que, según CIRA, los contenedores tienen mínima diferencia de altura (apenas
+      30 centímetros) y tienen el mismo peso máx
+
+      gasto adicional.
+29.   Al parecer, estas tres terminales, mediante una acción concertada, cobrarían un recargo del 160%
+      r                                                                           high-cube
+      los derechos individuales de los importadores.
+30.   La denuncia también señaló como irregulares las prórrogas dispuestas en el año 2020; por caso, la
+      Resolución N° 120/2020 del entonces MINISTERIO DE TRANSPORTE DE LA NACIÓN
+      habría aprobado algunos actos de la ex
+      Plazo de Concesión Licitación Nacional e Internacional N°
+                                                      a
+31.   Explicó que en las actas se acordó la prórroga hasta el año 2022 de las concesiones de TRP y de
+      T4 y, sorprendentemente, en el acuerdo de prórroga de T4, intervinieron TRP y BACTSSA
+      firmándola.
+32.   Destacó que se trata de un acuerdo por el cual se extendió el plazo de la concesión de T4, pero
+      dicho acuerdo también lo suscribieron otros concesionarios que son (o deberían ser) competidores.
+33.   Consideró que la intervención de los restantes concesionarios en el acuerdo de prórroga del plazo
+      de la concesión de T4, no fue casual y que refleja el acuerdo subyacente entre T4 y TRP y la
+      posterior traición a BACTSSA, para distribuirse el mercado del Puerto Nuevo de Buenos Aires,
+      asignarse las superficies de la Terminal 5 que era de BACTSSA e incluso su personal, y todo ello,
+      entendió, permitido por la ex AGP.
+34.   Aseguró que BACTSSA prestó en su momento conformidad con las actas que dispusieron la
+      prórroga de los plazos de concesión de TRP y de T4, en el entendimiento de que luego -junto con
+      dichas terminales- también se iba a prorrogar su contrato de concesión hasta el 2022, todo ello con
+      el beneplácito de la AGP.
+
+
+
+
+                                                                   RE-2026-64137700-APN-SICA#ANC
+                                                                                                       5
+
+                                                                   Página 5 de 17
+35.   Al criticar las prórrogas de las concesiones de TRP y T4 hasta el 2024, expuso que con fecha 30 de
+      abril de 2021, TRP y T4 suscribieron sendas adendas a sus contratos de concesión con la ex AGP,
+      estableciendo la prórroga de los plazos de sus concesiones hasta el año 2024 (en adelante las
+       adendas
+36.   Ahora bien, expresó que sin contar todavía con las adendas suscriptas por las cuales se prorrogaban
+      sus respectivas concesiones hasta el año 2024, TRP y T4 hicieron acuerdos con las líneas navieras
+      para prestar servicios en sus terminales por un plazo mayor al de su concesión.
+37.   Cuestionó que hubieran podido asumir ese compromiso si todavía no tenían asegurada la prórroga
+      hasta el 2024.
+38.   Consideró que ello fue para perjudicar al mercado de servicios de terminales portuarias de
+      contenedores evitando que las líneas inicien contactos con otras terminales en un marco de
+      competencia y perjudicar a BACTSSA.
+39.   Indicó que eliminada BACTSSA de la competencia y bajo el argumento de que su muelle en la
+      Terminal 5 debía mantenerse operativo, en las adendas la ex AGP acordó prorrogar los plazos de
+      las concesiones de T4 y de TRP hasta el año 2024; ello, sin la existencia de ningún argumento en
+      el texto de las adendas que permita justificarlo hasta el año 2024.
+40.   Cuestionó que no estuviera previsto en forma concreta un proceso licitatorio para el otorgamiento
+      de una nueva concesión en el Puerto Nuevo de Buenos Aires, tampoco hay pliegos publicados.
+41.   Por su parte, indicó que la ex AGP, al firmar las adendas y, otorgar las prórrogas trae aparejada la
+      eliminación de BACTSSA como competidor y desincentiva la aparición de nueva competencia en
+      el Puerto Nuevo de Buenos Aires. Concretamente, ante las prórrogas de los plazos de las
+      concesiones y la incertidumbre de un proceso licitatorio en el marco de competencia como se
+      preveía por ejemplo en el Decreto 870/18, a su criterio, ignorado por la ex AGP, evidencia que en
+      realidad existen barreras de hecho y de derecho que impiden el ingreso de competencia en el Puerto
+      Nuevo de Buenos Aires y la realización de inversiones a riesgo y en competencia.
+42.   Por otra parte, al referirse a las conductas concertadas por TRP y T4 en perjuicio de BACTSSA
+      con relación al personal, sostuvo que BACTSSA obtuvo una medida cautelar transitoria bajo la
+      cual consiguió que su personal no debería transferirse a la finalización de su contrato de concesión,
+      prevista para mediados de mayo de 2021.
+43.   Aseguró que las distintas acciones aquí descriptas, en las que no intervino BACTSSA, constituyeron
+      maniobras que además de constituir concentraciones económicas, tuvieron por finalidad
+      al competidor, aniquilarlo y quedarse con sus activos con la conformidad de la ex AGP.
+44.   Para concluir, expuso que: (i) con la anuencia de la ex AGP, se buscó captar a los clientes de
+
+
+
+
+                                                                    RE-2026-64137700-APN-SICA#ANC
+                                                                                                         6
+
+                                                                    Página 6 de 17
+      BACTSSA; (ii) se dispuso anexar a la concesión de T4 -mediante las adendas- la superficie que
+      había sido concesionada a BACTSSA, sin que el restante competidor (TRP) realizara alguna acción
+      para impedirlo, y sin que T4 se obligara a realizar verdaderas inversiones que excedan el mero
+      mantenimiento en dicha infraestructura; (iii) TRP y T4 acordaron y tomaron medidas para que se
+      les traspasara el personal de BACTSSA; y (iv) sin perjuicio de lo anterior, y ante la no transferencia
+      del personal de BACTSSA cuando estaba prevista a mediados de mayo de 2021, TRP y T4
+      alcanzaron un acuerdo con las autoridades sindicales fijando un concepto a pagar que sólo debía
+      ser pagado por BACTSSA.
+45.   Agregó que, por pedido de la ex AGP el 3 de febrero de 2021 se realizó una reunión de trabajo con
+      TRP y T4 con el fin de constituir un grupo de trabajo técnico legal para evaluar cómo iba a
+      desarrollarse el período de transición, con motivo de la terminación del contrato de concesión de
+      BACTSSA.
+46.   Concluyó que el producto de ese grupo de trabajo fueron las adendas y cada una de las acciones
+      aquí descriptas. Es decir, señaló que, bajo ese grupo de trabajo conformado por sus competidores,
+      se acordaron e implementaron todas y cada una de las medidas que aquí denunciaron.
+47.   La denuncia indica también las consecuencias de la integración vertical del Grupo Maersk y un
+      supuesto de ventas atadas.
+48.   Explicó que es de público conocimiento que T4 es del grupo APM TERMINALS, que a su vez
+      pertenece a una de las navieras más importantes como es Maersk.
+49.   Aseguró que es claro que, producto de esa integración vertical, existen una serie de beneficios para
+      el grupo que la AGP debió, al menos, asegurarse [que no] se trasladen a la tarifa pagada por los
+      usuarios, lo que no ocurrió.
+50.   Afirmó no constarle sobre la existencia de compulsas realizadas por Maersk para operar en alguna
+      de las restantes terminales del Puerto Nuevo de Buenos Aires, en el Puerto de Dock Sud ni en el
+      Puerto de La Plata. De esta forma, entendió que se somete a los usuarios de Maersk a operar con
+      T4, quien puede imponer tarifas, precios y condiciones, sin existir un marco de competencia.
+51.   Concluyó sosteniendo que, al respecto, la ex AGP debió denunciar o al menos consultar a la ex
+                                                                                            acerca de si
+      esas conductas no podrían merecer reproche legal por poder encuadrarse bajo el art. 3 inc. f) de la
+      LDC.
+52.   Finalmente, hizo reserva de ampliar su denuncia y de la cuestión federal.
+
+
+       III.    PROCEDIMIENTO
+
+
+
+
+                                                                     RE-2026-64137700-APN-SICA#ANC
+                                                                                                          7
+
+                                                                     Página 7 de 17
+      III.1 Ratificación de la denuncia
+53.   El día 13 de diciembre de 2021 la denuncia fue ratificada por el apoderado de TECPLATA.8
+
+
+      III.2 Medidas previstas en el artículo 35 de la LDC
+54.   El 22 de julio de 20229, la ex CNDC requirió a la ex AGP que proporcionara determinada
+      información. A continuación, se transcribe dicho pedido:
+55.
+      si se han producido cambios en los contratos de concesión de esas terminales a lo largos de los últimos DIEZ (10)
+      años. En caso afirmativo, describa los mismos.
+      2. En particular, indique respecto a la licitación por la concesión de la Terminal 6: a) qué oferentes se presentaron;
+      b) si hubo objeciones; c) motivo por el cual no adjudicaron a ningún oferente la concesión de dicha terminal.
+      3. Indique si en los pliegos de las concesiones de las terminales portuarias está/ estaba previsto la posibilidad de
+      prorrogar su vencimiento. En caso de corresponder, indique cuántas prórrogas se otorgaron a los contratos de concesión
+      de las terminales, precisando mediante qué resoluciones se otorgaron las mismas.
+      4. Explique qué tipo de actividad principal realizaba la firma BUENOS AIRES CONTAINER
+
+
+      5. Explique qué tipo de operatorias realizan las empresas TERMINAL 4 S.A. y TERMINALES RÍO DE
+      LA PLATA S.A. en el Puerto de Buenos Aires.
+      6. Informe que tipo de actividades/operatorias se realizan actualmente en la Terminal 5 en el Puerto de Buenos
+      Aires. En caso que no tenga actividad u operatoria, indique si está siendo utilizado por otra/s empresa/s.
+      7. Informe cuál es la participación que tienen cada una de las empresas mencionadas previamente en el mercado de
+      terminales de contenedores
+      8. Informe cómo es el mecanismo de control de actividades de las concesionarias. Indicando qué organismo lo lleva a
+      cabo.
+      9. Indique si se han realizado tareas de monitoreo y auditoría en las terminales portuarias del Puerto Buenos Aires.
+      En caso afirmativo, explique qué tipo de auditoría se llevó a cabo y si se encontraron irregularidades.
+
+
+
+8 IF-2021-122307956-APN-DNCA#CNDC.
+
+9 PV-2022-75717611-APN-DNCA#CNDC
+
+
+
+
+                                                                               RE-2026-64137700-APN-SICA#ANC
+                                                                                                                          8
+
+                                                                               Página 8 de 17
+      10. Informe si la firma TECPLATA S.A. ha realizado denuncias sobre la operatoria de las terminales
+      TERMINAL 4 S.A. y TERMINALES RÍO DE LA PLATA S.A. En caso afirmativo, indique en qué
+      consistieron las mismas y, actualmente en qué estado se encuentran.
+      11. Informe cuándo venció la última concesión de la terminal BACTSSA. Explique por qué motivo no se le prorrogó
+      el contrato de concesión como ocurrió con las terminales TERMINAL 4 S.A. y TERMINALES RÍO DE
+      LA PLATA S.A.
+      12. Informe si la AGP comunicó a los clientes de BACTSSA sobre la fecha en que dejaría de operar la terminal.
+      13. Informe si sabe o le consta que existió un pedido por parte de TRP y/o T4 u otra terminal portuaria a los
+      clientes de BACTSSA para que realicen sus operaciones a través de ellas cuando se acercaba la fecha del vencimiento
+      de la concesión de esta última.
+      14. Informe si tiene conocimiento respecto a la formación de grupos de trabajo entre las terminales TERMINAL 4
+      S.A. y TERMINALES RÍO DE LA PLATA S.A. En caso afirmativo, indique en qué consisten los mismos.
+      15. Informe cómo es el mecanismo de control de tarifas en el Puerto de Buenos Aires. Asimismo, indique qué
+      organismo regula las tarifas de los contenedores high cube.
+      16. Informe cuál es la tarifa vigente de un contenedor estándar y uno high cube. Indique si existe diferencias de precios
+      entre estos contenedores. Asimismo, informe si existe uniformidad del valor adoptado entre operadores de las
+      terminales.
+      17. Informe qué tipo de inversiones realizaron las terminales TERMINAL 4 S.A., TERMINALES RÍO
+      DE LA PLATA S.A., y BACTSSA durante los años de vigencia de sus respectivos contratos de concesión.
+                                                                 (sic).
+
+
+      III.3 Respuesta de la ex AGP
+56.   La Gerencia de Asuntos Jurídicos de la Administración General de Puertos dio primera respuesta
+      mediante la nota NO-2022-106058605-APN-GAJU#AGP de fecha 05 de octubre de 2022.
+57.   Adicionalmente, con fecha 1 de diciembre de 2022, la misma gerencia presentó un informe donde
+      completó la información requerida (cfr. NO-2022-129882589-APN-GAJU#AGP). Ello será
+      considerado en lo pertinente en la sección de análisis de la conducta.
+
+
+      III.4. Audiencia celebrada con el denunciante
+58.   El 20 de noviembre de 2024 la ex CNDC celebró audiencia testimonial con el apoderado de
+      TECPLATA. Allí manifestó que las conductas denunciadas persistían, y que se habían agravado a
+
+
+
+
+                                                                                 RE-2026-64137700-APN-SICA#ANC
+                                                                                                                             9
+
+                                                                                 Página 9 de 17
+      partir del dictado de la resolución 502/2023 del ex MINISTERIO DE TRANSPORTE. Explicó
+      que las conductas en términos generales son: (i) impedir la entrada de nuevos inversores; (ii)
+      cartelizar las tarifas que se aplican a la carga; (iii) otorgamiento de prórrogas ilegales de las
+      concesiones sin contraprestación en favor del concedente y obtención de beneficios adicionales,;
+      (iv) utilización de muelles e infraestructura correspondientes a otras terminales del Puerto de
+      Buenos Aires sin procedimientos de licitación que lo permitan, sin plazo y sin inversiones en las
+      mismas. Asimismo, ante la formulación de determinadas preguntas se comprometió a presentar
+      información.10
+59.   El 4 de diciembre de 2024 TECPLATA presentó un escrito manifestando estos mismos hechos y
+      acompañó documentación que cumplimentaba parcialmente la información comprometida en la
+      audiencia.11
+
+
+        IV.     ANÁLISIS DE LA CONDUCTA DENUNCIADA.
+60.   Las conductas denunciadas, se encuadrarían en las prescripciones de los art. 1, 2 inc. a) y c), y 3 de
+      la ley 27.442 (
+
+
+      IV.1 Mercado relevante
+61.   El mercado relacionado con la denuncia se encuentra dentro de la cadena de suministro de
+      transporte marítimo; en el caso, el servicio que prestan tanto las terminales portuarias, como las
+      firmas denunciadas es, básicamente, el de carga y descarga de mercaderías y su almacenamiento.
+62.   Asimismo, dependiendo del tipo de carga a movilizar, se necesitan distintos tipos de equipos
+      especializados. Eventualmente, se presta servicio en el transporte de pasajeros dentro del ámbito
+      asignado a la terminal y las actividades logísticas conexas. Todo ello con carácter de uso público.
+63.   Por otro lado, se considera que la competencia entre terminales es básicamente por captar a las
+      navieras teniendo éstas a su vez como clientes a los cargadores de mercaderías, ya sean exportadores
+      o importadores.
+64.   Asimismo, cabe agregar que los cargos que la terminal cobra a los cargadores representan un monto
+      pequeño si se los compara con el flete oceánico que éstos pagan a las navieras, mientras que factores
+      como la calidad del servicio prestado por la terminal a los cargadores influyen en el negocio de las
+      navieras. Así, estas últimas elegirían no trabajar con una terminal si un número importante de
+
+10 Ver IF-2024-127568803-APN-DNCA#CNDC.
+11 Ver IF-2024-132883190-APN-DR#CNDC.
+
+
+
+
+                                                                     RE-2026-64137700-APN-SICA#ANC
+                                                                                                         10
+
+                                                                     Página 10 de 17
+        cargadores         sus clientes        no están dispuestos a llevar o retirar los contenedores de dicha
+        terminal.
+65.     Cabe agregar que se trata de un sector capital intensivo, de considerable competencia entre los
+        transportistas, y con nuevos y variados requisitos regulatorios. Por ello, para hacer frente a este
+        nuevo escenario que requiere elevadas inversiones necesarias, la industria portuaria a nivel global
+        ha recurrido a la concentración y a la integración vertical con los armadores, quienes, a su vez,
+        tienden a una creciente concentración horizontal.12
+66.     La ex CNDC ya ha definido este mercado en diversas oportunidades, en distintos expedientes
+                                              MAERSK ARGENTINA HOLDINGS S.A Terminales
+                                                                             13
+        Portuarias TERMINAL 4 S.A. y TERMINAL EMCYM S.A                            MAERSK A/S,
+        MAERSK LINE A/S, COLUMBUS CONTAINER SERVICES BVBA Y DR. AUGUST
+                                                                                   14
+        OETKER KG S/ NOTIFICACIÓN ART.8 DE LA LEY 25.156                              y los casos de
+        presuntas conductas anticompetitivas TERMINALES RÍO DE LA PLATA Y OTROS S/
+        INFRACCIÓN LEY 25.156                       MAERSK LINES, HAMBURG SUD GROUP
+        Y APM TERMINALS BUENOS AIRES S/ INFRACCIÓN LEY 27.442                                  )15.
+67.     Siguiendo estos antecedentes y teniendo en cuenta que las firmas denunciadas son actualmente
+        concesionarias de terminales portuarias en el Puerto de Buenos Aires, el mercado de los servicios
+        portuarios para barcos portacontenedores se circunscribe al Puerto de Buenos Aires y su ámbito
+        de influencia (o hinterland), que se define como la franja que va desde la localidad de Lima,
+        provincia de Buenos Aires al norte, hasta la zona Franca de La Plata al sur, con una anchura que
+        abarca la zona costera hasta la zona de Pilar y San Justo16.
+68.     De este modo, el ámbito geográfico donde habría y/o estarían transcurriendo las presuntas
+        conductas anticompetitivas consistentes en prórrogas contrarias a derecho a las concesiones
+        para el uso de la infraestructura portuaria y cobro de cánones a contenedores más allá de las tarifas
+        reguladas, es el Puerto de Buenos Aires desde hace aproximadamente diez años a la fecha.
+
+
+        IV.2 Marco Regulatorio
+
+
+12 Ver Informe UNCTAD               Desafíos en la competencia y la regulación de infraestructuras y servicios portuarios y del sector del
+transporte marítimo , disponible en https://unctad.org/system/files/official-document/ser-rp-2020d7_es.pdf.
+13 Disponible en http://cndc.produccion.gob.ar/sites/default/files/cndcfiles/966.pdf
+14 Disponible en http://cndc.produccion.gob.ar/sites/default/files/cndcfiles/CONC%201562%202019.pdf
+15 Disponible en http://cndc.produccion.gob.ar/sites/default/files/cndcfiles/COND1688.pdf
+16
+
+IPH Netherlands B.V. s/ notificación art. 8 de la Ley                        Disponible en:
+https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/conc%201164.pdf
+
+
+
+
+                                                                                        RE-2026-64137700-APN-SICA#ANC
+                                                                                                                                       11
+
+                                                                                        Página 11 de 17
+69.    La operatoria de las firmas denunciadas se rige por el Pliego de Condiciones Generales en la
+       Licitación Pública Nacional e Internacional 6/93 aprobado por la Resolución 669/93 del ex-
+       MINISTERIO DE ECONOMÍA Y OBRAS Y SERVICIOS PÚBLICOS
+70.    Ahora bien, a través del Decreto de Necesidad y Urgencia 3/2025 fue suprimida la
+       SUBSECRETARÍA DE PUERTOS Y VÍAS NAVEGABLES con los alcances y efectos allí
+       establecidos y se dispuso la disolución y posterior liquidación de la AGP. De este modo, el
+       organismo competente designado para atender estas cuestiones en el Puerto Nuevo de Buenos
+       Aires es la actual Agencia Nacional de Puertos y Navegación (ANPYN), que reemplazó a la AGP,
+       la cual tiene a su cargo aspectos específicos del control de la actividad, como verificar el
+       cumplimiento de las obligaciones contractuales emergentes de los contratos de concesión.
+71.    Cabe agregar que, a estos controles, se suman los efectuados por la Auditoria General de la Nación
+       y la Sindicatura General de la Nación sobre la ANPYN-, como órgano de control de las
+       concesiones.
+72.    Asimismo, una cuestión a considerar es que la Resolución 669/93 dispuso que el Pliego sustenta
+       la libre competencia y salvaguarda los intereses de los usuarios mediante la prohibición de
+       cooperación entre los concesionarios17; mientras que, en concordancia con ello, los artículos 56 y
+       57 del Pliego especifican que la distribución de tráfico, acciones conjuntas de fijación de precios u
+       otras prácticas de similar tenor, mientras dure la concesión, se consideran como atentatorias contra
+       los intereses de los usuarios18, quedando a juicio del organismo de control         la ex AGP      si este
+       tipo de accionar mediatiza o interfiere en la libre competencia.
+73.    Por último, en cuanto a las tarifas, en virtud de los artículos 37, 38 y 38 inc. 1 del Pliego se establece
+       que las tarifas que cobran los concesionarios se encuentran sujetas a una estructura homogénea
+       establecida, reservándose la Autoridad de Aplicación la facultad de fijar tarifas máximas. Entre las
+       tarifas se distinguen los distintos tipos de contenedores según la política portuaria definida por el
+       Estado Nacional, como así también las tarifas para la importación y exportación, quedando las
+       potestades funcionales y obligaciones para causar que las firmas denunciadas apliquen esas tarifas,
+       a criterio de la ANPYN.
+       IV.3 Análisis de la conducta denunciada
+74.    Los hechos relatados por el denunciante se refieren, por un lado, a una conducta que tiene por
+       objeto o efecto obstaculizar, impedir o dificultar el ingreso de terceros competidores al mercado
+       de servicio de terminales portuarias y, por otro, a una concertación entre las firmas denunciadas
+
+
+17 IF-2022-00229878-APN-DR#CNDC, págs..34 y 35.
+18 IF-2022-00229878-APN-DR#CNDC pág.72.
+
+
+
+
+                                                                        RE-2026-64137700-APN-SICA#ANC
+                                                                                                              12
+
+                                                                        Página 12 de 17
+        con un posible efecto explotativo sobre los usuarios del Puerto Nuevo de Buenos Aires.
+75.     Específicamente se ha denunciado (i) la invalidez o ilegalidad de las sucesivas prórrogas de los
+        contratos de concesión otorgadas a los operadores portuarios del Puerto Nuevo de Buenos Aires;
+        (ii) la similitud en la confección de los pedidos de prórroga presentados por las firmas denunciadas;
+        (iii) la concertación en la fijación del recargo del 160% con respecto a las tarifas máximas reguladas
+        por la carga y descarga de los contenedores high-cube19; (iv) la concertación para el reparto de los
+                                                                                                        v) una
+        supuesta venta atada y presuntas decisiones de MAERSK20 de desviar y transferir tráfico marítimo
+        hacia T4, su terminal integrada, con el efecto de excluir a otras terminales del mercado.21
+76.     En cuanto al punto (i), el vencimiento original de las concesiones de TRP y T4 eran en el año 201922
+        y, en el caso de BACTSSA, en el año 2012.23 Sin embargo, ante la desigualdad temporal de estos
+        vencimientos y con el propósito de continuar brindando el servicio en el Puerto de Buenos Aires
+        hasta tanto se adjudique a un nuevo operador, el Decreto 870/18 delegó en el entonces
+        MINISTERIO DE TRANSPORTE la facultad de prorrogar tales contratos en la medida en que
+        se lleve a cabo el proceso selectivo de ofertas.
+77.     Esta cuestión ha sido mencionada, además, en la Memoria de Gestión 2019 2023 de la ex AGP24
+        donde se resalta la necesidad de llevar a cabo una modernización del Puerto Nuevo de Buenos
+        Aires advirtiendo dificultades operativas, de infraestructura, y un contexto en el cual se destaca un
+        proceso de concentraciones horizontales y verticales en el sector. Es decir que las prórrogas
+        otorgadas a las firmas denunciadas obedecieron a la necesidad de que el Puerto Nuevo de Buenos
+        Aires continúe operativo en tanto se lleve a cabo la adjudicación al/los nuevo/s concesionario/s.
+78.     Por otra parte, a través de la Resolución 65/2020 el ex MINISTERIO DE TRANSPORTE
+        estableció el objetivo de realizar un análisis y evaluación exhaustiva de la situación actual y futura
+        del Puerto Nuevo de Buenos para así elaborar nuevas bases licitatorias que, entre otras cosas,
+
+19 El contenedor de gran capacidad o high cube es una unidad de transporte cuya medida es de 20 y 40 pies de largo pero que tienen 9.6 pies
+
+de alto, en comparación con los 8.6 pies de los contenedores antiguos.
+20 Maersk Line Argentina S.A.
+21IF-2021-122307956-APN-DNCA%CNDC. Pág.7
+22 En el caso de TRP y T4, tuvieron lugar las siguientes prórrogas de la concesión original: mediante la Resolución 1064/18 del Ministerio
+
+de Transporte hasta 15 de mayo de 2020; luego la Resolución. 120/20 del Ministerio de Transporte hasta el 31 de mayo de 2022. Por último,
+la Resolución 346/2021 del Ministerio de Transporte lo lleva hasta 31/5/2024. Ver pág. 4 de la Nota NO-2022-129882589-APN-
+GAJU#AGP.
+23 En el caso de BACTSSA, mediante la Resolución 88/2011 de la ex AGP se prorrogó este plazo desde el 01/10/2012 al 30/09/2015.
+
+Luego, en el año 2015 resultó adjudicataria de la Licitación Pública Nacional e Internacional para la Concesión de la Terminal Nro. 5 (Lic.
+Nro. 24/2015) por el término de CUATRO (4) años y prórroga adicional de UN (1) año, adjudicado por la Res. N° 14/16 de la AGP.
+Finalmente, la Resolución 193/2022 del Ministerio de Transporte prorrogó hasta el 31/05/2024 el plazo de vigencia del Contrato de
+Concesión, obedeciendo este acto administrativo al cumplimiento de una manda judicial. Ver pág. 4 de la Nota NO-2022-129882589-APN-
+GAJU#AGP.
+24 Ver https://www.argentina.gob.ar/sites/default/files/2023/11/memoria_de_gestion_agp_2019_2023.pdf
+
+
+
+
+                                                                                         RE-2026-64137700-APN-SICA#ANC
+                                                                                                                                        13
+
+                                                                                         Página 13 de 17
+        garantizaran la competencia dentro del mismo; quedando esta tarea en manos de la ex AGP, actual
+        ANPYN.
+79.     En cuanto al punto (ii), sobre la similitud de las presentaciones de las firmas denunciadas en ocasión
+        de peticionar prórrogas, esta cuestión ya fue oportunamente abordada en la COND. 1406 donde
+        la ex CNDC destacó que es probable que haya sido la propia ex AGP la que, al hacer público su
+        interés de modernizar el Puerto de Buenos Aires, promoviera la presentación de solicitudes de
+        prórrogas con la finalidad de lograr inversiones por parte de las Terminales.
+80.     En lo que respecta al punto (iii) y en cuanto a la determinación las tarifas en general, es un hecho
+        que el mismo denunciante reconoce, en oportunidad de la CONC. 786, que
+        a los servicios que se prestan a los exportadores e importadores se reseñan en los Cuadros Tarifarios que las
+                                                                                                      (aspecto que
+        fue asimismo reiterado en la COND. 1406)25. En este sentido, el órgano de control interviene en
+        cuestiones relacionadas con las tarifas de los operadores portuarios.
+81.     A mayor abundamiento, el artículo 12 de la Ley de Actividades Portuarias 24.093 faculta a las
+        personas jurídicas que administran y explotan los puertos mencionados en esta normativa, a
+        determinar el propio tarifario de servicios, debiendo invertir en el mismo puerto el producto de su
+        explotación, conforme lo establezca el estatuto respectivo. Es decir, la ANPYN tiene la facultad de
+        regular las tarifas de las terminales portuarias.
+82.     Sobre el particular del recargo fijado sobre los contenedores high-cube, el Pliego establece que los
+        contenedores fuera de medida estándar pueden sufrir recargos estipulados por la Terminal 26, los
+        cuales deberán ser incluidos en su tarifario público. Sin embargo, prevé que, en caso de graves
+        desequilibrios y/o conductas que afecten la libre competencia y/o al normal funcionamiento del
+        puerto, el órgano de control, por caso la ANPYN, se reserva la facultad regulatoria sobre estas
+        tarifas máximas.
+83.     Por último, la Resolución 65/2018 de la ex AGP deja explícito en sus considerandos el hecho de
+        que el recargo del 160% fue convalidado por su autoridad, atendiendo a que las solicitudes de
+        adecuación del tarifario por parte de las firmas denunciadas estuvieron sustentadas en el hecho de
+        que la mayor cantidad de contenedores del tipo high-cube                          remanejos , una
+        subutilización de espacios de estiba y una mayor inversión de nuevos equipos y/o la adecuación de
+        los existentes. En esta línea, la Resolución 43/2023 de la ex AGP estableció un nuevo cuadro
+        tarifario que, además, distingue entre los contenedores estándar y los high-cube.
+84.     Es decir que este recargo a los contenedores fuera de la medida estándar fue convalidado
+
+25 Ver pág. 25 de Cond. 1406. Op cit.
+26 Ver pág. 97 inc.5 de IF-2022-00229878-APN-DR#CNDC.
+
+
+
+
+                                                                           RE-2026-64137700-APN-SICA#ANC
+                                                                                                                  14
+
+                                                                           Página 14 de 17
+       oportunamente por la ex AGP, atendiendo a que la realidad del puerto era muy distinta cuando se
+       confeccionó el Pliego original, en su carácter de organismo regulatorio y contralor de las
+       obligaciones de las firmas denunciadas como concesionarias de las terminales portuarias en el
+       Puerto Nuevo de Buenos Aires.
+85.    En cuanto al punto (iv), referido
+                  ex AGP en respuesta al requerimiento efectuado oportunamente por la ex CNDC
+       manifestó desconocer la conformación de los mismos.27
+86.    Asimismo, el Decreto 299/23 establece los lineamientos de los nuevos pliegos de licitación para la
+       ex AGP, instruyendo que ésta deberá resguardar las fuentes laborales, dejando además en claro que
+       la operabilidad del puerto debe continuar mediante este proceso.
+87.    Es en este marco que se reunió un grupo de expertos constituido por la ex AGP, de lo cual consta
+       el acta de reunión de este grupo con fecha 11 de enero de 2021, a fin de brindar opiniones en
+       cuanto a la articulación de instrucciones del ex MINISTERIO DE TRANSPORTE, las cuales,
+       entre otras cosas, encausan la continuación del proceso a una mayor eficiencia y competitividad
+       sobre la base de DOS (2) operadores28. A su vez, también existieron mesas de trabajo a fin de
+       reasignar a los trabajadores de BACTSSA, contando además con la intervención Ministerio de
+       Trabajo.29
+88.    Consecuentemente, y con el objetivo de continuar con la operatoria del muelle, la ex AGP envió
+       notas a TRP y T4 convocándolas a una reunión de trabajo para garantizar las actividades de la
+       Terminal 5 durante el período de transición hasta la adjudicación de los nuevos contratos de
+       concesión.30
+89.    Dicho todo ello, se entiende que de existir algún acercamiento entre las firmas denunciadas estas
+       fueron propiciadas por el organismo regulador del Puerto de Buenos Aires con el objetivo de
+       garantizar el funcionamiento del muelle, en línea con la normativa vigente.
+90.    Finalmente, cabe recordar que la ex CNDC ha señalado que el ordenamiento de defensa de la
+       competencia no tiene por objeto el conocimiento y juzgamiento de actos o hechos de personas de
+       carácter público dictados o realizados en ejercicio de una competencia pública de administración,
+       regulación o control de algún aspecto de la actividad económica. En efecto bajo la vigencia de la
+       Ley 22.262, la ex CNDC ha reconocido La Ley 22.262 no tiene por objeto el conocimiento y juzgamiento
+       de los actos o hechos de personas de carácter público dictados o realizados en ejercicio de una competencia pública de
+
+
+27Ver pág. 6 de NO-2022-129882589-APN-GAJU#AGP.
+28 Ver pág. 2 de IF-2021-37253502-APN-GG#AGP.
+29 En el marco del Expediente N° EX-2021-35440669-APN-DNRYRT#MT
+30Ver pág. 191 de IF-2022-00228315-APN-DR#CNDC
+
+
+
+
+                                                                                RE-2026-64137700-APN-SICA#ANC
+                                                                                                                          15
+
+                                                                                Página 15 de 17
+       administración, regulación o control de algún aspecto de la actividad económica. Estos actos deben ser sometidos al
+       contralor administrativo o judicial que específicamente determina el ordenamiento jurídico vigente. En consecuencia,
+       esta Comisión Nacional, no tiene atribuciones legales para cuestionar los actos, hechos u omisiones de otros órganos
+       del poder público realizados en ejercicio de competencias legalmente atribuidas. Lo contrario implicaría la facultad de
+       declarar la inaplicabilidad o ilegalidad de los actos públicos realizados en el uso regular de tales competencias, cuya
+       impugnación debe formularse ante los organismos administrativos o judiciales competentes 31Asimismo, también
+       ha señalado la jurisprudencia judicial, dichos actos deben ser sometidos al contralor administrativo
+       o judicial que específicamente determina el ordenamiento jurídico vigente.32
+91.    Por último, en cuanto al punto (v), relativo a la hipótesis de venta atada y obstaculización o
+       exclusión en el mercado bajo análisis, se debe notar que los elementos presentados en autos no
+       refieren a ninguna práctica o indicio en particular pasible de instrucción posterior. Sin perjuicio de
+       ello, los posibles efectos sobre la competencia fueron abordados en las concentraciones 1562,
+       CONC. 213 y en la COND. 1688, oportunidades en las que se concluyó que la integración vertical
+       entre MAERSK y T4, desde el punto de vista estructural, no tenía potencialidad suficiente para
+       afectar la competencia. A mayor abundamiento, la participación de T4 en los servicios de terminales
+       de contenedores es relativamente baja y está condicionada a su capacidad instalada, la cual es menor
+       que la de otras terminales dentro del hinterland en el que se encuentra.33
+
+
+
+         V.        CONSIDERACIONES FINALES
+92.    En función del análisis realizado, se considera que corresponde aconsejar el archivo de las presentes
+       actuaciones.
+93.    Por todo lo expuesto, y respecto de la solicitud de apertura de una investigación de mercado sobre
+       la actividad en el Puerto Nuevo de Buenos Aires y en atención a lo que aquí expuesto, se aconseja
+       la desestimación de dicha petición, sin perjuicio del criterio del TRIBUNAL DE DEFENSA DE
+       LA COMPETENCIA en ejercicio de las competencias establecidas en el artículo 28 incisos h) e i)
+       de la LDC.
+
+
+
+
+31                                                                                                             TURISMO TRAVEL
+                                                                                                                            as
+                                                                                                                            el
+
+32Cámara Nacional de Apelaciones en lo Penal Económico, Sala A, Fallo de fecha 04/07/1997, en la Causa N.°
+
+PORTA s/Denuncia a las empresas Telefónica de Argentina S.A. y Telecom Argentina Stet France Telecom S.A. s/ infracción Ley 2
+33 Op. Cit. COND. 1688.
+
+
+
+
+                                                                                    RE-2026-64137700-APN-SICA#ANC
+                                                                                                                                16
+
+                                                                                    Página 16 de 17
+       VI.     CONCLUSIONES
+94.   Por lo expuesto, esta SECRETARÍA DE INSTRUCCIÓN DE CONDUCTAS
+      ANTICOMPETITIVAS aconseja al TRIBUNAL DE DEFENSA DE LA COMPETENCIA: (i)
+      ordenar el archivo de las presentes actuaciones, de conformidad con lo dispuesto en el artículo 38
+      de la Ley 27.442 a contrario sensu y artículo 38 del Decreto PEN 480/2018. (ii) desestimar el pedido
+      de apertura de una investigación de mercado de la actividad portuaria del Puerto de Buenos Aires,
+      sin perjuicio del criterio del TRIBUNAL DE DEFENSA DE LA COMPETENCIA en ejercicio
+      de las competencias establecidas en el artículo 28 incisos h) e i) de la Ley 27.442.
+95.   Elévese el presente dictamen al TRIBUNAL DE DEFENSA DE LA COMPETENCIA a sus
+      efectos.
+
+
+
+
+                                                                    RE-2026-64137700-APN-SICA#ANC
+                                                                                                       17
+
+                                                                    Página 17 de 17
+                                                    República Argentina - Poder Ejecutivo Nacional
+                                                            Año de la Grandeza Argentina
+
+
+
+
+               RE-2026-64137700-APN-SICA#ANC
+
+                                                                                                     CIUDAD DE BUENOS AIRES
+                                                                                                         Martes 30 de Junio de 2026
+
+             C. 1779 | Dictamen SICA | Archivo Art. 38 de la Ley 27.442 a contrario sensu y recomendación sobre
+Investigación de Mercado
+
+
+El documento fue importado por el sistema GEDO con un total de 17 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2026.06.30 11:05:59 -03:00
+
+
+Ana Julia Parente
+Secretaria de Instrucción
+Secretaría de Instrucción de Conductas Anticompetitivas
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                     Digitally signed by GESTION DOCUMENTAL
+                                                                                                     ELECTRONICA - GDE
+                                                                                                     Date: 2026.06.30 11:05:59 -03:00
+
