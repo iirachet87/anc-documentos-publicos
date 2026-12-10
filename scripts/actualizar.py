@@ -154,6 +154,9 @@ def extraer_texto(pdf: Path) -> tuple[str, int, str]:
     txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout
     if len(re.findall(r"\w+", txt)) >= max(50, 30 * paginas):
         return txt, paginas, "pdftotext"
+    if os.environ.get("SIN_OCR") == "1":
+        # Pasada rápida: el PDF escaneado queda marcado para una pasada de OCR posterior.
+        return "", paginas, "pendiente_ocr"
     # PDF escaneado: OCR en español, página por página.
     partes = []
     with tempfile.TemporaryDirectory() as d:
@@ -206,6 +209,9 @@ def _guardar_texto(indice: dict[str, dict], fila: dict, sha1: str, txt: str, pag
     if previo:
         fila.update({"metodo_texto": f"duplicado_de:{previo}", "palabras": ""})
         return
+    if metodo == "pendiente_ocr":
+        fila.update({"metodo_texto": metodo, "palabras": ""})
+        return
     destino = TEXTO / fila["tipo"] / f"{fila['id']}.txt"
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(_cabecera(fila, metodo) + txt, encoding="utf-8")
@@ -230,7 +236,10 @@ def textos_locales(indice: dict[str, dict], carpeta: Path, procesos: int = 2) ->
     tareas = []
     for pdf in sorted(carpeta.glob("*/*.pdf")):
         fila = indice.get(pdf.stem)
-        if fila and fila["tipo"] == pdf.parent.name and not fila.get("metodo_texto"):
+        pendiente = not fila.get("metodo_texto") if fila else False
+        if fila and os.environ.get("SIN_OCR") != "1" and fila.get("metodo_texto") == "pendiente_ocr":
+            pendiente = True
+        if fila and fila["tipo"] == pdf.parent.name and pendiente:
             tareas.append((fila, pdf))
     hechos = 0
     with ProcessPoolExecutor(max_workers=procesos) as ex:
