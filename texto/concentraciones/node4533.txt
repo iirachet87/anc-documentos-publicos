@@ -1,0 +1,591 @@
+# (CONC 1841) CONTROLADORA MABE S.A DE C.V. S/NOTIFICACION ART. 9 DE LA LEY 27.442
+# Tipo: concentraciones | Dictamen: 85190990 | Resolución: 54883855 | Fecha: 2023-05-15
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/conc1841.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                                 República Argentina - Poder Ejecutivo Nacional
+                                    1983/2023 - 40 AÑOS DE DEMOCRACIA
+
+                                                  Providencia de Sala
+
+Número: IF-2023-54883855-APN-CNDC#MEC
+
+                                                                                        CIUDAD DE BUENOS AIRES
+                                                                                           Lunes 15 de Mayo de 2023
+
+Referencia: CONC.1841 - Providencia de Sala - Certificación de plazo (Artículo 15 Ley N.° 27.442)
+
+
+                                                                   EX-2021-123587787-APN-DR#CNDC
+                             “CONTROLADORA MABE S.A. DE C.V. S/NOTIFICACIÓN ART. 9 DE LA LEY 27.442
+                                                                                       (CONC.1841)”
+
+
+1. Con fecha 16 de agosto de 2022, y dentro de los 45 días que estipula el artículo 14 de la Ley N.° 27.442, esta Comisión
+Nacional de Defensa de la Competencia emitió el dictamen IF-2022-85190990-APN-CNDC#MDP, aconsejando al Señor
+secretario de Comercio autorizar la operación notificada en los términos del artículo 14, inc. (a), de la Ley N.º 27.442.
+
+2. Con fecha 30 de marzo de 2023, y habiendo transcurrido los 45 días establecidos en el mismo artículo de la norma
+citada, el Señor Secretario de Comercio —mediante providencia PV-2023-34940863-APN-SC#MEC — remitió las
+actuaciones a este organismo por haber operado la situación prevista en el articulo 15 de la Ley de Defensa de la
+Competencia N.° 27.442.
+
+3. Con fecha 31 de marzo de 2023, se agregaron a las actuaciones las presentaciones realizadas por las partes solicitando
+al Secretario de Comercio certificar que ha transcurrido el plazo previsto por el artículo 15 de la LDC, teniendo por
+autorizada tácitamente la presente concentración económica.
+
+4. Que esta Comisión Nacional entiende que corresponde dar cumplimiento a lo solicitado por las partes y ordenado por la
+autoridad de aplicación, toda vez que la normativa aplicable dispone que, transcurrido el plazo previsto en el artículo 14
+de la Ley Nº 27.442 —lo que en el presente trámite ocurrió el 17 de octubre de 2022 — sin mediar una resolución de la
+autoridad de aplicación al respecto, la operación de concentración económica se tendrá por autorizada tácitamente.
+
+5. Por lo tanto, se emite el presente certificado para ser presentado ante las autoridades que correspondan, de conformidad
+con la delegación dispuesta por la autoridad de aplicación en la providencia PV-2023-34940863-APN-SC#MEC.
+
+6. Se adjunta al presente el dictamen técnico emitido el 16 de agosto de 2022 por esta Comisión Nacional y la mencionada
+providencia PV-2023-34940863-APN-SC#MEC de fecha 30 de marzo de 2023.
+
+7. Notifíquese a CONTROLADORA MABE SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE.
+Digitally signed by Gestion Documental Electronica   Digitally signed by Gestion Documental Electronica
+Date: 2023.05.11 13:04:51 -03:00                     Date: 2023.05.12 12:26:11 -03:00
+
+
+Guillermo Marcelo Perez Vacchini                     Balbina Maria Griffa Diaz
+Vocal                                                Vocal
+Comisión Nacional de Defensa de la Competencia       Comisión Nacional de Defensa de la Competencia
+
+
+
+
+Digitally signed by Gestion Documental Electronica   Digitally signed by Gestion Documental Electronica
+Date: 2023.05.15 11:30:13 -03:00                     Date: 2023.05.15 12:21:28 -03:00
+
+
+Pablo Lepere                                         Rodrigo Luchinsky
+Vocal                                                Presidente
+Comisión Nacional de Defensa de la Competencia       Comisión Nacional de Defensa de la Competencia
+
+
+
+
+                                                                                                      Digitally signed by Gestion Documental
+                                                                                                      Electronica
+                                                                                                      Date: 2023.05.15 12:21:29 -03:00
+                            República Argentina - Poder Ejecutivo Nacional
+                                      Las Malvinas son argentinas
+
+                                        Dictamen firma conjunta
+
+Número: IF-2022-85190990-APN-CNDC#MDP
+
+                                                                         CIUDAD DE BUENOS AIRES
+                                                                           Martes 16 de Agosto de 2022
+
+Referencia: CONC. 1841 - Dictamen - Autoriza Art.14 a) Ley 27.442
+
+
+
+SEÑOR SECRETARIO DE COMERCIO:
+
+Elevamos para su consideración el presente dictamen, referido a la operación de concentración
+económica que tramita bajo el expediente EX-2021-123587787- -APN-DR#CNDC del registro
+del Ministerio de Desarrollo Productivo, caratulado: “CONTROLADORA MABE S.A. DE
+C.V. S/NOTIFICACIÓN ART. 9 DE LA LEY 27.442 (CONC.1841)”.
+
+I. DESCRIPCIÓN DE LA OPERACIÓN Y ACTIVIDAD DE LAS PARTES
+
+1. El día 21 de diciembre de 2021, esta COMISIÓN NACIONAL DE DEFENSA DE LA
+COMPETENCIA (en adelante, “CNDC”) recibió la notificación de una operación de
+concentración económica que consiste en la adquisición del control exclusivo directo sobre
+JOSÉ M. ALLADIO E HIJOS S.A. (en adelante, “ALLADIO”), WOLMER S.A. (en adelante,
+“WOLMER”) y MARCAS ARGENTINAS S.A. (en adelante, “MARCAS ARG”) por parte de
+CONTROLADORA MABE S.A. DE C.V. (en adelante, “MABE”).
+
+2. La operación fue implementada a través de la compra de la totalidad de las acciones
+emitidas y en circulación de ALLADIO, WOLMER y MARCAS ARG por parte de MABE y
+KRONEN INTERNACIONAL S.A. (en adelante, “KRONEN”)—esta última es una
+subsidiaria local de MABE. Al momento del cierre de la transacción, el paquete accionario de
+las firmas adquiridas se encontraba en manos de miembros de la familia Alladio.
+
+3. ALLADIO es una compañía dedicada a la fabricación y comercialización (lo cual incluye el
+servicio de reparación y post venta) de lavarropas automáticos, semiautomáticos,
+componentes, lavavajillas, secarropas, incluyendo sus repuestos y partes, así como a la
+comercialización de artículos de cocción y microondas. La firma comercializa sus artículos en
+el país y también exporta a distintos países. ALLADIO es la propietaria exclusiva de dos
+plantas fabriles ubicadas en la ciudad de Luque, y también de una tercera planta industrial en
+Rio Segundo, en la provincia de Córdoba.
+
+4. En cuanto a WOLMER y MARCAS ARG, su actividad se limita a ser titulares de las
+marcas Drean y Aurora, las cuales se encuentran licenciadas a ALLADIO y bajo las cuales son
+comercializados los productos fabricados por esta.
+
+5. Por su parte, MABE es la sociedad matriz de un grupo empresarial de capitales mexicanos
+dedicado también al diseño, producción y comercialización de electrodomésticos1. La
+compañía cuenta con una subsidiaria en el país —KRONEN—, titular de una fábrica en la
+provincia de Buenos Aires y cuya actividad consiste en la fabricación y comercialización de
+electrodomésticos bajo las marcas GE Appliances y Patrick.
+
+6. El cierre de la operación tuvo lugar el día 14 de diciembre de 2021. La operación fue
+notificada en tiempo y forma.2
+
+II. EFECTOS DE LA OPERACIÓN DE CONCENTRACIÓN NOTIFICADA
+
+II.1. Naturaleza de la operación
+
+7. Como fuera expuesto, la presente operación consiste en la adquisición del control exclusivo
+directo sobre ALLADIO, WOLMER y MARCAS ARG por parte de MABE.
+
+8. En la Tabla N.º 1 se consignan las compañías afectadas en la operación y la descripción de
+la actividad económica que desarrolla cada una en el país:
+
+                    Tabla N.º 1 | Actividades de las empresas afectadas
+                                 en la República Argentina
+
+
+                     Empresa                               Actividad
+
+
+                                      Empresa objeto
+
+
+                                             Fabricación y comercialización de
+         JOSÉ M. ALLADIO E HIJOS
+                                             electrodomésticos, bajo las marcas
+         S.A.
+                                             Drean, Aurora y Patriot.
+          WOLMER S.A.                             Poseen la titularidad exclusiva de las
+                                                  marcas Drean y Aurora, las cuales son
+          MARCAS ARGENTINAS S.A.                  licenciadas a ALLADIO.
+
+
+                                          Grupo comprador
+
+
+                                                  Fabricación y comercialización de
+          KRONEN INTERNACIONAL
+                                                  electrodomésticos, bajo las marcas GE
+          S.A.
+                                                  Appliances y Patrick.
+
+
+   Fuente: CNDC a partir de información aportada por las partes notificantes en el presente expediente.
+
+9. En virtud de las actividades realizadas por las partes intervinientes en la transacción, se
+presentan relaciones económicas de tipo horizontal en los siguientes productos
+electrodomésticos: (i) cocinas a gas; (ii) hornos eléctricos; (iii) anafes a gas y eléctricos; (iv)
+campanas; y (v) secarropas.
+
+10. Conforme surge de los antecedentes de esta CNDC3, cada rubro de electrodomésticos
+representa un mercado relevante en sí mismo. De este modo, la evaluación del impacto que la
+presente operación pudiera tener en la competencia se realizará analizando cada rubro de
+electrodomésticos en donde se verifiquen relaciones horizontales.
+
+11. En cocinas a gas, MABE las comercializa bajo las marcas GE Appliances y Patrick,
+mientras que ALLADIO lo hace bajo la marca Aurora. Las empresas involucradas poseen una
+participación conjunta del que no habría superado el 12% del mercado en los últimos 4 años,
+de acuerdo a estimaciones de las partes en base a datos de la consultora GFK4.
+
+12. Por otro lado, de acuerdo a información aportada por las notificantes en base a datos
+proveniente de la consultora Keymarket, la participación combinada de MABE y ALLADIO
+en hornos eléctricos empotrados habría sido inferior al 4% durante 2021.
+
+13. En cuanto a anafes, la participación de mercado conjunta de las empresas involucradas
+sería inferior al 4,5% tanto en anafes eléctricos como en anafes a gas, mientras que, en
+campanas, la participación combinada estimada no superaría el 3% (ALLADIO 2,5% y MABE
+0,3%) durante el año 2021.
+
+14. Respecto al mercado de secarropas cabe hacer la siguiente aclaración: atento a que MABE
+comercializa secarropas por calor y ALLADIO secarropas por centrifugado, no se presentaría
+solapamiento si se consideran mercados restringidos, aunque sí se presentaría una relación
+horizontal en el mercado ampliado de secarropas.
+
+15. En ese sentido, al analizar las participaciones para 2021, la cuota de MABE rondaría el
+0,7% en secarropas, en tanto que la de ALLADIO sería igual a 27,6%, siendo la variación del
+índice HHI igual a 39 puntos. De esta manera, teniendo en cuenta los “Lineamientos para el
+Control de las Concentraciones Económicas”5, la concentración en este mercado no despierta
+preocupación desde el punto de vista de la defensa de la competencia ya que la variación del
+índice es inferior a 150 puntos.
+
+16. Por último, si a la evaluación de los mercados restringidos le adicionamos el análisis en el
+mercado general de electrodomésticos, la operación tampoco resulta preocupante desde el
+punto de vista de defensa de la competencia dado que la participación conjunta de MABE y
+ALLADIO es del 15,6% para 2021.
+
+17. Por todo lo expuesto, esta CNDC considera que la concentración bajo análisis no despierta
+preocupación desde el punto de vista de la defensa de la competencia en ninguno de los
+mercados afectados por la operación.
+
+II.2. Cláusulas de restricciones
+
+18. Habiendo analizado la documentación aportada, esta CNDC advierte la presencia de
+cláusulas restrictivas de la competencia, las cuales se encuentran estipuladas en la «Oferta
+CVA No 1/2021», remitida por Marcos Enrique ALLADIO, Américo Leonardo ALLADIO,
+Nicolás Alfredo Santiago ALLADIO, María Victoria ALLADIO, Jorge Alberto ROBERI y
+Agustín Gabriel ROBERI (en adelante, los “VENDEDORES”) a MABE el 14 de diciembre de
+20216.
+
+19. La «Sección 8.02 | No Competencia», estipulada en la oferta mencionada en el párrafo
+anterior, establece en primer término que los VENDEDORES se comprometen —por un
+período de CINCO (5) AÑOS a partir de la fecha de cierre de la transacción—, ya sea en
+forma directa o indirecta y ya sea “… como dueño único, socio, accionista, inversor,
+financista, miembro, director, funcionario, empleado, asesor, o representante de una sociedad
+o joint venture, o como partícipe, en cualquier carácter, de un fideicomiso u otra organización
+o entidad comercial o estructura jurídica de cualquier naturaleza, a (i) no competir o
+concertar con cualquier persona, directa o indirectamente, con el propósito de competir
+directa o indirectamente con el Negocio o las actividades que integran el Negocio, en la
+medida en que dicho emprendimiento o actividad sea desarrollado, total o parcialmente, o
+produzca efectos en cualquier región del Territorio; y/o (ii) no prestar servicios de asistencia
+técnica y/o comercial de ninguna naturaleza a favor de ninguna Persona en relación con los
+servicios y productos afectados al o relacionados con el Negocio en todo el territorio de la
+República Argentina (el "Territorio").”7
+
+20. La «Sección 8.03 | Prohibición de Contratación» de la misma oferta dispone que los
+VENDEDORES se comprometen —por un periodo de CINCO (5) AÑOS a partir de la fecha
+de cierre de la transacción— a que “… ni ellos ni ninguna de sus Afiliadas podrán, sin el
+consentimiento previo y por escrito de los Compradores [MABE], directa o indirectamente,
+por sí o por interposita persona, contratar como empleados, contratar servicios o contratar
+bajo otro título o modalidad de prestación de servicios, a cualquiera de las personas que al
+Cierre sean empleados o funcionarios de nivel gerencial y de dirección de las Sociedades
+[ALLADIO, WOLMER y MARCAS ARG].”
+
+21. Por otro lado, la «Subsección 10.08.02» establece que los VENDEDORES se
+comprometen —por un periodo de CINCO (5) AÑOS a partir de la fecha de cierre de la
+transacción— “… a guardar confidencialidad y a no divulgar a ninguna Persona, cualquier
+información sensible y que no sea de conocimiento público relativa al Negocio que éstos
+conozcan por su carácter de accionistas y/o directores, incluyendo sin limitación "know-how",
+secreto comercial, listados de clientes, políticas de determinación de precios, información
+financiera, métodos operacionales, información de ventas y marketing, estrategias o planes de
+marketing, planes o técnicas de desarrollo de productos, planes de adquisición de negocios y
+cualquier otra información de propiedad de las Sociedades.”
+
+22. En este caso, y según se ha expuesto en la sección precedente, esta Comisión no ha
+encontrado elementos de preocupación respecto de la operación notificada y, habiendo
+evaluado los criterios de necesidad, vinculación, duración, partes involucradas y alcance, no
+existen objeciones que formular a las restricciones estipuladas, tal como han sido acordadas en
+el marco de la transacción —en las condiciones y términos ya reseñados.
+
+II.3. Presentaciones de WHIRLPOOL ARGENTINA S.R.L.
+
+23. Entre el 25 de marzo y el 12 de abril de 2022, WHIRLPOOL ARGENTINA S.R.L. (en
+adelante, “WHIRLPOOL”) realizó distintas presentaciones ante esta CNDC, en las cuales
+aportó su evaluación sobre el repercusión que la operación notificada puede tener en el
+mercado de comercialización de lavarropas, informando también sobre la rescisión del
+contrato de suministro para la fabricación de electrodomésticos que tenía en vigencia con
+ALLADIO.
+
+24. De acuerdo con WHIRLPOOL, la operación notificada “… representa un grave riesgo a la
+competencia efectiva a raíz de las relaciones verticales y eventual cierre de mercado que de
+allí se derivan.” Las preocupaciones expresadas por WHIRLPOOL conciernen
+específicamente al mercado de fabricación de lavarropas.
+
+25. WHIRLPOOL señala que ALLADIO no sólo es un jugador activo en la fabricación y
+comercialización de lavarropas a través de sus marcas propias, sino que también es el principal
+fabricante para terceros de la República Argentina, siendo un “proveedor estratégico” de las
+principales marcas del país.
+
+26. La transacción entonces permitiría a la entidad combinada suspender la tercerización de
+productos, y concentrarse en la producción de marcas propias. WHIRLPOOL argumenta que
+la “posición privilegiada” de MABE-ALLADIO luego de la transacción elevará los incentivos
+para incrementar los precios de producción, o reducir el suministro de producto a sus rivales.
+
+27. Así es que, según WHIRLPOOL, luego de la transacción “… es de esperarse que
+ALLADIO re-oriente su capacidad productiva a productos propios o de la marca MABE,
+incrementando su participación de mercado, y en contraposición, reduciendo de manera
+significativa el acceso a suministro a todos sus rivales. Alternativamente, la entidad
+combinada podría incrementar los precios de producción reduciendo los márgenes de utilidad
+de los competidores aguas abajo, lo que al mismo tiempo le permitirá subsidiar su operación
+en este mercado u otros mercados complementarios donde MABE posea presencia
+significativa, apalancándose en las ventajas anticompetitivas que se generarán como
+consecuencia de la operación bajo análisis. Por su parte, cabe destacar que el aumento de
+producción propia por parte de sus rivales es especialmente improbable en el corto plazo
+considerando las limitaciones vinculantes a la capacidad de producción, y los costos
+asociados a la expansión de la capacidad instalada.”
+
+28. El 12 de abril de 2022, WHIRLPOOL informó a esta CNDC que ALLADIO le notificó
+que había hecho uso de la opción para rescindir el contrato de suministro de servicios que los
+vinculara por más de diez años. Esto, según WHIRLPOOL, sería la consumación de los
+riesgos identificados en su primer escrito.
+
+II.4. Presentación de MABE en respuesta a WHIRLPOOL
+
+29. En su descargo, MABE primero enfatiza sobre el hecho que no fabrica ni comercializa
+lavarropas en el país, por lo que la transacción no implica ningún tipo de solapamiento
+horizontal ni vertical en este mercado. Por lo misma razón, la participación en el mercado de
+lavarropas de ALLADIO continuaría siendo exactamente la misma.
+
+30. Asimismo, MABE argumenta que WHIRLPOOL no depende únicamente de ALLADIO
+para el suministro de lavarropas, ya que:
+
+Cuenta actualmente con producción propia, ya que posee una planta en La Tablada, en el
+partido de La Matanza, en donde fabrica cocinas y lavarropas.
+
+Realizó una inversión de USD 40.000.0000 en la apertura de una segunda planta, que se estima
+estará operativa a mediados-finales de este año.
+
+Actualmente importa aproximadamente un 20% de los lavarropas que provee al mercado
+doméstico, con lo que encabezaría el ranking de importadores de lavarropas para el año 2021.
+
+Podría recurrir a la firma Newsan —que ya es un socio estratégico de WHIRLPOOL en la
+producción de microondas y heladeras—, que actualmente está fabricando lavarropas para LG,
+como también heladeras Eslabón de Lujo —marca que pertenece al portfolio de
+WHIRLPOOL).
+
+Podría recurrir a otros fabricantes locales tales como Longvie, Visuar, Codini, Gaba y Athuel
+Electrónica.
+
+31. Asimismo, MABE atribuye la presentación realizada por WHIRLPOOL a una disputa
+comercial y legal que esta tiene con MABE.
+
+32. De acuerdo a MABE, en 2015, la firma KRONEN (la única filial argentina del grupo
+MABE hasta el perfeccionamiento de la transacción) suscribió un contrato de suministro con
+WHIRLPOOL para la fabricación de heladeras, siendo KRONEN el fabricante y
+WHIRLPOOL el comprador de las heladeras en cuestión.
+
+33. Ahora, y siempre de acuerdo a lo reseñado con MABE, WHIRLPOOL incumplió en
+reiteradas ocasiones las obligaciones asumidas en el contrato de suministro en cuestión
+—según MABE, el trasfondo de estos incumplimientos residía en que WHIRLPOOL
+reemplazó los productos que se había comprometido a adquirir de KRONEN por
+importaciones de heladeras fabricadas en sus propias plantas ubicadas en el exterior del país.
+
+34. En el año 2018, WHIRLPOOL habría notificado la rescisión del contrato de suministro a
+KRONEN, a lo cual KRONEN respondió con una demanda arbitral contra WHIRLPOOL —la
+cual se encuentra pendiente de resolución.
+
+35. Para defender la decisión de rescindir el contrato para el suministro con WHIRLPOOL,
+MABE indica que la relación comercial entre estos terminó por causas “estrictamente
+comerciales” y no sólo se consideraron los “antecedentes comerciales negativos” de
+WHIRLPOOL, si no que principalmente se tuvo en cuenta que “… se trataba de un negocio
+marginal para la compañía [ALLADIO], que además atento a la producción propia de
+Whirlpool, que ya contaba con una planta industrial y que se encuentra en pleno desarrollo de
+una segunda planta que estará operativa para el tercer trimestre de este año, con una
+capacidad de producción de 300.000 unidades al año, se proyectaba un descenso inevitable,
+deviniendo aún más en un negocio que no genera ningún interés para Alladio.”
+
+36. MABE refuerza su argumento señalando que (i) durante el transcurso del año 2021
+ALLADIO ha desarrollado el servicio de fabricación de lavarropas para nuevos clientes
+(menciona a BGH S.A. y Coto Centro Integral de Comercialización S.A.), y (ii) la única
+rescisión post-transacción fue con WHIRLPOOL, por los motivos “estrictamente comerciales”
+ya reseñados.
+
+II.5. Presentación de PILISAR S.A.
+
+37. El 31 de marzo de 2022, PILISAR S.A. (en adelante, “NEWSAN”) realizó una
+presentación ante esta CNDC, en las cuales aportó su parecer sobre el impacto que la
+operación notificada puede tener en el mercado de comercialización de electrodomésticos.
+
+38. De acuerdo con NEWSAN la fusión entre MABE y ALLADIO tiene importancia para el
+negocio de los electrodomésticos y mencionan “… la necesidad de que ello no restrinja o
+distorsione la competencia de modo que pueda resultar un perjuicio al interés económico
+particular de mi representada o el interés general.”
+
+39. NEWSAN señala que ALLADIO es una empresa líder en la fabricación de
+electrodomésticos de línea blanca y MABE es una empresa multinacional mexicana que
+diseña, produce y distribuye electrodomésticos en más de 70 países. Asimismo, agrega que
+MABE “… cuentan con activos por USD 3273 millones, un capital social de USD 981
+millones, sus propietarios son Qingdao Haier Group y General Electric (48,4%) e inversores
+mexicanos (51,6%)”.
+
+40. Por esto último, NEWSAN afirma que “… en el eventual caso de que se apruebe la
+concentración bajo análisis en el expediente de referencia, ello podría limitar, restringir
+falsear o distorsionar la competencia.”
+
+41. Para finalizar NEWSAN, afirma que la fusión entre las empresas MADE y ALLADIO,
+“…genera de ese modo una situación de posible posición de dominante en el mercado de
+electrodomésticos en general que podría conllevar a un abuso de dicha posición.”
+
+II.6. Presentación de MABE en respuesta a NEWSAN
+
+42. En la contestación del traslado conferido, MABE primero enfatiza que la presentación de
+NEWSAN consiste “… en meras afirmaciones genéricas formuladas en potencial que de
+ningún modo explican en forma detallada y concreta de qué manera podrían verse afectados
+tanto los competidores (dentro de los cuales se encuentra NEWSAN) como los consumidores
+finales.”
+
+43. En la misma línea sostiene que la afirmación de NEWSAN, respecto de que la transacción
+de marras podría permitir abuso de posición dominante y sus efectos negativos en la
+competencia en el mercado general de electrodomésticos, se fundamenta en “… datos amplios
+y vagos, sin citar una sola fuente”.
+
+44. Asimismo, MABE argumenta que NEWSAN esta omitiendo considerar los siguientes
+factores:
+
+Que la transacción no genera ningún tipo de posición considerando el mercado general de
+electrodomésticos, ya que “… la participación en volumen de la entidad fusionada para el
+último año sería 15,6% y, en efecto, se ha mantenido por debajo del 20% durante todo el
+periodo 2018 – 2021.”
+
+Que en un escenario mas restrictivo y analizando cada producto en particular, la concentración
+tampoco presenta inconveniente alguno en virtud de que ambas empresas han pertenecido
+históricamente a diferentes gamas de electrodomésticos e incluso en los segmentos donde
+existe solapamiento “… las participaciones de la entidad fusionada resultan irrelevantes en
+términos de competencia.”
+
+Que en el mercado de comercialización de electrodomésticos no presenta barreras de ingreso o
+de expansión significativas para los competidores, ya que “…aquellas compañías que
+actualmente participan en los diferentes mercados relevantes sencillamente podrían comenzar
+a ofrecer productos de otros segmentos, atento a que poseen líneas de ensamblado similares
+y/o ya poseen relación comercial con los fabricantes que pueden proveerlos.”
+
+Que los principales clientes de MABE y ALLADIO “… que representan aproximadamente un
+80% de sus ventas, son las cadenas minoristas: (i) grandes supermercados, tales como
+Carrefour, y Walmart; y (ii) grandes cadenas de electrodomésticos, como Fravega, Megatone
+y Cetrogar, las cuales ejercen un fuerte poder de negociación imponiendo sus propias
+condiciones.”
+
+Que existe un número importante de competidores en el mercado de electrodomésticos entre
+los que podemos mencionar: WHIRLPOOL, SAMSUNG, ELECTROLUX y la propia
+NEWSAN.
+
+45. Por otro lado, MABE destaca que NEWSAN es una importante empresa en una amplia
+variedad de mercados a través de diversas marcas y tiene una fuerte presencia en la producción
+local y se encuentra en pleno proceso de expansión.
+46. Para finalizar, MABE concluye que NEWSAN, al analizar los posibles efectos negativos
+de la transacción, incurre “…en generalidades y omisiones, teniendo como resultado una serie
+de afirmaciones sin sustento alguno, por lo que las consideraciones proporcionadas por esta
+no tienen entidad suficiente para sostener que la Transacción pueda dar lugar a
+obstaculización alguna sobre la competencia.”
+
+II.7. Análisis de las presentaciones
+
+47. Tal como fuera establecido en el apartado II.1 del presente dictamen, la operación
+notificada genera un fortalecimiento del grupo MABE en la comercialización de los siguientes
+productos electrodomésticos: (i) cocinas a gas; (ii) hornos eléctricos; (iii) anafes a gas y
+eléctricos; (iv) campanas y (v) secarropas.
+
+48. Respecto de la comercialización de lavarropas, y considerando los antecedentes
+previamente citados de esta CNDC —en donde cada rubro de electrodoméstico representa un
+mercado relevante en sí mismo—, la operación de marras no modifica el status quo en el
+mercado de lavarropas, habida cuenta que MABE no participa en el mercado local a través de
+ninguna marca.
+
+49. Por consiguiente, la presente operación no genera —ni robustece— relaciones horizontales
+y/o verticales en dicho mercado, por lo que la presente operación en la producción y
+comercialización de lavarropas es de conglomerado. De este modo, no corresponde en las
+actuaciones de marras realizar análisis alguno del referido mercado.
+
+50. Por otro lado, los efectos sobre la competencia alegados por WHIRLPOOL son
+preexistentes a la operación y los incentivos conductuales de las empresas participantes en
+dicho mercado no se modifican a raíz de ella, por lo que su oposición no puede prosperar en el
+marco de estas actuaciones.
+
+51. Por último, la posición de dominio que tendría la entidad fusionada invocada por
+NEWSAN, no se verifica considerando el mercado de electrodomésticos en general como cada
+uno de los segmentos en donde se solapan las empresas involucradas, tal y como surge del
+análisis económico ut supra.
+
+III. ENCUADRAMIENTO JURÍDICO
+
+52. MABE notificó la transacción notificaron en tiempo y forma la operación de concentración
+conforme lo previsto en los artículos 9 y 84 de la Ley N.º 27.442, habiendo dado cumplimiento
+a los requerimientos efectuados por esta CNDC.
+
+53. La operación notificada constituye una concentración económica en los términos del
+artículo 7, inc. (c), de la Ley N.º 27.442 de Defensa de la Competencia.
+
+54. La obligación de efectuar la notificación obedece a que el volumen de negocios de las
+firmas afectadas supera la suma correspondiente a cien millones (100.000.000) de unidades
+móviles —monto que, al momento del cierre de la operación, equivale a PESOS cinco mil
+quinientos veintinueve millones ($5.529.000.000)—, lo cual se encuentra por encima del
+umbral establecido en el artículo 9 de la Ley N.º 27.442, y la transacción no resulta alcanzada
+por ninguna de las excepciones previstas en dicha norma8.
+
+IV. PROCEDIMIENTO
+
+55. El día 21 de diciembre de 2021, MABE notificó la operación de concentración económica
+mediante la presentación del formulario F1 correspondiente.
+
+56. El día 28 de diciembre de 2021 —y tras analizar la presentación efectuada—, esta CNDC
+consideró que la información aportada se hallaba incompleta, formulando observaciones y
+haciéndole saber a la parte notificante que el plazo previsto en el artículo 14 de la Ley
+N.º 27.442 no comenzaría a correr hasta tanto no dieran cumplimiento a lo solicitado. Este
+proveído fue notificado el día 28 de diciembre de 2021.
+
+57. Con fecha 10 de agosto de 2022, la parte notificante dio respuesta a lo solicitado,
+teniéndose por completo el formulario F1 acompañado.
+
+58. Conforme todo lo expuesto, el plazo estipulado en el artículo 14 de la Ley N.º 27.442
+comenzó a correr el día hábil posterior al 10 de agosto de 2022.
+
+V. CONCLUSIÓN
+
+59. De acuerdo con lo expuesto precedentemente, esta COMISIÓN NACIONAL DE
+DEFENSA DE LA COMPETENCIA concluye que la operación de concentración económica
+notificada no infringe el artículo 8 de la Ley N.º 27.442, al no restringir o distorsionar la
+competencia, de modo que pueda resultar perjuicio al interés económico general.
+
+60. Por ello, esta COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA aconseja
+al SEÑOR SECRETARIO DE COMERCIO autorizar la operación notificada, que consiste en
+la adquisición del control exclusivo directo sobre JOSÉ M. ALLADIO E HIJOS S.A.,
+WOLMER S.A y MARCAS ARGENTINAS S.A. por parte de CONTROLADORA MABE
+S.A. DE C.V., todo ello en virtud de lo establecido en el artículo 14, inc. (a), de la Ley N.º
+27.442.
+
+[1]MABE ha informado que su capital social se encuentra compuesto por WONDER GLOBAL
+(NETHERLANDS) INVESTMENT B.V. —subsidiaria de la firma china QINGDAO HAIER CO LTD—
+y por un fideicomiso de administración de acciones cuyo fiduciario es el BANCO INVEX S.A., en
+representación de las personas humanas accionistas de MABE. Asimismo, ha indicado que ninguno de
+estas personas humanas posee instrumentos de capital que superen el 5% del capital social de MABE. Por
+último, ha informado que el Consejo de Administración lo conforman José Luis y Eduardo BERRONDO
+ÁVALOS, y Enrique y Eduardo SAIZ FERNÁNDEZ, miembros de las familias fundadoras de MABE.
+[2] Ver «Anexo 2.(f).i.(a)», «Anexo 2.(f).i.(b)» y «Anexo 2.(f).i.(c)» de la presentación de fecha 2 de
+febrero de 2022.
+[3] Ver Expte. S01: 0243140/2014 del ex MINISTERIO DE ECONOMíA Y FINANZAS PÚBLICAS,
+caratulado "FINELDO S.P.A., VITTORIO MERLONI, FRANCA CARLONI, ARISTlDE MERLONI,
+ANDREA MERLONI, MARíA PAOLA MERLONI, ANTONELLA MERLONI, ESTER MERLONI,
+FINES S.P.A. y WHIRPOOL CORPORATION SINOTIFICACIÓN ART. 8 DE LA LEY 25.156 (CONC.
+1179)", Dictamen N° 1296 del 14 de julio de 2016 y Resolución RESOL-2016-243-E-APN-SECC#MP del
+30 de agosto de 2016; Expte N° S010349849/2011 del ex MINISTERIO DE ECONOMíA Y FINANZAS
+PÚBLICAS, caratulado "AKTIEBOLAGET ELECTROLUX, SIGDO KOPPERS SA y GRUPO
+EXTENDIDO S/NOTIFICACIÓN ART. 8 DE LA LEY 25.156 (CONC. 937)", Dictamen N° 1057 del 6
+de junio de 2014 y Resolución N° 83 del 9 de junio de 2014.
+[4] Comprende información de mercado para el período Enero-Octubre 2021.
+[5] Aprobados por la Resolución SC N° 208/2018 de fecha 11 de abril de 2018.
+[6] Es oportuno poner de resalto que las partes han estipulado, específicamente en la «Subsección
+10.08.02» de la «Oferta CVA No 1/2021» del 14 de diciembre de 2021, que darán tratamiento confidencial
+a los términos particulares que pudiese contener el acuerdo celebrado y la información que cada parte haya
+obtenido respecto de la otra como consecuencia de las tratativas previas a su celebración y ejecución. Se
+aprecia nítidamente que, tal y como se encuentra estipulada, una cláusula como la reseñada no tiene por
+objeto ni efecto limitar la capacidad competitiva futura de ninguna de las partes intervinientes en la
+operación notificada y, por lo tanto, no puede considerarse que configure una restricción accesoria a la
+transacción notificada.
+[7] El vocablo «Negocio» fue definido por las partes intervinientes en la operación como “… la
+fabricación y comercialización (incluyendo el servicio de reparación y post venta) de lavarropas
+automáticos semiautomáticos, componentes, lavavajillas, secarropas, incluyendo sus repuestos y partes,
+así como a la comercialización de artículos de cocción y microondas”.
+[8] Al respecto, conviene destacar que la Ley N.º 27.442 establece en su artículo 85 que "A los efectos de
+la presente ley defínase a la unidad móvil como unidad de cuenta. El valor inicial de la unidad móvil se
+establece en veinte (20) pesos, y será actualizado automáticamente cada un (1) año utilizando la
+variación del índice de precios al consumidor (IPC) que publica el Instituto Nacional de Estadística y
+Censos (INDEC) o el indicador de inflación oficial que lo reemplace en el futuro. La actualización se
+realizará al último día hábil de cada año, entrando en vigencia desde el momento de su publicación. La
+Autoridad Nacional de la Competencia publicará el valor actualizado de la unidad móvil en su página
+web.". El 18 de febrero de 2021, la Secretaria de Comercio Interior dictó la Resolución SCI N.° 151/2021,
+publicada en el Boletín Oficial el 22 de febrero de 2021, que en su artículo 1 establece "… Actualícese el
+valor de la Unidad Móvil, definida en el Artículo 85 de la Ley N° 27.442, en la suma de PESOS
+CINCUENTA Y CINCO CON VEINTINUEVE CENTAVOS ($ 55,29)."
+Digitally signed by Gestion Documental Electronica   Digitally signed by Gestion Documental Electronica
+Date: 2022.08.16 16:18:54 -03:00                     Date: 2022.08.16 16:20:13 -03:00
+
+
+Guillermo Marcelo Perez Vacchini                     Balbina Maria Griffa Diaz
+Vocal                                                Vocal
+Comisión Nacional de Defensa de la Competencia       Comisión Nacional de Defensa de la Competencia
+
+
+
+
+Digitally signed by Gestion Documental Electronica   Digitally signed by Gestion Documental Electronica
+Date: 2022.08.16 17:08:31 -03:00                     Date: 2022.08.16 19:02:01 -03:00
+
+
+Pablo Lepere                                         Rodrigo Luchinsky
+Vocal                                                Presidente
+Comisión Nacional de Defensa de la Competencia       Comisión Nacional de Defensa de la Competencia
+
+
+
+
+                                                                                                      Digitally signed by Gestion Documental
+                                                                                                      Electronica
+                                                                                                      Date: 2022.08.16 19:02:03 -03:00
+

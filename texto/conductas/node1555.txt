@@ -1,0 +1,969 @@
+# ABB, AREVA, SIEMENS y OTRAS Conducta C. 1364
+# Tipo: conductas | Dictamen: 1084 | Resolución: 277 | Fecha: 2017-04-05
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/Cond%201364.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                          República Argentina - Poder Ejecutivo Nacional
+                              2017 - Año de las Energías Renovables
+
+                                            Resolución
+
+Número: RESOL-2017-277-APN-SECC#MP
+
+                                                                       CIUDAD DE BUENOS AIRES
+                                                                         Miércoles 5 de Abril de 2017
+
+Referencia: EXP-S01:8000658/2010 - ARCHIVO (C. 1364)
+
+
+VISTO el Expediente Nº S01:8000658/2010 del Registro del ex MINISTERIO DE ECONOMÍA Y
+FINANZAS PÚBLICAS, y
+
+
+
+CONSIDERANDO:
+
+Que en el expediente citado en el Visto la COMISIÓN NACIONAL DE DEFENSA DE LA
+COMPETENCIA, organismo desconcentrado en el ámbito de la SECRETARÍA DE COMERCIO del
+MINISTERIO DE PRODUCCIÓN, emitió el Dictamen Nº 1084 de fecha 8 de septiembre de 2016,
+recomendando disponer el archivo de las actuaciones por encontrarse prescriptas, conforme lo dispuesto en
+los Artículos 54 y 55 de la Ley Nº 25.156, iniciadas con motivo de la denuncia interpuesta el día 9 de
+noviembre de 2010 por la firma FARADAY SOCIEDAD ANÓNIMA, INDUSTRIAL, COMERCIAL Y
+FINANCIERA, contra las firmas ABB S.A., SIEMENS SOCIEDAD ANONIMA, HYOSUNG
+CORPORATION, AREVA T Y D ARGENTINA S.A ( actualmente ALSTOM GRID ARGENTINA S.A ).
+
+Que el suscripto comparte los términos del citado dictamen, al cual cabe remitirse en honor a la brevedad,
+incluyéndose como Anexo de la presente medida.
+
+Que la Dirección General de Asuntos Jurídicos del MINISTERIO DE PRODUCCIÓN ha tomado la
+intervención que le compete.
+
+Que el infrascripto resulta competente para el dictado del presente acto en virtud de lo establecido en los
+Artículos 18, 21, 54, 55 y 58 de la Ley N° 25.156 y los Decretos Nros. 89 de fecha 25 de enero de 2001,
+357 de fecha 21 de febrero de 2002 y sus modificaciones y 718 de fecha 27 de mayo de 2016.
+
+
+
+Por ello,
+
+                                   EL SECRETARIO DE COMERCIO
+
+                                              RESUELVE:
+
+ARTÍCULO 1°.- Ordénase el archivo de las presentes actuaciones, conforme lo dispuesto en los Artículos
+54 y 55 de la Ley N° 25.156.
+
+ARTÍCULO 2°.- Considérase al Dictamen Nº 1084 de fecha 8 de septiembre de 2016, emitido por la
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, organismo desconcentrado en el
+ámbito de la SECRETARÍA DE COMERCIO del MINISTERIO DE PRODUCCIÓN, que como Anexo,
+IF-2016-01481212-APN-SECC#MP, forma parte integrante de la presente medida.
+
+ARTÍCULO 3°.- Notifíquese a las partes interesadas.
+
+ARTÍCULO 4°.- Comuníquese y archívese.
+
+
+Digitally signed by BRAUN Miguel
+Date: 2017.04.05 18:49:45 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Miguel Braun
+Secretario
+Secretaría de Comercio
+Ministerio de Producción
+
+
+
+
+                                                                   Digitally signed by GESTION DOCUMENTAL ELECTRONICA -
+                                                                   GDE
+                                                                   DN: cn=GESTION DOCUMENTAL ELECTRONICA - GDE, c=AR,
+                                                                   o=MINISTERIO DE MODERNIZACION, ou=SECRETARIA DE
+                                                                   MODERNIZACION ADMINISTRATIVA, serialNumber=CUIT
+                                                                   30715117564
+                                                                   Date: 2017.04.05 18:49:52 -03'00'
+                                                      "2016 - Afto del Bicentenario de la Declaración de la Independencia Nacional.
+
+
+
+
+        SEÑOR SECRETARIO:
+                                    Elevamos para su consideración el presente dictamen referido a las
+        actuaciones caratuladas "ABB, AREVA, SIEMENS y OTRAS S/INFRACCIÓN                                    LEY 25.156
+        (C. 1364)"       Expediente N" SOl :8000658/201 O del Registro del Ex MINISTERIO DE
+        ECONOMfA y FINANZAS PÚBLICAS, iniciadas como consecuencia                                     de la denuncia
+        interpuesta ante esta COMISiÓN NACIONAL por la Dra. Silvia LÜDTKE en su carácter de
+        apoderada de la firma FARADAY S.A., por la presunta .:olación a la Ley N.o 25.156 de
+        Defensa de la Competencia (en adelante también "LDC").
+
+
+
+                  I.SUJETOS INTERVINIENTES.
+
+
+                1. La denunciante     es la firma     FARADAY          S.A.1.F. (en         adelante      también       "LA
+                   DENUNCIANTE" y/o "FARADAY"), empresa nacional que se dedica ala fabricación
+                   de transformadores de energla eléctrica de potencias de entre 50 y hasta 600 MVA,
+                   que se utilizan en el transporte de energla, no para su distribución.
+                2. Las denunciadas     son ABB S.A. (en adelante también                      "ABB"), AREVA T&D
+                   ARGENTINA S.A. (en adelante también "AREVA"), SIEMENS S.A. (en adelante
+                   también "SIEMENS"), HYUNDAI CORPORATION (en adelante también "HYUNDAI"),
+                   HYOSUNG CORPORATION (en adelante también                        "HYOSUNG"), empresas que
+                   tienen como actividad comercial, entre otras y en lo que resulta pertinente a los fines
+                   de los presentes actuados, la fabricación y ventó:!.de transformadores de energla
+                   eléctrica de la misma potencia que los fabricados por la denunciante (en adelante
+                   también "LAS DENUNCIADAS") ..
+\               3. Asimismo intervienen en el presente las firmas LATINOTCA.COM S.A. (en adelante
+'~.\
+  ,      :,1-      también "LATINOTCA") y LEVELTEC S.A. (en éldelante también "LEVELTEC"),
+                   quienes actuaron     en las licitaciones Obje~o e la presente                      denuncia, como
+          J        representantes comerciales de HYOSUN~ la pr' era y HYUNDAI al segunda.
+
+        /~~                                        1/'                                    ...
+        //
+    /
+
+
+                                                                           IF-2016-01481212-APN-SECC#MP
+
+
+                                                                           página 1 de 15
+                                              -   ---------   -------------------------
+
+                                                                  "2016 - Ano del Bicentenario de'a Declaración de la Independencia Nacional"
+
+
+
+
+                    -'Ji
+                             I
+                ~4Imi<J. de glJ?,cdaecto.n
+                    (.¿Iécuta,,/q. de
+                                        (29
+                                        wrnneJfcio
+                                                                   '~)~~~~'~I~~t 1
+                                                                                --
+                                                                                                     '::?::::,-¡
+                                                                                                     ~
+                                                                                                    .l ./
+                                                                                                     ! l.
+                                                                                                         cmlÍsloN     C'O.~A(DEOEFENS,t,
+                                                                                                                DE LA_.COMPETENCIA              f
+                                                                                                                                                ~
+                                                                                                     l.                                    .    .
+                         de rg:~ft:nM:l de la 'fion-,!,(!lé~U..'l'a
+    y¡:,nu:;w.Jl- 0i,~eW~u~¡                                                                          ~~;~::~=::.
+                                                                                                             :--.::..:,.:::::~:.-~
+            4: Finalmente se presenta en la causa ALSTOM GRIDE ARGENTINA SA (en adelante
+                y también "ALSTOM"), empresa continuadora de 1= ccnunciadaAREVA'.
+
+
+                11.LA DENUNCIA.
+
+
+            5. Con fecha 9 de noviembre de 2010, la empresa FARADAY presentó ante esta
+                COMISiÓN NACIONAL una denuncia contra las firmas ABB, SIEMENS, AREVA,
+                 HYUNDAI y HYOSUNG, manifestando que habrlan participado en licitaciones públicas
+                 referidas a transformadores de energla eléctrica en el mercado argentino, con un
+                 esquema de cartelización, en infracción a los artlculos 1° y 2 incisos a), c) y d) de la
+                 Ley N° 25.156, mediante la concertación de precios, fijación de cuotas de mercado y
+                 reparto de mercado, acordando las posturas en las licitaciones en un doble grupo, por
+                 un lado las tres primeras operando desde la República Federativa del Brasil y, por el
+                 otro, las dos últimas accediendo a las licitaciones desde Corea.
+            6. La DENUNCIANTE refiere que la adquisición de transformadores para el sistema
+                 eléctrico nacional opera, en casi todos los casos, mediante el mecanismo de
+                 licitaciones públicas previsto en el reglamento de contrataciones públicas de la Ley N"
+                 13.064 Y normas concordantes.
+            7, Refirió que los transformadores que se analizan son aquellos de superiores a 50 MVA
+                 de potencia y cuya tensión es superior a 220 y hasÍ3 500 KV.
+            8. Respecto del alcance geográfico de la conducta, manifestó que comprende todas
+                 licitaciones públicas que se realizan en el país para el mercado argentino.
+            9. Consigna LA DENUNCIANTE, en relación al accionar del grupo de empresas
+                 compuesto por las firmas ABB, SIEMENS y AREVA, que en el ailo 2005 el entonces
+                 Ministerio de Economia                   y Producción de la República Argentina                         inició una
+                 investigación referida a las exportaciones de transformadores trifásicos de dieléctrico
+                 Ifquido de potencia igual o superior a 25Kva e inferior o igual a 600.000 Kva,
+                 procedentes de la República Federativa del Brasil, por presunto dumping. Esta
+                 investigación concluyó en el año 2007 con el dictado de la Resolución de la Secretaria
+                 de Comercio Exterior N° 2/2007, que se agrega a estos actuados, aplicando derechos
+                 antidumping a para los productores exportadores llrosileilos ..
+\
+        1  Del informe de la INSPECCiÓN GENERAL DE JUSTCIA agr"!la~Of a07               como asl también del poder
+)      acampanado a fs. 850/856, surge a fs. 850 vta, el cambio de denominación s 'al de AREVA T Y O ARGENTINA
+     . S.A. por la actual ALSTOM GRIOE ARGENTII\lÁ S.A.                                .   .
+    8>                                                        t        V-'             ..
+                                                                                       IF-2016-01481212-APN-SECC#MP
+
+
+                                                                                       página 2 de 15
+                                                  "2016 - Ano del Bicentenario de la DocIanJci6n deis Independencia _al'
+
+
+
+
+         !d/It/ni.VRn~'de g':J.-'ucc,(tm
+            6I'~.J'Úl. de 'ig'",ne"",,,
+~m(:u<fn QA;;Wnal   de P/5'¡¡'1OJOde la C(¿i,"yu:!",nda
+
+      1O. Agregó que estas empresas ya fueron multadas por la conduela aquI denunciada en
+         otros paises, acompaflando artículos de prensa que asl lo informan y una resolución
+         de la Unión Europea.
+      11. Realizó diversas consideraciones sobre licitacionea ocurridas a partir del aflo 2006,
+         pero centró los hechos en tres licitaciones públicas realizadas en el aflo 2010.
+      12. Manifestó que en esa oportunidad, se presentaron a los efectos del aprovisionamiento
+         de cuatro (4) Transformadores de 300/300/100 MVA 500/132/34.5, las empresas ABB,
+         SIEMENS y AREVA realizando un juego de valores que permitió la adjudicación
+         escalonada a cada una de ellas.
+      13. En referencia a las firmas HYUNDAI y HYOSUNG, afirmó que habrfan altemado sus
+         ofertas, desconociendo si además podrfa haber un mega acuerdo que se haya
+         materializado entre los dos grupos. Expuso que en las licitaciones públicas, ocurridas
+         entre mayo y junio del aflo 2010, cuando HYUNDAI cotizaba, no lo hacia HYOSUNG,
+         y viceversa. Que en una de ellas HYOSUNG, para estar en la [[nea de precios
+         planteada por HYUNDAI, redujo su precio en un millón de dólares estadounidenses,
+         comparado con una licitación anterior, en la que éstas empresas coreanas efectuaron
+         ofertas con una variación de más del 30% y que, los precios fijados contrastaban con
+         el precio real de los transformadores.
+      14. Explicó que si bien no existe un precio internacional de los transformadores porque
+         ello depende de las especificaciones, para el tipo de los que aquf se analizan, el precio
+         oscilaba entre cinco millones y medio de dólares estadounidenses y se ofertaban en
+         nuestro pals a un precio de cinco millones hasta tres millones novecientos milo menos,
+         entendiendo LA DENUNCIANTE que un transformador a tres millones de dólares no
+         cubre ni los costos de los productos.
+      15. Sostuvo que existen maniobras que derivarla n en un reparto de mercado, acuerdo de
+         precios y reparto de operaciones que bloquean la efectividad de la presencia de otros
+         competidores y con ello entiende que quedarfa demostrada la existencia de una
+         violación a las normas de competencia.
+      16. Concluyó diciendo que la supuesta colusión entre las empresas afecta el interés
+         económico general puesto que es el propio estado y sus compras por licitación las que
+         se ven afectadas.
+      17. Con fecha 7 de diciembre de 2010, la apoderada de FARADAY ratificó la denuncia
+     ~>esentada       ante esta CNDe cont'cha             9 de noviembre de 2010'rnformidad                    con
+
+
+                                                          t/-
+                                                                     IF-2016-01481212-APN-SECC#MP
+
+
+                                                                     página 3 de 15
+                                                     "2016 -Afio del Bicentenario de la Declaración de lalndeDendencia N8(jOn.~/"
+
+
+
+
+           g4{¿.uvmilJ de :o/l...,ducc,úln
+             6f'",,"Lada de 'i1o.""",,,,
+'$,mf4«!n QA;;c';""al de '9.5"¡:'J14O de ti '$,mi'elelU'ia
+           lo dispuesto pbr el Art. 28 de la LDC y 175 Y 176 del Código Procesal Penal de la
+           Nación.
+       18. Con fecha 18 de enero de 2011 , LA DENUNCIANTE completó la información requerida
+           en la audiencia de ratificación.
+
+
+           111.LAS EXPLICACIONES.
+
+
+       19. Con fecha 26 de enero de 2012, esta CNDC ordenó correr traslado de la denuncia en
+           los términos del articulo 29 de la LDC a las firmas ABB, SIEMENS, AREVA, HYUNDAI
+           y HYOSUNG a fin de que en el término de 10 (DIEZ) dlas brinden las explicaciones
+           que estimen corresponder.
+       20. Con fecha 28 de enero de 2014, considerando las constancias de autos, de las cuales
+           surgió que LEVELTEC S.A. actuó en las licitaciones objeto de la presente
+            investigación, teniendo en cuenta su posible intervención en las mismas y a fin de
+           salvaguardar su derecho de debida defensa (Art 18 C.N), esta CNDC ordenó correr
+           traslado de la denuncia en los términos del artIculo 29 de la LDC a la firma referida a
+           fin de que en el término de 10 (DIEZ) dias brinde las explicaciones que estime
+           corresponder.
+       21. Con fecha 28 de marzo de 2012, en virtud de lo dispuesto en el Art. 24 de la Ley N°
+            25.156 Y como medida de mejor proveer, esta CNDC solicitó a la empresa
+           TRANSPORTE DE ENERGIA ELÉCTRICA EN ALTA TENSiÓN TRANSENER S.A.
+            (TRANSENER S.A), al ENTE NACIONAL REGULADOR DE LA ELECTRICIDAD
+            (ENRE), a la COMISIÓN DE OBRA - RES. N" 1/2003, a la firma ENERGIA
+            ARGENTINA SA (ENARSA) y a la SECRETARIA DEENERGIADE                                     LA NACiÓN, que
+            en el plazo de 10 (diez) días, informaran respecto a las licitaciones que se efectuaron
+            para la provisión de transformadores de alta tensión y potencia para las empresas
+            transmisoras de electricidad, desde el afio 2006 hasta 2012, como así también
+            determinadas especificaciones.
+       22. Con fecha 6 de mayo de 2014, luego del informe remitido en fecha 20 de febrero de
+            2014 por la INSPECCiÓN GENERAL DE JUSTICIA, esta CNDC ordenó correr traslado
+            de la denuncia en los términos del articulo 29 de la LDC a la firma AREVA TYD
+            ARGENTNA         cuya denominación           social había cambiado               a ALSTOM            GRIDE
+
+
+
+  ,
+            ARGENTINA SA,            a fin de que en el término de 10 (DIEZ) dí~~ brinden las
+            explicaciones que estimen corr{SPOnder.                                                  1:
+j '?>                                                        {/
+  i
+
+                                                                         IF-2016-01481212-APN-SECC#MP
+
+
+                                                                         página 4 de 15
+                                                        "2016 - AI!o del Bicentenario da la DaclaracíM da lalndapandancia Nacional"
+
+
+
+                                                                                                                               ,
+                                                                                                                               e
+                                                                                                                               "
+
+
+
+               ~41_ú>        rk :o/l•.oa'=e'<M
+                 6Técrnodo. de '(f?ome~<Y"
+    ~?lIfJión0 Vacú""aide PlJef;-       de k ~mllele""ia.
+               1) SIEMENS.
+
+           23. Con fecha 15 de febrero de 2012, la firma SIEMENS brindó explicaciones a fs.
+               174/182, a cuyo fin sostuvo, en referencia a las licitaciones públicas citadas por el
+               denunciante, que la información era parcial e incorrecta.
+           24. Manifestó que en el afio 2010, SIEMENS participó en otras licitaciones públicas que
+               LA DENUNCIANTE omite mencionar.
+           25. Explicó que el precio informado por LA DENUNCIANTE para la licitación pública
+               N"02/09 ENERSA es incorrecto e incompleto, ya que en la planilla se cotizaron dos
+               unidades y los repuestos incluidos, que se licitaron por separado los equipos de playa,
+               los transformadores y los reactores, sistemas de protección y la obra. Que en ésa
+               licitación participaron como oferentes ABB, AREVA Y LA DENUNCIANTE Y si bien
+               SIEMENS resultó pre-adjudicatario, finalmente se canceló la licitación.
+           26. Respecto de la licitación N° 50410 participaron como oferentes ABB, AREVA y LA
+               DENUNCIANTE Y que los precios informados por LA DENUNCIANTE no son
+               correctos, detallando los rubros que componían la oferta realizada por SIEMENS, a fin
+               de que esta COMISiÓN NACIONAL pueda evaluar de qué modo cada uno de ellos
+               puede impactar en la oferta presentada, agregando que la misma fue apta pero no
+               resultó adjudicatario.
+           27. En referencia a la licitación N" 76201, observó que los precios también son incorrectos
+               e incompletos ya que LA DENUNCIANTE estaba tomando el valor total de la planilla
+               de precios en condición FOB, consignando el valor en condiciones DDU, incluidos los
+               repuestos, en éste sentido destacó que se están comparando valores en condiciones
+               INCOTERM distintas CIP, DDP y FOB de manera que las comparaciones efectuadas
+               por LA DENUNCIANTE no son válidas ni correctas, ya que además, existen razones
+               de costos, mejoras técnicas, condiciones comerciales y otras circunstancias que
+               incrementan el valor del producto ofrecido.
+           28. Puntualizó que además de las empresas citadas por la denunciante, han participado
+               otras empresas en las distintas licitaciones, todo lo cual demuestra la existencia de
+               competencia efectiva en los procedimientos licitatorios donde cada uno de los
+               oferentes actúa de manera autónoma e independiente de sus competidores.
+\          29. Finalmente manifestó que la inexistencia de barreras de entrada en el mercado de los
+
+    \'-\       transformadores, donde la presencia de actuales y potenciales comp~tid res es cada
+               vez más vigorosa, es un element7"adicional para descartar la existencia d un acuerdo
+               colusivo,                            V                                                                  .
+           ~                                                  1/.,
+    )                                                                        IF-2016-01481212-APN-SECC#MP
+
+
+                                                                             página 5 de 15
+                       -----------------------------------
+                                              "2016 - Arlo del Bicentenarla de la Declaración de la/ndependencia Nacional-
+
+
+
+
+           2) ABB ARGENTINA_
+        30. Con fecha 13 de febrero de 2012, la firma ABB ARGENTINA brindó explicaciones a fs
+           212/ 223 de las actuaciones, quién refirió que en la denuncia nohabría evidencia
+           alguna que demuestre la existencia de conductas concertadas, para lo cual efectuó un
+           análisis del gráfico de distribución de adjudicaciones por empresa en el periodo 2007-
+           2010 acompanado por LA DENUNCIANTE, donde se muestra a ABB como ganadora
+           de un porcentaje inferior de licitaciones en comparación a sus competidoras y a
+           FARADAY como ganadora un porcentaje mayor, advirtiendo que la circunstancia de
+           que ABB se encuentre entre el grupo de empresas que obtuvo el menor número de
+           adjudicaciones en el periodo mencionado, implica la falta de un comportamiento
+           colusivo.
+        31. Explicó, en relación a la diferencia de precios de los transformadores, que los precios
+           ofrecidos por LA DENUNCIANTE en las ofertas que le fueron adjudicadas muestran
+           una diferencia similar o incluso superior en el precio para productos en apariencia
+           similares.
+        32. Afirmó que la estructura de mercado y los precios no evidencian la existencia de un
+           cartel.
+        33. Explicó que el efecto de cualquier tipo de prácticas colusorias es lograr, a través de la
+           suma del poder de mercado de sus miembros, imponer precios más altos y aumentar
+            el precio a niveles supracompetitivos, pero LA DENUNCIANTE refiere que los precios
+            ofrecidos las empresas denunciadas eran demasiados bajos.
+        34. Afirmó que las barreras de entrada del mercado de transformadores son bajas, hecho
+            demostrado con el ingreso de las empresas coreanas en el ano 2008 ..
+        35. Rechazó que haya perjuicio al interés económico general que señala FARADAY, ya
+            que los precios de sus competidores son más bajos, el número de ofertantes se ha
+            incrementado en los últimos años, no han existido restricciones para ofertar y competir
+            y, además, el comprador selecciona el precio más bajo.
+        36. Concluyó que el patrón de ofertas y adjudicaciones referido por LA DENUNCIANTE es
+            demostrativo de la existencia de intensa competencia,                   asi las ventas de los
+            transformadores por fabricantes extranjeros a precios -bajos, la condición de los
+\r-\       . transformadores como productos hechos a medida, la facilidad de ingreso de nuevos
+   1\       oferentes y la falta de obstrucción a los fabricantes locales, son todos                  echos que
+   \j       apuntan a una sana competencir        incompatibles con la existencia de u                 artel.
+
+
+ )Y                                                  V.                                 .
+                                                                   IF-2016-01481212-APN-SECC#MP
+
+
+                                                                   página 6 de 15
+                                                     "2016. Mo del8jcen/enerlo de le Decleración de le Independende Nedonel"
+
+
+
+                        &                                                                 _~.   __    "   _~,.:
+                                                                                                                  //
+                                                                                                                  _   .•   0.   ~.-c""" __   •
+
+
+                        ~
+           Q/Í{Muj/¡;"ú' de ~o/l-l-«cc,,<m,
+               6f~M,        rIe'tfomenvi>
+~"If:Mn 01';;";''''01 rIe tq;eflUO rIe la ~'mltel¡,.".rú,
+
+
+           3) HYOSUNG.
+       37, Con fecha 13 de abril de 2012, la finna HYOSUNG brindó explicaciones a fs, 341/369,
+           rechazando las imputaciones efectuadas por LA DENUNCIANTE y señalando que la
+           circunstancia de que su representada sólo haya presentado ofertas en dos licitaciones
+           de las tres denunciadas, y no cuatro como se afinna en la,denuncia, nada prueba sobre
+           la existencia del supuesto acuerdo que se le atribuye. En efecto señala que HYUNDAI
+           recién concretó una venta en el mercado argentino en el segundo semestre del año
+           2010, es decir, tres años después de la primer oferta presentada por HYOSUNG.
+       38, Rechazó que haya un acuerdo entre HYOSUNG y las restantes denunciadas, ABB,
+            SIEMENS y AREVA, tal como afinna LA DENUNCIANTE.
+       39. Explicó las razones por las que no efectuó oferta alguna en el marco de la Licitación
+            N"50.41O llamada por TRANSENER S.A. indicando que en ésa licitación se incorporó
+            por primera vez la exigencia de ofertar exclusivamente en condición NACIONALIZADO
+            (punto 8 "FORMA DE COTIZAR, Apartado 8.1 "GENERALlDADES")2 y, además, los
+            oferentes extranjeros debían contar con un laboratorio técnico asocíado para cubrir la
+            garantía técnica (Punto 2.2. "GARANTrA DE POST VENTA" del Pliego), circunstancia
+            que obligaba a su representada a presentar junto con su oferta, un contrato pro fonna
+            exclusivo con una empresa local seleccionada para tal fin. De esta fanna éstos
+            cambios complicaban el proceso de ingreso/nacionalización                                del producto que
+            comercializa HYOSUNG y no contó con el tiempo material para reunir todos los
+            requisitos para cumplimentar las nuevas exigencias, que implicaba todo el proceso
+            administrativo y operacional para la nacionalización                   del producto licitado y la
+            contratación de una empresa argentina que pudiera garantizar la asistencia técnica de
+            ante una posible falla de producto. Asimismo la misma fue adjudicada a HYUNDAI.
+       40. A su tumo explicó que en la Licitación N'50.610                        para la adquisición de un
+            autotransfonnador y un banco de cuatro transfonnadores monofásicos HYOSUNG
+            observó las ofertas de SIEMENS, TOSHIBA y ALSTOM, siendo posterionnente
+            descalificadas por TRANSENER S.A. circunstancia que a su criterio desvirtúa la
+            hipótesis de acuerdo de precios. Finalmente el banco de cuatro transfonnadores le
+            fue adjudicado a LA DENUNCIANTE Y el autotransfonnador se le adjudico a
+
+
+
+
+   ',circunstancia que consta en el pliego agregado a Is, 533 - en el marco de la contestación a~r                              erimiento
+   efectuado a TRANSENER y agregado a Is. 5121¥6.
+
+
+   ~                                                                 0.
+                                                                      IF-2016-01481212-APN-SECC#MP
+
+
+                                                                         página 7 de 15
+                                                           "2016. Ano del Bicentenario dala Daclaraci6n de lalndepandancia                        Nacional"
+
+
+                                                                                          ,--.~""
+                                                                                 . '\AFIEL
+                                                                                  ~     .~~1'
+                                                                                      - ~.,1.\1
+                                                                                                ¡.IAL                  /
+                                                                                                                     ....     ._,.,~        "
+                                                                                  _.___             ,,'        ir!~:;;,lP. H.,:    """v9/
+                                                                                                  .,...         /'                =cri~A
+                                                                                                COMISIOI\    /fll. ••...•
+                                                                                                                       ,.:.   ~_ D~_
+                                                                                                          o5Ív, :.;v¡,¡or¡;1i:..~IA
+                    Q'/'""""k do, ¿ 'if,fYJnucti>                                                         /
+    9¡f;,"'''JWn0Vaeú>naI .k PlJ,fn4a de h 9¡f;,mfeli!1u:ia                                               L---                                  ;,<c
+
+               HYOSUNG, a cuyo fin acompañó copia de la Circuh:ir N" 7 emitida por TRANSENER
+               donde se notifica las respectivas adjudicaciones, los motivos por los que las ofertas de
+               ALSTON, SIEMENS, TOSHIBA y WEG fueron desestimadas, y de donde surge, a su
+               entender, que LA DENUNCIANTE estaba en condiciones de competir con las firmas
+               extranjeras y que el mercado en cuestión es competitivo.
+          41. Aclaró respecto de la supuesta manipulación de precios que, de la información
+               agregada        por    LA    DENUNCIANTE            a fs.           31/353 se                  advierte      que        compara
+               transformadores de potencias y voltajes distintos a los involucrados en la denuncia.
+          42. Aseveró que HYOSUNG no es capaz de influir unilateralmente en la formación de
+               precios ni de restringir la demanda en el mercado porque sus competidores pueden
+               fácilmente contrarrestar esta acción.
+           43. Explicó que, dentro de la República Argentina, previo a ofertar debla HYOSUNG
+               contemplar los beneficios que el régimen de protección a la industria nacional vigente,
+               conocido como "COMPRE TRABAJO ARGENTINO" (Ley N" 25.551                                                             Y Decreto
+               Reglamentario N" 1600/2002), Y legislación concordante (Ley N° 18.875 "CONTRATE
+               NACIONAL" Y DECRETO REGLAMENTARIO N° 2930nO), le otorga a firmas locales
+               con relación a los oferentes extranjeros, a los que se les aplica el siete por ciento (7%)
+               de recargo en sus ofertas.
+           44. Continuó expresando que considerando el carácter público de la licitación, su
+               representada, al igual que el resto de los oferentes, pudo conocer el precio ofertado
+               por HYUNDAI y de esa forma explica que el ajuste efectuado en el Concurso Nacional
+               e Intemacional N° 76.201 - en el que HYOSUNG resultó adjudicataria-con relación al
+               efectuado en la Licitación Pública N° 02/09, no fue otra cosa que un ajuste estratégico
+               que debió realizar para vencer a HYUNDAI.
+           45. Analizó que la conducta de su representada nunca afectó o puso en peligro el interés
+               económico general, puesto que su irrupción en el mercado argentino tuvo un efecto
+                   pro- competencia que se visualizó en una baja de los precios en las ofertas de las
+               empresas que venian operando. Que el ingreso de HYOSUNG obligó a LA
+                   DENUNCIANTE a bajar sus precios además de intentar adecuar sus productos a
+                   estándares intemacionales de competitividad.
+
+\-\
+                   4. LEVEL TEC.
+
+
+
+
+)      3 Informe   del valor normal de los transformadores tr,ifásicos en
+                                                            tS              '
+                                                                                el mercado coreano.
+                                                                                       IF-2016-01481212-APN-SECC#MP
+
+
+                                                                                       página 8 de 15
+                                                                  "2016 - Ano del Bicentenario da la Dactaración de la Independencia Nacional"
+
+
+                                                                            ,-
+                                                                                 ¡:.: •
+                                                                                 ~
+                                                                                 I '.'
+
+                 cVéN-eloA!á de í({M)le,ClO-
+Y£:,nlfJWIl, 0f;;c-I:OJUzl   dt.' ''[JjJ(fr''Ja dt.' /(1, <ti~m!,C'letuúr                                                                t
+        46. Con fecha 12 de febrero de 2014, la firma LEVELTEC brindó explicaciones a fs.
+             817/830, donde relata que es una sociedad argentina que tiene como actividad
+             comercial la prestación de servicios de ingenierla transportadora de energfa eléctrica
+             en el ámbito              local y nacional, con socios y capital distinto                              de HYUNDAI
+             CORPORATION.
+        47. Explicó que participó por primera vez en la licitación de componentes eléctricos como
+             los transformadores de alta tensión como consecuencia de que ambas provisiones se
+             licitan el "block" de tal forma que no es posible para el oferente participar en una u otra
+             en forma independiente, y que requirió de la prestación de una empresa como
+             HYUNDAI CORPORATION en virtud de los particulares y especlficos requerimientos
+             del llamado a concurso de la empresa TRANSENER.
+        48. Desconoció y negó la comisión por parte de su representada                                              de los actos
+             anticompetitivos en los términos de los Art. 1° Y 2° Y concordantes de la Ley N" 25.156,
+             enunciados en por LA DENUNCIANTE Y manifestó que el supuesto acuerdo entre
+             HYUNDAI y HYOSUNG es inexistente.
+        49. Justificó la presunta diferencia de precio que observa LA DENUNCIANTE en las
+             cotizaciones en los diversos concursos en la circunstancia de que los equipos de los
+             cuales se trata no son idénticos entre si ya que requieren de una conformación y
+             adecuación puntual y especifica a los requerimientos del cliente que podrlan
+             caracterizar al producto como especifico, además de existir diferencias en los costos
+             del traslado e instalación desde un punto a otro del pars, ello sin mencionar los costos
+             de nacionalización que en algunos de los concursos involucrados incrementaron el
+              precio.
+        50. Negó que HYUNDAI tuviera suficiente poder de mercado como para generar
+              supuestos efectos distorsivos y restrictivos en el mercado relevante.
+        51. Afirmó que los precios de la cotización responden a los reales costos de producción y
+              la realidad económica del mercado de su comercialización sin perjuicio de que, en
+             algún supuesto, se pueden generar cotizaciones justificadas                                        en el costo de
+             oportunidad que responderlan a la capacidad de reacción de la empresa ante los
+             diferentes cambios y variaciones del mercado en una economla cambiante.
+        52. Apuntó que la enorme cantidad de oferentes que muestra el grafico acompanado en
+              la denuncia, demuestra la libertad de entrada y salida del mercado de los eventuales
+             competidores que excluirla, a su entender, toda estrategia de repa~o,                                   ción de precio
+             o exclusión de la competencia como pretende LA DENUNCIANTE.
+                                                                 G
+   -.0                                                                                    V',IF-2016-01481212-APN-SECC#MP
+
+                                                                                            página 9 de 15
+                                           "2016. Ano del Bicentensrio dsls DscIs1Bción de Islndspsndsncls                    Nacional"
+
+
+
+
+                                                      - - --              - 7¥.f""l'-~':':~~:::::7c:4~\
+                                                     EQ' ,~r'r>", ¡!IEL            /                                                      '(1
+
+                                                          ----.~
+                                                               -~l
+                                                                ..
+                                                        ,",'   ~ '.       r'~,
+
+
+         G#uu¥.-w de                ;m.
+                         ~mu'ffl)('.•
+                                                   ~ nF¡ ... h' .• I.~.';¡AI /V'lE
+                                                           ,         t    llAAP'HA A
+                                                                                                            A HERMOSO
+                                                                                                                   ••
+                                                                                                                                          ¡\'-'
+             8ét-mJ'Ú7, de 't,f",,,,,,,,,,,,                                     •
+                                                                                          ISI.O~J t.tAC Of!J.~~::..?,EFf.N'-'A..
+                                                                                             o:: lA_...c0~~ft:Ti;:-:•...,,~
+                                                                                                                                          ,.
+
+                                                                                 í,        /'.
+~11IrJÚin 0Yn.cú",nl ¿ 'P/5efn&a¿k C(f"m/wfemúz
+                                                                      .          \...r~._' ..,.. ;~~~D"';'~.:l<I":,"""l'~,'l....;~<:,,...r
+                                                                                                                                •..
+                                                                                                                                 ""i!t-.,
+      53. Manifestó que de no haber participado en la competencia la empresa HYUNDAI, los
+         gravosos precios ofertados por LA DENUNCIANTE habrlan redundado en pe~uicio del
+         costo general de la producción eléctrica y consecuentemente en detrimento del interés
+         económico general.
+      54. Entendió que lejos de agredir el erario nacional, el menor costo empresario por la
+         preparación y reposición de los componentes de las instalaciones eléctricas sin duda
+         beneficio al resultado final de la gestión de las empresas transportadoras y como
+         consecuencia al patrimonio público derivado de un aprovechamiento más útil de los
+         recursos.
+
+
+         5. ALSTOM (ex AREVA).
+      55, Con fecha 21 de mayo de 2014, la finna ALSTOM brindó explicaciones a fs. 860/888
+         donde, luego de un breve análisis de la denuncia efectuada, manifestó que las
+         acusaciones efectuadas son falsas, imprecisas, contradictorias y que carecen de
+         sustento argumentativo y probatorio, negando la veracidad del contenido de la
+         documentación y articulas periodlsticos acompailados.
+      56. Agregó que la denuncia se basa en la comparación de resultados de ciertos
+          procedimientos de selección del contratista en los cuales, LA DENUNCIANTE ganó un
+          porcentaje mayor que ALSTOM.
+      57. Aseveró que en la ratificación de la denuncia se aClaró que las sanciones fueron
+          impuestas a AREVA T&D Y ALSTOM (FRANCIA) y no a su representada.
+      58. Remarcó que las licitaciones que LA DENUNCIANTE menciona fueron ganadas por
+          empresas distintas a AREVA, ABB Y SIEMENS, siendo uno de los beneficiarios de
+          dichos procesos justamente FARADAY.
+      59. Explicó que las variaciones en los precios ofertados obedecen a que para equipos de
+          ciertas caracteristicas, el transporte y otros factores tienen una incidencia en cada
+          momento en particular.
+      60. Observó que LA DENUNCIANTE se limita a considerar únicamente el comportamiento
+          de ABB, SIEMENS y ALSTOM en las licitaciones que refiere ignorando la concurrencia
+          de otros competidores.
+      61, Afinnó que las comparaciones efectuadas en la denuncia son lineales, dir                                  as y sin
+          considerar otras circunstancias como si todas las licitaciones fueran las mi mas.
+                                           6
+                                                   {/,
+
+                                                                  IF-2016-01481212-APN-SECC#MP
+
+
+                                                                  página 10 de 15
+                                                        "2016 - Ano del Bicentenerio de le Decleración de ¡a Independencia Naciona¡-
+
+
+
+
+            CYItMu;¡¡mio rk 'W>"cducc"On.
+                9""",,-úuw, de 'ir••""''''•...
+9i?ol1ujÚ:l'bQA;;cú",al   ele tq5,p,nJa ele k 9i?om¡lel",cia                                        -,   ,
+
+
+        62. Manifestó que en el caso de su representada puede observarse que las variaciones
+             de precios no fueron escalonadas, sino que se fueron reduciendo en precio por
+
+             cuestiones de competitividad.
+        63. Sostuvo que las conductas anticompetitivas presuntamente atribuidas a ALSTOM no
+             vulnerarlan el interés económico general.
+        64. Aseveró que en la denuncia no se explica cómo se producirla el perjuicio y que el
+             Estado, como potencial consumidor de los productos objeto de las licitaciones
+              referidas, resulta beneficiado por obtener un menor precio, logrando un ahorro que de
+              otro modo implicarla mayores costos para el presupuesto nacional.
+         65. Agregó que LA DENUNCIANTE no impugnó las ofertas presentadas por ALSTOM en
+              las licitaciones referidas o las adjudicaciones presuntamente distribuidas entre su
+
+              representada, ABB Y SIEMENS.
+          66. Concluyó que las afirmaciones de LA DENUNCIANTE dan cuenta de que no existió
+              una situación de bloqueo de la presencia de otros competidores porque ella intervino
+              y ganó varias licitaciones, más que ALSTOM, y más que ABB, por lo que al no existir
+              daño al interés económico general no puede su representada haber violado las
+
+               disposiciones de la Ley N° 25.156.
+          67. Mencionó que en las licitaciones realizadas en el año 2010 se presentaron las
+               empresas brasileras, considerando que alli hay una omisión ya que se presentaron
+               además de FARADAY, ALSTOM, ABB y SIEMENS, las firmas HYOSUNG, HYUNDAI,
+
+               SPECO, WEG, ZTR.
+          68. Apuntó que LA DENUNCIANTE no tiene presente que las condiciones de los pliegos
+               no eran idénticas, ya que en las licitaciones no sólo se considera el costo del equipo,
+               sino también montaje, supervisión, condiciones de venta, INCOTERMS aplicables,
+                lugar de entrega, alcance y plazo de garantia, etc.
+           69. Puntualizó que las licitaciones N" 02109, 50410 Y 76201, fueron adjudicadas a otras
+
+                empresas y ninguna a ALSTOM.
+
+
+                6_ HYUNDAI.
+           70. La denunciada no brindó las explicaciones previstas en el arto 29 de la Ley N° 25.156,
+    \           sin perjuicio de encontrarse debidamente notificada según las constancias obrantes
+    U
+    \-\         en autos.
+
+
+                 IV. EL PROCEDIMIENTO.
+                                                                    v.
+                                               él
+                                                                                 IF-2016-01481212-APN-SECC#MP
+
+
+                                                                                 página 11 de 15
+                                                        "2016 - Mo del Bicentenario de la Declaración dB la Ind8pe.ndencia fVaciqnar
+
+
+
+
+                                                            -ES- . . . '<IEl]r.:::::7~'"
+                cfl'"""",h.J'h de '('fO'lIW""'(;
+                                                           ¡   Oh        '       --¡NAL~""~A.r~,I~L~~?;.;,~'
+                                                                                                      MISIO:
+                                                                                                             " ,•
+                                                                                                                    /'.
+                                                                                                                          •
+'ij?"",,;,,¡m 0%",ú",a! ¿ '[Jj5e¡:,ft4U {le la Cf~,!,eli?"",¡a                     . ..
+                                                                                         L----....--
+                                                                                              .••..'~."...                    "
+                                                                                                                                        ,',',','
+       71. Con fecha 9 de noviembre de 2009, LA DENUNCIANTE interpuso' ante'esta CNDC, la
+            denuncia que originó estos obrados por posible violación a la LDC. Con fecha 7 de
+            diciembre de 2010, fue ratificada la denuncia, y adecuados sus dichos a lo establecido
+            por los Arts. 175 y 176 del CPPN y Art. 28 de la LDC.
+       72. Con fecha 26 de enero de 2012, 28 de enero de 2014 y 6 de mayo de 2014, esta
+            CNDC ordenó correr traslado de la denuncia en los términos del articulo 29 de la LDC
+            a LAS DENUNCIADAS, a fin de que en el término de 10 (DIEZ) dias brinden las
+            explicaciones que estimen corresponder, las cuales se encuentran debidamente
+            agregadas a las presentes actuaciones.
+
+
+            V. ANÁLISIS.
+
+        73. Previo a todo, esta CNDC comprende que es necesario realizar consideraciones
+            acerca del instituto de la prescripción, conforme se desarrollará uf ¡nfra.
+        74. En principio, y antes de ahondar en las previsiones de la LDC respecto de este tema
+            y su aplicación al caso bajo examen en particular, es necesario destacar que todo
+            procedimiento debe contar con un plazo dentro del cuai se resuelvan las actuaciones
+            a fin de otorgar seguridad juridica a quienes revisten la calidad de parte en un proceso.
+        75. La prescripción, tanto en materia penal como. en el derecho                                         administrativo
+            sancionador, constituye una limitación al poder punitivo estatal y tiene doble
+            fundamento: desde la perspectiva del administrado, se basa en la seguridad juridica,
+             pues se exige que la amenaza de sanción tenga un término final; y, desde la
+             perspectiva de la Administración, en la eficacia de su actuación, que le exige dedicar
+             su atención a las infracciones actuales y no tanto a las pasadas, empleando
+             eficientemente los recursos disponibles.
+        76. En este sentido, el Máximo Tribunal ha sostenido en innumerables casos que la
+             prescripción en materia penal es de orden público, se produce de pleno derecho y
+             debe ser declarada de oficio en cualquier instancia del juicio y por cualquier tribunal
+             (Fallos: 207:86; 275:241; 297:215; 301:339; 310:2246; 311:1029; 311:2205; 312:1351;
+             313:1224; 323:1785, entre otros).
+        77. En relación a lo antedicho, la CSJN señaló que, la prescripción debe ser resuella en
+             forma previa a cualquier decisión sobre el fondo de la cuestión (Fallos: 322:300).
+        78. El instituto de la prescripción es el instrumento juridico adecuado para consagrar
+             efectivamente       la garantla constitucional del plazo razonable en 10~mariOS
+             administrativos, a la que alude el i~C. 1) del articulo 8 de la Convención                                       ericana
+
+      ;9>                                                                 ¿./;
+                                                                             IF-2016-01481212-APN-SECC#MP
+
+
+                                                                             página 12 de 15
+                                                 "2016 - Ano de/Bicentenario de le Decleración de lelndependencie Necionel"
+
+
+
+                                                      --'
+                                                      E..-c "~,,- "";, . ,"""L
+                                                                           ,o.,
+                                                      r "
+                                                       • .,-,
+                                                                ,i,
+                                                                 -,....
+                                                                           ' .. ,\IA;I_
+                                                                                    t
+
+                                                                                                                          ~
+                                                    ~
+                                                    '---- --"
+                                                                                                                          ,
+                                                                                                                              1
+
+             67éc""úu,/a, de ytIYlJW""'¡'                                               .     ' LA c-' '-'"               !,
+~",r;'¡¿n0Vacr",naI ele PiJef"'4U eleh ~ny.etenaa                                           L--//.'                     -J
+          sobre Derechos Humanos, que fuera destacado por la CSJN en los casos "Losice"
+          Jorge Alberto y otros el S,CRA"           (Fallos: 335:1126), y "Sonder Aaron (Emperador
+          Compallia Financiera SAl          y otros el B.CRA ", cuya observancia no está limitada a
+          la esfera del Poder Judicial -en el ejercicio eminente de tal función~ sino que se
+          extiende a todo órgano o autoridad pública a los que se les hubieren asignado
+          funciones materialmente jurisdiccionales, En este último sentido, se ajusta lo resuelto
+          por la CORTE INTERAMERICANA DE DERECHOS HUMANOS, en los casos
+          "Tribunal Constitución vs, Perú" -sentencia de fecha 31 de enero de 2001, párrafo 71-
+          , Y "Saena Ricardo y otros vs, Panamá" -sentencia de fecha 02 de febrero de 2001,
+          párrafos 124 y 127-.
+      79. Asimismo, en otro fallo se ha interpretado que "Cuando la CSJN expresa que la
+          prescripción penal es de orden público advierte que es un instituto que encama un
+          interés social de tal magnitud que debe considerarse por sobre cuestiones particulares
+          del proceso, Esta naturaleza y esta jerarqufa no implica de ningún modo que pueda
+           violentar la normativa sin más, sino que permite atender la prescripción de la acción
+          penal en forma previa frente a las cuestiones particulares del fondo en atención a los
+           derechos del imputado, " [1)
+       80, En función a ello, la LDC prevé el instituto de la prescripción en sus artículos 54 y 55
+           fijándose como plazo de la misma el de 5 (CINCO) atlos, fundándose en el resguardo
+           de la garanlia de defensa en juicio. Asimismo contempla que dicho plazo se interrumpe
+           con la denuncia o por la comisión de otro hecho sancionado por la LDC.
+       81, Es necesario tener en cuenta que el instituto de la prescripción es mucho más vasto
+           que la breve consideración que el legislador ha tenido oportunidad de referenciar en
+           el articulo 55 de la LDC.
+       82, De conformidad con lo dispuesto por la LDC, previo a la reforma dispuesta por la Ley
+           N: 26,993, el articulo 56 rezaba que se aplicarian supletoriamente para los casos no
+           previstos por dicha normativa, el Código Penal de la Nación y el Código Procesal Penal
+           en cuanto fueran compatibles,
+       83, En tal sentido, esta CNDC ha mantenido el criterio conforme el cual considera que el
+           traslado previsto en el articulo 32 de la LDC (idéntico al artIculo 23 de la Ley N.'
+           22.262) es equivalente al instituto plasmado en el Art. 67 lnc. c) de Código Penal de la
+           Nación, por cuanto la "imputación" reúne las caraclerlsticas de un requer;;¡'mi to de
+           apertura o elevación a juicio, considerándolo por ende, como una causal int                          ptiva
+           de la prescriPCiÓt
+
+    )!0                                                         V'
+                                                                          IF-2016-01481212-APN-SECC#MP
+
+
+                                                                          página 13 de 15
+                                                             "2016 - Ano del Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+
+                 ~4/.-:c,       de 92>rca'acc,úln
+                    61"""".Ioda de '!f",nel'tYÍ>
+ 'iíf:,n,,;'úin QA:';wnal ck 'PlJej/!Jt4U ck /'" 'fi'"",!",/e-ncUz
+              84, La jurisprudencia avaló en reiteradas oportunidades'lo sostenido 'por la CNDC, como
+                 ser la CÁMARA DE APELACIONES EN LO PENAL ECONÓMICO, quien ha sostenido
+                 el mismo criterio al argumentar que o", el traslado del Art, 23 de la Ley 22,262 (confr,
+                 fs, 2509/2558) reúne las caracterlsticas de un requerimiento acusatorio de apertura o
+                 elevación a juicio, pues presupone una resolución de mérito sobre el sumario, concreta
+                 objetiva y subjetivamente la pretensión, y posibilita conocer la imputación efectuada, y
+                 como consecuencia, efectuar los descargos y ofrecer las pruebas que se estimen
+                 conducentes a efectos de una posible decisión sobre la cuestión de fondo con respecto
+                 al hecho imputado', [2]
+              85, En virtud de lo previamente expuesto, esta CNDC entiende que corresponde en esta
+                 instancia expedirse acerca del estado de las presentes actuaciones, Más allá de la
+                 cuestión de fondo de la conducta que originó estos obrados, resulta insoslayable la
+                 fecha de interposición de la denuncia ante esta CNDC a fines de considerar la
+                 aplicación del instituto de la prescripción en las presentes actuaciones,
+              86, Conforme fuere referido ut supra, las actuaciones se iniciaron el dia 9 de noviembre
+                 de 2010,
+              87, Por lo expuesto precedentemente, se advierte que el plazo de prescripción previsto
+                 en el articulo 54 de la LDC se encuentra vencido, atento haber operado el mismo con
+                 fecha 9 de noviembre de 2015,
+              88, Por tal razón, esta CNDC entiende que no procede el análisis de la cuestión de fondo,
+              89, En tal sentido, es dable destacar que: "La existencia de una causal de extinción de la
+                 acción -como lo es la prescripción- obra como un obsttJculo insalvable para la
+                 consideración de las cuestiones de fondo, sin cuyo antJlisis no puede adoptarse un
+                  temperamento absolutorio ni condenatorio, • [3]
+              90, Cabe precisar que, en el caso que originó las presentes actuaciones no se advierten
+                  las causales interruptivas de la prescripción previstas en la normativa de defensa de
+                  la competencia,
+              91, La LDC en su Art, 55 estipula que los plazos de prescripción se interrumpen con la
+                  denuncia o por la comisión de otro hecho, Esta CNDC ha entendido que el articulo 55,
+                  bajo ningún aspecto puede considerarse de manera restrictiva, En tal sentido este
+\~                organismo ha proferido que "", no es factible sostener que la LDC contiene un grupo
+q
+    '<.
+     ,
+                  de normas que regule de forma integral todas las posibles situaciones q~upera                             como
+         :L       causales interruptivas, existiendo por lo tanto casos no regulados,' [4]
+
+
+         )~                                             ~            e.---.
+                                                                                  IF-2016-01481212-APN-SECC#MP
+
+
+                                                                                  página 14 de 15
+                        6
+                                                      "2016 - Alfo del Bicentenerio de le Declaración de le Independencia Nacional"
+
+
+
+
+                                                           rES
+                                                           I ;V'
+                                                                 cee", iIEL-- ----
+                                                                       r:¡::':';I\l~I_              //
+                                                                                                         ---4---;- ,
+                                                                                                            /          ./
+
+             Q/Ít:.u4lenc'¿'       gllma'ua'Úln,               L- __
+                                                                   -                   "   r' I.~:V~,~.~~!:OS.?,
+                óJ'ecmI.o.da. de   '(f"."""",,,                                               n"    /                    .
+
+Y!f;,,,u:uJn (lA;:;"';'",,! ¿ Pl5eflMa ¿ la Y!f;,m¡.eló,.eia                           : ~.
+          92. No obstante lo antedicho, en estos obrados no ha cobrado virtualidad ninguna de las
+             causales interruptivas previstas, ni se desprende de las constancias probatorias que
+             se trate de una conducta continua.
+          93. Es dable destacar que, asl se aplique la redacción de la LDC previa a la modificatoria
+             efectuada por la Ley N.' 26.993, o la actual, con las modificaciones previstas por el
+             precitado plexo legal, se llega a la misma conclusión que, la conducta se encuentra
+             prescripta.
+          94. En virtud de lo expuesto precedentemente, esta CNDC entiende que encontrándose
+             vencido el plazo de prescripción de la conducta en análisis,. conforme lo dispuesto por
+             el articulo 54 de la LDC, corresponde ordenar el archivo de las presentes actuaciones.
+          95. Elévese el presente Dictamen al SEtilOR SECRETARIO DE COMERCIO, previa
+              remisión a la DIRECCiÓN GENERAL DE ASUNTOS JURfDICOS del MINISTERIO DE
+              PRODUCCiÓN para su conocimiento.
+
+
+
+          VI. CONCLUSiÓN
+
+
+
+
+          96. En virtud de lo expuesto, esta COMISiÓN NACIONAL DE DEFENSA DE LA
+              COMPETENCIA aconseja al SEtilOR SECRETARIO DE COMERCIO del MINISTERIO
+              DE PRODUCCiÓN, previa remisión a la DIRECCiÓN GENERAL DE ASUNTOS
+              JURfDICOS de dicho ministerio, disponer el archivo de las presentes actuaciones,
+              caratuladas "ABB. AREVA, SIEMENS y OTRAS S/INFRACCIÓN                                      LEY 25.156 (C.
+              1364)" Expediente N' S01:8000658/2010 del Registro del ex MINISTERIO DE
+     ¡
+  c:\-:       ECONOMfA y PRODUCCiÓN, por encontrarse prescriptas c IIfo ) e lo dispuesto en
+     .~
+              105 articulas   54 y 55 de la Ley N.' 25.156.
+  )
+/9>
+                                                                                                   M.GRECO
+                                                                                               SIOfNTE
+                                                                                          NACIONAl. DE OEFENSA
+                                                                                      DE LA COMI'ETENCIA
+
+
+
+
+                                                                             IF-2016-01481212-APN-SECC#MP
+
+
+                                                                             página 15 de 15
+                                               República Argentina - Poder Ejecutivo Nacional
+                                   2016 - Año del Bicentenario de la Declaración de la Independencia Nacional
+
+                                                                                             Hoja Adicional de Firmas
+                                                                                                      Anexo
+
+Número: IF-2016-01481212-APN-SECC#MP
+                                                                                                                   Buenos Aires, Lunes 19 de Septiembre de 2016
+
+Referencia: EXP-S01:8000658/2010
+
+
+El documento fue importado por el sistema GEDO con un total de 15 pagina/s.
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+DN: cn=GESTION DOCUMENTAL ELECTRONICA - GDE, c=AR, o=MINISTERIO DE MODERNIZACION, ou=SECRETARIA DE MODERNIZACION
+ADMINISTRATIVA, serialNumber=CUIT 30715117564
+Date: 2016.09.19 09:50:10 -03'00'
+
+
+
+
+RODRIGUEZ Micaela
+Analista
+Secretaría de Comercio
+
+
+
+
+                                                                                                                                               Digitally signed by GESTION DOCUMENTAL ELECTRONICA -
+                                                                                                                                               GDE
+                                                                                                                                               DN: cn=GESTION DOCUMENTAL ELECTRONICA - GDE, c=AR,
+                                                                                                                                               o=MINISTERIO DE MODERNIZACION, ou=SECRETARIA DE
+                                                                                                                                               MODERNIZACION ADMINISTRATIVA, serialNumber=CUIT
+                                                                                                                                               30715117564
+                                                                                                                                               Date: 2016.09.19 09:50:22 -03'00'
+

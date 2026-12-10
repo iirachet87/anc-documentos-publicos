@@ -1,0 +1,2735 @@
+# PELCO S.A Conducta 1407
+# Tipo: conductas | Dictamen: 1059 | Resolución: 191 | Fecha: 2017-03-16
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/cond%201407.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                          República Argentina - Poder Ejecutivo Nacional
+                              2017 - Año de las Energías Renovables
+
+                                            Resolución
+
+Número: RESOL-2017-191-APN-SECC#MP
+
+                                                                      CIUDAD DE BUENOS AIRES
+                                                                         Jueves 16 de Marzo de 2017
+
+Referencia: EXP-S01:0412743/2011 - ARCHIVO
+
+
+VISTO el Expediente Nº S01:0412743/2011 del Registro del ex MINISTERIO DE ECONOMÍA Y
+FINANZAS PÚBLICAS, y
+
+
+
+CONSIDERANDO:
+
+Que en el expediente citado en el Visto la COMISIÓN NACIONAL DE DEFENSA DE LA
+COMPETENCIA, organismo desconcentrado en el ámbito de la SECRETARÍA DE COMERCIO del
+MINISTERIO DE PRODUCCIÓN, emitió el Dictamen Nº 1059 de fecha 14 de julio de 2016,
+recomendando disponer el archivo de las actuaciones iniciadas con motivo de la denuncia efectuada el día
+13 de octubre de 2011 por la firma PELCO S.A., contra las firmas TESTIMONIO COMPAÑÍA DE
+SEGUROS S.A., NACIÓN SEGUROS S.A., PRUDENCIA COMPAÑÍA ARGENTINA DE SEGUROS
+GENERALES S.A., ESCUDO SEGUROS S.A., TPC COMPAÑÍA DE SEGUROS S.A., MARCOS
+MARTINI S.A., SOCZAHIR S.A. y RECOVERING S.A. y los señores Don Gustavo Darío ROLDÁN
+(M.I. N° 17.423.691), Don Gustavo Gabriel MAURO (M.I. N° 20.205.495), Don Fernando Javier MAURO
+(M.I. N° 21.980.155) y Don Marcos Oscar MARTINI (M.I. N° 20.029.208), conforme lo dispuesto en el
+Artículo 31 de la Ley Nº 25.156.
+
+Que, con fecha 5 de diciembre de 2011, la COMISIÓN NACIONAL DE DEFENSA DE LA
+COMPETENCIA, organismo desconcentrado en el ámbito de la ex SECRETARÍA DE COMERCIO
+INTERIOR del ex MINISTERIO DE ECONOMÍA Y FINANZAS PÚBLICAS, ordenó correr el traslado,
+mediante providencia, de la denuncia efectuada contra los señores Don Gustavo Darío ROLDÁN, Don
+Gustavo Gabriel MAURO, Don Fernando Javier MAURO, Don Marcos Oscar MARTINI y lasfirmas
+TESTIMONIO COMPAÑÍA DE SEGUROS S.A., PRUDENCIA COMPAÑÍA ARGENTINA DE
+SEGUROS GENERALES S.A., MARCOS MARTINI S.A., NACIÓN SEGUROS S.A., RECOVERING
+S.A., TPC COMPAÑÍA DE SEGUROS S.A., SOCZAHIR S.A. y ESCUDO SEGUROS S.A., de
+conformidad con lo dispuesto en el Artículo 29 de la Ley Nº 25.156.
+
+Que la conducta denunciada, en la actualidad, carece de los elementos necesarios como para constituir una
+práctica restrictiva de la competencia.
+
+Que el suscripto comparte los términos del citado dictamen, al cual cabe remitirse en honor a la brevedad,
+cuya copia autenticada se incluye como Anexo a la presente medida.
+Que la Dirección General de Asuntos Jurídicos del MINISTERIO DE PRODUCCIÓN ha tomado la
+intervención que le compete.
+
+Que el infrascripto resulta competente para el dictado del presente acto en virtud de lo establecido en los
+Artículos 18, 21, 31 y 58 de la Ley Nº 25.156 y los Decretos Nros. 89 de fecha 25 de enero de 2001, 357 de
+fecha 21 de febrero de 2002 y sus modificaciones, y 718 de fecha 27 de mayo de 2016.
+
+
+
+Por ello,
+
+                                   EL SECRETARIO DE COMERCIO
+
+                                              RESUELVE:
+
+ARTÍCULO 1°.- Ordénase el archivo de las presentes actuaciones, conforme lo dispuesto en el Artículo 31
+de la Ley Nº 25.156.
+
+ARTÍCULO 2°.- Considérase al Dictamen Nº 1059 de fecha 14 de julio de 2016, emitido por la
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, organismo desconcentrado en el
+ámbito de la SECRETARÍA DE COMERCIO del MINISTERIO DE PRODUCCIÓN, que como Anexo,
+IF-2016-00359505-APN-DDYME#MP, forma parte integrante de la presente resolución.
+
+ARTÍCULO 3°.- Notifíquese a las partes interesadas.
+
+ARTÍCULO 4°.- Comuníquese y archívese.
+
+
+
+
+Miguel Braun
+Secretario
+Secretaría de Comercio
+Ministerio de Producción
+                   rY;('I'r'/a.na.   (le Yf."JH0n:ro
+Yf:(l;m:j¡~;'1I r:"/ ~;r¡(1.JI(I/J(~(/('/imJ(J.   d: la YÍiMN/,e/r!nrYÚ
+
+                                          Expte. S01: 0412743/2011 (C. 1407) SF / MIT-GH
+
+                                                    DICTAMEN N.o ]dóot
+
+                                                    BUENOS AIRES,            114 JUL 2016
+
+
+    SEÑOR SECRETARIO
+
+
+                Elevamos para su consideración, el presente dictamen referido a las
+    actuaciones caratuladas "PELCO SA                                     S/ SOLICITUD DE INTERVENCiÓN DE
+    LA CNDC" N.OS01 0412743/2011 (C. 1407), iniciadas como consecuencia de la
+    denuncia efectuada ante esta Comisión Nacional por el Sr. Juan Cruz
+     MEZZADRA en su carácter de apoderado de PELCO SA,                                           por la presunta
+    violación a la Ley N.O25,156 de Defensa de la Competencia,
+
+
+
+
+    1. SUJETOS INTERVINIENTES
+
+
+
+     1,     El denunciante es la empresa PELCO SA                                 (en adelante "PELCO" o "EL
+            DENUNCIANTE").
+
+     2.     Las denunciadas son las firmas TESTIMONIO COMPAÑIA DE SEGUROS
+            SA        (en adelante "TESTIMONIO"), NACiÓN SEGUROS SA. (en adelante
+            "NACiÓN"),                PRUDENCIA                COMPAÑíA         ARGENTINA        DE    SEGUROS
+            GENERALES SA (en adelante "PRUDENCIA"), ESCUDO SEGUROS SA
+             (en adelante "ESCUDO;'), TPC COMPAÑíA DE SEGUROS SA (en adelante
+             "TPC"), MARCOS MARTINI SA                                    (en adelante "MARCOS MARTINI") Y
+             RECOVERING SA                         (en adelante "RECOVERING"); como así también los
+             accionistas de la compañía TESTIMONIO: SOCZAHIR SA                                       (en adelante
+             "SOCZAHIR"),                 y los Sres. ~STAVO                     DARlO    ROLDAN, GUSTAVO
+
+
+      lb                                          ..~                             íY'.                           ,
+                                                                                IF-2016-00359505-APN-DDYME#MP
+                                                          \
+
+
+                                                                                página 1 de 42
+                                             ~2016- Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+                                                     ---_ .
+                                                         .....•
+                                                           r       , ,
+                                                                            .•....•.
+                                                                               ~." ir-
+                                                                                       -
+                                                                                         L      :)r<:1. ¡'ji.G.R:A 'i;C70~j,   ¡; -.¿ VERA
+                                                         V 1..,.' --"/J
+                                                                     ~ -.     I-.- . L                SE';RtTAR'         l     (AOA
+                                                I~
+                                                , .                                       ,
+                                                                                       ,. .        COMIS!ON [-1 el ,1AL DE
+                                                                                                DEFENSA DE lJ' •• ( .1PETENCI~
+
+
+
+
+                 GABRIEL MAURO, FERNANDO JAVIER MAURO, Y MARCOS OSCAR
+                 MARTINI,    todos   ellos   conjuntamente              denominadas                ut       infra            "LAS
+                 DENUNCIADAS".
+
+
+
+
+            11.DENUNCIA
+
+            3.   En fecha 3 de octubre de 2011, el Dr. Juan Cruz MEZZADRA, en su carácter
+                 de apoderado de la empresa PELCO presentó la denuncia que originó las
+                 presentes actuaciones.
+
+            4    En su escrito de denuncia manifestó que las firmas denunciadas, actuando
+                 en conjunto, incurrieron en la conducta prevista por el Art. 2 Inc. f de la Ley
+                 de Defensa de la Competencia, mediante la negativa de otorgar a EL
+                 DENUNCIANTE el Seguro Ambiental previsto por la Ley N.' 25.675.
+
+            5    Sostuvo que las firmas MARCOS MARTINI y RECOVERING, junto con
+                 TESTIMONIO, sus accionistas y otras sociedades controladas en forma
+                 directa o indirecta, integran lo que es conocido como "GRUPO MAURO".
+
+            6.   Indicó que las compañías aseguradoras NACiÓN, PRUDENCIA, ESCUDO Y
+                 TPC, sin formar parte del GRUPO MAURO, se encontrarían vinculadas o
+                 dependientes de él en lo que concierne al mercado de seguro ambiental, y
+                 mediante una actuación concertada, tendrían un control total del mercado.
+
+            7.   Señaló que PELCO es una reconocida empresa dedicada a la recolección,
+                 transporte, tratamiento y disposición final de residuos peligrosos, de
+                 conformidad con la Ley N.' 24.051, Decreto Reglamentario N.' 831/93 en el
+                 orden nacional, Ley N.' 11.720 Y Decreto Reglamentario N.' 806/97 en el
+
+
+N\               ámbito de la Provincia de Buenos Aires, y Ley N.' 11.717 en el ámbito de la
+                 Provincia de Santa Fe.
+
+ n 8. Inf?rmó que las empresas como PELCO, que se dedican a las actividades
+     ';.1        previamente citadas, se den      inan "zeradores" en tanto quienes generan o •.
+
+ )          ~~                                                                            (/.                                       2
+
+
+                                                                     IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                     página 2 de 42
+                                                         "2016 - Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+
+                                                                                                        nra M,'-RiA \{';T •.. ,lA oíAz VERA
+                                                                                                             5Ht-l£J .¡¡", LETRADA
+                                                                                                            COMISlOt~ 1\: .CIONAL DE
+                                                                                                        OEFE~ISA DE' COMPETENCIA
+                 ()Yé~}te/a,n'a. ("le   Wo'Jl7tJ-rf:to
+
+ YFi;INUJ/':?1O./f;;r.t<IHO!"¡~ f(Y)r(iw.:Ja de la Yi~'l}0elenc/a
+
+
+           producen los residuos, son denominados "generadores".
+
+    9      Continúo diciendo que PELCO tiene permiso para actuar en todo el país y
+           opera especificamente en "CABA, Buenos Aires, Santa Fe, Entre Ríos,
+          Córdoba, Chaco, Santiago del Estero, etc."
+
+    10. Expuso que ambas actividades, operación y generación de residuos, están
+           reguladas por las n'ormas previamente transcriptas, y para ser operador y/o
+          generador, es necesario contar con las habilitaciones que las respectivas
+          autoridades de aplicación expiden en forma periódica.
+
+    11. Indicó que en el ámbito nacional, la Autoridad de Aplicación es ia
+          SECRETARIA DE AMBIENTE Y DESARROLLO SUSTENTABLE DE LA
+          NACION           (en adelante "SAyOS), dependiente                                de la' JEFATURA                   DE
+          GABINETE DE MINISTROS.
+
+    12. Asimismo señaló que en la Provincia de Buenos Aires, quien se encarga de .
+          dicha tarea es el ORGANISMO PROVINCIAL PARA EL DESARROLLO
+          SOSTENIBLE (en adelante "OPDS") y en la Provincia de Santa Fe, es la
+          SECRETARIA DE MEDIO AMBIENTE.
+
+    13. A su vez, informó que PELCO se dedica a la eliminación de residuos
+          considerados especiales, peligrosos, tóxícos, o que puedan en forma directa
+          o índirecta causar daños a los seres vivos o contaminar el medio ambiente
+          en general.
+
+    14. Manifestó que la firma PELCO funciona en forma ininterrumpida desde su
+          constitución en el año 1995. En tal sentido, agregó que dicha empresa
+          experimentó en los últimos 10 años, un importante proceso de crecimiento,
+          logrando posicionarse como una de las principales referentes del sector, al
+          fusionarse con la firma BARROLlMP SA (transporte) y TERMOSAN SA
+
+    15. Señaló que, para el cumplimiento de sus objetivos cuenta condos plantas de
+          tratamiento. Una de ellas localizada en Pacheco, Partido de Tigre, Provincia
+
+          de Buenos Aires, donde L.'T' , ién f.u~éionan sus oficinas administrativas, y
+) '-.~~
+                                                                                           (j' /                                 3
+
+                                                                               IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                               página 3 de 42
+                                            h2016 - AñO del Bicentenario                 de la Declaración   de la Independencia    Nacional"
+
+
+
+
+                                                -- -.-'',; F'q\
+                                                '_t'
+
+                                                I •    (
+                                                             ,
+                                                                 ,",l",. r"l,
+                                                                          , - ..>'f\'L
+                                                                          .Je.'
+                                                                                          .•......
+                                                                                                             Ort!. MAR:A V:C-:-. ;,:A): J.: VERA
+                                                                                                                  SEt;«t"¡"4Rlt LE" ADA
+                                                       00-                         ".-      _                    r,OMi~ION N~:I'~.  _~LDE
+                                                                                                             DEFeNSADli I.A ca: . 'ETE~'C,A
+
+
+
+
+              que allí tiene instalado y en funcionamiento un horno incinerador, un
+              depósito, y una planta de tratamiento de líquidos.
+
+         16. Continúo manifestando que en la localidad de Puerto San Martín, Provincia
+              de S'anta Fe, se ubica su segunda planta de tratamiento.
+
+         17. Destacó que cada una de las plantas de PElCO cuenta con todas las
+              habilitaciones necesarias para operar, tanto en el orden nacional, como en
+              las jurisdicciones respectivas.
+
+         18. En relación al mercado de operadores de residuos peligrosos que operan en
+              la Ciudad de Buenos Aires, Provincia de Buenos Aires y sur de la Provincia
+              de Santa Fe, apuntó que éste está conformado por una veintena de
+              empresas. A su vez, añadió que las firmas más destacadas del mercado, por
+              cantidad de clientes y cantidad de residuos que tratan son: MARCOS
+              MARTINI SA, RECOVERING, PTO SA,                              HERA AILlNCO SA,                           y TRI-ECO
+              SA
+
+         19 También manifestó que "las empresas antes mencionadas responden a un.
+              mismo grupo -controlado y manejado por los hermanos Gustavo Gabriel
+              Mauro y Fernando Javier Mauro, y el Sr. Gustavo Solari-", que juntas
+              acapararían aproximadamente el 60% del mercado de incineración de
+              residuos, y un 70% del mercado de relleno sanitario (disposición final de los
+              residuos ya tratados o que no requieren tratamiento).
+
+         20 Reiteró que dicho grupo de empresas es conocido en el ambiente como
+              "GRUPO MAURO".
+
+         21. Indicó que PElCO, por su parte, tiene una participación actual en el mercado
+              de incineración de residuos del orden del 15%.
+
+         22. Señaló que la mayoría de las empresas del sector se encuentran afiliadas a
+h1            la CÁMARA ARGENTINA DE INDUSTRIAS DE TRATAMIENTO PARA LA
+  Q           PROTECCiÓN AMBIENTAL (CAITPA), y que ésta se encUentra presidida
+              por el Sr. FERNANDO J ,VIER tAURO                           en representación de la empresa
+
+     J    ~                         É-                                                               ít-                              4
+
+
+                                                                                  IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                  página 4 de 42
+                                                        "2016 - Año de/Bicentenario   de la Declaración de la Independencia Nacional"
+
+
+
+
+                                                                                                       Di1 '1!~¡:;;.~Ijlrl"'RI   Di.Al VERA
+                                                                                                            .'::'(;~e-r~l~
+                                                                                                                       r, " ,iRADA
+                                                                                                          CGiIli.,lON I ,;C )NAL DE
+                 n9;;-J'('!a,I'I'a. (k> Y¡;~mel'(:¡o                                                   DEFENSA DE U\ ( ;MP£TENC'A
+
+'fr."lm:¡,(:u r.,! (;(',ima/ (k~.ry~:I14(1;rk~la. Yí:~lII!,elellcúl
+
+
+          MARCOS MARTINI, siendo su vicepresidente el Sr. GUSTAVO SOlARI,
+          representando la firma RECOVERING.
+
+   23. En relación a la ley N.' 25.675 Y el mercado del Seguro de Daño Ambiental
+          de incidencia colectiva, expuso que en el mes de noviembre del año 2002
+          fue sancionado el cuerpo normativo precedentemente citado, cuyo artículo
+          22 establece que: "Toda persona fisica o jurídica, pública o privada, que
+          realice actividades riesgosas para el ambiente, los ecosistemas y sus
+          elementos constitutivos, deberá contratar un seguro de cobertura con entidad
+          suficiente para garantizar el financiamiento de la recomposición del daño que
+          en su tipo pudiere producir; asimismo, según el caso y las posibilidades,
+          podrá integrar un fondo de restauración ambiental que posibilite la
+          instrumentación de acciones de reparación".
+
+   24. Advirtió que en la actualidad, existen sólo 5 compañias de seguro habilitadas
+         para ofrecer dicho Seguro Ambiental, a saber: TESTIMONIO, NACiÓN,
+         PRUDENCIA,
+             . ,    ESCL,JDOy TPC.
+
+   25. Manifestó que la limitación a la cantidad de empresas de seguros habilitadas
+         para ofrecer este tipo de seguros surge como consecuencia de la Resolución
+         N.' 35.168/10 de la SUPERINTENDENCIA DE SEGUROS' DE lA NACiÓN
+         (en adelante "SSN"), que delegó en la SAyDS, el otorgamiento de la
+         conformidad ambiental prevista por el Art. 3 de la Resolución Conjunta N.'
+         98/2007.
+
+  26 Comunicó que no surgen de ninguna disposición los requisitos necesarios
+         para que una compañía de seguros obtenga la mencionada conformidad
+         ambiental. A su vez, añadió que en la Resolución Conjunta N.' 98/2007 de la
+         SECRETARiA DE FINANZAS Y N.' 1973/2007 de la SAyDS, se establece
+         que el seguro ambie.ntalse redime con dinero.
+
+  27. Amplió diciendo que, entre los requisitos para la autorización, está impuesta
+         la obligación de la compa ía asetradora                                de contar con el respaldo de
+
+  ~2>                                          4-                                                  V'.
+                                                                                                                                    s
+
+                                                                              IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                              página 5 de 42
+                                                                   "2016" Año del Bicentenario de la Declaración de la Independencia   Nacionalh
+
+
+                                  j~\
+                              (,t)
+                                                                                    ,-             F'':I I
+                                                                                                          '-,
+                                  ,!l;.':.",it:"
+
+
+                                      clt, :.y~Orlf{.cr((il(
+             n,ft:;Ii(:J/(?)Y(J
+                                                                                                   ' .... L
+                 OY{,.('Jr(;/ru'/a, de             Yi;~m~,},(:úJ
+YfO'IJUMO-U C'/'Ilc;-cúnu-¡i rleW~1t.jurk la Yf!c1'1It1'e!im-cúl,
+
+
+          operadores habilitados de residuos peligrosos para garantizar que ante un
+          siniestro, las aseguradoras podrán hacer frente a la obligación de remediar el
+         daño ambiental.
+
+   28, En tal sentido, explicó que dicha exigencia ha llevado a "una situación
+         anómala", dado que de más de 180 compañias de seguro en condiciones de
+         emitir una póliza de caución, sólo hay 5 que han obtenido la autorización de
+         la SAyOS para emitir pólizas ambientales, creando asi -a decir de EL
+         DENUNCIANTE- un mercado concentrado,
+
+  29, Indicó que sólo aquellas aseguradoras que acrediten tener suscripto un
+         acuerdo de reserva de capacidad con operadores, pueden aspirar a obtener
+         la venia de SAyOS para ofrecer el seguro ambiental a sus clientes,
+
+  30, Señaló "que todos los seguros ambientales se otorgan en coaseguro con
+         TESTIMONIO, absorbiendo ésta el 95% del riesgo o la mayor parte de él., y
+        que si una empresa necesita obtener el seguro ambiental y lo solicita por
+        ejemplo a NACiÓN, ésta absorbe una parte mínima y TESTIMONIO la mayor
+        parte de él.
+
+  31, Subrayó que la firma TESTIMONIO es el actor más relevante del mercado
+        del Seguro Ambiental, toda vez que -en opinión de EL DENUNCIANTE- es
+        ella quien tíene la última palabra en el otorgamíento o no de las pólizas.
+
+  32, En relación a la composición del GRUPO MAURO, explicó' que los
+        accionistas de la compañia TESTIMONIO son: SOCZAHIR con un' 25%;
+        GUSTAVO DARlO ROLDAN con el 25%; GUSTAVO GABRIEL MAURO con
+        el 20;50%;                FERNANDO JAVIER MAURO, con el 20.50%,                                                y MARCOS
+        OSCÁR'MARTINI con el 9%,
+
+ 33, Señaló que los últimos tres nombrados son los dueños de la firma MARCOS
+        MARTINI, uno de los principales operadores en el mercado del tratamiento
+       de residuos, y como tal principal competidor de PELCO,
+
+ 34, Sostuvo que desde siempr                                      a habid{ tensiones con el GRUPO MAURO ya
+
+                                                                                                          Vi'                           6
+
+
+                                                                                         IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                         página 6 de 42
+                                                                      ''2016. Ano del 8icentenan"o de fa Declaración   de la Independencia            Nacional"
+
+
+
+
+                                                                                                                       D;cl   \l't1\: .!!C' ..~lAG;A7.VE:\.A
+                                                                                                                               '>'; .. ,   ~j/)_Ll.i.~),RADA
+                                                                                                                              CL'M,;jf   CIONAL DE
+                                                                                                                                     I~••••
+                                                                                                                        OEFEN3A ¡; I..A COMPETENCIA
+
+                             c"fr,~),l'/,u/a. rle Yf,~m(1}'ú(l
+          Yii('.m':'j./~.:il 0/f"(;_n~mal r/r~'(j)ejlm.Ja.~   la Y;;~-mlrele-Jlr.¡a.
+
+
+                     que -a decir de El DENUNCIANTE- este pretende o ha pretendido adquirir
+                     PEleO para integrarla al grupo
+
+              35 Advirtió que desde que PElCO se comprometiera en el año 2010 ante otra
+                     compañía de seguros -ALBA Cía. ARGENTINA DE SEGUROS SA                                                                           (en
+                     adelante "AlBA")- la cual intenta obtener la autorízación de la SAyDS para
+                     ofrecer pólizas de seguro de caución, las empresas del GRUPO MAURO,
+                     RECOVERING y HERA AILlNCO, dejaron de recibir las cenizas resultantes
+                     de las tareas de incineración de los hornos de PElCO sin motivo aparente.
+
+             36. En atención a los requerimientos del Seguro Ambiental, en septiembre de
+                     2011 PElCO                solicitó a NACiÓN por intermedio del broker AON RISK
+                     SERVICES ARGENTINA SA (en adelante "AON"), el otorgamiento de una
+                     póliza de Seguro Ambiental para sus plantas de Pacheco y Puerto San
+                     Martin.,
+
+             37. Señaló que NACiÓN contestó a AON, mediante un correó electrónico (de
+                     fecha 23 de septiembre de 2011), que" ... hablaron con Testimonio y dicen
+                     (Testimonio) que es un tema complicado por el manejo de la empresa en
+                     temas ambientales. Creen que el riesgo no es asegurable ... Para que .digan
+                     esto (primera vez que veo que no quiera suscribir un riesgo), debe ser un
+                    tema realmente complejo ..
+
+             38 Tras la trascripción de los correos intercambiados con NACiÓN, EL
+                     DENUNCIANTE aseveró que la firma TESTIMONIO sería quien tiene la
+                    última palabra en el otorgamiento del Seguro Ambiental.
+
+             39 En relación a lo precedentemente expuesto, añadió que TESTIMONIO no es
+                    un o~erador imparcial.
+
+             40. Opinó que al GRUPO MAURO le resultaria más beneficioso que cobrar la
+\r1                 prima por via de la firma TESTIMONIO, no asegurar a PElCO, porque -a
+                    decir de El DENUNCIANTE- sabe que con ello obtendría un doble beneficio:
+                    1) le Impedlria la renovaCi'ón~e sus habilitaciones y la forzaría a vender en
+      }
+                                     .                                                 ~                               ~.
+               ~~.                                                                                                                                       7
+
+
+                                                                                             IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                             página 7 de 42
+                             .   \
+                                         n2016 - Año del Bicentenario de la Declaración de la Independencia Nacional  N
+
+
+
+
+                                                                 . ,,
+                                                                ¡- 'EL
+                                                                   ,
+                                                                  ' ''"''1-
+                                                                                     Ora, ~~_:¡R!J.\
+                                                                                                  V¡C iQr !)iAz VE~
+                                                                                          5EGk~TA (it> ETRAOA
+                                                                                        COiWSION ,;¡"IOr-JAL DE
+                                                                                      OEFE~SA 0< LA ;OllPETENCIA
+
+
+
+
+            condiciones leoninas o perecer, quedándose con la porción del mercado que
+            EL DENUNCIANTE tiene ganada, y 2) se beneficiaria TESTIMONIO, "... por
+
+                 .
+            cuanto'. sin el avalo respaldo de PELCO habrá impedido el ingreso de otro
+            participante en el mercado del Seguro Ambiental, ya que dejará sin respaldo
+            a Alba Compañia Argentina de Seguros, y la SAyOS no le otorgará la
+            conformidad ambiental para que pueda operar en el mercado del Seguro
+            Ambiental ... ".
+
+        41. En tal sentido, señaló que si PELCO no tiene la póliza antedicha, las
+            autoridades de aplicación no renovaran las habilitaciones y certificados
+            anuales que necesita para operar.
+
+        42. Asimismo, manifestó que la firma TESTIMONIO se niega a otorgar las
+            pólizas de Seguro Ambiental para las instalaciones de EL DENUNCIANTE
+            "bajo la falsa imputación de que PELCO no es asegurable."
+
+        43. Exp(esó que desde que el GRUPO MAURO tomó conocimiento de que
+            PELCO suscribió el cOntrato de "reserva de capacidad o back up" con ALBA
+            para que ésta aseguradora cumpliera con las exigencias de la SAyOS, dicho
+            grupo ".. intentó por todos los medios obtener que mi representada dejara
+            sin efecto aquél acuerdo, ofreciendo a cambio otorgarle a ella el Seguro
+            Ambiental ... ".
+
+        44. Indicó que "... la negativa a otorgar el Seguro Ambiental no tiene explicación
+            en supuestas cuestiones ambientales, sino que es pura y exclusivamente
+            una decisión de tipo comercial, "sancionando" a mi representada [PELCO]
+            por no acceder a sus condiciones para revocar el respaldo comprometido
+            con Alba Compañia de Seguros S.A., abusando de su posición dominante en
+            el merdado del Seguro Ambiental ... ".
+
+~       45 Man;fe~tó que ".Ia     exigencia de SAyOS, crea situaciones monopólicas o
+    ~       que favorecen la creación de monopolios o posiciones dominantes, cuando
+    J       se mezclan la                  asegur{ora           y operadores en un mercado
+
+
+         ~~                                                                         ~                          8
+
+
+                                                               IF-2016-00359505-APN-DDYME#MP
+
+
+                                                               página 8 de 42
+                                                            "2016 ~ Año de! Bicentenario            de la Declaración       de la Independencia   Nacional"
+
+
+
+
+                                                                  1 ,.••••• -   .   ~-""),.....         1   .:.   í
+                                                                                                        • /       L.
+
+
+
+                    r'/(,.(v(ó/a'}r/u   ,le Y(;nnc-Fc,('o                                                                                                         ,   I
+
+
+
+'fi;(lNuJúin n. r;;ú("l'7Jal (le .r;/eji:JlJO, ,.k la, Y{;-'}o"))(w/oJl.áa
+
+
+           altamente concentrado ... ".
+
+    46 EL DENUNCIANTE encuadró la denuncia en los términos de los artículos 1o
+                0
+           y 2 Inc. f de la Ley N.o 25.156 de Defensa de la Competencia.
+
+    47. Remarcó que la firma TESTIMONIO como integrante o vinculada al GRUPO
+           MAURO, intentaria dejar a PELCO fuera del mercado de tratamiento de
+           residuos peligrosos, especiales y tóxicos, abusando de su posición de
+           dominio en el mercado del Seguro Ambiental, al impedirle en virtud de un
+           acuerdo             comercial            con     las demás                  aseguradoras                        que   requieren         su
+           conformidad, la contratación de una póliza de seguro para sus plantas de
+           tratamiento de residuos.
+
+    48. En fecha 9 de noviembre de 2011, el Dr. Juan Cruz MEZZADRA, en su
+           carácter de apoderado de la firma PELCO, ratificó la denuncia que originó las
+           presentes actuaciones y adecuó sus dichos de acuerdo a lo .establecido por
+           los Arts. 175 y 176 del CPPN y Art. 28 de la Ley N° 25.156.
+                                                                                                                                                                      I
+
+                                                                                                                                                              ,       I
+
+    49. Al momento de ratificar su denuncia, cuando se le preguntó en que consistia                                                                                   I
+
+
+
+           específicamente la conducta denunciada, manifestó: "", intentan excluirlo del
+           mercado mediante la negativa de otorgarle una póliza obligatoria que le
+           requiere la Secretaría de Ambiente de la Nación y Organismo para el
+           desarrollo Sostenible de la Provincia de Buenos Aires".".
+
+    50. El 23 de noviembre de 2011, presentó escrito aportando información que se
+           comprometió a aportar al momento de ratificar su denuncía.' Entre otros
+           elementos acompaño cartas documentos enviadas a las compañías TPC,
+           ESCUDO, PRUDENCIA, TESTIMONIO Y NACI6N (fs. 164 a 186) enlas que
+           PELCO declara que le fue rechazado el pedido de cotizacíónde una póliza
+           de caución de riesgo ambiental efectuada a través del bróker AON, e
+           intimándolas
+                 ,1
+                        a que coticen el seguro en cuestión.
+
+    111.EXPLICACIONES
+
+
+                                                                                                                      v'                              9
+
+
+                                                                                                  IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                  página 9 de 42
+                                                                  "2016. Año del Bicentenario de la Declaración de la Independencia Nacjona/~
+
+
+
+                                                                         ES ca,F                  \ F.d li                I"'~"." '.w'"             ,lrT(i~I~.,
+
+                                                                                                                                                                :-,'
+                                                                                                                                                                        .;1. VERA
+                                                                                                                                                                       J,.[}t,
+                                                                         ~    '.   r        "ro     f~~1                                        ;:,r"   ., .•     ¡;;L DE
+                                                                                   , .'               :   • I   •   ~
+                                                                                                                          l'   0-1 .   "'.)t'    fJi: t.A   ca ~ETENCIA
+
+                      rYr'Cl"'eI;In'a. (Ir~ Yf:;.JHI(!-J'C'~1        "
+y;.'(JHU;Ú:'"/l r:. t;(,'",-,IlO/   (Ir.,((J,~uJa (/0 la. Y¡:"mjte/(w-(ú,.
+
+
+    51, En fecha 05 de diciembre                                  de 2011 esta Comisión                             Nacional ordenó correr
+
+             traslado               a        las    empresas         TESTIMONIO,                    NACiÓN,                    ESCUDO,                           TPC,
+
+             PRUDENCIA,                      RECOVERING,             MARCOS MARTINI, SOCZAHIR,                                              ya los Sres.
+
+             GUSTAVO                    GABRIEL           MAURO,             FERNANDO              JAVIER               MAURO,                    GUSTAVO
+                       I
+             DARlo           ROLDAN, MARCOS OSCAR MARTINI, de la denuncia efectuada en
+             su contra por EL DENUNCIANTE,                                    a fin de que en el plazo de 10 (DIEZ) días
+             brinden las explicaciones                          que estimen corresponder,                           de conformidad                              con lo
+            dispuesto en el Artículo 29 de la Ley N° 25.156.
+
+
+              a) Explicaciones                      NACiÓN:
+
+    52. En fecha 20 de diciembre                                 de 2011, el Dr. Fabíán Gustavo NÚÑEZ, en su
+
+            carácter de apoderado de la firma NACiÓN, brindo sus explicaciones                                                                          en legal
+            tiempo y forma.
+
+    53       Explicó que el seguro de caución ambiental                                            de incidencia                  colectiva,                     tiene
+            como objeto dar garantía financiera al tomador para responder en tiempo y
+            forma, a sus obligaciones                            exigidas al asegurado,                   como consecuencia                                     de la
+            manifestación                    o descubrimiento            de un daño ambiental de incidencia colectiva
+            imputable                   al     tomador,         consistente            en     tareas            de       recomposición                                 en
+
+            cumplimiento                      de     la   normativa            ambiental           vigente,             afirmando                        que             la
+            denunciada                  opera en dicho tipo de riesgo.
+
+    54. Indicó que la suma máxima asegurada                                                de emisión y retención                                  a la firma
+            NACiÓN,                 autorizada            por la SSN, es de $ 1.200.000                                   (pesos                    un millón
+            doscientos mil).
+
+    55. Manifestó que ha acordado mediante un acuerdo de coaseguro suscripto con
+            fecha 27 de agosto de 2009, su participación                                             en un 5%, .en carácter de
+
+            compañia piloto, y que el 95% restante se distribuya entre las aseguradoras
+            PRUwENCIA,                       TESTIMONIO           y ESCUDO (cediendo esta última su porcentaje
+
+            a TESTIMONIO),                         tOda~::rlla      n cará~r              de compañías participantes.
+
+
+      ~~
+       ~                                                                                                  (j'                                                            10
+
+
+                                                                                              IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                              página 10 de 42
+                                                            "2016. Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+
+                                                                                                              Dr¡l. IfM~L<\ ilC' ,Jh!A nill,z ':~~A
+                                                                                                                    5EC"t ["A      LETRA~A .
+                                                                                                                  GO~'I~i'..II' hAClúNAl DE
+                 09:!-C.)I(!/a,na, tk Yíf;y))wn:/o-                                                           VEFENS,\ DE CA COMPETENCIA
+
+Y;;~Juud¡A'II,Q/'f;';;;'((,;U7! de ~f'¡Jm4a_de     la,. Yj?(I.m/lelencia
+                 .,    .
+   56. Adujo que, dado que TESTIMONIO, por su participación en el riesgo, es la
+          que lidera el negocio, también es la que analiza y suscribe el riesgo en su
+          totalidad.
+
+   57. Informó que para poder determinar la suma asegurada, el proponente debía
+         completar un formulario con carácter de declaración jurada, tendiente a
+         determinar el monto minimo asegurado de entidad suficiente, dado que la
+         normativa establece que en ninguna medida la suma asegurada podrá ser
+         inferior a dicho monto.
+
+   58. Agregó que se debe realizar un estudio de situación ambiental inicial para
+         conocer. si la empresa cuenta con pasivos ambientales preexistentes, los
+                                             •..          ..
+
+         cuales no estarán cubiertos por la póliza que se emita.
+
+   59. Aseveró que NACION no habia incurrido en la conducta prevista .en el Art, 2
+         Inc. f de la Ley N.o 25.156
+
+   60. Dijo que la suma asegurada en el caso de PELCO, llegaría a la de $
+         1555.000 (pesos un millón quinientos cincuenta y cinco mil) lo cual superaría
+         la capacidad de emisión y retención por parte de NACION, razón por la cual,
+         esta se encuentra imposibilitada de tomar el riesgo por si sola, pues su
+         capacidad de aseguramiento es superada en $ 300.000 (pesos trescientos
+         mil).
+
+  61. Manifestó que EL DENUNCIANTE, no puede obligar a la firma NACION a
+         que tome un riesgo e~ forma coercitiva, por entender que el Art. 4 de la Ley
+         de Se~uros N.o 17.418, establece en forma indubitable, que la propuesta del
+         contrato de seguro, cualquiera sea su forma, no obliga al asegurado ni al
+         asegurador, en virtud de la aplicación del principio general contenido en el
+         Art. 1150 del Código CiviL
+
+  62. Agregó que el contrato de seguros es de carácter consensual, por lo que
+         para su celebración requiere la voluntad de las partes contratantes.
+
+  63. Adujo que resulta im"1po                           ente I~nilateral         exigencia de,EL DENUNCIANTE
+
+    \~"')                                                                                      V'                                  11
+     -----
+                                                                                    IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                    página 11 de 42
+                                   W2016- Año del Bicentenario   de la Declaración    de la Independencia     Nacional"
+
+
+
+
+                                                                                                           .J ':..;: 'f2I'.A
+
+                                                                                           SE(;N"T~ ! . _¡RADA.
+                                                                                          COM1SIÚ¡iJ:t ,IONAL DE
+                                                                                       DEFENSA DE. ._. ;OMPETH~CIA
+
+
+
+
+     para q;ueNACiÓN le cotice y se tome un seguro de daño ambiental.
+
+64. Concluyó que no podia suscribir el seguro a PElCO, en primer término
+     atento a que éste superaba la suma máxima autorizada por la SSN, y que no
+     está obligada a aceptar la propuesta de seguro (Art. 4 ley de Seguros).
+
+65. Solicitó el rechazo y archivo de la denuncia efectuada por PElCO, e hizo
+     reserva del caso federal.
+
+
+       b) Explicaciones PRUDENCIA:
+
+66 En fecha 22 de diciembre de 2011, el Dr Alberto Julio SilVA GARRETÓN,
+     en su carácter de apoderado de la firma PRUDENCIA, presentó sus.
+     explicaciones en legal tiempo y forma.
+
+67. Manife:stó que PRUDENCIA no negó la contratación del seguro de caución
+     ambie(ltal a la firmaPElCO,    debido a que no se recibió solicitud alguna para
+     iniciar el trámite de contratación del mismo.
+
+68. Informó que la única relación que ha tenido con la firma denunciante, fue un
+     intercambio de cartas documento y que esto no constituye el normal y
+     habitual procedimiento para la contratación de un seguro de caución y
+     mucho m_enosla garantia ambiental en cuestión.
+
+69. Transcribió el intercambio epistolar suscitado entre la denunciada y la firma
+     PElCO.       En dicho intercambio: i) PElCO                  remitió a PRUDENCIA el
+     19/10/2011    una carta documento en la cual alegaba que la firma AON le
+     habria informado una supuesta negativa de PRUDENCIA                             a emitir una póliza
+     ambiertal.    11) A dic~a carta documento PRUDENCIA contesta el día
+     26/1,O/?011 que no tenía ninguna solicitud de seguro ni pedido de cotización
+     alguno por parte de AON. iii) El día 07/11/2011                   PElCO envia una carta
+     documento a PRUDENCIA (de la que se advertirla que AON jamás solicitó a
+     PRUDENCIA cotización alguna) solicitándole le informe qué elementos
+     requiere PRUDENCIA pa            la czzación            de una póliza ambiental. iv)
+
+
+ ~                         ~                                            rr'                                     12
+
+
+                                                         IF-2016-00359505-APN-DDYME#MP
+
+
+                                                         página 12 de 42
+                                                                          "2016 ~Año del Bicentenan-o de la Declaración   de la Independencia              Nacional"
+
+                                     '~
+
+
+
+                                 (,"f)"
+                                    ~     ¡(Il."
+                                                                     lES COi)'':\' F:         l.       • •••._
+                                                                                                                                       'U;l;. ViCrO {lA';' VeRA
+                                                                                                                             ¡"¡, iJ ~i~
+                                                                                                                                                           LE ,ADA
+                       ..          .:.?~                          ',' .   Q :.       ,.,."'        p        .    I
+                                                                                                                                    :"   ;:t-'   lólr-'l
+                                                                                                                                               "i"
+                                                                                                                                  , !)l~'~,!('¡N           '~', ; ¡AL DE
+               oft/JuJte')ff,o ('le .1'??'o~('CC({"!-?t.                  _'   .•    ,   •                       ,
+                                                                                                                             t(1 U-¡:J.!\ lil.:..:.A       e   .?ETENC1A
+                    Oc;;,:r..y('/a.n'a, I"k.       ~,}HM'{:'((¡
+
+
+Yj~'}1II;1I01l o,..'r";cúmIl.l ,Ir!     ,ry¡~nsade la. Yii~'JJlII(:lem:yá
+
+            PRUDENCIA le responde a PELCO que los requisitos necesarios para
+            contratar una póliza de seguro de caución ambiental se encuentran
+            publi9ados en la página web de PRUDENCIA www.prudenciaseg.com.ar-.
+
+    70. Agregó' que PELCO no alegó haber presentado solicitud de seguro a
+            PRUDENCIA, limitándose ésta al intercambio epistolar reseñado ut supra,
+            razón por la cual, entiende que no se le puede imputar a esta aseguradora
+            conducta alguna que encuadre en lo dispuesto en el Art, 2 Inc. f de la Ley N.o
+            25.156, con fundamento en una negativa infundada de otorgamiento de
+            dicha cobertura.
+
+    71. Informó que la contratación de un seguro de caución implica que quien lo
+            solicita, debe justificar a la aseguradora la solvencia suficiente y presentar
+            contra garantías para la aceptación de la propuesta, como también, se debe
+            verificar la situación ambiental inicial.
+
+    72. ConCluyó que no                               se encuentra acreditado en los presentes obrados, una
+            actuación en conjunto para negar a PELCO el seguro de caución ambiental
+            previsto por la Ley N.o 25.675.
+
+    73 Señaló que PRUDENCIA no se negó a otorgar el seguro mencionado, ya
+            que no le fue solicitado, ni se le ha entregado documentación alguna para su
+            análisis tendiente a la contratación del mismo.
+
+    74. Manifestó que PELCO no identifica conductas especificas en que hubiera
+            incurrido la firma PRUDENCIA, que pudieran perseguir los objetivos que
+            conforman la denuncia.
+
+    75. Citó doctrina y legislación a los fines de justificar el cumplimiento de los
+            recaudos previos que se deben 'cumplir para poder contratar el seguro de
+            caución ambiental.
+
+    76. Mencionó que con fecha 26 de agosto de 2008, la SSN aprobó a la firma
+            PRUDENCIA, el Seguro de Caución por Daño Ambiental de Incidencia
+            Colectiva, teniendo en cue t todas ¡ás sugerencias de la SECRETARIA DE
+
+      "'1                                                   ./:                      ~                               V"                                        13
+
+
+                                                                                                   IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                   página 13 de 42
+                                    "2016 - Año del Bicentenan'o de /a Declaración    de la Independencia   Nacional"
+
+
+
+
+                                                                                                     ¡!1iA DiAl VE~
+                                                                                       Ora M,AJ\iA liC
+                                                                                          S€CR fAI"¡ ~LETRADA
+                                                                                         COII/S' " ,'C/ONAL DE
+                                                                                      DEFENSA DE ., COMPETENCIA
+
+
+
+
+    MEDIO AMBIENTE.
+
+77. Explicó que hasta el momento de formuladas las explicaciones, hay una sola
+    póliza. de seguro de caución ambiental en el mercado y que todas las
+    aseguradoras deben ajustarse a lo que resulta de los términos de aprobación
+    de la misma por parte de la SSN y de la SAyOS.
+
+78. Agregó que la circunstancia descripta en el párrafo que antecede, no implica
+    que todas las aseguradoras tengan la misma política comercial, ya que cada
+    una se maneja conforme a los propios criterios y limites, y participa en forma
+    individual o conjunta según se origine cada propuesta de seguro.
+
+79. Señaló que a PRUDENCIA, no le resulta posible emitir un seguro de caución
+    por daño ambiental, sin haberse cumplido con los recaudos de suscripción
+    (solicitud de seguro, avales, manifestación de bienes, y la .determinación de
+    la situación ambiental inicial), para luego cotizar el seguro si resulta factible
+    de emisión del mismo.
+
+80. Destacó que para el caso de que PELCO cumpla con las condiciones
+    requeridas en el mercado a cualquier tomador de seguro de caución
+    ambiental, no existiría obstáculo para que se le emita el seguro que
+    pretende.
+
+81 Refutó lo dicho en la denuncia por PELCO, vinculado a que "".habrían más
+    de 180 compañías de seguro en condiciones de emitir una póliza de
+    caución"." y "que solo hay 5 que han obtenido la autorización y venia de la
+    SAyOS       para   emitir   pólizas    ambientales,           creando            as!    un     mercado
+    concentrado", diciendo que las entidades autorizadas son aquellas que han
+    acreditado ante la SAyOS, que tíene capacidad operativa para poder cumplir
+    con el régimen indemnizatorio previsto en el seguro de caución que consiste
+
+       .
+    en ,la reparación       del daño ambiental súbito e imprevisto,
+                                                                .
+                                                                                                    ante el
+    incumplimiento del sujeto legalmente obligado a hacer dicha reparación.
+
+82. Indicó que el procedimiento a a la e~ión                de la póliza está regulado por la
+
+
+                                                                                                              14
+
+
+                                                           IF-2016-00359505-APN-DDYME#MP
+
+
+                                                           página 14 de 42
+                                                                   ~2016 • Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+
+                               ~ ~"~l "E"
+                                      ¡ U v-"':JO l. -\ r' tL'
+                               :~r:!-:..                                                                          Dra, triAR;A V;C          ::lit.¿ \~M
+                                                                                          '~ I
+                                                                            I
+                                                                                                                                     I ~ :~ \
+
+
+                                                                                                                       SECRETAn           ErRADA
+                  /I    . r    . "'Ij()               1        '.01=:    r' -: "                                      COMiStON   N ~ rON/,L DE
+               Q/ltf.JlM"r:nfl    fU!      :.7"Jloaucr!,i}i!..'::_:'_ ~                                           DeFENSA DE           .OMPETl"ICJA
+                   C"fé(.'J'('la,n'a,t,     y:;,;,UW;I'(."('
+'if;~!.,m:J('riH nA';;r."(mal f'"¡{.¡ '~:j)f'"¡k77.1a
+                                                   rk la ~,IIt/tde-uúá
+
+
+           Resolución Conjunta N.' 98/2007 Y N.' 1973/2007, en la cual se estableció
+           como requisito previo a la aprobación de la póliza por parte SSN, que la
+           SAyOS verificará el cumplimiento de los requisitos ambientales establecidos
+           en la normativa antes mencionadá y en las restantes normas ambientales.
+
+    83. Informó que sólo 63 compañías actúan en el otorgamiento de la póliza en
+           ramo de caución y no 180 como se señala en el escrito de denuncia.
+
+    84 Continuó diciendo que las primeras 5 empresas, al 30/06/2011 concentran
+           solo el 55 % de las primas suscriptas en ese ramo, y son 36 compañías las
+           que tienen el 99% de los negocios.
+
+    85 En tal sentido, señaló que en las cauciones en general, habría concentración
+           de operaciones en pocas aseguradoras, que en algunos casos sólo actúan
+           en un solo ramo, y que esto está vinculado con la especialización que
+           demanda el proceso de suscripción de cobertura de caución.
+
+   86. Manifestó que, la falta de interés de
+                                          , las aseguradoras que actúan en el ramo
+           cauciÓn para trabajar la cobertura de seguro de caución ambiental, se debe a
+                  .'
+           la exclusión de los contratos de reaseguro de riesgo ambiental, ya que se
+           tiene que limitar el monto de suscripción de una cobertura a cifras
+           autorizadas como retención propia de la compañía.
+
+   87. Destacó la firma PRUDENCIA que EL DENUNCIANTE, omitió mencionar
+          como compañía autorizada a PROVINCIA SEGUROS, a la cual PELCO
+          también pudo dirigirse para obtener el seguro de caución ambiental.
+
+   88. Advirtió que existen más aseguradoras que han adherido a la cobertura, pero
+          que al momento de formular explicaciones, no decidieron comercialmente su
+          implementación, como es el caso de la firma EL SURCO.
+
+   89. Agregó que es probable que otras aseguradoras tengan en trámite su
+
+                  .
+          aprobación y en el futuro se integren a la plaza.
+                   '   ,
+
+   90. Manifestó que es falsa la afirm                                     'ón d~L         DENUNCIANTE, que todos los
+
+
+                                                                                                                                                15
+
+
+                                                                                         IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                         página 15 de 42
+                                           "2016 - Año del Bicentenario   de fa Declaración   de la Independencia   Nacional"
+
+
+
+
+                                                                                                                                        I
+
+
+      seguros ambientales se otorgan en coaseguro con TESTIMONIO, ya que se
+      observa la póliza acompañada en la denuncia, que la misma ha sido emitida
+      con una cobertura total por parte de dicha aseguradora.
+
+91. Concluyó manifestando que la existencia de coaseguro, tiene que ver con
+      razones comerciales y 6perativas, y no con la conducta de concentración
+      como alega PElCO.
+
+
+       c) Explicaciones TESTIMONIO:
+
+92. En fecha 28 de diciembre de 2011, la firma TESTIMONIO, mediante su
+      apoderada, la Dra. Roxana Alejandra FERNÁNDEZ NÚÑEZ, contestó el
+      traslado previsto en el Art. 29 de la ley N.o 25.156 en legal tiempo y forma.
+
+93. En primer lugar opuso excepción de incompetencia, la que fue rechazada por
+      Resolución CNDC N° 74/12 dictada en el "INCIDENTE DE EXCEPCiÓN DE
+      INCOMPETENCIA           DEDUCIDO                  POR         LAS         FIRMAS             TESTIMONIO
+      COMPAÑiA DE SEGUROS SA, SOCZAHIR S.A., MARCOSMARTINI S.A.,
+      Y RECOVERING S.A., y.los Sres. GUSTAVO DARlO ROlDÁN, GUSTAVO
+      GABRIEL MAURO, FERNANDO JAVIER MAURO Y MARCOS OSCAR
+      MARTINI",    en   autos         principales:         "PElCO           S.A.      SI      SOLICITUD              DE
+      INTERVENCiÓN           DE       lA      CNDC           (C.1407)"           -Expediente             N.o        501:
+      0154791/2012-
+
+94.   Manifestó que esta Comisión Nacional resulta incompetente en razón de la
+      materia para intervenir en las presentes actuaciones e investigar conductas
+      en el mercado asegurador, en virtud de que dicha actividad resulta regulada.
+
+95. Indicó que PElCO imputó a TESTIMONIO la conducta de no otorgar la
+      póliza de seguro ambiental del Art. 22 de la ley N.o 25.675 con fundamento
+      en una "supuesta" connivencia con operadores del mercado de operación de
+      residuos' peligrosos                                                                                                      .
+                                                                                                                                    ~
+
+
+96. Sostuvo que los requisitos"rrla ope~ en el mercado asegurador de caución
+
+
+ ~                                ~                                                      ~.                           16
+
+
+                                                                      IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                      página 16 de 42
+                                    "2016 - Ano del Bicentenario   de la Declaración   de la Independencfa   Nacional"
+
+
+
+
+                                                                                                     RI,\ j)í.~VEAA
+                                                                                                     bFTRADA
+                                                                                            ." I".f  ,,~t.I{iNALDE
+                                                      ~ ,".. ,-\~
+                                                             ,I                    f   ,¡~.,)t~"'¡~ :A COMP£TENCtA
+
+
+
+
+    ambiental, para la emisión de pólizas y para el cobro de primas, son
+    establecidos por la SSN y por la SAyDS como autoridad de aplicación de la
+    Ley N.' 25.675, que exige la caución ambiental antedicha.
+
+97. Manifestó que, lo que EL DENUNCIANTE califica de "trámite meramente
+    formal", se trata de una exigencia normativa legal de base para que las
+    aseguradoras que deseen operar caución ambiental puedan hacerlo en dicho
+    mercado.
+
+98. Agregó que se debe dar cumplimiento a los dos pilares del ,sistema, a saber:
+    1) someterse a la evaluación de la SSN que se expide sobre la solvencia del
+    asegurador, su capacidad de afrontar riesgos y el acceso al mercado en el
+    ramo respectivo; y 2) la evaluación de la SAyDS que se pronuncia sobre la
+    capacidad y factibilidad operativa del asegurador para realizar acciones de
+    recomposición del ambiente dañado, lo que debe ser acreditado por aquel
+    mediante contrato con operadores debidamente habilitados.
+
+99. En relación a lo precedentemente expuesto, dijo que ello determina una
+    particular especialidad y un mercado con una fuerte regulación estatal.
+
+100.Continúo explicando que el acceso y salida al mercado de emisión y
+    operación del seguro ambiental obligatorio está regulado por la SSN y por la
+    SAyDS
+
+101.A su vez, informó que la emisión de pólizas por parte de un determinado
+    asegurador, no es autorizada por la SSN hasta tanto aquel obtenga la
+    "conformidad ambiental" de la SAyDS, una vez verificado P9r ésta última que
+    el asegurador cuenta con la capacidad técnica y operativa para remediar.
+
+102.Añadió que el valor de las pólizas y de las primas se encuentra regulado por
+    las autoridades de aplicación
+
+103.En tal sentido opinó "Lo expuesto excluye en dicho mercado, que los
+   operadores del mismo puedan acceder y desenvolverse con libertad y
+    p~escindiendo de toda inte I nción estatal."
+  t0                      ¿'                  ~
+                                                                               (j'                            17
+
+
+                                                           IF-2016-00359505-APN-DDYME#MP
+
+
+                                                           página 17 de 42
+                                    ''2016. Ario del Bicentenario de la Declaración de la Independencia   Nacional"
+
+
+
+
+104.Afirmó que el mercado se encuentra fuertemente regulado y fiscalizado por
+    las autoridades de aplicación en materia ambiental y de seguros.
+
+105.Manifestó que" ... Pelco S.A. se agravia de que no es otorgado el seguro
+    ambiental obligatorio por mi mandante, lo que según afirma lo arrastrará a
+    una situación de incumplimiento del régimen legal vigente y a la imposibilidad
+         -   i                               f
+
+
+    de continuar su operatoria en el mercado de operación de residuos ... ".
+         ,
+106.Aclaró que TESTIMONIO no se negó a otorgarle el seguro, añadiendo que, .
+    de conformidad con la póliza N.o 130.408, de fecha 13 de septiembre de
+    2010, la firma denunciada aseguró a PELCO hasta el dla 10 de septiembre
+    de 2011, por su planta de la Provincia de Santa Fe.
+
+107 Remarcó que PELCO nunca solicitó a TESTIMONIO la renovación de la
+    póliza aludida.
+
+108.lnformó que con fecha 12 de septiembre de 2011, se desató un voraz
+    incendio en la planta de PELCO ubicada en la Provincia de Santa Fe, y cuya
+    renovación EL DENUNCIANTE no había solicitado.
+
+109.Expresó que PELCO se quejó de que no le otorgaron una póliza que no
+                         .•.   _   ..
+    solicitó. En tal sentido, comunicó que cuando EL DENUNCIANTE solicitó la
+    cobertura y cumplió los pasos formales necesarios, TESTIMONIO la aseguró
+    sin ningún inconveniente.
+
+110 Señaló que PELeO sufrió el 12/09/2011 un voraz incendio en su planta de la
+    provincia    de   Santa    Fe, que           configuró      un siniestro. de               gravlsimas
+    consecuencias. Al respectó señaló que" ...tanto la falta de tramitación de la
+    renovación del seguro ambiental obligatorio como la propia ocurrencia de
+    semejante siniestro en su planta en Santa Fe, parecerían indicar una gestión
+    negligente y poco atenta, de la cual Pelco S.A. no puede responsabilizar a
+    nadie más que a si misma... ".
+
+111.Agregó. que PELCO se queja de que no le otorgaron una póliza que nunca
+    solicitó. Indicó que EL DE @CIAN{                   oportunamente obtuvo la cobertura
+
+ 11/')                                                                       V' .                             18
+
+
+
+                                                              IF-2016-00359505-APN-DDYME#MP
+
+
+                                                              página 18 de 42
+                                                           "2016. Arlo del 8icentenan'o de la Declaración de la Independencia Nacional"
+
+
+
+
+                                                                                                         1'.'<1 v,:.r.¡¡r 'Ijf   .'   ,t~rADlt.l VERA
+                                                      - c: ~''1Y' F't.L
+                                                      ~.v vl",r It'I    .¡;;                                     '!-f " '. t 1..1", ••f.1RADA
+                                                                                                             , :",'.-:, t~\::'lm~AL DE
+                  olfúu;'léno ,¡" ?Jí~~O¿'(;"(.(;}I '" r' , r::;.<' , IJ A L                             (é, HSf. L!E .A ,:OMPET'E'NCIA
+                                                    1 _, e ,_ v' \ '" "
+                          (:~c-)'ela.n'a.tk   ~?lUWClO        -   -   "~ .          -     ._.
+
+
+                     ;f;;;£lO,UO! df!- /~YJ~-u.Ja
+i..f~W/Ú('.rítH n .....                         de la..?;?M}llele'Ju.ú~,
+
+              pero omitió solicitar su renovación, y nunca solicitó formalmente                                                               a
+              TESTIMONIO la emisión de una nueva póliza, toda vez que no ofreció ni
+              acompañó prueba que demuestre que PELCO entregó ala denunciada los
+              formularios de solicitud y la documentación de evaluación que exige la.
+              normativa vigente para que la misma pueda evaluar la situación ambiental
+              iniciaL
+
+     112,Asimismo manifestó que PELCO no acompaña ni ofrece prueba de haber
+              aportado los elementos para que se establezca el monto mínimo asegurable
+              de entidad suficiente (MMAES).
+
+     113.Señaló que PELCO no aportó prueba suficiente de que el broker AON haya
+              contactado a LAS DENUNCIADAS,
+
+      114.Observó que TESTIMONIO otorgó pólizas de caución a 75 empresas dentro
+              del mercado de operación y tratamiento de residuos, lo cual ~a decir de la
+              denunciada- demuestra que cualquier sujeto que se presente a solicitar la
+              emisión de póliza y cumplimente los presupuestos normativos que la SSN y
+              la SAyOS establecen, pueden obtener la caución del Art, 22 de la Ley N.e
+              25,675.
+
+      115.En' réferencia a la petición efectuada por PELCO sobre el dictado de una
+              me'dida cautelar en los términos del Art. 35 de la Ley de Defensa de la
+              Competencia, formuló expresa oposición al punto, destacando la inviabilidad
+              jurídica del pedido, toda vez que, en opinión de la denunciada, esta Comisión
+               NACIÓNal estaria sustituyendo a la SSN, que es la autoridad que regula los
+               requisitos que deben cumplimentarse para el otorgamiento de las pólizas
+               citadas ut supra,
+
+                  d) Explicaciones RECOVERING:
+
+      116.En fecha 28 de diciembre de 2011, la firma RECOVERING mediante su
+               apoderado, el Dr, Gusta:                   S           RI, br~ó    sus explicaciones de conformidad
+
+
+       ~                                                                                            ~
+                                                                                                                                             19
+
+
+                                                                                 IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                 página 19 de 42
+                                           "2016 - Aflo del Bicentenario de la Declaración de la Independencia   Nacional"
+
+
+
+
+                                                 _             -.    ~    \     'i"C
+                                              i tS       •...Jr-l-\ r .•..L
+                                                                          <            •   \
+
+
+
+
+                                                                 ~~~r. ~j"L
+                                              l        -
+                                              j !""lo. _
+                                              '.. ~
+                                              ._- ---
+                                                           .
+                                                           \
+                                                             ••......
+                                                             ~..i'( .'. :" , \
+
+
+
+
+           con el traslado del Art. 29 de la Ley N.' 25.156 en legal tiempo y forma.
+
+        117.En primer lugar opuso excepción de incompetencia, la que fue rechazada por
+            Resolución CNDC N° 74/12 dictada en el "INCIDENTE DE EXCEPCiÓN DE
+            INCOMPETENCIA            DEDUCIDO                  POR            LAS      FIRMAS         TESTIMONIO
+           COMPAÑIA DE SEGUROS SA, SOCZAHIR SA, MARCOS MARTINI SA,
+           y RECOVERING SA, y los Sres. GUSTAVO DARlO ROLDAN, GUSTAVO
+            GABRIEL MAURO, FERNANDO JAVIER MAURO y MARCOS OSCAR
+            MARTINI",      en   autos   principales                 "PELCO          SA         S/   SOLICITUD     DE
+            INTERVENCiÓN           DE   LA       CNDC                (C.1407)"         -Expediente       N.'     S01:
+            0154791/2012-
+
+        118.Sostuvo que la denuncia que originó los presentes obrados se sustenta en la
+               supuesta imposibilidad de contratar el seguro ambiental regulado en la Ley
+               N.' 25.675. Asimismo, indicó que no existe ningún planteo referido al
+               mercado de tratamiento y disposición final de residuos peligrosos.
+
+        119.lnformó que RECOVERING es una empresa que se dedica desde hace 14
+               años al tratamiento y disposición final de residuos especiales peligrosos e
+               industriales no especiales, en su planta industrial ubicada en la localidad de
+               Campana, Provincia de Buenos Aires.
+
+        120.En referencia a lo manifestado por EL DENUNCIANTE acerca de que la
+               denunciada habria dejado de recibir las cenizas resultantesde las tareas de
+               incineración de PELCO sin dar motivo, afirmó que RECOVERINGno tiene
+               vinculación contractual con dicha empresa en lo atinente a la disposición final
+               de las cenizas resultantes del proceso industrial que lleva adelante la misma.
+
+        121. Reiteró que el objeto de la denuncia efectuada por PELCO excede a la
+               actividad de tratamiento y disposición final de residuos peligrosos que
+               desarrolla la firma RECOVERING.
+
+        122 A su vez, sostuvo que la negativa a otorgar el seguro ambiental, eje de la
+LA             denuncia perpetrada, no tien          a decir de la denunciada- vinculación alguna
+V-\ )     ~~.                                                       ~~.
+           -                                                                                                        20
+
+
+
+                                                                              IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                              página 20 de 42
+                                                                        "2016 - Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+                                            l,(,~'
+
+
+                    :J4'f,"
+                   O . ;/ffu.JIiY}fU).
+                                          ti)
+                                            .' a1?.'i'?l'
+                                                      rOdaCCUYH;
+                                                                 \ -:
+                                                                          ¡ES
+                                                                          I   '
+                                                                                   COPI:0T~\
+                                                                                     ' '7 ' ~ , ¡ \' L
+                               09;;~J'd{/.}t((" (k- ?i'mn-e1CI"rJ'
+Yi'(lJI'/J/i;"    ,r'-,   ,/   ;;,/(IJUlI (/r ~/(~",J(I(Ir la Yf;'lN/l(jCJII'If'
+
+
+                 con la actividad de RECOVERING, quien no participa en el mercado
+                 asegurador y no expide pólizas de seguros ambientales.
+
+     123.Señaló que RECOVERING no considera a PELCO como competidor, pues
+                 su actividad principal consiste en la disposición final de los residuos
+                 peligrosos. Aclaró en tal sentido que EL DENUNCIANTE se desempeña en el
+                 mercado de termo destrucción de residuos especiales y tratamiento físico .
+                 quimico de residuos especiales y no especiales.
+
+     124.Concluyó su presentación ofreciendo prueba e introduciendo la reserva de
+                 caso federal.
+
+
+                  el Explicaciones MARCOS MARTINI:
+
+      125.En fecha 28 de diciembre de 2011, el Sr. Juan Eduardo BILANCIERI, en su
+                 carácter de Presidente de la firma MARCOS MARTINI, contestó el traslado
+                 del Art. 29 de la Ley N.o 25.156 en legal tiempo y forma,
+
+      126.En primer lugar opuso excepción de incompetencia, la que fue rechazada por
+                 Resolución CNDC N° 74/12 dictada en el "INCIDENTE DE EXCEPCiÓN DE
+                 INCOMPETENCIA                               DEDUCIDO               POR         LAS       FIRMAS           TESTIMONIO                  " ,   ,   ~
+                 COMPAÑIA DE SEGUROS SA, SOCZAHIR SA, MARCOS MARTINI SA,
+                 Y RECOVERING SA, Y los Sres. GUSTAVO DARlO ROLDAN, GUSTAVO
+                 GABRIEL MAURO, FERNANDO JAVIER MAURO Y MARCOS OSCAR
+                 MARTINI",                   en       autos          principales       "PELCO          SA       S/     SOLICITUD            DE
+                 INTERVENCiÓN                             DE         LA       CNDC       (C.1407)"         -Expediente           N.O S01
+                 0154791/2012-
+
+      127.lndicó que de la denuncia presentada por PELCO no se desprende
+                 imputación alguna concreta contra la firma MARCOS MARTINI, que
+                 encuadre 'en los términos de la Ley de Defensa de la Competencia, ni se
+                 menciona ninguna restricción en la competencia que haya llevado a cabo la
+                 denunciada en el merCfdO                                         e oP~~dores          de residuos peligrosos y
+
+          ~)                                                                                                      ~
+                                                                                                                                             21
+
+
+                                                                                                IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                página 21 de 42
+                                                                        "2016 - Año del Bicentenario     de la Declaración   de la Independencia   Nacionaf~
+
+
+                                       ¡ú:jt't
+
+                                       ~~T)
+                                         0'1
+                                                                   IE~ CO~ F:-~L1
+                                                                                  t'.           "            I
+                     - //.     .,       .
+                    Q/(/{'(/)Udf.(!''}I{O
+                                              I
+                                            ft(! •.        I     ""
+                                                      '}Ioa{(ccu)~/_'         _                     "l
+                         0~r:rd""(r,,, alr} 9f.~me.-l'cúJ.
+                                                                                                                                                               I
+      Yi~¡u(fJ!":uf'.'f.:;rfán(l/,£!        ,ry;(':#-~tJ(.{,fk,!a Yi'o-mju'/mlf.,(('
+
+                 especiales.
+
+          128.Expuso que la firma MARCOS MARTINI nació en el año 1994 en la localidad
+                 de Marcos Paz, Provincia de Buenos Aires, que se dedica al tratamiento de
+                 los residuos peligrosos y especiales, y otras sustancias peligrosas mediante
+                 el empleo' de distintas tecnologias                                        autorizadas             por las autoridades
+                 administrativas correspondientes.
+
+          129.Manifestó que la naturaleza de la actividad desarrollada por la denunciada,
+                 que implica la eliminación de dichos residuos peligrosos y especiales, y de
+                 sustancias peligrosas, exige un mercado regulado y controlado desde el
+                 punto de vista medioambiental.
+
+         130.Señaló que la máxima autoridad ambiental de la Provincia de Buenos Aires
+                es el OPDS, el cual exige una serie de habilitaciones medioambientales a los
+                operadores de residuos peligrosos para funcionar. A su vez, añadió que en el
+                caso de la firma MARCOS MARTINI, existen fiscalizaciones periódicas que
+                llevan adelante los inspectores medioambientales de la OPDS y del
+                Municipio de Marcos Paz, quienes controlan la vigencia de las habiliiaciones
+                y el cumplimiento de las normas ambientales.
+
+         131.lnformó que en la Provincia de Buenos Aires, existen numerosas empresas
+                que se dedican a la actividad de tratamiento de residuos peligrosos y
+                especiales.
+
+         132 Agregó que en la página Web del OPDS se puede observar que existen más
+                de 60 empresas inscriptas en el Registro de Operadores de Residuos
+                Especiales, regulado por la Ley Provincial N.o 11.720.
+
+         133.lndicó que en la jurisdicción bonaerense, se estima que la firma MARCOS
+                MARTINI posee una participación actual cercana al 15% del mercado de
+                incineración de residuos peligrosos y especiales.
+
+         134.Asimismo, advirtió que los residuos peligrosos son susceptibles de ser
+
+
+LAJ
+V-\    >\~
+                tratados por diferentes tefno, í9Jías,lo qU:Cbre -a decir de la ~enunciada-
+
+                                                                                                                             V'
+
+                                                                                                    IF-2016-00359505-APN-DDYME#MP
+                                                                                                                                                   22
+
+
+
+
+                                                                                                    página 22 de 42
+                                                                                                                                                            :7
+                                                                          ''2016 - Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+
+                                      ffi
+                                        ,)¡,~"",-,
+                   of£:"'J!en:O de 9'"od"CCÚi", ; C' - l..
+                                                                          IE S 'O",1 "\;-F~l¡:-L'
+                                                                                   Iv
+
+
+                                                                                        ~."
+                                                                                           .           L.
+
+
+                                                                                                 ~ I ¡ ::.   L
+                                                                                                                 l'      Dra. MARI~ . 'ie . ~IA DiAl VERA
+                                                                                                                              SfCR W "1.ErRADA
+                                                                                                                            COMI~ ~I'l JACrONAL DE
+                                                                                                                         DEFENSA DE JI COMPETENCIA
+                        {l';t<:)'(~/((.r/a. rk~ t((¡;I'lJlr.-n/{I-        ',--.                                                                                  '1
+'f¡:(lIJ":J/(f.}I ,,[   ;;('Ifma/ (£~-'r:/e/WJO (Ir, In- Y¡;'JJtjl(i1f"-lff'ft'
+
+
+              diversos mercados.
+
+     135.En relación a lo expuesto ut supra, manifestó que la firma MARCOS
+               MARTINI no posee una posición dominante en el mercado de destrucción
+               por incineración.
+
+      136.Señaló que el articulo 22 de la ley General del Ambiente N.' 25.675 exige la
+               contratación de un seguro de cobertura con entidad suficiente para
+               garantizar el financiamiento de la recomposición del daño que pudiere
+               producirse. A su vez, agregó que con posterioridad se dictaron una serie de
+               resoluciones Nacionales que tornaron operativo la exigibilidad de dicho
+               seguro ambiental.
+
+      137.Especificó que la Provincia de Buenos Aires dictó la Resolución OPDS N.'
+               165/2010 que estableció la contratación del seguro ambiental como requisito
+               para obtener las respectivas habilitaciones, permisos e inscripciones que
+               otorga dicho organismo.
+
+      138.Destacó que la firma MARCOS MARTINI, en su carácter de empresa
+               tratadora de residuos peligrosos y especiales, para continuar desarrollando
+               su actil\idad en la Provincia de Buenos Aires se vio obligada, a contratar una
+               póliza de seguro ambiental.
+
+      139.En virtud de lo previamente manifestado, indicó que la .firmaMARCOS
+               MARTINI en la actualidad posee una póliza vigente expedida por la empresa
+               TESTIMONIO.
+
+      140 Informó que el GRUPO PElCO se encuentra integrado por las empresas
+                PElCO                .RESIDUOS                           ESPECIALES              SA,         PElPATOGÉNICO                   SA,
+                BARROLlMP SA, TERMOSAN SA, y El DENUNCIANTE.
+
+      141.En atención a lo expuesto ut supra, opinó que el GRUPO PElCO ".. es un
+                grúpo económico que busca expandirse en el mercado de los residuos
+                peligrosos/especiales                                a    e alquier,j,costo            y         sin   cuidar     la    variable
+                medioambiental..                                                        .   \J
+                                                                                                                                                 23
+
+
+                                                                                                    IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                    página 23 de 42
+                                                              "2016 - Año del Bicentenario                 de fa Declaración   de la Independencia     Nacional"
+
+
+
+
+                                                                     ~:-::O-:-")-I' :"-;;:-L"
+                                                                ILvv           rp\r.t:.                                            [.Ir' V!". '- ". ,\q!AJiAZVEAA
+                                                                      -,
+                                                                ; l"\.. .
+                                                                          ,... ....•....•1.,11
+                                                                               ,,~ \ ~,      ..                     ,
+                                                                                                                                          ,:, ;..¡".-" J'(" l;-'tRADA
+
+                                                                '.          _   L.-~   '.•._   ,   ,   ¡        -   I                        ','o    "'-lAGh)NAl DE
+                                                                                                                                   fc;i.:J, ,"í t.   LA COMrETENC'A
+                     ('e¡~(;I,(!I{/'Yf'art!   Y;;;'.merr.io
+    Y10Jlf/U(:){ r ..1;;.rti~){(l1¿, !iY\//mJ(f, (le /a. Y¡;~)HIf(?I(wr.lá
+
+
+        142.En tal sentido, continúo manifestando que la empresa denunciante PELCO
+               sufrió dos incendios en sus plantas de tratamiento de las provincias de Santa
+               Fe y Buenos Aires,
+
+        143,A su vez, señaló que en los registros del OPDS, figura una clausura que
+               pesa sobre la planta industrial de la empresa PELCO, debido a una mala
+               gestión de los residuos especiales previo a iniciar el proceso de tratamiento,
+               pero que la denunciada aduce desconocer si dicha clausura tOdavia se
+                        .,
+               encuentra vigente,
+
+        144.Como colofón, finiquitó su presentación ofreciendo prueba e introduciendo. la
+               reserva de caso federal.
+
+        145.En fecha 15 de febrero de 2012, el Presidente de la firma MARCOS
+               MARTINI, aportó documental vinculada a la clausura de una de las plantas
+               de la firma denunciante PELCO, por el OPDS.
+
+
+                 f) Explicaciones GUSTAVO GABRIEL MAURO:
+
+        146,En fecha 28 de diciembre de 2011, el Sr. GUSTAVO GABRIEL MAURO,
+               contestó el traslado del Art, 29 de la Ley N,o 25,156 en legal tiempo y forma.
+
+        147.En di~ha presentación el Sr. GUSTAVO GABRIEL MAURO adhirió a todos
+               los fundamentos de hecho, derecho de defensa y exposición y excepciones
+               opuestas, asi como las pruebas ofrecidas y acompañadas en las presentes
+               actuaciones por las sociedades por éste integrada, a saber: MARCOS
+               MARTINI, RECOVERING, y TESTIMONIO.
+
+        148,Aclaró que"                       desconozco la existencia del denominado Grupo Mauro que
+               afirma el denunciante. Las empresas que integro no participan en ningún
+               grupo económico, ..,".
+
+H       149.Informó que es titular de un 20,50% del paquete accionario, de la empresa
+               TESTIMONIO, un 41% del paquete accionario de la empresa MARCOS
+
+
+
+    J      . MARTINI, yen un 25, 50% de I ,~rma RrCOVERING.
+
+           ~                                                          "'"                 ~
+                                                                                                                                                           24
+
+
+
+                                                                                                       IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                       página 24 de 42
+                                                                               "2016 - Año del Bicenfenario   de la Declaración   de la Independencia              Nacional"
+
+
+
+
+                                                                                                                                     Di:"¡. r.:,' P,,'   '.:' ;';1 \ J:.o.2 ~'E?.,A,
+                                                                                                                                            C:;f.')-.'~ 'f.,",'    I ~,~ ..•
+                                                                                                                                                                          ,:•..,~
+                                                                                                                                           COMI~- "               " ,,),.,,~.•   ¡:.
+
+
+                              ''/{:r:n:/(I.I'/(I.   rk ?ii:J.umn:("                                                                  DEr:Ew:A .::- I         i    CO.• ~;:C'A
+                                                                                                                                                                       l~t
+
+
+
+Yi   ('IIU:j(~:1f   ,.,   /   (~(ú¡,ml (/t, .r:/'e//:¡'J(I, rlr:lo. y¡.'{!))I/'f'/('If('¡((
+
+
+                    g) Explicaciones FERNANDO JAVIER MAURO:
+
+       150.En fecha 28 de diciembre de 2011, el Sr. FERNANDO JAVIER MAURO,
+                contestó el traslado del Art. 29 de la Ley N.o 25.156 en legal tiempo y forma.
+
+       151.En dicha presentación el Sr. FERNANDO JAVIER MAURO adhirió a todos
+                los fundamentos de hecho, derecho de defensa y exposición y excepciones
+                opuestas, así como las pruebas ofrecidas y acompañadas en las presentes
+                actuaciones por las.sociedades                                                por éste integrada, a saber: MARCOS
+                MARTINI, RECOVERING, y TESTIMONIO.
+
+       152.Manifestó desconocer la existencia del denominado GRUPO MAURO, dado
+                que las empresas integradas por el denunciado, no participarlan de ningún
+                grupo económico.
+
+       153.Asimismo, indicó que es titular de un 20,50% del paquete accionaría de la
+                compañía aseguradora TESTIMONIO, un 41% del paquete accionario de la
+                empresa MARCOS MARTINI, yen un 25,50% de la firma RECOVERING.
+
+                    h) Explicaciones GUSTAVO DARío ROLDÁN:
+
+       154.En fecha 28 de diciembre de 2011, el Sr. GUSTAVO DARlo ROLDAN,
+                contestó el traslado del Art. 29 de la Ley N.o 25.156 en legal tiempo y forma.
+
+       155.En dicha presentación el Sr. GUSTAVO DARlo ROLDAN ad,hirióa todos los
+                fundamentos de hecho, derecho de defensa y exposición y excepciones
+                opuestas, asi como las pruebas ofrecidas y acompañadas en las presentes
+                actuaciones por la firma TESTIMONIO, por éste integrada.
+
+                    i) Explicaciones MARCOS OSCAR MARTINI:
+
+       156.En fecha 28 de diciembre de 2011, el Sr. MARCOS OSCAR MARTINI,
+                contestó el traslado del Art. 29 de la Ley N.o 25.156 en legal tiempo y forma.                                                                                         -i!,-.
+
+
+
+
+       157.En dicha oportunidad, el Sr. MARCOS OSCAR MARTINI adhirió a todos los
+                fundamentos de hecho, der . ha, di;defensa                                                    y exposiciÓn y excepciones
+
+       \0                                                               ?
+                                                                                                                                  Vl'                                  25
+
+
+                                                                                                         IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                         página 25 de 42
+                                                                           ~2016 . Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+                                           i),¡                                                           .
+                          ,
+                           .
+                         //.  '. .    .
+                                          {",,-,,',""'.
+                                          I
+                                             ~,J
+                                             '~/,'?"J7>
+                                                     ',"
+                                                                        -S v"'O?\ lo,",i\ F'EL
+                                                                      I t.
+                                                                               " '. .',  r.
+                                                                                            .
+                                                                      lní.- 1 .0:J',....ql.\L
+                                                                                               I          I                           ,.,   ,1: .,'   • :.J:fRAOA
+                                                                                                                                            . .' - <\¡>,~¡ON.C\LDE
+                     O'l''lMU~JI(!F(.<J- ae :-:,r'YO{ua;~'f-{Nt
+                                                                       .- --  -    '.                     .
+                                                                                                                              C.,.,               ." COOllPETI:NCIA
+                         C'vr:CN'/a-J'(fl ("Ir., C¡:¡:'Jllf?)tCI('
+
+Yi-1-'I/I/:jl(;II"      I(;Iúlllfllr/r)      Vlfll,J(f.   IIr,   1(1 Yr-;llIjte/l'lff"'lfr
+
+
+              opuestas, así como las pruebas ofrecidas y acompañadas en las presentes
+              actuaciones por las firmas TESTIMONIO y MARCOS MARTlNl, por éste
+              integradas.
+
+     158.Especificó que es titular de un 9% del paquete accionario de la empresa
+              TESTIMONIO, y a su vez, cuenta con el 18% de las acciones de la firma
+              MARCOS MARTIN!.
+
+
+                 j) Explicaciones SOCZAHIR:
+
+     159.En fecha día 28 de diciembre de 2011, la Sra. Maria Cristina PERONI, én su
+              carácter de Presidente de la empresa SOCZAHIR, contestó el traslado del
+              Art. 29 de la Ley N.o 25.156 en legal tiempo y forma.
+
+     160 En dicha oportunidad, la firma SOCZAHIR adhirió a todos los fundamentos
+              de hecho, derecho de defensa y exposición y excepciones opuestas, asi
+              como las pruebas ofrecidas y acompañadas en las prese~tes actuaciones
+              por la firma TESTIMONIO, por ésta integrada.
+
+
+                     k) Explicaciones TPC:
+
+     161.En fecha 29 de díciembre de 2011, el Dr. Fernando Gastón MARIONA, en
+              carácter de apoderado de TPC, brindó sus explicaciones en legal tiempo y
+              forma.
+
+      162.Solicitóque se rechacen respecto de TPC, la solicitud de que se le ordene
+              emitir póliza de seguro ambiental previsto en el Art. 22 de la' Ley N.o 25.675,
+              ya que manifiesta que resultaria de cumplimiento imposible.
+
+      163.Asimismo solicitó que no se le aplique sanción alguna. por considerar que
+              TPC no ha incurrido en la comisión de conducta que lesione los intereses o
+              patrimonio de PELCO.
+
+      164.Negó que TPC se encuentre vinculada o sea dependiente del GRUPO
+               MAURO, en lo que conciern                                          I mer~do del seguro ambiental.
+
+       ~                                                                 ~                                             V'
+                                                                                                                                                        26
+
+
+                                                                                                   IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                   página 26 de 42
+                                                              42016 - Año del Bicentenario   de la Declaración    de la Independencia   Nacional"
+
+
+
+
+                 C5J:,/:)'e/cM'IÓ, ~   Yif;,1i{'{)},(,I{',.
+
+Y¡<IIJI-I;¡,~~nG/f';;.r.úmai rk:-.!J(¡r(~-uja de lo. Y¡;;¡mielmu:úl
+
+
+    165.lndicó que previo al otorgamiento de la cobertura, el tomador, deberá
+          completar el correspondiente formulario de propuesta con la información
+           básica que requiera la aseguradora.
+
+    166.Sostuvo que PELCO jamás le solicito a TPC una propuesta de cobertura, y
+           que para el caso de hacerlo estaria en su derecho de aceptar o rechazar
+           dicha propuesta.
+
+    167.Expresó que en la actualidad existen 6 (seis) compañlas de seguros
+           habilitadas para ofrecer las denominadas pólizas de seguro de caución de
+           daño ambiental de incidencia colectiva, entre las que se encuentran las
+           compañias             TESTIMONiO,                     NACiÓN,           PRUDENCIA,                    ESCUDO, TPC                 y
+           PROVINCIA SEGUROS.
+
+     168.Manifestó que con fecha 07 de enero de 2009, la firma TPC fue autorizada
+           por la SSN, para operar el seguro de caución por daño ambiental de
+           incidencia colectiva, mediante Proveido N"                                          108779, en Expediente N.'
+           44301, con adecuación a las exigencias de la SAyOS.
+
+     169.Resaltó que desde la fecha en que fue emitida la autorización como
+            operadora del seguro en cuestión hasta la presentación de las explicaciones,
+           jamás ha emitido póliza para dar cobertura a dicho riesgo.
+
+     170.Agregó además, que TPC no se encuentra en condiciones de hacerlo, ya                                                                       <. ,
+
+
+
+            que no posee tarifas, reaseguro y adaptación de su sistema' para ello.
+
+     171.Continuó diciendo que, TPC no esta en condiciones de asumirel.riesgo, más
+            allá de -que posea la autorización para seguir adelante con el plan de hacerlo
+            más adelante.
+
+      172.Argumentó que PElCO, en dos renglones que lucen a fs. 156 "... de su
+            profuso libelo de denuncia ... " reconoció que TPC Compañia de Seguros S.A
+             manifestó no estar emitiendo pólizas de Seguro Ambiental.
+
+     ~~M,"""" "', pepe,"~dÓ" ~"tq",d' "' '"P",                                                                    :~co          "mitió ""
+
+
+                                                              1                                                                              27
+
+
+                                                                                       IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                       página 27 de 42
+                                                                       "2016 - Año del Bicentenan'o de fa Declaración de la Independencia                           clona/"
+
+
+                                                                                -----
+                                                                                 r-s
+                                                                                                                  ~,      -_.-
+                                                                                 c: ~O[-Ar.
+                                                                                       ' " -'ELI'
+                                                                               I
+                                                                               ,n~,
+                                                                              _.':~'      °L
+                                                                                               V
+
+                                                                                         ':i'''.I Ir
+                                                                                                    '-
+                                                                                                          J
+                                                                                                              ,           •      --01
+                                                                                                                                             (lIa MARtA VIC ,-(.R A DiAL VERA
+                                                                                                                                                  !i€CRt: r,l~_,d. I HRAOA
+                                                                                                                                                GOMIS'Or" 1',j¡ iONAL DE
+                                                                                                                                             DEFENSA C~ LA OMPETENCIA
+                       r'i;;~F(?/a.n'a,1e Yf~'1IWF(,{(¡
+'1F()')II-f:¡'~;'1 0. 1(;"'(,")101    (Ir, (;.:('/:'")10)((. ~t!Ir~,Y;:JH(lf.'/f'J(;'/U
+
+             texto en el que manifestaba                                    haberse enterado                             por un Broker de Seguros,
+
+             AON, que TPC había rechazado su pedido de emisión de póliza de seguros.
+
+     174.Asimismo,                    relató el intercambio epistolar suscitado con la firma denunciante,
+
+              al cual nos remitimos en razón de brevedad.
+
+     175, Señaló que en la carta documento                                                     enviada por PELCO a TPC, de fecha
+              07/11/2011,                EL DENUNCIANTE                                mismo pregunta cuáles serían los elementos
+              que se precisan para realizar una cotización, reconociendo                                                                    que jamás habría
+
+              solicitado ni entregado los elementos requeridos.
+
+      176. Informó que con fecha 29 de septiembre de 2009, TPC suscribió con la firma
+              TESTIMONIO,                       un convenio                  para que, en carácter                                      de Agente        Institario,
+              conforme                la Ley N.o 17.418, Art. 54, la represente                                                         para la promoción           de
+
+              Seguro                 Ambiental,              quedando                    facultado                     para      recibir       propuestas           de
+              celebración                de contratos de seguros y pólizas o instrumentos                                                           emitidos por
+
+              dicha empresa aseguradora.
+
+      177.Comunicó                     que TPC es una compañia                                           aseguradora                cuyo negocio principal
+               consiste en la cobertura del riesgo de Responsabilidad                                                                   Civil Profesional, cuyo
+               mayor volumen                      de cartera es la Responsabilidad                                               Civil Profesional           Médica
+               individual e Institucional,
+
+      178,Añadió que al ser considerados                                               los Establecimientos                        Médicos como posibles
+               dañadores                ambientales,               con el fin de darles un servicio a' los asegurados,
+               TPC. ~erivó,                    por       la, suscripción                       de        convenio                de       Ag¡¡nte     Institorio       a
+               TESTIMONIO,                      para su correspondiente                                  tratamiento,              ya que no resultaba de
+               su resorte la toma de decisiones acerca de brindar o no la cobertura.
+
+       179, Esgrimió que TPC en ningún momento, recibió en forma directa o por medio
+               de algún                Productor             - Asesor                  de Seguros                      o Broker           de Seguros,alguna
+               propuesta o solicitud de cobertura de Seguro de caución por Daño Ambiental
+
+               de PELCO
+
+       180 Manifestó                   que el hech::t2.qUe                              los g:¡eradOres                          de riesgo, se encuentren
+
+                                                              1                                    '\':)                                    VI'                       28
+
+
+                                                                                                              IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                              página 28 de 42
+                                                                                                                                                                /
+                                                                        ~2016 - Año del Bicentenario de la Declaración    de la Independenci
+
+
+
+
+                                                                                                                          Or<, lI,4R1p '¡lCT'.,IRf,    ,)iAl. VERA
+                                                                                                                                ;'¡'.¡'~PA:.:.';H'    fRAOA        -
+                                                                                                                             ~\"'~"!:,l(n~
+                                                                                                                                       [,1/ mAL DE
+                                                                                                                          DEfENSA DE u: e MPETENCIA
+
+                       CP~r.-),r"ln,r/(1. (Ir:.   ?;i;).jJtercto.
+'Yi-'(')JI/:U~;II "   .'1 ;;('/(11/(1/ ,Ir! 9ejZwa (Ir~ /(1. Yf::11JI/1f'¡")I'If'
+
+
+              obligados a contratar un seguro, no implica que el asegurador Comercial se
+              encuentre obligado a brindar la cobertura del riesgo.
+
+     181.Agregó que el contrato es bilateral, consensual, oneroso, de duración y
+              aleatorio, lo cual se traduce en la posibilidad que tiene el asegurador de
+              aceptar o no el otorgamiento de la cobertura.
+
+      182.Concluyó que en el caso de Seguro ambiental, se trata de una caución o
+              Garantía que es otorgado por Compañías Comerciales, y que el asegurado
+              es el Estado, quien deberá responder frente al colectivo de los habitantes,
+              por la insuficiencia financiera del dañador, para la reparación de lo que
+               hubiera producido con su accionar.
+
+
+                  . 1)'Explicaciones ESCUDO:
+
+      183.En fecha 29 de diciembre de 2011, la Dra. Maria Ivana BECHARA, en su
+               carácter de apoderada de la compañía ESCUDO, brindó sus explicaciones
+               conforme lo prescripto por el Art. 29 de la Ley de' Defensa de la
+               Competencia.
+
+      184.Sostuvo que la firma ESCUDO no se encuentra vinculada ni forma parte de
+               ningún grupo y/o empresa denunciada.
+
+      185.Manifestó que fue inicialmente intimada por PELCO, mediante Carta
+               Documento, para que "suscribiera un riesgo", y ESCUDO respondió dicha
+               carta documento manifestando que no constaba en sus registros pedido
+               alguno de cotización del seguro ambiental por parte de PELCO.
+                                                                                                                                                                       -':
+
+      186.Afirmó que el contrato de seguros, pertenece al género de los contratos y
+               que como tal, debe ser regido por los mismos principios rectores que rigen a
+               éstos.
+
+      187.Resaltó que las compañías de seguros son empresas con fines de lucro y
+
+
+
+                                                               f
+               que su negocio consiste en asegurar riesgos, no en rechazarlos.
+
+       188.Agregó que aquellos
+                                                                             q"' "(             ,dm;teo ""
+                                                                                                                         los que, según los
+
+                                                                                                                                                           29
+
+                                                                    \
+
+                                                                                                 IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                 página 29 de 42
+                                                            "2016 - Año del 8icentenan'o de la Declaración de la lndepe
+
+
+
+
+                                                                                                           ". i:   l,i   ARI,' ,/¡ ")R¡~\ ;)IAZ vt:RA
+                                                                                                                         ~ '::( ,T' 't!i lETRADA
+                                                                                                                            ..;~. .) r~ACJONAl DE
+                                                                                                           [fé;;' i..:<'JSA   d~ J., COMPETENCIA
+
+
+                   OY::rrda,Y/(,. rk        e¡¡:;'UWYÚfl'
+'((r~III";j'(.:lI " 'I-;;('I(]''Im/ a?~tl-"/m,kl, (le /a Y¡;'H(td(wr.úf.
+
+
+
+
+           analistas de ESCUDO, pueden representar un alto riesgo para la compañía y
+           deja de ser un negocio suscribirlos.
+
+    189 Concluyó que PElCO, pretende atacar con la denuncia que originó las
+           presentes actuaciones, el derecho de autonomia de la voluntad con el que
+           cuenta ESCUDO.
+
+    IV. SUMARIO
+
+    190.En fecha 29 de noviembre de 2012, esta CNDC,                                                mediante Resolución
+           CNDC           N° 80/12, ordenó la apertura de sumario en las presentes
+           actuaciones.
+
+    191.En fecha 14 de diciembre de 2012, PRUDENCIA presentó escrito de suma
+           "DENUt':JCIANUEVO REGIMEN DE SEGUROS AMBIENTALES", en el cual
+           denunció como normativa del nuevo régimen de seguros ambientales, el
+           Decreto PEN N° 1638/2012 Y la Resolución de la SSN W 37160/2012.
+
+    192.En fecha 04 de marzo de 2013, esta CNDC pidió a la SSN que remita un
+           listado de todas aquellas empresas de seguros que se encuentran
+           habilitadas para el ofrecimiento de seguros ambientales, y detalle cuáles son
+           los requisitos que debe cumplir una empresa que quiera ofrecer este tipo de
+           seguros
+
+    193.En fecha 04 de marzo de 2013, esta CNDC envió un pedido de información a
+           las compañías TESTIMONIO, NACiÓN, PRUDENCIA, ESCUDO Y TPC,
+                                                                                                                                                        ':'.   ..
+           solicitando: 1) Expliquen en forma pormenorizada en qué consiste un seguro
+           ambient,al, detallando cuáles son sus características príncipales; 2) Informen
+           sí la ,empresa denuncianie en autos, realizó gestiones en lascompañias
+           tendientes a la obtención de dicho seguro, y en caso afirmativo, acompañen
+           documentación respaldatoria; y 3) Elaboren un listado de aquellas empresas
+           que tienen en vigencia un                          guro ambiental otorgado por las aseguradoras
+           requeridas                                                         I
+                                                                            ~                              0'
+         \,¡~
+                                                                                                                                           30
+
+
+                                                                                    IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                    página 30 de 42
+                                                                                                                                             i
+                                                             "2016 - Año del Bicentenario   de fa Declaración   de la Independencia    Nacionar
+
+
+                               l~).....
+                                 t~
+
+                               lir~~/
+                                                              .~_.--~~
+                                                             ¿S :J?i.:" F' E:L
+                                                            If)f'. ~~ r:¡r;AL\
+                                                                                                                   ~r9. i,)b.RIA le ',' ,I.L:DiAl VERA
+                                                                                                                         -~CkE.{~ ,LETRADA
+               of{,~lIJíeno        de '!?Produeeú,."-              ..-      .        --                                C()Mi~l( t<, ' "lCIONAL DE
+                                                                                                                   PF;FfiNS.' c. l \ CO/IIPEiCNCI;\
+
+                   rY;'{'J'e/((}'/a lit, '-f(I~JI(';r¡(l
+
+                                ¿, (.Y(/~)fJ(¡'(h~la, Y1(III//f('/('1I0rl
+Y¡-(jIJU:;'~;II," r {~~.'¡(i11((.1
+
+
+
+    194.En fecha 12 de marzo de 2013, la aseguradora PRUDENCIA cumple el
+           requerimiento efectuado en autos por providencia del 04 de marzo de 2013.
+
+    195.En fecha 08 de marzo de 2013, la SSN cumple el requerimiento efectuado en
+           autos por providencia del 04 de marzo de 2013.
+
+    196.En .fecha 18 de marzo de 2013, la aseguradora TESTIMONIO cumple el
+           requerimiento efectuado en autos por providencia del 04 de marzo de 2013.
+
+    197 En fecha 27 de marzo de 2013, la aseguradora NACiÓN cumple el
+           requerimiento efectuado en autos por providencia del 04 de marzo de 2013.
+
+    198.En fecha 12 de abril de 2013, la aseguradora ESCUDO .cumple el
+            requerimiento efectuado en autos por providencia del 04 de marzo de 2013.
+
+    199.En fecha 06 de junio de 2013, esta CNDC pidió a la empresa AON informe
+            sobré todas las gestiqnes realizadas para tramitar el seguro ambiental
+            solic'itado por la firma denunciante en autos, PELCO,y                                                     acompañe la
+                        I
+
+           documentación respaldatoria.
+
+    200.En fecha 12 de junio de 2013, la aseguradora TPC cumple el requerimiento
+           efectuado en autos por providencia del 04 de marzo de 2013.
+
+    201.En fecha 28 de junio de 2013, AON cumple el requerimiento efectuado en
+            autos por providencia del 06 de junio de 2013.
+
+    202.En fecha 16 de diciembre de 2014, esta CNDC agregó irlformación de la
+            página web de la SSN -www.ssn.gob.ar-                                           en cuanto a' las compañlas
+            comercializadoras de pólizas de caución por daño ambiental'
+
+    203.En fecha 01 de abril de 2015, esta CNDC pidió información a la aseguradora
+                        1.                                                                                                             .
+            PRQVINCIA SEGUROS SA y a la SSN.
+
+    204.Enfecha 24 de abril de 2015, la SSN cumple el requerimiento efectuado en
+            autos por providencia del 01 de abril de 2015.
+
+    205.En fecha 15 de septiembrej)e                                            201tse        incorporó a las presentes
+
+
+    ~~                                                      ~                                                     ~.
+
+                                                                                                                                           31
+
+
+                                                                                         IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                         página 31 de 42
+                               "2016 - Año de! Bicentenario   de la Declaración   de la Independen
+
+
+
+
+                                                                                               -ijt
+                                                                                  {l." 'l~o\i~!¡J     (If     ,[¡IJ.\ZVERA
+                                                                                            "t   .':,.:(    .£1R.6.DA
+                                                                                           "~     '1 ~..•' im~,'l.L DE
+                                                                                  L,   ; 'n/-. tI, LA (' ¡)MPETENCIA
+
+
+
+
+   actuaciones información disponible en la web.
+            :
+206.En fecha 17 de septiembre de 2015, se pidió información a las siguientes
+   entidades: SAyOS, SSN, PROVINCIA SEGUROS SA,                                        TESTIMONIO,
+    ESCUDO, PRUDENCIA Y PELCO
+
+207.En fecha 24 de septiembre de 2015, PRUDENCIA cumple con el
+    requerimiento efectuado en autos por providencia del 17 de septiembre de
+    2015.
+
+208.En fecha 25 de septiembre de 2015, la SSN cumple con él requerimiento
+    efectuado en autos por providencia del 17 de septiembre de.2015.
+
+209. En fecha 25 de septiembre de 2015, PROVINCIA SEGUROS S.A. cumple
+    con el requerimiento efectuado en autos' por providencias del 17 de
+    septiel!1bre de 2015.
+
+210.En .fecha 01 de octubre de 2015, PELCO cumple con el requerimiento
+    efectuado en autos por providencia del 17 de septiembre de 2015.
+
+211.En fecha 01 de octubre de 2015, TESTIMONIO cumple con el requerimiento
+    efectuado en autos por providencia del 17 de septiembre de 2015.
+
+212.En fecha 13 de noviembre de 2015, la SAyOS cumple con el requerimiento
+    efectuado en autos por providencia del 17 de septiembre de 2015.
+
+213.En fecha    10 de marzo de 2016, esta CNDC pidió información al
+    ORGANISMO       PROVINCIAL PARA EL DESARROLLO SUSTENTABLE
+    (OPOS) referente a posibles clausuras en la planta de tratamiento del partido
+    de Tigre de PElCO.
+
+214.En fecha 10 de marzo de 2016, esta CNDC pidió información a la SAyOS
+    referente a la operatividad del Decreto 1638/12 y la Resolución SSN N°
+    37.160/12
+
+215.En fecha 10 de marzo de 2016, esta CNDC pidió información al Juzgado
+    Criminal de Instrucción N:6 aferente          a)é posible existenCia de una causa
+
+
+ ~                          ~                    ~                                0'                              32
+
+
+                                                       IF-2016-00359505-APN-DDYME#MP
+
+
+                                                       página 32 de 42
+                                                                             "2016 - Afio del Bicentenario   de fa Declaración   de fa Independencia   Nacíonal"
+
+
+
+
+                         r~',.y<,lo,n'o            (k( Yf.~UI(~n:((1
+'(i,! (JI/;;';"    "   r (;('((-,       l/o/ ,/,.. ~/(/;'I/.j(l,,{,/0   y¡.'~,(JI/I('Ir:H(.(~(
+
+                  por contaminación de PElCO.
+
+     216.En fecha 10 de marzo de 2016, esta CNDC pidió información al Juzgado
+                  Correccional N° 6 referente a la posible' existencia de una causa por
+                  contaminación de PElCO.
+
+     217 En fecha 14 de marzo de 2016, esta CNDC pidió abundante información a la
+                  empresa ALBA
+
+     218.En fecha 14 de marzo de 2016, esta CNDC citó a la Sra. Claudia KALlNEC,
+                  en su carácter de gerente de PElCO, y al representante legal de la firma
+                  TESTIMONIO, a audiencias informativas.
+
+     219.En fecha 17 de marzo de 2016, el Juzgado Criminal de Instrucción N° 6
+                  cumple con el requerimiento efectuado en autos por providencia del 10 de
+                  marzo de 2016.
+                                    -   ;'
+
+     220.En fe~h~ 11 de abril de 2016, ALBA cumple con el requerimiento efectuado                                                                                  . " ,1
+                  en autos por providencia del 14 de marzo de 2016.
+
+     221.En fecha 13 de abril de 2016, esta CNDC pidió información al Juzgado
+                  Criminal y Correccional Federal N° 7 referente a la posible existencia de una
+                  causa por contaminación de PElCO.
+
+     222.En fecha 14 de abril de 2016, se celebró audiencia informativa con la Sra.
+                  Claudia KALlNEC, en su carácter de gerente de PElCO.
+
+     223.En fecha 11 de mayo de 2016, se celebró audiencia informativa con el
+                  representante legal de la firma TESTIMONIO.
+
+     224.En fecha 02 de mayo de 2016, el Juzgado Criminal y Correccional Federal N°
+                  7 cumple con el requ~rimiento efectuado en autos por providencia del 13 de
+                  abril de 2016.
+
+     225.En fecha 24 de mayo de 2016, SAyOS cumple con el requerimiento
+
+      ~'",I","'d,~ ,crt"p~                                         P''1-'" d"1O{m,~, d,20~
+                                                                                                                                                         33
+
+
+                                                                                                         IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                         página 33 de 42
+                                                                     "2016 - Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+
+                                                                                                                     Ora. MAi~I~'.
+                                                                                                                                ViCl ,~ ¡¡.; ~¡AZVERIl
+                                                                                                                          SEGRHt,~! ~ _r.. "RADA
+                                                                                                                       COM!S-IQJ-! 1; .¡ ,¡e ;~AL DE
+                                                                                                                     DEFENSADE              ~PETENCIA
+
+
+                  rl..j;'(";,('/ar/{f   r/tl   Y;-~'7i1('J'r¡(i
+
+Y;~"){I.J/(;iI" Ir;{"f("Uflr/t,         'r:/e/rn.J(I r/t, la. "&'.<)JIjr('/eJl(ú(
+
+
+    V. ENCUADRE JURíDICO - ECONÓMICO DE LA CONDUCTA
+
+    226.La con,ducta denunciada                                        en autos es             una negativa            presuntamente
+           concertáda e injustificada de suscripción de pólizas de caución ambiental de
+           incidencia colectiva, a un operador de residuos peligrosos.
+
+    227.Dado que, tal y como surge de autos, el mercado de los seguros antes
+           mencionados estaria de moderada a altamente concentrado, y que la
+           principal compañía de seguros denunciada -TESTIMONIO. está integrada
+           verticalmente con empresas activas en la operación de residuos peligrosos,
+           en competencia con EL DENUNCIANTE, la conducta podría tener por objeto
+           y/o efecto la exclusión de esta última empresa del mercado.
+
+    228.Según EL DENUNCIANTE, la conducta estaría violando los artículos 1 ° Y 2
+           inc. f) y 1) de la Ley N° 25.156.
+
+    2~9 El Artículo 2°, inc. 1).de la LDC, establece que para que una negativa de
+           venté!'configure una infracción a dicha norma, en primer lugar debe tenerse
+           por acreditado que la misma resulta injustificada.
+
+    230.Asimismo, deben configurarse las hipótesis del Artículo 1° de la Ley que,
+           para el caso que nos ocupa, implica acreditar que LAS DENUNCIADAS han
+           negado la venta con la intención de lesionar la capacidad competitiva de EL
+           DENUNCIANTE en el mercado afectado, o que éste ha sido o podría ser el
+           efecto de la misma.
+
+    231.La conducta de negativa a contratar puede presentarse con .una serie de
+           variantes y complejidades. No obstante, tanto la jurisprudencia local como el
+           derecho comparado coinciden en definir esta práctica como anticompetitiva
+           cuando! una o varias empresas dominantes, o con poder sustancial en el
+           mercado aguas arriba, se niega a vender un insumo a uno o más
+           competidores no integrados en el mercado aguas abajo.
+
+    232.Esta configuración pone de manifiesto el móvil del presunto infractor; esto es:
+           limitar la competencia pro~te                                            de ~        competidor. aguas abajo, en
+
+     ~~                                                             1 ~                                               ~                     34
+
+
+                                                                                             IF-2016-00359505-APN-DDYME#MP
+
+                                                                                                                                                         1;,.
+                                                                                             página 34 de 42                                             ~,     ,
+                  ¡"       ,
+
+
+
+                                                  ~2016 - Afio del Bicentenario de la Decfaración de la Independencia Nacional"
+
+
+
+
+                                                                                 ::L             O!.r '._I¡I,~,!,;' ./jI--:-rr .'{IA ,I\lVEAA
+
+                                                                                '\L                     ,¡'"  -<.!'" r","," U; : ,ADA
+                                                                                                                                1 ,:,'),L DE
+                                                                                                      ,~. ¡A,.'.lC;'JN .".; , .••
+                                                                                                  O¡:;H-I'J~I\ DE Lft.       ce i{ :~ETENC1A
+
+
+
+
+            beneficio de su propia operatoria en dicho mercado.
+                                                                                                                                                .   ,
+   233.En el caso de autos, PELCO acompañó cartas documentos enviadas a las
+            compañías TPC, ESCUDO, PRUDENCIA, TESTIMONIO Y NACiÓN (fs. 164
+                       o   \
+
+
+
+            a 186) en las que les hace constar que le fue rechazado un pedido concreto
+                  , ,
+            de cotización de una póliza de caución de riesgo ambiental, efectuada a
+            través del bróker AON, y las intima a que coticen el seguro en cuestión. De
+            este modo, la DENUNCIANTE acredito la existencia de una negativa de
+            venta.
+
+   234.Dados estos hechos, corresponde en primer lugar dirimir si la negativa de
+            venta fue injustificada, y solo en caso de verificarse este extremo,
+                               o
+
+
+
+
+            correspondería analizar la integración vertical y la posición de las empresas
+            denunciadas en el mercado de seguros ambientales.
+
+   235.Las empresas denunciadas han justificado la negativa a cotizar con los
+            siguientes argumentos.
+                       o   I
+
+   236.TESTIMÓNIO
+           ; ,
+                  y MARCOS MARTINl1 textualmente sostuvieron que: "".La
+            existencia de una causa penal por contaminación contra EL DENUNCIANTE,
+            el hecho de que el OPDS haya clausurado su planta del partido de Tigre y la
+            producción del voraz incendio que afectó a su otra planta ubicada en la
+            Provincia de Santa Fe permite concluir que la imposibilídad de Pelco SA de
+            acceder al seguro de caución ambiental se encontrarla en sus propias
+            limitaciones técnico funcionales y no en la negativa que expone en su
+            denuncia, dado que como actores del mercado ambiental suponemos que
+            ninguna compañia aseguradora otorgaría la póliza de caución ambiental ante
+            la presencia manifiesta de semejantes riesgos". En este contexto, cabe
+
+Jifl P'''~''P'''' P"
+            preguntarse cómo podría otorgársele el seguro ambiental a quien registra un
+
+                                    ",mm",dó, y q"' h'                   ro "'"'""'~" " ,,,lo",,,
+    I   En su presentación de fecha 15/02/2012.      ~
+
+        ~                                    ;%j                                                                                       35
+
+
+                                                                            IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                            página 35 de 42
+                                                                     "2016 - Año del Bicentenario de lB Declaración de la Independencia Nacional"
+
+
+
+                                                                                                          ... -L,
+                                                                                   ~   ..   :
+
+
+                                                                                                r , ,..,.', • ~ I   I                       """':~         /¡''';:''i:M
+
+                                                                                                          -_.-
+                                                                                                        ' ,IIM,-
+                                                                                                                         C:~
+                                                                                                                               t.,
+                                                                                                                                     :.-~t": ..\;-.' l'   fRADA
+                                                                                                                                             :'\11': •...",1)~AL DE
+                                                                                                                                      ;,;; _h__0..1'\ C{, :W¡PETENCIA
+                      r.Y~-Cn.I(N'/(( (Ir~ Yf.:'~j)(('I'r.(f:,
+
+'frlllm:u(-í/f   r   / ;.('((111((/   (Ir, '(~/(¡:lJ,J(I rk /" Yf;(},mld('/f("('
+
+
+
+             con competencia en la materia ... ,,2.
+
+     237.En consonancia con lo anterior, surge de la declaración de la Sra. Gerente
+             de PELCO, Claudia KALlNEC, que EL DENUNCIANTE ha tenido causas en
+             las que fue denunciada por contaminación ambiental, que el incendio en la
+             planta de Santa Fe sucedió y que han sufrido distintas clausuras en su planta
+             del Tigre. Lo hechos mencionados son relevantes para determinar cuan
+             asegurable era PELCO para las aseguradoras.
+
+     238.En razón de lo expuesto podemos afirmar que LAS DENUNCIADAS no han
+             tenido por objeto excluir a PELCO del mercado, por cuanto existen
+             justificaciones objetivas para su obrar, que redundan en la defensa de sus
+             intereses comerciales y en el reparo de los procedimientos que limitan el
+             accionar de las mismas.
+
+     239 Respecto de la justificación o no de la negativa de venta, esta CNDC
+             también entiende que PELCO no habrla cumplido con los requisitos y
+             procedimientos vigentes, de acuerdo con las regulaciones de laSSN y la
+             SAyDS, y los usos y costumbres del mercado, en su pedido de cotización a
+             la mayoría de las compañías,
+
+     240.En efecto, surge de autos que para que una solicitud de seguro de caución
+             ambiental de incidencia colectiva sea considerada, la normativa vigente
+             exige que las pólizas de dicho seguro sean emitidas por una entidad
+             aseguradora debidamente autorizada y se ajusten a lo dispuesto por la Ley
+             25.675, su reglamentación y demás normas complementarias, establecidas
+             por la SSN y la Secretaría de Ambiente y Desarrollo Sustentable.
+                                                                                                                                                                          I
+                                                                                                                                                                          !
+
+     241.En consecuencia,                              previo al otorgamiento de una cobertura de esta
+             naturaleza,                 entre otros                 requisitos, el tomador3                  deberá completar                            el
+             correspondiente FormulariO de propuesta~n                                                   la informació~ básica que
+
+
+     2 Vid   fs 506/507
+     3 Tomador        titular de la actiVidad nesgosa --'             a                                                 t/I
+
+
+   N-)                                                           (                                                                                        36
+
+
+                                                                                                    IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                    página 36 de 42
+                                         "2016 - Año del Bicentenario de la Declaración    de la Independencia   Nacional"
+
+
+
+
+     requiera la Aseguradora, a fin de que ésta pueda inspeccionar la actividad
+     desarrollada,      evaluar     el    riesgo       y    determinar          su        pasivo      ambiental,
+     estableciendo luego la suma asegurable.
+
+242.El Asegurador tiene la obligación de certificar la situación ambiental inicial de
+     la empresa para poder .emitir la póliza, y a tal fin existe un procedimiento
+     regular y necesario para el cumplimiento de este requisito.
+
+243.Según informan las denunciadas, EL DENUNCIANTE no ha cumplido los
+     requisitos y procedimientos usuales de la industria para solicitar el respectivo
+     seguro, y PELCO no ha probado el cumplimiento de los mismos.
+
+244.En este sentido, PRUDENCIA, en una de las cartas documentos, le señalo a
+     PELCO que los requisitos para cotizar un seguro de caución ambiental
+     surgían en la página web de la firma -www.prudenciaseg.com.ar-4.                                      De este
+     modo, la mencionada compañia dejo constancia de que PE:LCOno habría
+     cumplido los requisitos mínimos para obtener la cobertura,
+
+245.Asimismo, en su descargo indica                        "... La contratación de un seguro de
+     cauCión implica que quien lo solicita debe justificar la aseguradora, solvencia
+     suficiente; y presentar contragarantias para la aceptación de la propuesta. A
+     su vez, en caso de el seguro de caución ambiental, como se verá, se
+     requiere también verificar la situación ambiental iniciaL ..". Todo lo señalado
+     precedentemente          permite explicar que a PRUDENCIA no le resulta
+     razonablemente posible emitir un seguro de caución por daño ambíental sin
+     haberse cumplido los recaudos de suscripción (solicitud de seguro, avales,
+     manifestación de bienes, etc.) y la determinación de la situación ambiental
+
+
+'A Fs 375 vta /376 PRUDENCIA comenta que PELCO envió carta documento el 19Í10/11 donde alegaba
+que AON RISK SERVICES ARGENTINA le habria informado una supuesta negativa de PRUDENCIA a
+emitir la póliza ambiental. PRUDENCIA le contesta vía carta documento remitida el 26/10/11 que no tenia
+ninguna solicitud de pólíza de AON RISK SERVICES ARGENTINA por PELCO. El dla 7/11/11 PELCO le
+envía nueva carta documento de la que se advierte que AON RISK SERVICES ARGENTINA nunca solicitó a
+ PRUDENICA cotización alguna ni- solicitud de seguro ambiental y pregunta cuales .son los requisitos para
+ efectuar coflzaclón y el otorgamiento de la póliza PRUDENCIA le contesta vla carta documento que los
+ requIsitos se encuentran PUbhcadOS:¡: ela      91na web d~RUDENCIA y le mfmma que no efectúan
+ cotIzaCiones vía carta documento
+
+~~                                                                                         /~.
+                                                                                           v-                        37
+
+
+
+                                                                    IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                    página 37 de 42
+                                                                        ."~016 - Año de/Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+
+                         c'1{,rJ'r>/anÍ"l, (le    c¡gl'"J)lO-}l('(ft
+
+
+    Y;'''JIII:;/':)l r: I,;('/o-)l"/ (/e (/(/~'¡¡.-i(I. (t! Ir, Yí(IJ)fjl('!r-II('lft
+
+
+                 inicial (SAl), para luego cotizar el seguro si resulta factible la emisión del
+                 mismo).
+
+        246.En este punto es importante agregar lo informado por la SSN al
+                requerimiento efectuado en autos por providencia deliro.                                               de abril de 2015.
+                En dicha oportunidad el organismo informó que, como procedimiento en
+                materia, de propuesta (solícilud) de un seguro, en función del Art 4 de la Ley
+                N° 17.418, la propuesta puede supeditarse al previo conocimiento de las
+                condiciones generales
+
+        247.Téngase en cuenta que, sobre la base de los fundamentos reseñados en la
+                ley 25.675, las normas y decretos dictados en su consecuencia, la SSN
+                aprobó a la firma PRUDENCIA el contrato de seguro de caución por daño
+                ambiental de Incidencia colectiva, teniendo en cuenta todas las sugerencias
+                de la SECRETARIA DE MEDIO AMBIENTE. Luego, dicho modelo de
+                contrato aprobado, es el que, en términos generales, otras aseguradoras
+               adhirieron bajo los mismos términos y condiciones.
+                                                                  5
+       248.Del respectivo model0                                       se desprende el formulario de solicitud, las
+             , condiciones para el caso de aceptación de la solicitud, la declaración para la
+               calificación de la empresa, y las condiciones particulares de la póliza de
+               seguro de caución por daño ambiental de incidencia colectiva.
+
+       249.TESTIMONIO da mayores detalles del modus operandi para la contratación
+               de una póliza ambiental, declarando textualmente lo siguiente: "... Para
+               contratar el Seguro Ambiental, en primer lugar la empresa interesada debe
+               enviar          a      la      Compañía                  Aseguradora,          vía     emaíl,      el    formulario         de
+               Autodeterminación complet06 La información declarada en el formulario es
+               analizada por los auditores y en base a la misma se efectúa el informe
+
+
+
+      5 Vid Is.     8061824.
+      6" .. ~. DiCh? formula.rio está confecc:JQn,acjp_se, 'n Resoluciones 17712007.1639/2007 Y 139812008de la
+      Secretaría" de Ariibi"enre y Desarrollo Sustenta
+~     de Entidad Suficiente),,"                              de la N?    y del mismo resulta el MM~:~onto Mlmmo
+
+
+
+                                                                                                                        v                  38
+
+
+                                                                                                 IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                 página 38 de 42
+                                         "2016 - Año del Bicenfenario    de la Declaración   de la Independencia         Nacional"
+
+
+
+
+                                                   _.   __
+                                                   ~, ~rpi'
+                                                             .
+                                                                     C'CL
+                                                                               ~                :"-    1','t •• ~ . J "/~, ~l;'~iAZv¡~
+                                                                                                           • ""-U,. ,r. '<ADA
+                                                   _ •.....•V"-' .-\ 1.'1::.                           ... ,"!"r, ~b: '{, .(' '- .AL DE
+
+                                                 ,...,-          r:)     r-"IIIL                 L.¡..q;.".;t, (lf: l.    ü' P£TE~'CIA
+                                                                 ___"    :',    l'''\
+
+
+
+
+           denominado SAl (Situación Ambiental Inicial) de la empresa que pretende
+           contratar el seguro. Adicionalmente, la empresa debe presentar para su
+           análisis sus estados contables y otra información de naturaleza societaria.
+           Una vez realizada la auditoría, para aquellas empresas cuyas actividades por
+           su eventual impacto sobre el ambiente así lo requieran, se solicitan también
+           los certificados de aptitud ambiental, habilitación u otros y se constata que la
+           empresa tomadora no tenga litigios relacionados con su actividad y con el
+           ambiente en el ámbito Nacional, provincial o municipal. Cuando queda
+           definido .el      MMEs;' la   Compañía           Aseguradora                 envía         la     cotización
+           correspondiente a la empresa solicitante. Una vez aprobada la cotización por
+           la empresa tomadora, esta última debe enviar un mail a la compañía
+           aseguradora, solicitando la emisión de la póliza. Además, la empresa
+           tomadora debe presentar en original el Formulario de Autodeterminación y el                                                    ,
+            Formulario de Solicitud Ambiental, ambos completos, firmado's y certificados,
+            y toda la documentación requerida por la UIF (Unidad de Evaluación
+            Financiera) a través de las compañías de seguro. La misma también debe
+            estar certificada ... ".
+
+      250.En cuanto a la empresa TPC, al momento de brindar sus explicaciones,
+            indicó que: 1) Para .contratar una póliza ambiental el asegurador tiene la
+            obligación de certificar apedido del asegurable la situación ambiental inicial,
+            previo a la eventual contratación del seguro, 2) si bien TP~ se encuentra
+            autorizada por la SSN para operar en el mercado de seguros de,caución por
+            daño ambiental de incidencia colectiva, jamás ha emitido una póliza de dicha
+            índole, debido a que no está en condiciones de hacerlo, por no poseer
+            tarifas, reaseguros o adaptación de sus sistemas para ello. 3) Ello fue
+            informado a PELCO en las cartas documentos de fechas 11/11/20117                                                   y
+            28/10/20118      Y EL DENUNCIANTE mis!                        en su escrito de denuncia
+
+
+U     7 Vid Is. 487.                                               \j                             {/',
+-   \ e Vid fs. 489.
+
+
+                                                                                                                              39
+
+
+
+                                                                        IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                        página 39 de 42
+                                                             "2016 - Año del Bicentenario   de la Declaración    de la Independencia   Nacional"
+
+
+
+
+                    ¡;9/,cnl(l~}'/a (t~Y¡¡~I'IH<~n:¡(I.
+
+yt('IIII:U(:J( ,r; ¡'(;('(("N({/ (Ir-, (:/{rJI3(1 ,k, /(1 Y;:;'II'/('/{'múl
+
+
+            reconoce          que TPC             le manifestó                no estar      emitiendo           pólizas    de seguro
+            ambiental.
+
+    251. En cuanto a la empresa ESCUDO, al momento de brindar sus explicaciones,
+
+            señaló que             1) No había recibido pedido de cotización alguno por parte del
+            broker AON. (lo cual se condice con lo informado                                          por AON9 de que sólo
+            habría hecho gestiones frente a NACIÓN); 2) siendo una empresa con fines
+
+            de lucro, su negocio consiste en asegurar riesgos y no rechazarlos,                                               haciendo
+            la salvedad de que no se admiten riesgos que puedan, segun los analistas
+            de la empresa, resultar o significar un alto riesgo para ESCUDO pues deja de
+            ser negocio suscribirlo.
+
+    252. Por último, en el caso de NACiÓN, esta CNDC entiende que la negativa de
+            venta también estaría justificada.
+
+    253. En efecto, al momento de brindar sus explicaciones,                                           NACiÓN indicó que la
+            suma máxima                 autorizada          por la SSN a NACiÓN                      para la emisión               de un
+            seguro ambiental era de $1.200.000 (pesos un millón doscientos                                                  mil), y que
+
+            la suma a asegurar                    en el caso de PELCO era de $1.555.000                                     (pesos un
+            millón quinientos cincuenta y cinco mil), con lo que la propuesta excederla su
+
+            capacidad de emisión en aproximadamente                                   $300.000 (pesos trescientos                      mil).
+            En función             de ello la aseguradora                       NACiÓN         se vería          imposibilitada          de
+            asegurar a PELCO, siendo para ella de cumplimiento                                         imposible el emitir una
+            póliza ambiental a favor de PELCO.
+
+    254. A mayor              abundamie.oto,              el broker AON'o confirma                     que en sus gestiones
+            realizadas en nombre de PELCO frente a NACiÓN, no se cotizó la póliza por
+            no cubrirse el 100% del riesgo.
+
+    255. En otro orden de ideas, es importante destacar que conforme la declaración
+
+            del     representante              legal      de T STIM~~O,                     obrante      a fs .. 1004/1017,               el
+
+
+    9   A fs 758
+    10 A fs   758                                                                                           Y'
+
+                                                                                                                                          40
+
+
+                                                                                         IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                         página 40 de 42
+                                                                        "2016 - Año del Bicentenario de la Declaración de la Independencia Nacional"
+
+
+
+
+                   cyf¡t.(JIfJferUJ
+                   Q,
+                          .   . ~
+                                    G)
+                                     .     I
+                                         (I-e,
+                                                 "?j-
+                                                 CJ.       I      .;
+                                                      -rortllcr-{.{lJi-
+                                                                       -E-S-C-O-P'-2, r.ei\
+                                                                        I
+                                                                        > ~..
+                                                                                ."
+                                                                                     !   ,    ..
+                                                                                             '1    -     ,~.
+                                                                                                         -
+                                                                                                               •....
+                                                                                                                                         '.'K !I~ ,AS!:Az'r::?J\
+                                                                                                                          ;;1.::1r\~flk!,,'
+                                                                                                                               SC{;",~L'~ !;.~.F.tRADA
+                                                                                                                              COitl::Ht.!"      ,IONAl DE
+                                                                                                                          (lEFE~S. f\E ••A I )MPffiNCfA
+                        r'f/,«n:/o.nrl   rlr:     Y(.~lIwn:'(1
+'ir(IJI":;{(':'f   r   (;;(úJ/f((1 (1" (/(!~if.Jr( (Ir,Ir., Yr;'ml"'/I'JI("(I
+
+
+               procedimiento habitual para solicitar una póliza puede ser de modo directo.
+               es decir en forma personal por parte del tomador de la póliza, o a través de
+               un productor de seguros o broker. Este proceder es también señalado por la
+               Sra. Claudia KALlN~C, gerente de PElCO, en su declaración obrante a fs.
+               992/995. Pero lo cierto es que PElCO sólo procedió a solicitar póliza a
+               través del broker AON a la aseguradora NACION, mientras que en los
+               restantes casos, se manejó enviando cartas documento.
+
+     256.De toda la situación hasta aquí descripta se desprende que PElCO
+               solamente solicitó formalmente una cotización de un seguro de caución
+               ambiental a NACION (de resultado negativo atento a la capacidad de
+               emisión de NACION), y que con las restantes empresas aseguradoras
+               denunciadas, sólo mantuvo un intercambio de cartas documento, y no
+               cumplió con los requisitos necesarios para la suscripción de una póliza de
+               caución ambiental.
+
+     257.Por todo lo expuesto, esta CNDC concluye que la negativa de venta
+               denunciada habría estado justificada, en el caso de NACION por los
+               argumentos vertidos en el considerando 252, en el caso de TPC por su
+               imposíbilidad operativa de otorgar dicha póliza, y en los casos de
+               PRUDENCIA, ESCUDO Y TESTIMONIO, por no haber PElCO probado en
+               autos que siguió los procedimientos y cumplió los requisitos mínimos para la
+               contratación de un seguro de riesgo ambiental.
+
+     258.En resumen, de todo lo descrito y narrado por El DENUNCIANTE, como
+               asimismo por lAS                            DENUNCIADAS en sus explicaciones, no surge la
+               existencia de actos que restrinjan la competencia o abuso de posición
+               dominante y por lo tanto una conducta contraria a la ley N° 25.156.
+
+     259.A la.. Iuz de las consideraciones que anteceden, el hecho traído a
+               conocimiento de esta Comisión Nacionaí no reúne los elementos necesarios
+               para constituir una                                                   a   1ey           N' 25156        de Defensa de la
+
+
+
+                                                                                                                                                    41
+
+
+                                                                                                       IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                                       página 41 de 42
+                                                             "2016 - Año del Bicentenario    de la Declaración   de la Independencia                  Nacional"
+
+
+
+
+                                                                ,ES COPIA F'EL                                       :':::1 \\1' ~!,,'        1 li::,'\ ~yf-v:'1Z~
+                                                                                                                                             .•
+
+
+                                                               ' 1. ~L
+                                                                    -
+                                                                       f"\.,.,...."~1
+                                                                       \_ ~ \,,,.;
+                                                                                 I ./'\ •...
+                                                                                                                           St!;K::': ",.
+                                                                                                                          I:OtA¡ .. I, 'f\
+                                                                                                                                                   lErRADA
+                                                                                                                                                  ,-CIONAL DE
+                                                                                                                     DJ:FHI"'>,:. ':"f L" ::OMPETE~!CtA
+                   rYe{"I'('/(I n~((/" 'fi->'III('.Y"/(l
+
+Y?"III1:lf(:11 r- f(;('(~'II(I/(Ir. t.:/(fll,j(( (Ir~/((.'ff'~'IIf/wl('/((ú,
+
+
+
+           Competencia.
+
+
+    VII. CONCLUSiÓN.
+
+    260.En razón de lo expuesto, esta COMISiÓN NACIÓNAL DE DEFENSA DE LA
+           COMPETENCIA aconseja al SEÑOR SECRETARIO DE COMERCIO del
+           MINISTERIO DE PRODUCCiÓN: ordenar el archivo de las presentes
+           actuaci9nes en los términos del artículo 31 de la Ley N° 25.156.
+                                                                                                                                                                     i,
+    261    Elévese el presente Dictamen al SEÑOR SECRETARIO DE COMERCIO,
+           previo paso por la DIRECCiÓN GENERAL DE ASUNTOS JURIDICOS del                                                                                             "
+
+           MINISTERIO DE PRODUCCiÓN para su conocimiento.                                                                                                            :.1
+
+
+
+
+                                                                                             EOUAROOTRD~
+                                                                                                         V       I
+                       MARINA BIDART                                                        Comlal6n Nacio       ! de oefensa
+                          Vocal                                                                  da!a                9llc!a
+              Comisión Nacional de Def             sa
+                   da la Competencia
+
+
+
+
+                                                                                                                                                        42
+
+
+                                                                                      IF-2016-00359505-APN-DDYME#MP
+
+
+                                                                                      página 42 de 42
+                               República Argentina Poder Ejecutivo Nacional
+                   2016 - Año del Bicentenario de la Declaración de la Independencia Nacional
+
+                                           Hoja Adicional de Firmas
+                                                    Anexo
+
+Número: IF-2016-00359505-APN-DDYME#MP
+                                                       Buenos Aires, Jueves 21 de Julio de 2016
+
+Referencia: EXP-S01:0412743/2011 - RATIFICACIÓN
+
+
+El documento fue importado por el sistema GEDO con un total de 42 pagina/s.
+
+
+
+
+AMANTE MARIA FLORENCIA
+Asesor
+Dirección de Despacho y Mesa de Entradas
+

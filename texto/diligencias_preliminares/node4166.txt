@@ -1,0 +1,556 @@
+# (DP 107) JRS GROUP Y E.I. DU PONT DE NEMOURS AND COMPANY S/ DILIGENCIA PRELIMINAR CUMPLIMIENTO ART. 10 DE LA LEY 27.442.
+# Tipo: diligencias_preliminares | Dictamen: 50380690 | Resolución: 307 | Fecha: 2024-09-30
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/DP107.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                          República Argentina - Poder Ejecutivo Nacional
+                 AÑO DE LA DEFENSA DE LA VIDA, LA LIBERTAD Y LA PROPIEDAD
+
+                                                  Resolución
+
+Número: RESOL-2024-307-APN-SIYC#MEC
+
+                                                                                CIUDAD DE BUENOS AIRES
+                                                                                Lunes 30 de Septiembre de 2024
+
+Referencia: EX-2020-04787218- -APN-DGD#MPYT
+
+
+
+VISTO el Expediente N° EX-2020-04787218- -APN-DGD#MPYT, y
+
+
+
+CONSIDERANDO:
+
+Que la operación analizada en las presentes actuaciones tuvo su origen en la concentración económica notificada
+el día 7 de septiembre de 2017, en el marco del Expediente N° EX-2017-19482404-APN-DDYME#MP
+caratulado: “CONC. 1509 – THE DOW CHEMICAL COMPANY Y E.I. DU PONT DE NEMOURS AND
+COMPANY S/ NOTIFICACIÓN ART 8. DE LA LEY 25.156”, mediante la cual se llevó a cabo la fusión a nivel
+internacional entre las firmas E.I. DU PONT DE NEMOURS AND COMPANY y DOW CHEMICAL
+COMPANY, como resultado de la cual se constituyó la firma DOWDUPONT INC.
+
+Que la Dirección General de Competencia de la Comisión Europea autorizó la operación con condicionamientos
+que incluyeron remedios en (i) protección de cultivos; (ii) copolímeros ácidos y (iii) ionómeros.
+
+Que, como consecuencia de los compromisos globales acordados con la autoridad de competencia de la Comisión
+Europea, la firma E.I. DU PONT DE NEMOURS AND COMPANY se comprometió a desinvertir una parte
+significativa de su negocio relacionado con la protección de cultivos a nivel global, incluso en la REPÚBLICA
+ARGENTINA.
+
+Que, como consecuencia de ello, la COMISIÓN NACIONAL DE DEFENSA DE LA COMPENTENCIA,
+entonces organismo desconcentrado en la órbita de la ex SECRETARÍA DE COMERCIO del ex MINISTERIO
+DE PRODUCCIÓN, recibió dos notificaciones de concentraciones económicas.
+
+Que la segunda operación, y que es objeto de la presente diligencia preliminar, tramitó bajo expediente EX-2017-
+19482404-APN-DDYME#MP, caratulado: “CONC. 1547 - DOWDUPONT INC. y FMC CORPORATION)
+S/NOTIFICACIÓN ART. 8 DE LA LEY 25.156.
+
+Que el precitado expediente fue parte de la contraprestación de la operación por la cual la firma E.I. DU PONT
+DE NEMOURS AND COMPANY adquirió de la firma FMC CORPORATION el NEGOCIO S&N, el cual
+incluyó actividades de investigación y desarrollo, de conformidad con el Acuerdo de operación.
+
+Que, como consecuencia de los compromisos globales acordados con autoridades de competencia internacionales
+relacionados con la operación descripta, la firma E.I. DU PONT DE NEMOURS AND COMPANY se
+comprometió a ceder su negocio global de alginatos, incluida su planta de fabricación en Landerleau, ubicada en
+la REPÚBLICA FRANCESA y productos asociados, comercializados bajo la marca GRINSTED, el cual fue
+adquirido por la firma JRS GROUP, operación que podría haber tenido efectos en la REPÚBLICA
+ARGENTINA.
+
+Que, el 21 de enero de 2020, la entonces Señora Secretaria de Comercio Interior dispuso la apertura de la presente
+Diligencia Preliminar con el objeto de determinar si la operación descripta debería haber sido notificada ante la
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, entonces organismo desconcentrado en el
+ámbito de la ex SECRETARÍA DE COMERCIO INTERIOR del ex MINISTERIO DE DESARROLLO
+PRODUCTIVO.
+
+Que la operación investigada consiste en la venta de acciones y activos relacionadas con el negocio global de
+alginatos de la firma E.I. DU PONT DE NEMOURS AND COMPANY a la firma JRS GROUP, en cumplimiento
+con la orden de desinversión de la Comisión Europea del día 18 de julio de 2017.
+
+Que el cierre de la operación se produjo el día 31 de octubre de 2018.
+
+Que, sin perjuicio del Contrato de Compraventa, no hubo transferencia de inventario de la firma DANISCO
+ARGENTINA S.A. a la firma JRS GROUP en la REPÚBLICA ARGENTINA, dado que el producto “Grindsted
+Alginato BC 4402” pesaba sólo unos CIEN (100) kg y estaba próximo a su fecha de caducidad, la firma JRS
+GROUP lo desechó en lugar de recibirlo.
+
+Que la parte compradora, JRS GROUP, es una sociedad constituida conforme las leyes de la REPÚBLICA
+FEDERAL DE ALEMANIA, que no realiza actividades en la REPÚBLICA ARGENTINA.
+
+Que la firma DOWPONT INC. sostuvo que la firma JRS GROUP no tiene personas de contacto domiciliadas en
+la REPÚBLICA ARGENTINA y que la operación referida no resulta notificable ante la COMISIÓN
+NACIONAL DE DEFENSA DE LA COMPETENCIA.
+
+Que el Artículo 4° de la Ley N° 27.442 establece que quedan sometidas a sus disposiciones todas las personas
+humanas o jurídicas de carácter público o privado que realicen actividades económicas en todo o en parte del
+territorio nacional, y las que realicen actividades económicas fuera del país, en la medida en que sus actos,
+actividades o acuerdos puedan producir efectos en el mercado nacional.
+
+Que la presente operación se encuadra en el inciso d) del Artículo 7° de la Ley N° 27.442 que define a las
+concentraciones económicas -en tanto actos sujetos a la obligación de notificación- como “la toma de control de
+una o varias empresas, a través de la realización de los siguientes actos: (…) (d) Cualquier otro acuerdo o acto
+que transfiera en forma fáctica o jurídica a una persona o grupo económico los activos de una empresa o le
+otorgue influencia determinante en la adopción de decisiones de administración ordinaria o extraordinaria de una
+empresa”.
+
+Que el Artículo 9° de la Ley N° 27.442 establece requisitos cuantitativos para que una operación de
+concentración económica resulte notificable y, en tal sentido, menciona que “la suma del volumen de negocio
+total del conjunto de empresas afectadas supere en el país la suma equivalente a cien millones (100.000.000) de
+unidades móviles, deberán ser notificadas para su examen”.
+
+Que la firma DANISCO ARGENTINA S.A. es la única empresa local del GRUPO DUPONT en la REPÚBLICA
+ARGENTINA.
+
+Que la firma JRS GROUP no tiene domicilio registrado en la REPÚBLICA ARGENTINA.
+
+Que respecto al negocio de los alginatos en cuestión (producto “Alginato Grindsted BC 4402”), al momento de la
+desinversión mencionada, la firma DANISCO ARGENTINA S.A. tenía CIEN (100) kg de dicho producto, el cual
+se encontraba próximo a su caducidad, no era adecuado para el consumo, y fueron desechados.
+
+Que, al momento de la desinversión, no existía un procedimiento ni obligación de registrar cuando eran
+desechados dichos productos.
+
+Que por tal motivo no se implementó ningún acuerdo con la firma JRS GROUP que implicase la venta,
+transferencia, traspaso y cesión de dichos activos, no existiendo precio de transacción para informar al respecto.
+
+Que, en consecuencia, la operación por la cual se procedió a la apertura de la presente diligencia preliminar, no
+tuvo efectos en la REPÚBLICA ARGENTINA, conforme exige el Artículo 4° de la N° Ley 27.442 y, por ende,
+no resulta notificable ante la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA.
+
+Que, en virtud del principio de economía procesal, el presente caso no amerita realizar una notificación a la firma
+JRS GROUP constituida en REPÚBLICA FEDERAL DE ALEMANIA.
+
+Que, analizada la información obrante en las presentes actuaciones, la COMISIÓN NACIONAL DE DEFENSA
+DE LA COMPETENCIA, organismo desconcentrado en la órbita de la SECRETARÍA DE INDUSTRIA Y
+COMERCIO del MINISTERIO DE ECONOMÍA, concluyó que la operación investigada no cumple con los
+requisitos que determinan que deba ser notificada, con lo cual correspondería el archivo de los presentes actuados.
+
+Que, en consecuencia, la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA emitió el Dictamen
+de fecha 15 de mayo de 2024, correspondiente a la “DP. 107”, en el cual recomendó a la SECRETARÍA DE
+INDUSTRIA Y COMERCIO disponer el archivo de las presentes actuaciones por cuanto la operación analizada
+no se encuentra sujeta a la obligación de notificar conforme lo dispone el Artículo 9° de la Ley N° 27.442 de
+Defensa de la Competencia.
+
+Que ha tomado intervención el servicio jurídico competente.
+
+Que la presente medida se dicta en virtud de lo establecido en la Ley N° 27.442, en los Decretos Nros. 480 de
+fecha 23 de mayo de 2018 y su modificatorio y 293 de fecha 5 de abril de 2024.
+
+
+
+Por ello,
+
+                              EL SECRETARIO DE INDUSTRIA Y COMERCIO
+
+                                                  RESUELVE:
+ARTÍCULO 1°.- Ordénase el archivo de las actuaciones de la referencia, por cuanto la operación analizada no se
+encuentra sujeta a la obligación de notificar conforme lo dispone el Artículo 9° de la Ley N° 27.442.
+
+ARTÍCULO 2°.- Notifíquese a las partes interesadas de la presente resolución.
+
+ARTÍCULO 3°.- Comuníquese y archívese.
+
+
+
+
+Digitally signed by LAVIGNE Pablo Agustín
+Date: 2024.09.30 16:32:59 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Pablo Agustin Lavigne
+Secretario
+Secretaría de Industria y Comercio
+Ministerio de Economía
+
+
+
+
+                                                                                   Digitally signed by GESTION DOCUMENTAL
+                                                                                   ELECTRONICA - GDE
+                                                                                   Date: 2024.09.30 16:33:01 -03:00
+                                   República Argentina - Poder Ejecutivo Nacional
+                            2024 – Año de la Defensa de la Vida, la Libertad y la Propiedad
+                                                     Dictamen
+
+
+
+AL SEÑOR SECRETARIO DE INDUSTRIA Y COMERCIO:
+
+Elevamos para su consideración el presente dictamen referido a la Diligencia Preliminar que
+tramita por expediente EX-2020-04787218- -APN-DGD#MPYT del registro del ex
+MINISTERIO DE DESARROLLO PRODUCTIVO, caratulado “DP. N.º 107 – JRS GROUP Y
+E.I. DUPONT DE NEMOURS AND COMPANY S/ DILIGENCIA PRELIMINAR
+CUMPLIMIENTO ARTÍCULO 10 DE LA LEY 27.442”.
+
+I        ANTECECDENTES
+1.       La operación analizada en las presentes actuaciones tuvo su origen en la concentración
+         económica notificada con fecha 7 de septiembre de 2017, en el marco del Expediente EX-
+         2017-19482404-APN-DDYME#MP caratulado: “CONC. 1509 – THE DOW CHEMICAL
+         COMPANY Y E.I. DU PONT DE NEMOURS AND COMPANY S/ NOTIFICACIÓN
+         ART 8. DE LA LEY 25.156”, mediante la cual se llevó a cabo la fusión a nivel internacional
+         entre las firmas E.I. DU PONT DE NEMOURS AND COMPANY (“DUPONT”) y DOW
+         CHEMICAL COMPANY, (“DOW”), y como resultado de la cual se constituyó la firma
+         DOWDUPONT INC. (“DOWDUPONT”).
+2.       En virtud de que la operación tuvo impacto a nivel mundial, la misma fue analizada por
+         distintas autoridades de defensa de la competencia, entre ellas la Dirección General de
+         Competencia de la Comisión Europea, la cual la autorizó con condicionamientos que
+         incluyeron principalmente remedios en: (i) protección de cultivos; (ii) copolímeros ácidos y (iii)
+         ionómeros.
+3.       Como consecuencia de los compromisos globales acordados con la autoridad de competencia
+         de la Comisión Europea, DUPONT se comprometió a desinvertir una parte significativa de su
+         negocio relacionado con la protección de cultivos a nivel global, incluso en Argentina
+         (“Desinversión”).
+4.       Como consecuencia de ello, esta COMISIÓN NACIONAL DE DEFENSA DE LA
+         COMPETENCIA (“CNDC”), recibió dos notificaciones de concentraciones económicas1.
+5.       La segunda operación, y que es objeto de la presente diligencia preliminar, tramitó bajo el
+         expediente EX-2017-19482404-APN-DDYME#MP, caratulado: “CONC. 1547 -
+
+     1   Una de ellas, tramitó bajo el expediente EX-2017-27630369- -APN-DDYME#MP caratulado: “CONC-1548 -
+         FMC CORPORATION Y DOWDUPONT (NEGOCIO DE PROTECCIÓN DE CULTIVOS)
+         S/NOTIFICACIÓN ART 8° DE LA LEY 25.156”, y fue notificada en fecha 8 de noviembre de 2017, y, en
+         virtud de la Desinversión ordenada por la Autoridad Europea, dicha operación de concentración económica,
+         consistió en la adquisición por parte de la firma FMC CORPORATION (en adelante “FMC”) de ciertos
+         activos en la República Argentina relacionados con el negocio desarrollado por las divisiones de herbicidas e
+         insecticidas, a saber: 19 marcas, 22 empleados, ciertos activos fijos (14 vehículos), 51 patentes y 6 acuerdos
+         comerciales con terceras partes. La operación se instrumentó mediante un Acuerdo de Adquisición y Venta
+         de Activos, celebrado entre las partes el 31 de marzo de 2017 y como consecuencia del mismo FMC adquiere
+         el control respecto de ciertos activos relacionados con el negocio de Protección de Cultivos de DUPONT. El
+         cierre de la operación notificada se efectivizó con fecha 1º de noviembre de 2017.
+
+
+
+                                                                              IF-2024-50380690-APN-CNDC#MEC
+
+
+                                                                              Página 1 de 7
+        DOWDUPONT INC. y FMC CORPORATION (NEGOCIO DE SALUD Y NUTRICIÓN) S/
+        NOTIFICACIÓN ART. 8 DE LA LEY 25.156”, fue notificada también el día 8 de noviembre
+        de 2017, y esta operación de concentración económica, fue parte de la contraprestación de la
+        operación descripta en la nota al pie 1, por el cual DUPONT adquirió de FMC el NEGOCIO
+        S&N, el cual incluye actividades de investigación y desarrollo de conformidad con el Acuerdo
+        de Operación celebrado el día 31 de marzo de 2017. El cierre de la operación notificada se
+        efectivizó el día 1º de noviembre de 2017.
+6.      Es importante destacar, que, en la República Argentina, el negocio objeto de dicha operación,
+        el Negocio de S&N, comprendía tres segmentos amplios de productos, ingredientes
+        nutricionales, excipientes farmacéuticos e ingredientes farmacéuticos funcionales, a saber:
+        alginatos, carragenina, celulosa, microcristalina (MCC), entre otros, etc.
+7.      Las partes intervinientes en la CONC. 1547, informaron que, como consecuencia de los
+        compromisos globales acordados con autoridades de competencia internacionales, relacionados
+        con la operación descripta, la firma DUPONT se comprometió a ceder su negocio global de
+        alginatos, incluida su planta de fabricación en Landerleau (Francia) y productos asociados,
+        comercializados bajo la marca GRINSTED, (“Negocio Alginatos”), el cual fue adquirido por la
+        firma JRS GROUP (“JRS”), operación que podría haber tenido efectos en la Argentina.
+8.      Por tal motivo, en fecha 4 de enero de 2019, esta CNDC requirió a la firma DOWDUPONT
+        que informara el motivo por el cual la operación mediante la cual la firma JRS adquiría el
+        “Negocio Alginatos” de la firma DUPONT no había sido notificada ante esta autoridad2.
+9.      En tal sentido y con fecha 23 de enero de 2019, DOWDUPONT informó que la mencionada
+        operación se encontraba exenta de ser notificada, en virtud de encontrarse encuadrada en el
+        inciso e) del artículo 11 de la Ley 27.442. Más allá de lo informado, y pese a haber sido
+        requerido por esta CNDC, dicha firma no acompañó la documentación respaldatoria que
+        pudiera confirmar su encuadramiento en la excepción por ellos planteada.
+10.     La entonces Señora Secretaria de Comercio Interior ordenó por medio de la RESOL-2020-10-
+        APN-SCI#MDP, de fecha 21 de enero de 2020, en su artículo 5º, la apertura de la presente
+        Diligencia Preliminar, a los efectos de determinar si la operación de concentración económica
+        en cuestión, debió haber sido notificada ante la CNDC.
+
+II      II. DESCRIPCIÓN DE LA OPERACIÓN Y ACTIVIDAD DE LAS PARTES
+
+II.1.   La operación
+11.     La operación investigada consiste en la venta de acciones y activos relacionadas con el negocio
+        global de alginatos de DUPONT a JRS, en cumplimiento con la orden de desinversión de la
+        Comisión Europea de fecha 18 de julio de 2017.
+12.     La fecha de cierre de esta operación fue el 31 de octubre de 2018.
+
+
+
+2 Conforme la PV-2019-00803929-APN-DNCE#CNDC de dicha fecha, del EX-2017-19482404-APN-DDYME#MP caratulado:
+
+“CONC.1547 - DOWDUPONT INC. y FMC              CORPORATION (NEGOCIO DE SALUD Y NUTRICIÓN)
+S/NOTIFICACION ART. 8 DE LA LEY 25.156”.
+
+
+
+                                                                     IF-2024-50380690-APN-CNDC#MEC
+
+
+                                                                     Página 2 de 7
+13.       Cabe aclarar que en Argentina el inventario transferido pertenecía a DANISCO ARGENTINA
+          S.A. (“DANISCO”). Esta empresa es la única empresa local del GRUPO DUPONT en la
+          República Argentina.
+14.       Sin perjuicio del Contrato de Compraventa, no hubo transferencia de inventario de DANISCO
+          a JRS en Argentina, dado que el producto “Grindsted Alginato BC 4402” pesaba sólo unos 100
+          kg y estaba próximo a su fecha de caducidad, JRS lo desechó en lugar de recibirlo. El contrato
+          también hizo referencia a una licencia para la utilización de la marca Grindsted (que incluye un
+          registro en Argentina) por un período de dos años a partir del 10 de abril de 2018, pero dicha
+          marca nunca se utilizó ya que los productos fueron desechados. Sin perjuicio de lo anterior, la
+          licencia de uso expiró en abril de 2020
+II.2.     Las partes involucradas
+II.2.1.    Por la parte compradora
+
+15.       JRS es una sociedad constituida conforme las leyes de Alemania, que no realiza actividades en
+          la República Argentina3.
+II.2.2.    El objeto
+
+16.       Los negocios relacionados con el negocio global de los alginatos de DUPONT 4.
+
+III       PROCEDIMIENTO
+17.       En fecha 21 de enero de 2020, la entonces Señora Secretaria de Comercio Interior dispuso la
+          apertura de la presente Diligencia Preliminar con el objeto de determinar si la operación
+          descripta debería haber sido notificada.
+18.       En virtud de lo anteriormente descripto, en fecha 13 de marzo de 2020, esta CNDC, requirió a
+          la firma DOWDUPONT, para que en el término de DIEZ (10) días hábiles i) acompañe el
+          contrato por el cual se instrumentó la operación de desinversión. Dicho documento deberá
+          estar acompañado junto a su debida traducción al idioma nacional y legalizado por el colegio de
+          traductores que corresponda; ii) acredite la fecha de cierre de la operación de forma fehaciente,
+          acompañando el documento correspondiente el cual deberá estar debidamente traducido y
+          legalizado por el colegio de traductores que corresponda; iii) informe el domicilio de la firma
+          JRS, como así también algún otro dato de contacto de los mismos, y iv) informe los datos de
+          los Negocios de los Alginatos ubicados en la República Argentina, objeto de la desinversión
+          ordenada por la Comisión Europea.
+19.       Téngase en cuenta que dado el aislamiento social y obligatorio dispuesto por el Decreto de
+          Necesidad y Urgencia N.º 297/2020, sus prórrogas por Decretos de Necesidad y Urgencia N.º
+          325/2020, N.° 355/2020, N.° 408/2020, N.° 459/2020, N.° 493/2020, N.° 520/2020, N.°
+          576/2020, N.° 605/2020, N.° 641/2020, N.° 677/2020, N.° 714/2020, 754/2020 y 792/2020
+          en el marco de la emergencia sanitaria nacional establecida por el Decreto de Necesidad y
+          Urgencia N.º 260/2020 en razón de la pandemia generada por el Coronavirus COVID-19, se
+
+  3       Conforme lo manifestado por DUPONT en su presentación de fecha 15 de julio de 2020.
+  4       En cumplimiento con la orden de desinversión de la COMISIÓN EUROPEA, en su resolución de fecha 18
+          de julio de 2017 (CASE N° COMP./M.8440).
+
+
+
+                                                                       IF-2024-50380690-APN-CNDC#MEC
+
+
+                                                                       Página 3 de 7
+      deja debida constancia que se encontraba vigente la suspensión de todos los plazos procesales
+      de la Ley 25.156 y 27.442 en los expedientes en trámite, conforme Resoluciones SCI N.° 98,
+      105, 113, 123, 132, 150, 197, 219, 224, 232 y 260, desde el 16 de marzo de 2020 hasta el 25 de
+      octubre de 2020.
+20.   No obstante, lo referido en el párrafo anterior, y en orden de cooperar para con esta CNDC, la
+      firma DOWDUPONT, realizó presentaciones acompañando documental e información
+      relacionada con la operación aquí investigada. En fecha 15 de julio de 2020, indicaron que de
+      acuerdo a lo manifestado por la firma JRS, la operación referida no resultaría notificable ante
+      esta CNDC. Asimismo, y en igual fecha informaron los datos de contacto y domicilio de JRS,
+      sito en Holzmühle 1, 73494, Rosenberg, Alemania, y que la referida empresa no tiene personas
+      de contacto domiciliadas en Argentina.
+21.   Asimismo, en la presentación realizada el 19 de agosto de 2020, DOWDUPONT informa que
+      la fecha de cierre de la operación ocurrió el 31 de octubre de 2018, y en cuanto a los datos de
+      los Negocios de los Alginatos ubicados en la República Argentina, “en los tres años anteriores a la
+      fecha de cierre de la operación, el negocio objeto de la desinversión distribuyó alginatos en Argentina a través de
+      ventas desde el exterior, por los siguientes volúmenes y a la siguiente cantidad de clientes: 2016: 1,4 toneladas-2
+      clientes; 2017: 1,1 toneladas – dos clientes y para el 2018: 1,5 toneladas-tres clientes. Con posterioridad a la
+      adquisición por parte de JRS, el negocio objeto de la desinversión ha vendido únicamente 600 kg de alginatos en
+      la Argentina, a un único cliente (Arla Foods Ingredientes)”.
+22.   En su presentación de fecha 24 de noviembre de 2020, al serle preguntado a DOWDUPONT,
+      sobre ciertos acuerdos a ser ejecutados entre E.I. DU PONT DE NEMOURS AND
+      COMPANY (o una de sus afiliadas) y JRS en todo el mundo con el fin de implementar la
+      venta, transferencia, traspaso y asignación, según corresponda, de los activos transferidos y las
+      acciones en venta y la asunción de responsabilidad por parte de JRS, según sea el caso,
+      informaron que, en dicho Acuerdo de Compraventa, el Anexo B identifica a los vendedores de
+      activos y los activos transferidos. DANISCO, está incluida en el mismo como vendedora de
+      activos y su producto ALGINATO GRINSTED BC 4402, como un activo transferido.
+      Manifestaron asimismo que, en el Apéndice 1, se menciona que el comprador recibió una
+      licencia para usar la marca comercial GRINSTED (que incluye un registro en Argentina) por
+      un período de dos años a partir del 10 de abril de 2018.
+23.   En función a ello, y de nuevos requerimientos de información a DOWDUPONT por parte de
+      esta CNDC, en fecha 11 de marzo de 2021, la apoderada de la firma manifestó que: “JRS Group
+      informó a DowDuPont, dado que el primero estaba a cargo de los trámites de fusión en las jurisdicciones donde
+      fuera aplicable, que la operación no requirió notificación en Argentina por estar incluida en la exención
+      contemplada en el artículo 11 e) de la Ley 27.442, es decir, que cada uno de los activos locales del negocio
+      objeto, así como el monto local de la operación, se encontraban por debajo del umbral legal. Esa información es
+      consistente con el hecho de que no se transfirieron activos localmente (los incluidos en el contrato fueron
+      descartados en lugar de ser transferidos) y no se implementó ningún acuerdo local como consecuencia de ello”.
+24.   Con fecha 5 de agosto de 2022 se solicitó información a DANISCO, quien fue notificada en
+      fecha 11 de agosto de 2022, y luego de pedir una prórroga a los efectos de contestar
+      debidamente el requerimiento, en fecha 23 de septiembre de 2022, dio cumplimiento al mismo
+      acabadamente.
+
+
+
+                                                                              IF-2024-50380690-APN-CNDC#MEC
+
+
+                                                                              Página 4 de 7
+25.   Con fecha 25 de octubre de 2022 se solicitó a la firma DUPONT que ratifique o rectifique que
+      cantidad de alginato era el que se tenía al momento de la adquisición por parte de JRS en
+      Argentina y que fue objeto de la operación que se investiga en autos.
+26.   Con fecha 11 de enero de 2023 la firma CORTEVA AGROSCIENTE ARGENTINA S.R.L.
+      contestó el requerimiento, informando que: “…Como comentario preliminar hago saber que a la fecha
+      DOWDUPONT, INC., compañía resultante de la fusión entre los grupos DOW y DUPONT que tuvo
+      lugar en 2015, se encuentra disuelta. En la actualidad los negocios de DOWDUPONT, INC., operan bajo
+      tres compañías independientes, DOW INC., DUPONT DE NEMOURS, INC., y CORTEVA INC.,
+      ésta última controlante de mi representada y activa en el negocio de semillas y productos fitosanitarios. En
+      consecuencia, mi representada no tiene conocimiento directo de los puntos en consulta por esta Comisión, sin
+      perjuicio de lo cual, y en base a la información disponible por ella que fue oportunamente aportada por asesores
+      de su entonces controlantes del exterior, está en condiciones de ratificar el contenido de las presentaciones
+      realizadas en este expediente por DOWDUPONT INC. Y E.I. DU PONT DE NEMOURS AND
+      COMPANY … sin perjuicio de no poder aportar información adicional a la que ya consta en el
+      expediente…”Aclaró que “se ratifica que el volumen de alginato Grindsted BC 4402 en el inventario de
+      Danisco Argentina S.A. a la fecha de implementación de la adquisición a nivel mundial del negocio de alginatos
+      a JRS fue de aproximadamente 100 kg, producto que como se informó anteriormente fue descartado por
+      Danisco Argentina s.A en lugar de transferido (sic) a JRS”.
+
+IV    ANÁLISIS DE LA CUESTIÓN
+27.   A efectos de analizar si la operación en cuestión debe ser notificada ante la CNDC, es dable
+      señalar que el artículo 7° de la Ley 27.442 define a las concentraciones económicas -que son los
+      actos sujetos a la obligación de notificación- como “la toma de control de una o varias
+      empresas, a través de la realización de los siguientes actos: (a) La fusión entre empresas; (b) La
+      transferencia de fondos de comercio; (c) La adquisición de la propiedad o cualquier derecho
+      sobre acciones o participaciones de capital o títulos de deuda que den cualquier tipo de derecho
+      a ser convertidos en acciones o participaciones de capital o a tener cualquier tipo de influencia
+      en las decisiones de la persona que los emita cuando tal adquisición otorgue al adquirente el
+      control de, o la influencia sustancial sobre sí misma; (d) Cualquier otro acuerdo o acto que
+      transfiera en forma fáctica o jurídica a una persona o grupo económico los activos de una
+      empresa o le otorgue influencia determinante en la adopción de decisiones de administración
+      ordinaria o extraordinaria de una empresa, (e) Cualquiera de los actos del inciso c) del presente,
+      que implique la adquisición de influencia sustancial en la estrategia competitiva de una empresa.
+28.   En el caso bajo análisis, podemos decir que la presente operación se encuadra en el inciso d) de
+      la norma descripta ut supra.
+29.   En esta línea corresponde continuar el análisis verificando si se cumple en este caso con los
+      demás requisitos establecidos por la norma, respecto a la obligatoriedad de notificación de las
+      concentraciones económicas.
+30.   Dichos requisitos surgen del artículo 9° de la Ley 27.442, y son de orden cuantitativo,
+      requiriendo para ser considerada notificable una concentración económica que “la suma del
+      volumen de negocio total del conjunto de empresas afectadas supere en el país la suma
+      equivalente a cien millones (100.000.000) de unidades móviles, deberán ser notificadas para su
+      examen …”.
+
+                                                                            IF-2024-50380690-APN-CNDC#MEC
+
+
+                                                                            Página 5 de 7
+31.   Asimismo, debemos destacar que el artículo 4° de la Ley 27.442 establece, en su parte
+      pertinente para el presente caso, que quedan sometidas a las disposiciones de esta ley las
+      personas jurídicas que realicen actividades económicas fuera del país, en la medida en que sus
+      actos, actividades o acuerdos puedan producir efectos en el mercado nacional.
+32.   En virtud de ello, corresponde ahora analizar si la operación en cuestión debió ser notificada
+      ante esta CNDC.
+33.   Cabe señalarse que la firma DANISCO es la única empresa local situada en la República
+      Argentina, del GRUPO DUPONT.
+34.   También es importante aclarar que la firma JRS GROUP no tiene domicilio registrado en la
+      República Argentina, conforme el análisis realizado en las presentes actuaciones.
+35.   Conforme surge de las presentaciones efectuadas por las partes, y de la investigación realizada
+      por esta CNDC: a) respecto al negocio de los alginatos en cuestión (producto “Alginato
+      Grindsted BC 4402”), al momento de la desinversión mencionada ut supra, DANISCO tenía
+      100 kg de dicho producto, el cual se encontraba próximo a su caducidad, no era adecuado para
+      el consumo, y fueron desechados. Se aclara que al momento de la desinversión no existía un
+      procedimiento ni obligación de registrar cuando eran desechados dichos productos, siendo su
+      fecha de caducidad de 2 años, desde la producción de los mismos; b) como consecuencia de lo
+      anterior, no se implementó ningún acuerdo con JRS que implicase la venta, transferencia,
+      traspaso y cesión de dichos activos, no existiendo precio de transacción para informar al
+      respecto; y c) por la misma razón, JRS no utilizó la licencia de la marca Grindsted y nunca
+      realizó ningún registro formal. Se aclara en este punto también que la licencia ya ha caducado,
+      atento que su fecha de duración era de 2 años.
+36.   Es dable destacar que, en este caso, la operación por la cual se procedió a la apertura de la
+      presente diligencia preliminar, no tuvo efectos en la Argentina, conforme a los argumentos
+      expresados en el párrafo anterior, por lo que, en conclusión, no corresponde su notificación
+      ante este organismo, dando cumplimiento a lo expuesto en el artículo 4° de la Ley 27.442.
+37.   Amén de las conclusiones a las que se arriban en la presente, es dable destacar que la firma
+      DOWDUPONT en la presentación de fecha 10 de marzo de 2021, manifestó que: “…JRS
+      GROUP informó a DowDuPont, … que la operación no requirió notificación en Argentina por esta incluida
+      en la exención contemplada en el artículo 11 e) de la Ley 27.442, es decir, que cada uno de los activos locales
+      del negocio objeto, así como el monto local de la operación, se encontraban por debajo del umbral legal…”.5,
+      excepción que también había invocado en la concentración económica que fue origen de las
+      presentes actuaciones.
+38.   Del artículo 11 de la citada ley, se desprende que: “Se encuentran exentas de la notificación obligatoria
+      prevista en el artículo 9° de la presente ley, las siguientes operaciones: … e) Las operaciones de concentración
+      económica previstas en el artículo 7° que requieren notificación de acuerdo a lo previsto en el artículo 9°, cuando
+      el monto de la operación y el valor de los activos situados en la República Argentina que se absorban,
+      adquieran, transfieran o se controlen no superen, cada uno de ellos, respectivamente, la suma equivalente a veinte
+      millones (20.000.000) de unidades móviles, salvo que en el plazo de doce (12) meses anteriores se hubieran
+
+ 5    Ver fs. 3 del IF-2021-21557072-APN-DR#CNDC.
+
+
+
+                                                                              IF-2024-50380690-APN-CNDC#MEC
+
+
+                                                                              Página 6 de 7
+      efectuado operaciones que en conjunto superen dicho importe, o el de la suma equivalente a sesenta millones
+      (60.000.000) de unidades móviles en los últimos treinta y seis (36) meses, siempre que en ambos casos se trate
+      del mismo mercado...”.
+39.   Dicha firma no presentó documentación alguna que pueda acreditar los montos
+      correspondientes, amén de haber sido solicitados los mismos en reiteradas oportunidades.
+40.   Sin perjuicio de ello, solo corresponde aclarar que dicha excepción no es aplicable al presente
+      caso atento que la operación no tuvo efectos en la Argentina, conforme exige el artículo 4° de
+      la Ley 27.442, y por ende no resulta notificable.
+41.   En base a todo lo expuesto, y a las conclusiones arribadas, por una cuestión de economía
+      procesal no amerita realizar una notificación a la firma JRS constituida en Alemania.
+42.   De lo expuesto, puede concluirse que la operación investigada no cumple con los requisitos
+      que determinan que deba ser notificada ante esta CNDC, con lo cual correspondería el archivo
+      de los presentes actuados.
+
+V     CONCLUSIÓN
+43.   En base a las consideraciones expuestas en los párrafos precedentes, esta COMISIÓN
+      NACIONAL DE DEFENSA DE LA COMPETENCIA aconseja al SEÑOR SECRETARIO
+      DE INDUSTRIA Y COMERCIO disponer el archivo de las actuaciones que tramitan bajo el
+      Expediente EX-2020-04787218- -APN-DGD#MPYT del registro del ex MINISTERIO DE
+      DESARROLLO PRODUCTIVO, caratulado “DP. N.º 107 – JRS GROUP Y E.I. DUPONT
+      DE NEMOURS AND COMPANY S/ DILIGENCIA PRELIMINAR CUMPLIMIENTO
+      ARTÍCULO 10 DE LA LEY 27.442”, por cuanto la operación analizada no se encuentra
+      sujeta a la obligación de notificar conforme lo dispone el artículo 9 de la Ley 27.442.
+
+
+
+
+                                                                           IF-2024-50380690-APN-CNDC#MEC
+
+
+                                                                           Página 7 de 7
+                                           República Argentina - Poder Ejecutivo Nacional
+                                AÑO DE LA DEFENSA DE LA VIDA, LA LIBERTAD Y LA PROPIEDAD
+
+                                                  Hoja Adicional de Firmas
+                                                 Dictamen de Firma Conjunta
+
+Número: IF-2024-50380690-APN-CNDC#MEC
+
+                                                                                                           CIUDAD DE BUENOS AIRES
+                                                                                                            Miércoles 15 de Mayo de 2024
+
+Referencia: DP 107 - Dictamen - Archivo
+
+
+El documento fue importado por el sistema GEDO con un total de 7 pagina/s.
+
+
+
+
+Digitally signed by Florencia Bogo                             Digitally signed by Maria Paula Molina
+Date: 2024.05.15 15:48:05 ART                                  Date: 2024.05.15 15:51:39 ART
+Location: Ciudad Autónoma de Buenos Aires                      Location: Ciudad Autónoma de Buenos Aires
+Florencia Bogo                                                 Maria Paula Molina
+Vocal                                                          Vocal
+Comisión Nacional de Defensa de la Competencia                 Comisión Nacional de Defensa de la Competencia
+
+
+
+
+Digitally signed by Eduardo Rodolfo Montamat                   Digitally signed by Lucas TREVISANI VESPA
+Date: 2024.05.15 15:53:19 ART                                  Date: 2024.05.15 15:56:56 ART
+Location: Ciudad Autónoma de Buenos Aires                      Location: Ciudad Autónoma de Buenos Aires
+Eduardo Rodolfo Montamat                                       Lucas TREVISANI VESPA
+Vocal                                                          Vocal
+Comisión Nacional de Defensa de la Competencia                 Comisión Nacional de Defensa de la Competencia
+
+
+
+
+Digitally signed by Alexis Pirchio
+Date: 2024.05.15 16:14:54 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Alexis Pirchio
+Presidente
+Comisión Nacional de Defensa de la Competencia
+
+
+
+
+                                                                                                            Digitally signed by GESTION DOCUMENTAL
+                                                                                                            ELECTRONICA - GDE
+                                                                                                            Date: 2024.05.15 16:15:14 -03:00
+
