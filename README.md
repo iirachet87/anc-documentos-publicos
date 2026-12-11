@@ -35,7 +35,7 @@ Los PDF no se copian, para no duplicar los archivos oficiales y para mantener el
 
 ## Actualización
 
-**Estado al 10/12/2026:** el índice tiene 4.769 documentos: 2.213 concentraciones, 1.611 conductas, 493 opiniones consultivas, 367 fallos, 42 diligencias preliminares, 32 documentos de investigaciones de mercado, 7 solicitudes de opinión del art. 28, 3 boletines de jurisprudencia y 1 sin clasificar. Los textos se cargan por lotes de unos 250 MB de PDF, del más reciente al más antiguo; la columna `metodo_texto` vacía indica que ese documento todavía no tiene texto.
+**Estado al 10/12/2026:** carga completa. El índice tiene 4.769 documentos (2.213 concentraciones, 1.611 conductas, 493 opiniones consultivas, 367 fallos, 42 diligencias preliminares, 32 documentos de investigaciones de mercado, 7 solicitudes de opinión del art. 28, 3 boletines de jurisprudencia y 1 sin clasificar). Tienen texto 4.619 (3.023 por `pdftotext` y 1.596 por OCR); 122 son PDF idénticos a otro registro (`duplicado_de`), 25 no tienen PDF publicado y 3 enlaces oficiales devuelven error 404.
 
 El sitio de la CNDC rechaza los pedidos que llegan desde GitHub Actions (HTTP 403), por eso la actualización automática está suspendida. Mientras tanto, los PDF se bajan desde un navegador común, un pedido por vez y con 3 segundos de pausa, y el texto se extrae con `python3 scripts/actualizar.py --desde-carpeta <carpeta>`, donde la carpeta tiene la forma `<tipo>/<id>.pdf`. Los PDF no se suben al repositorio.
 
