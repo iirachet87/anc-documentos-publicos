@@ -29,8 +29,51 @@ def test_abuso_generico_residual():
     assert etiq == "abuso_otro" and amb == "unilateral"
 
 
-def test_lista_de_incisos_lejos_del_comienzo_no_alcanza():
+def test_lista_de_incisos_en_el_medio_no_alcanza():
     relleno = "x " * 4000
-    t = relleno + "fijar, concertar o manipular precios; repartir zonas, mercados o clientes"
+    t = relleno + "fijar, concertar o manipular precios; repartir zonas, mercados o clientes " + relleno
     etiq, _ = cla.clasificar("Y", t)
     assert etiq == ""
+
+
+def test_conclusion_y_articulado():
+    t = ("denuncia por presunta concertacion de posturas. " + "x " * 5000 +
+         " iv. conclusiones: se aconseja imponer una multa por infraccion a los arts. 1 y 2 inc. a) y d)"
+         " de la ley 25.156. articulo 1.- imponese una multa de pesos diez millones.")
+    d = cla.clasificar_doc("X S/ INFRACCION LEY 25.156", t, "2015-01-01")
+    assert d["incisos_citados"] == "25.156 art.2 a; 25.156 art.2 d"
+    assert "licitaciones" in d["conducta_resuelta"] and "precios_concertados" in d["conducta_resuelta"]
+    assert d["resultado"] == "sancion"
+
+
+def test_inciso_segun_ley_del_documento():
+    t = "se denuncio la infraccion a los articulos 1 y 3 inc. d) de la ldc."
+    d = cla.clasificar_doc("Z", t, "2023-05-01")
+    assert d["incisos_citados"] == "27.442 art.3 d"
+    assert "obstaculizar_acceso" in d["conducta_denunciada"]
+
+
+def test_archivo():
+    t = "denuncia. " + "x " * 4000 + " v. conclusion: corresponde ordenar el archivo de las actuaciones."
+    assert cla.clasificar_doc("W", t, "2010-01-01")["resultado"] == "archivo"
+
+
+def test_multa():
+    f = ("conclusion: imponer a la firma molino x una multa de $ 150.000.000 (pesos ciento cincuenta millones);"
+         " a la camara y una multa de $ 93.974.602 (pesos noventa y tres millones)")
+    txt, total, _, _, notas, ley = cla.multas(f + " conforme el articulo 55 de la ley 27.442", "2022-01-01", "25.156")
+    assert txt == "$ 150.000.000; $ 93.974.602" and total == 243974602 and notas == "" and ley == "27.442"
+
+
+def test_multa_a_cada_uno_y_mencion_sin_verbo():
+    f = ("antecedentes internacionales con multas por acuerdo. imponer a a, b y c una multa de pesos diez"
+         " millones ($ 10.000.000.-) a cada uno")
+    txt, total, _, _, notas, ley = cla.multas(f, "2016-01-01", "25.156")
+    assert txt == "$ 10.000.000" and notas == "a cada uno" and ley == "25.156"
+
+
+def test_multa_en_unidades_moviles_con_lista():
+    f = ("articulo 7: imponer una sancion de multa de setenta y ocho mil (78.862 um) a la cooperativa;"
+         " de ochenta y seis mil (86.215 um) a elvi s.r.l. articulo 8: hacer saber")
+    _, _, um, total_um, _, ley = cla.multas(f, "2026-01-20", "27.442")
+    assert um == "78.862 UM; 86.215 UM" and total_um == 165077 and ley == "27.442"

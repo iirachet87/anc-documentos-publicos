@@ -38,7 +38,9 @@ TEXTO = RAIZ / "texto"
 CAMPOS = [
     "id", "tipo", "caratula", "dictamen", "resolucion", "fecha", "pdf_url",
     "pdf_bytes", "paginas", "metodo_texto", "palabras", "actualizado",
-    "expediente", "industria", "tipo_concentracion", "tipo_conducta", "ambito_conducta", "fuentes", "datos_anc", "sha1", "nota",
+    "expediente", "industria", "tipo_concentracion", "tipo_conducta", "ambito_conducta", "conducta_denunciada", "conducta_resuelta",
+    "incisos_citados", "resultado", "multa_montos", "multa_total", "multa_montos_um", "multa_total_um",
+    "multa_notas", "multa_ley", "fuentes", "datos_anc", "sha1", "nota",
 ]
 PAUSA = float(os.environ.get("PAUSA_SEGUNDOS", "3"))
 UA = "anc-documentos-publicos (indice de documentos publicos; contacto: github.com/iirachet87)"

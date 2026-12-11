@@ -1,16 +1,29 @@
 """Clasificación semiautomática de conductas por tipo.
 
-Agrega a datos/indice.csv dos columnas para los documentos de conductas y
+Agrega a datos/indice.csv estas columnas para los documentos de conductas y
 diligencias preliminares:
 
-- tipo_conducta: etiquetas separadas por ";" (puede haber más de una).
-- ambito_conducta: "horizontal", "unilateral" o "horizontal;unilateral".
+- conducta_denunciada: etiquetas de la carátula y del comienzo del documento,
+  donde se describe la denuncia.
+- conducta_resuelta: etiquetas de la parte final (conclusión, "por ello",
+  parte resolutiva), donde se dice qué se imputa, se sanciona o se descarta.
+- incisos_citados: artículos e incisos de fondo citados, con su ley
+  (ej. "25.156 art.2 a; 25.156 art.2 d"), que se traducen a etiquetas con la
+  tabla INCISOS, verificada contra el texto de cada ley.
+- resultado: sancion, compromiso, archivo, imputacion, cautelar u otro,
+  según la parte final.
+- multa_montos, multa_total (pesos), multa_montos_um, multa_total_um (unidades
+  móviles, Ley 27.442) y multa_notas: montos de multa de la parte decisoria,
+  en pesos nominales de la fecha del documento (sin actualizar), con notas
+  cuando la multa es "a cada uno", "por día", está en unidades móviles o es de
+  antes de 1992 (otra moneda). multa_ley: ley con que se aplicó, la que cita
+  el artículo de la sanción o, si no cita ninguna, la del expediente.
+- tipo_conducta: unión de denunciada y resuelta (compatibilidad con la búsqueda).
+- ambito_conducta: "horizontal", "unilateral" o ambos.
 
-Es una clasificación por reglas de texto, no una calificación jurídica: marca
-la conducta denunciada o investigada (no si se probó). Se basa en la carátula
-y en el comienzo del documento, donde se describe la denuncia, con un umbral
-más alto para el resto del texto, porque los dictámenes suelen transcribir la
-lista completa de incisos de la ley.
+Es una clasificación por reglas de texto, no una calificación jurídica. En la
+parte final, una etiqueta o un inciso citado no dice por sí solo si la conducta
+se probó: hay que leerlo junto con el resultado.
 
 Uso: python scripts/clasificar_conductas.py [--muestra N]
 """
@@ -95,6 +108,9 @@ REGLAS = {
         r"precios?\s+(minimos?\s+)?de\s+reventa", r"precios? sugeridos?",
         r"(fij|impon)\w*\s+(\w+\s+){0,2}precios?\s+(de venta\s+)?al publico",
     ]),
+    "condiciones_comerciales": ("unilateral", [
+        r"(fij|impon)\w*\s+(\w+\s+){0,3}condiciones\s+de\s+(compra|venta|comercializacion)",
+    ]),
     "obstaculizar_acceso": ("unilateral", [
         r"(impedir|dificultar|obstaculizar|obstruir)\w*\s+(\w+\s+){0,4}(entrada|ingreso|acceso|permanencia)",
         r"exclu\w+\s+(a\s+)?(los\s+|sus\s+)?competidores", r"barreras? artificial",
@@ -133,28 +149,218 @@ def leer_texto(fila):
     return "\n".join(lineas[i:])
 
 
-def clasificar(caratula, texto):
+# Incisos de fondo de cada ley -> etiqueta. Verificados el 11/12/2026 contra:
+# Ley 27.442 y Ley 25.156 en InfoLeg (normas 310241 y 60016); Ley 22.262, art. 41,
+# en la reproducción de la Revista del IBRAC (fuente secundaria).
+INCISOS = {
+    ("27.442", "2"): {"a": "precios_concertados", "b": "limitacion_oferta",
+                      "c": "reparto_mercado", "d": "licitaciones"},
+    ("27.442", "3"): {"a": "precios_concertados", "b": "condiciones_comerciales",
+                      "c": "limitacion_oferta", "d": "obstaculizar_acceso",
+                      "e": "limitacion_oferta", "f": "ventas_atadas", "g": "exclusividad",
+                      "h": "discriminacion", "i": "negativa_venta", "j": "negativa_venta",
+                      "k": "precios_predatorios", "l": "cargos_simultaneos"},
+    ("25.156", "2"): {"a": "precios_concertados", "b": "limitacion_oferta",
+                      "c": "reparto_mercado", "d": "licitaciones", "e": "limitacion_oferta",
+                      "f": "obstaculizar_acceso", "g": "condiciones_comerciales",
+                      "h": "limitacion_oferta", "i": "ventas_atadas", "j": "exclusividad",
+                      "k": "discriminacion", "l": "negativa_venta", "ll": "negativa_venta",
+                      "m": "precios_predatorios"},
+    ("22.262", "41"): {"a": "precios_concertados", "b": "limitacion_oferta",
+                       "c": "condiciones_comerciales", "d": "ventas_atadas",
+                       "e": "reparto_mercado", "f": "obstaculizar_acceso",
+                       "g": "negativa_venta", "h": "discriminacion", "i": "limitacion_oferta",
+                       "j": "limitacion_oferta", "k": "intercambio_informacion"},
+}
+AMBITO_ETIQUETA = {k: amb for k, (amb, _) in REGLAS.items()}
+AMBITO_ETIQUETA.update({"acuerdo_otro": "horizontal", "abuso_otro": "unilateral",
+                        "cargos_simultaneos": "horizontal"})
+# en la Ley 27.442 el art. 2 sólo abarca acuerdos entre competidores
+AMBITO_ARTICULO = {("27.442", "2"): "horizontal"}
+
+CITA = re.compile(
+    r"art\w*\.?\s*(\d+)\s*[°ºo\*]?((?:\s*(?:,|y|e)\s*\d+\s*[°ºo\*]?)*)\s*,?\s*"
+    r"inc\w*\.?\s*((?:(?:[a-m]|ll)\s*\)\s*(?:,|y|e|-|\s)*){1,14})(.{0,160})")
+LETRA = re.compile(r"(ll|[a-m])\s*\)")
+LEY = re.compile(r"(22\.?262|25\.?156|27\.?442)")
+CONCLUSION = re.compile(r"\b(?:[ivx]+\s*[\.\-]\s*)?conclusi(?:on|ones)\b")
+ARTICULADO = re.compile(r"art(?:iculo|\.)\s*\d+\s*[°ºo\*]?\s*[\.\-:]+\s*-?\s*[a-z].{0,1500}")
+RESUELVE = re.compile(r"\b(resuelve|dispone|decide)\s*:")
+RESULTADOS = [
+    ("sancion", re.compile(r"(impon|aplic)\w*\s+(\w+\s+){0,5}multa|sancion\w*\s+(con|de)\s+multa|multa\s+de\s+(pesos|\$)")),
+    ("compromiso", re.compile(r"(acept|aprob|homolog|subordin)\w*\s+(\w+\s+){0,5}compromiso|compromiso\s+(\w+\s+){0,4}(aceptad|aprobad|ofrecid)")),
+    ("archivo", re.compile(r"(orden|dispon|dispong|correspond|proced|aconsej|recomend)\w*\s+(\w+\s+){0,3}archivo|archivo\s+de\s+(las|la|el|los|estas|estos)\b|archivar\s+(las|la|el|los|estas|estos)\b|desestim\w*|cierre de la (presente )?instruccion|no hacer lugar a la denuncia")),
+    ("imputacion", re.compile(r"\bimput(ar|ese|ase|acion)\w*|correr\s+(el\s+)?traslado|instru\w+\s+sumario|apertura\s+(del\s+)?sumario")),
+    ("cautelar", re.compile(r"medida\s+(cautelar|preventiva)|(ordenar|ordenase|ordenese)\s+(\w+\s+){0,3}cese")),
+]
+
+
+MULTA_VERBO = re.compile(r"(impon|aplic|fij|sancion|graduar)\w*")
+MONTO = re.compile(r"(?:\$|\(\s*[3s5]\s)\s?\(?\s*(\d{1,3}(?:[\.,\s]\d{3})+|\d{4,})(?:,\d{1,2})?")
+UM_MONTO = re.compile(r"(\d{1,3}(?:[\.,]\d{3})+|\d+)\s*(?:unidades\s+moviles|u\.?\s?m\.?\b)")
+
+
+SIGUIENTE_ART = re.compile(r"art(?:iculo|\.)\s*\d+\s*[°ºo\*]?\s*[\.\-:]")
+
+
+def _fmt(v):
+    return f"{v:,}".replace(",", ".")
+
+
+def multas(final, fecha="", ley_doc=""):
+    """Multas citadas en un fragmento: (montos en pesos, total en pesos, montos en UM,
+    total en UM, notas, ley aplicada). Toma todos los montos que siguen a cada
+    mención de "multa" hasta la mención siguiente o el artículo siguiente."""
+    vistos, pesos, ums, notas, leyes = set(), [], [], set(), []
+    pos = [m.start() for m in re.finditer(r"multa", final)]
+    ultima_ok = None
+    for k, ini in enumerate(pos):
+        fin = min(ini + 1500, pos[k + 1] if k + 1 < len(pos) else len(final))
+        sig = SIGUIENTE_ART.search(final, ini + 5, fin)
+        if sig:
+            fin = sig.start()
+        antes = final[max(0, ini - 250):ini]
+        ventana = final[ini:fin]
+        # una enumeración ("a la firma x una multa de...; a la firma y una multa de...")
+        # hereda el verbo de la primera mención
+        encadenada = k > 0 and ultima_ok is not None and ini - ultima_ok < 400
+        if not (MULTA_VERBO.search(antes) or encadenada):
+            continue
+        ultima_ok = ini
+        hallados = list(MONTO.finditer(ventana))
+        for h in hallados:
+            valor = int(re.sub(r"\D", "", h.group(1)))
+            clave = ("$", valor, re.sub(r"\W", "", (antes + ventana[:h.start()])[-60:]))
+            if clave not in vistos:
+                vistos.add(clave)
+                pesos.append(valor)
+        for h in UM_MONTO.finditer(ventana):
+            valor = int(re.sub(r"\D", "", h.group(1)))
+            clave = ("um", valor, re.sub(r"\W", "", (antes + ventana[:h.start()])[-60:]))
+            if clave not in vistos:
+                vistos.add(clave)
+                ums.append(valor)
+        if hallados or UM_MONTO.search(ventana):
+            if re.search(r"a cada un|cada una de", ventana):
+                notas.add("a cada uno")
+            if re.search(r"por (cada )?dia", ventana):
+                notas.add("por día")
+            mley = LEY.search(final[ini:ini + 400])
+            ley = _norm_ley(mley.group(1)) if mley else ley_doc
+            if ley and ley not in leyes:
+                leyes.append(ley)
+    if pesos and fecha and fecha < "1992-01-01":
+        notas.add("moneda anterior al peso de 1992")
+    return ("; ".join("$ " + _fmt(v) for v in pesos), sum(pesos) if pesos else "",
+            "; ".join(_fmt(v) + " UM" for v in ums), sum(ums) if ums else "",
+            "; ".join(sorted(notas)), "; ".join(leyes))
+
+
+def ley_del_documento(caratula, fecha):
+    m = LEY.search(caratula)
+    if m:
+        return _norm_ley(m.group(1))
+    if fecha:
+        if fecha >= "2018-05-24":
+            return "27.442"
+        if fecha >= "1999-09-23":
+            return "25.156"
+        return "22.262"
+    return ""
+
+
+def _norm_ley(x):
+    x = x.replace(".", "")
+    return x[:2] + "." + x[2:]
+
+
+def citas(texto, ley_doc):
+    """Devuelve [(ley, art, letra)] de los incisos de fondo citados en el texto."""
+    out = []
+    for m in CITA.finditer(texto):
+        arts = [m.group(1)] + re.findall(r"\d+", m.group(2) or "")
+        art = arts[-1]          # "arts. 1 y 2 inc. a)" -> los incisos son del art. 2
+        mley = LEY.search(m.group(4))
+        ley = _norm_ley(mley.group(1)) if mley else ley_doc
+        if (ley, art) not in INCISOS:
+            continue
+        for letra in LETRA.findall(m.group(3)):
+            if letra in INCISOS[(ley, art)]:
+                out.append((ley, art, letra))
+    return out
+
+
+def zonas(texto):
+    """Comienzo (denuncia) y parte final (conclusión + articulado + resuelve)."""
+    inicio = texto[:INICIO]
+    partes = []
+    concl = [m.start() for m in CONCLUSION.finditer(texto)]
+    concl = [c for c in concl if c > len(texto) * 0.4]
+    if concl:
+        partes.append(texto[concl[-1]:concl[-1] + 12000])
+    decisoria = [m.group(0) for m in ARTICULADO.finditer(texto)]
+    decisoria += [texto[m.start():m.start() + 3000] for m in RESUELVE.finditer(texto)]
+    return inicio, "\n".join(partes + decisoria), "\n".join(partes), "\n".join(decisoria)
+
+
+def etiquetas_regex(texto):
+    return [k for k, (_, pats) in COMPILADAS.items()
+            if (not REQUIERE.get(k) or REQUIERE[k].search(texto)) and any(p.search(texto) for p in pats)]
+
+
+def clasificar_doc(caratula, texto, fecha=""):
     car = normalizar(caratula)
     t = normalizar(texto)
-    inicio, resto = t[:INICIO], t[INICIO:]
-    etiquetas, ambitos = [], set()
-    for etiqueta, (amb, pats) in COMPILADAS.items():
-        fuerte = any(p.search(car) or p.search(inicio) for p in pats)
-        n_resto = sum(len(p.findall(resto)) for p in pats)
-        req = REQUIERE.get(etiqueta)
-        if req and not (req.search(car) or req.search(inicio)):
-            continue
-        if fuerte or n_resto >= MIN_RESTO:
-            etiquetas.append(etiqueta)
-            ambitos.add(amb)
-    if "horizontal" not in ambitos and (ACUERDO.search(car) or ACUERDO.search(inicio)):
-        etiquetas.append("acuerdo_otro")
-        ambitos.add("horizontal")
-    if "unilateral" not in ambitos and (ABUSO.search(car) or ABUSO.search(inicio)):
-        etiquetas.append("abuso_otro")
-        ambitos.add("unilateral")
-    orden = [a for a in ("horizontal", "unilateral") if a in ambitos]
-    return ";".join(etiquetas), ";".join(orden)
+    ley_doc = ley_del_documento(car, fecha)
+    inicio, final, conclusion, decisoria = zonas(t)
+    ci, cf = citas(car + " " + inicio, ley_doc), citas(final, ley_doc)
+
+    def armar(fragmento, cit):
+        et = etiquetas_regex(fragmento)
+        for ley, art, letra in cit:
+            e = INCISOS[(ley, art)][letra]
+            if e not in et:
+                et.append(e)
+        amb = {AMBITO_ETIQUETA[e] for e in et}
+        amb |= {AMBITO_ARTICULO[(l, a)] for l, a, _ in cit if (l, a) in AMBITO_ARTICULO}
+        if "horizontal" not in amb and ACUERDO.search(fragmento):
+            et.append("acuerdo_otro"); amb.add("horizontal")
+        if "unilateral" not in amb and ABUSO.search(fragmento):
+            et.append("abuso_otro"); amb.add("unilateral")
+        return et, amb
+
+    den, amb_d = armar(car + " " + inicio, ci)
+    res, amb_r = armar(final, cf)
+    resultado = next((n for n, p in RESULTADOS if p.search(final)), "")
+    # la multa se toma de la parte decisoria (articulado o "resuelve") o de la conclusión,
+    # la que tenga más montos, nunca de las dos: así no se suman dictamen y resolución.
+    md, mc = multas(decisoria, fecha, ley_doc), multas(conclusion, fecha, ley_doc)
+    cuenta = lambda x: len([v for v in (x[0] + "; " + x[2]).split("; ") if v.strip()])
+    m = md if cuenta(md) >= cuenta(mc) else mc
+    if not resultado and (m[0] or m[2]):
+        resultado = "sancion"
+    union = den + [e for e in res if e not in den]
+    amb = [a for a in ("horizontal", "unilateral") if a in (amb_d | amb_r)]
+    todas = []
+    for c in ci + cf:
+        txt = f"{c[0]} art.{c[1]} {c[2]}"
+        if txt not in todas:
+            todas.append(txt)
+    return {"conducta_denunciada": ";".join(den), "conducta_resuelta": ";".join(res),
+            "incisos_citados": "; ".join(todas), "resultado": resultado,
+            "tipo_conducta": ";".join(union), "ambito_conducta": ";".join(amb),
+            "multa_montos": m[0], "multa_total": m[1], "multa_montos_um": m[2],
+            "multa_total_um": m[3], "multa_notas": m[4], "multa_ley": m[5]}
+
+
+def clasificar(caratula, texto):
+    """Compatibilidad con la versión anterior: (tipo_conducta, ambito_conducta)."""
+    d = clasificar_doc(caratula, texto)
+    return d["tipo_conducta"], d["ambito_conducta"]
+
+
+COLUMNAS = ["tipo_conducta", "ambito_conducta", "conducta_denunciada", "conducta_resuelta",
+            "incisos_citados", "resultado", "multa_montos", "multa_total", "multa_montos_um", "multa_total_um", "multa_notas", "multa_ley"]
 
 
 def main():
@@ -166,18 +372,17 @@ def main():
         campos = list(lector.fieldnames)
         filas = list(lector)
     pos = campos.index("tipo_concentracion") + 1
-    for c in ("tipo_conducta", "ambito_conducta"):
+    for c in COLUMNAS:
         if c not in campos:
             campos.insert(pos, c)
         pos = campos.index(c) + 1
     n = 0
     for fila in filas:
+        for c in COLUMNAS:
+            fila[c] = ""
         if fila["tipo"] in TIPOS_DOC and not fila.get("metodo_texto", "").startswith("duplicado_de"):
-            fila["tipo_conducta"], fila["ambito_conducta"] = clasificar(fila["caratula"], leer_texto(fila))
+            fila.update(clasificar_doc(fila["caratula"], leer_texto(fila), fila.get("fecha", "")))
             n += 1
-        else:
-            fila.setdefault("tipo_conducta", "")
-            fila.setdefault("ambito_conducta", "")
     # los duplicados heredan la clasificación del original
     por_id = {f["id"]: f for f in filas}
     for fila in filas:
@@ -185,7 +390,8 @@ def main():
         if fila["tipo"] in TIPOS_DOC and m.startswith("duplicado_de:"):
             orig = por_id.get(m.split(":", 1)[1])
             if orig:
-                fila["tipo_conducta"], fila["ambito_conducta"] = orig["tipo_conducta"], orig["ambito_conducta"]
+                for c in COLUMNAS:
+                    fila[c] = orig[c]
     with open(INDICE, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos)
         w.writeheader()
@@ -195,7 +401,8 @@ def main():
         random.seed(27442)
         cand = [f for f in filas if f["tipo"] in TIPOS_DOC]
         for f in random.sample(cand, muestra):
-            print(f["id"], "|", f["tipo_conducta"] or "-", "|", f["caratula"][:120])
+            print(f["id"], "|", f["conducta_denunciada"] or "-", "|", f["conducta_resuelta"] or "-",
+                  "|", f["resultado"] or "-", "|", f["caratula"][:90])
 
 
 if __name__ == "__main__":

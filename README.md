@@ -10,12 +10,12 @@ El objetivo es poder buscar en el texto completo de los precedentes. El buscador
 
 | Ruta | Qué tiene |
 |---|---|
-| `datos/indice.csv` | Una fila por documento (no por expediente). Columnas: `id` (número de nodo del sitio oficial; en fallos, `fallo-` y el nombre del PDF), `tipo`, `caratula`, `dictamen`, `resolucion`, `fecha`, `pdf_url` (PDF oficial), `pdf_bytes`, `paginas`, `metodo_texto` (`pdftotext`, `ocr` o `duplicado_de:<id>`), `palabras`, `actualizado`, `expediente` (normalizado: CONC n, COND n, OPI n, IM n, DP n, RP n; "C. n" se lee como COND n), `industria` y `tipo_concentracion` (clasificación del buscador avanzado oficial), `tipo_conducta` y `ambito_conducta` (clasificación automática de conductas, ver abajo), `fuentes`, `sha1` (huella del PDF) y `nota` |
+| `datos/indice.csv` | Una fila por documento (no por expediente). Columnas: `id` (número de nodo del sitio oficial; en fallos, `fallo-` y el nombre del PDF), `tipo`, `caratula`, `dictamen`, `resolucion`, `fecha`, `pdf_url` (PDF oficial), `pdf_bytes`, `paginas`, `metodo_texto` (`pdftotext`, `ocr` o `duplicado_de:<id>`), `palabras`, `actualizado`, `expediente` (normalizado: CONC n, COND n, OPI n, IM n, DP n, RP n; "C. n" se lee como COND n), `industria` y `tipo_concentracion` (clasificación del buscador avanzado oficial), `tipo_conducta`, `ambito_conducta`, `conducta_denunciada`, `conducta_resuelta`, `incisos_citados`, `resultado` y las columnas `multa_*` (extracción automática, ver abajo), `fuentes`, `sha1` (huella del PDF) y `nota` |
 | `texto/<tipo>/<id>.txt` | Texto completo del documento, con una cabecera que indica carátula, dictamen, resolución, fecha y enlace al PDF oficial |
 | `scripts/actualizar.py` | Proceso que recorre el buscador oficial y extrae los textos |
 | `scripts/importar_navegador.py` | Incorpora el relevamiento del buscador avanzado y de la sección de fallos hecho desde un navegador |
-| `scripts/clasificar_conductas.py` | Clasifica conductas y diligencias preliminares por tipo de conducta |
-| `datos/revision/muestra_tipo_conducta.csv` | Muestra de 72 documentos para revisar a mano esa clasificación |
+| `scripts/clasificar_conductas.py` | Extrae de conductas y diligencias preliminares el tipo de conducta denunciada y resuelta, los incisos citados, el resultado y la multa |
+| `datos/revision/muestra_tipo_conducta.csv` | Muestra de 72 documentos para revisar a mano esa extracción contra los PDF |
 | `.github/workflows/actualizar.yml` | Programación automática del proceso |
 
 Los PDF no se copian, para no duplicar los archivos oficiales y para mantener el repositorio liviano.
@@ -29,14 +29,27 @@ Los PDF no se copian, para no duplicar los archivos oficiales y para mantener el
 - Los buscadores temáticos de argentina.gob.ar se cruzaron con el índice por URL y por nombre de archivo: de 554 PDF enlazados, 195 ya estaban (se les sumó la fuente y los datos de la tabla en `datos_anc`) y 359 son documentos nuevos. De estos, 316 comparten expediente con documentos ya indexados y quedan vinculados por `expediente`; al extraer el texto, 33 resultaron idénticos por `sha1` a documentos ya indexados y quedaron marcados como `duplicado_de` (sin texto repetido). Dos enlaces del buscador de argentina.gob.ar devuelven error 404 (`metodo_texto = error_descarga`).
 - Se excluyó una entrada ajena al sitio cargada en el buscador ("Sektor Pertanian Indonesia").
 
-## Clasificación de conductas por tipo
+## Clasificación de conductas por tipo, resultado y multa
 
-Las columnas `tipo_conducta` y `ambito_conducta` se completan con `python3 scripts/clasificar_conductas.py` para conductas y diligencias preliminares. Es una clasificación por reglas de texto: marca la conducta **denunciada o investigada**, no si se probó, y no reemplaza la lectura del dictamen.
+`python3 scripts/clasificar_conductas.py` completa estas columnas para conductas y diligencias preliminares. Es una extracción por reglas de texto, no una calificación jurídica ni una lectura humana de cada documento: sirve para acotar búsquedas, y todo dato que se vaya a citar se verifica en el PDF oficial.
 
-- Se basa en la carátula y en los primeros 6.000 caracteres del documento, donde se describe la denuncia. En el resto del texto exige al menos 3 apariciones, porque los dictámenes suelen transcribir la lista completa de incisos de la ley.
-- Un documento puede tener varias etiquetas. Ámbito horizontal: `precios_concertados`, `reparto_mercado`, `licitaciones`, `intercambio_informacion`, `limitacion_oferta`, `entidad_profesional` (colegios, círculos y asociaciones con aranceles, nomencladores o exclusividad de prestadores) y `acuerdo_otro`. Ámbito unilateral: `negativa_venta`, `discriminacion`, `exclusividad`, `ventas_atadas`, `precios_predatorios`, `precios_excesivos`, `precio_reventa`, `obstaculizar_acceso` y `abuso_otro`. Las etiquetas `_otro` se usan sólo cuando el texto habla de un acuerdo o de un abuso de posición dominante sin una conducta específica reconocible.
-- **Resultado al 11/12/2026:** 1.653 documentos; 991 con al menos una etiqueta y 662 sin clasificar (en general, archivos por falta de ratificación, prescripción o textos de OCR de mala calidad). Por expediente: 872 de 1.430 con etiqueta.
-- Una revisión propia de 30 documentos al azar encontró la etiqueta principal correcta en unos 25. Los errores típicos: una entidad que aparece como denunciante y no como denunciada, cortes de servicio leídos como negativa de venta y licitaciones mencionadas como contexto. La muestra de `datos/revision/` sirve para medirlo mejor.
+| Columna | Qué tiene | De dónde sale |
+|---|---|---|
+| `conducta_denunciada` | Etiquetas de la conducta denunciada | Carátula y primeros 6.000 caracteres, más los incisos citados ahí |
+| `conducta_resuelta` | Etiquetas de lo que se imputa, sanciona o analiza al resolver | Conclusión del dictamen, articulado (parte resolutiva que sigue a la conclusión) y "resuelve" |
+| `incisos_citados` | Artículos e incisos de fondo citados, con su ley (ej. `25.156 art.2 d`) | Texto completo de esas partes; la ley es la que se cita al lado o, si no, la del expediente |
+| `resultado` | `sancion`, `compromiso`, `archivo`, `imputacion` o `cautelar` | Conclusión y articulado |
+| `multa_montos`, `multa_total` | Montos de multa en pesos nominales de la fecha del documento, sin actualizar | Conclusión o articulado (el que tenga más montos, nunca los dos sumados) |
+| `multa_montos_um`, `multa_total_um` | Multas expresadas en unidades móviles (Ley 27.442) | Ídem |
+| `multa_notas` | "a cada uno", "por día" o "moneda anterior al peso de 1992" | Ídem |
+| `multa_ley` | Ley con que se aplicó la multa | Ley citada junto al artículo de la sanción o, si no, la del expediente |
+| `tipo_conducta`, `ambito_conducta` | Unión de denunciada y resuelta, y ámbito horizontal o unilateral | Para la búsqueda |
+
+- **Etiquetas:** horizontales `precios_concertados`, `reparto_mercado`, `licitaciones`, `intercambio_informacion`, `limitacion_oferta`, `entidad_profesional`, `cargos_simultaneos` y `acuerdo_otro`; unilaterales `negativa_venta`, `discriminacion`, `exclusividad`, `ventas_atadas`, `precios_predatorios`, `precios_excesivos`, `precio_reventa`, `condiciones_comerciales`, `obstaculizar_acceso` y `abuso_otro`. Las `_otro` son residuales: el texto habla de un acuerdo o de un abuso de posición dominante sin una conducta específica reconocible.
+- **Tabla de incisos:** art. 41 de la Ley 22.262, art. 2 de la Ley 25.156 y arts. 2 y 3 de la Ley 27.442, verificados el 11/12/2026 contra InfoLeg (leyes 25.156 y 27.442) y contra la reproducción de la Ley 22.262 de la Revista del IBRAC (fuente secundaria). Está en `INCISOS` dentro del script.
+- **Resultado al 11/12/2026:** sobre 1.653 documentos, 910 con conducta denunciada, 478 con conducta resuelta, 191 con incisos citados y 120 con multa extraída. Resultados: archivo 1175, sin dato 251, sancion 134, compromiso 60, cautelar 22, imputacion 11.
+- **Controles hechos:** las multas de COND 1142 (gelatinas: $ 10.000.000 a cada laboratorio y $ 200.000 por persona humana), COND 697 (oxígeno), COND 506 (cemento, $ 309,7 millones en total en la resolución) y COND 1637 (molinos) coinciden con las resoluciones. **La precisión general no está medida:** para eso está la muestra de `datos/revision/`, que se revisa contra los PDF.
+- **Límites conocidos:** errores de OCR en montos (un documento de COND 1142 da $ 10.000 por $ 10.000.000); una etiqueta en la parte final no prueba la conducta, hay que leerla con el resultado; "por día" puede referirse a la multa por incumplir lo ordenado y no a la sanción principal.
 - Después de cada actualización del índice hay que volver a correr el script.
 
 ## Cómo buscar
