@@ -16,4 +16,5 @@ def test_divisor_moneda():
 def test_valor_um():
     assert am.valor_um("2026-07-29") == 1450.05
     assert am.valor_um("2026-01-10") == 1102.28   # antes de la publicación del valor 2026
-    assert am.valor_um("2021-06-01") is None      # 2020-2021 sin dato
+    assert am.valor_um("2021-06-01") == 55.29
+    assert am.valor_um("2020-01-20") == 26.40     # antes de la Res. SCI 13/2020

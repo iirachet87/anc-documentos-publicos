@@ -29,10 +29,14 @@ IPC = os.path.join(RAIZ, "datos", "ipc_empalme.csv")
 NUEVAS = ["multa_fecha_ref", "multa_total_pesos_1992", "multa_total_constante", "multa_base"]
 
 # Valor de la unidad móvil (art. 85, Ley 27.442) y fecha desde la que rige.
-# Faltan 2020 y 2021: una multa en UM de esos años queda sin convertir.
-UM = [("2018-05-24", 20.0), ("2019-04-26", 26.40), ("2022-02-03", 83.45), ("2023-02-08", 162.55),
+# Fuente: resoluciones de actualización publicadas en el Boletín Oficial (SCI 145/2019, SCI 13/2020,
+# SCI 151/2021, SCI 35/2022, SC 63/2023, SC 48/2024, SIyC 21/2025, TDC 6/2026); cada valor rige
+# desde el día siguiente a su publicación. Antes de la primera actualización rige el valor
+# inicial de $ 20 (art. 85).
+UM = [("2018-05-24", 20.0), ("2019-04-26", 26.40), ("2020-01-28", 40.61), ("2021-02-23", 55.29),
+      ("2022-02-03", 83.45), ("2023-02-08", 162.55),
       ("2024-01-25", 506.19), ("2025-02-26", 1102.28), ("2026-01-17", 1450.05)]
-UM_SIN_DATO = [("2020-01-01", "2022-02-02")]
+UM_SIN_DATO = []
 
 
 def divisor_moneda(fecha):
