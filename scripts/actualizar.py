@@ -40,7 +40,8 @@ CAMPOS = [
     "pdf_bytes", "paginas", "metodo_texto", "palabras", "actualizado",
     "expediente", "industria", "tipo_concentracion", "tipo_conducta", "ambito_conducta", "conducta_denunciada", "conducta_resuelta",
     "incisos_citados", "resultado", "multa_montos", "multa_total", "multa_montos_um", "multa_total_um",
-    "multa_notas", "multa_ley", "fuentes", "datos_anc", "sha1", "nota",
+    "multa_notas", "multa_ley", "multa_fecha_ref", "multa_total_pesos_1992", "multa_total_constante",
+    "multa_base", "fuentes", "datos_anc", "sha1", "nota",
 ]
 PAUSA = float(os.environ.get("PAUSA_SEGUNDOS", "3"))
 UA = "anc-documentos-publicos (indice de documentos publicos; contacto: github.com/iirachet87)"

@@ -77,3 +77,10 @@ def test_multa_en_unidades_moviles_con_lista():
          " de ochenta y seis mil (86.215 um) a elvi s.r.l. articulo 8: hacer saber")
     _, _, um, total_um, _, ley = cla.multas(f, "2026-01-20", "27.442")
     assert um == "78.862 UM; 86.215 UM" and total_um == 165077 and ley == "27.442"
+
+
+def test_numero_en_palabras_y_cifras_truncadas():
+    assert cla.numero_en_palabras("noventa y tres millones, novecientos setenta y cuatro mil, seiscientos dos") == 93974602
+    f = "imponer a los laboratorios una multa de pesos diez millones ($10.000.00 ) a cada uno"
+    txt, _, _, _, notas, _ = cla.multas(f, "2016-01-01", "25.156")
+    assert txt == "$ 10.000.000" and "monto tomado de las letras" in notas

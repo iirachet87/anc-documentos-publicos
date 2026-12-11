@@ -10,8 +10,10 @@ diligencias preliminares:
 - incisos_citados: artículos e incisos de fondo citados, con su ley
   (ej. "25.156 art.2 a; 25.156 art.2 d"), que se traducen a etiquetas con la
   tabla INCISOS, verificada contra el texto de cada ley.
-- resultado: sancion, compromiso, archivo, imputacion, cautelar u otro,
-  según la parte final.
+- resultado: sancion, compromiso, archivo, imputacion, cautelar (incluye órdenes
+  de cese), prescripcion o procesal (planteos, recursos, nulidades, remisión de
+  actuaciones), según la parte final; si el documento no tiene conclusión ni
+  articulado reconocibles, según sus últimos 3.000 caracteres.
 - multa_montos, multa_total (pesos), multa_montos_um, multa_total_um (unidades
   móviles, Ley 27.442) y multa_notas: montos de multa de la parte decisoria,
   en pesos nominales de la fecha del documento (sin actualizar), con notas
@@ -189,15 +191,47 @@ RESUELVE = re.compile(r"\b(resuelve|dispone|decide)\s*:")
 RESULTADOS = [
     ("sancion", re.compile(r"(impon|aplic)\w*\s+(\w+\s+){0,5}multa|sancion\w*\s+(con|de)\s+multa|multa\s+de\s+(pesos|\$)")),
     ("compromiso", re.compile(r"(acept|aprob|homolog|subordin)\w*\s+(\w+\s+){0,5}compromiso|compromiso\s+(\w+\s+){0,4}(aceptad|aprobad|ofrecid)")),
+    ("prescripcion", re.compile(r"(declar|hac)\w*\s+(\w+\s+){0,4}prescrip|extincion de la accion|prescripcion de la accion")),
     ("archivo", re.compile(r"(orden|dispon|dispong|correspond|proced|aconsej|recomend)\w*\s+(\w+\s+){0,3}archivo|archivo\s+de\s+(las|la|el|los|estas|estos)\b|archivar\s+(las|la|el|los|estas|estos)\b|desestim\w*|cierre de la (presente )?instruccion|no hacer lugar a la denuncia")),
     ("imputacion", re.compile(r"\bimput(ar|ese|ase|acion)\w*|correr\s+(el\s+)?traslado|instru\w+\s+sumario|apertura\s+(del\s+)?sumario")),
-    ("cautelar", re.compile(r"medida\s+(cautelar|preventiva)|(ordenar|ordenase|ordenese)\s+(\w+\s+){0,3}cese")),
+    ("cautelar", re.compile(r"medida\s+(cautelar|preventiva)|(orden|dispon)\w*\s+(\w+\s+){0,4}(cese|abstenerse|abstencion)")),
+    ("procesal", re.compile(r"(rechaz|desestim|hac\w*\s+lugar|no\s+hac\w*\s+lugar|conced|deneg)\w*\s+(\w+\s+){0,6}(planteo|nulidad|recusacion|incompetencia|reposicion|recurso|revision|excepcion|apelacion|suspension|vista|queja)|vuelva[n]?\s+a\s+la\s+comision|remit\w*\s+(las\s+)?(presentes\s+)?actuaciones|elev\w*\s+(las\s+)?actuaciones")),
 ]
 
 
 MULTA_VERBO = re.compile(r"(impon|aplic|fij|sancion|graduar)\w*")
 MONTO = re.compile(r"(?:\$|\(\s*[3s5]\s)\s?\(?\s*(\d{1,3}(?:[\.,\s]\d{3})+|\d{4,})(?:,\d{1,2})?")
 UM_MONTO = re.compile(r"(\d{1,3}(?:[\.,]\d{3})+|\d+)\s*(?:unidades\s+moviles|u\.?\s?m\.?\b)")
+
+
+UNIDADES = {"cero": 0, "un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5,
+            "seis": 6, "siete": 7, "ocho": 8, "nueve": 9, "diez": 10, "once": 11, "doce": 12,
+            "trece": 13, "catorce": 14, "quince": 15, "dieciseis": 16, "diecisiete": 17,
+            "dieciocho": 18, "diecinueve": 19, "veinte": 20, "veintiun": 21, "veintiuno": 21,
+            "veintidos": 22, "veintitres": 23, "veinticuatro": 24, "veinticinco": 25,
+            "veintiseis": 26, "veintisiete": 27, "veintiocho": 28, "veintinueve": 29,
+            "treinta": 30, "cuarenta": 40, "cincuenta": 50, "sesenta": 60, "setenta": 70,
+            "ochenta": 80, "noventa": 90, "cien": 100, "ciento": 100, "doscientos": 200,
+            "trescientos": 300, "cuatrocientos": 400, "quinientos": 500, "seiscientos": 600,
+            "setecientos": 700, "ochocientos": 800, "novecientos": 900}
+PALABRAS_MONTO = re.compile(r"pesos\s+((?:(?:" + "|".join(sorted(UNIDADES, key=len, reverse=True))
+                            + r"|millones|millon|mil|y|,)\b,?\s*){1,25})")
+
+
+def numero_en_palabras(texto):
+    """'ciento cincuenta millones' -> 150000000. None si no hay número."""
+    total, actual, hallado = 0, 0, False
+    for w in re.findall(r"[a-z]+", texto):
+        if w in UNIDADES:
+            actual += UNIDADES[w]; hallado = True
+        elif w == "mil":
+            actual = (actual or 1) * 1000; hallado = True
+        elif w in ("millon", "millones"):
+            total += (actual or 1) * 1_000_000; actual = 0; hallado = True
+    if not hallado:
+        return None
+    # "mil" después de un grupo ya multiplicado: reagrupar
+    return total + actual
 
 
 SIGUIENTE_ART = re.compile(r"art(?:iculo|\.)\s*\d+\s*[°ºo\*]?\s*[\.\-:]")
@@ -228,8 +262,16 @@ def multas(final, fecha="", ley_doc=""):
             continue
         ultima_ok = ini
         hallados = list(MONTO.finditer(ventana))
-        for h in hallados:
+        palabras = [numero_en_palabras(m.group(1)) for m in PALABRAS_MONTO.finditer(ventana)]
+        palabras = [p for p in palabras if p]
+        for n_h, h in enumerate(hallados):
             valor = int(re.sub(r"\D", "", h.group(1)))
+            # si las cifras están truncadas (el monto en letras empieza con los mismos dígitos
+            # y es mayor, como "$10.000.00" por diez millones), vale el monto en letras
+            if n_h < len(palabras) and palabras[n_h] > valor and valor not in palabras \
+                    and str(palabras[n_h]).startswith(str(valor)):
+                valor = palabras[n_h]
+                notas.add("monto tomado de las letras")
             clave = ("$", valor, re.sub(r"\W", "", (antes + ventana[:h.start()])[-60:]))
             if clave not in vistos:
                 vistos.add(clave)
@@ -332,6 +374,8 @@ def clasificar_doc(caratula, texto, fecha=""):
     den, amb_d = armar(car + " " + inicio, ci)
     res, amb_r = armar(final, cf)
     resultado = next((n for n, p in RESULTADOS if p.search(final)), "")
+    if not resultado:
+        resultado = next((n for n, p in RESULTADOS if p.search(t[-3000:])), "")
     # la multa se toma de la parte decisoria (articulado o "resuelve") o de la conclusión,
     # la que tenga más montos, nunca de las dos: así no se suman dictamen y resolución.
     md, mc = multas(decisoria, fecha, ley_doc), multas(conclusion, fecha, ley_doc)
@@ -359,6 +403,26 @@ def clasificar(caratula, texto):
     return d["tipo_conducta"], d["ambito_conducta"]
 
 
+def marcar_ocr_dudoso(filas):
+    """Marca montos que otro documento del mismo expediente da multiplicados por 10,
+    100 o 1.000 (típico de un punto o un cero que el OCR no leyó)."""
+    por_exp = {}
+    for f in filas:
+        if f.get("multa_montos") and f.get("expediente"):
+            por_exp.setdefault(f["expediente"], []).append(f)
+    for docs in por_exp.values():
+        if len(docs) < 2:
+            continue
+        valores = {f["id"]: [int(re.sub(r"\D", "", v)) for v in f["multa_montos"].split("; ")] for f in docs}
+        for f in docs:
+            otros = {v for i, vs in valores.items() if i != f["id"] for v in vs}
+            if any(v * k in otros for v in valores[f["id"]] for k in (10, 100, 1000)):
+                notas = [n for n in f["multa_notas"].split("; ") if n]
+                if "posible error de OCR en un monto" not in notas:
+                    notas.append("posible error de OCR en un monto")
+                f["multa_notas"] = "; ".join(sorted(notas))
+
+
 COLUMNAS = ["tipo_conducta", "ambito_conducta", "conducta_denunciada", "conducta_resuelta",
             "incisos_citados", "resultado", "multa_montos", "multa_total", "multa_montos_um", "multa_total_um", "multa_notas", "multa_ley"]
 
@@ -383,6 +447,7 @@ def main():
         if fila["tipo"] in TIPOS_DOC and not fila.get("metodo_texto", "").startswith("duplicado_de"):
             fila.update(clasificar_doc(fila["caratula"], leer_texto(fila), fila.get("fecha", "")))
             n += 1
+    marcar_ocr_dudoso(filas)
     # los duplicados heredan la clasificación del original
     por_id = {f["id"]: f for f in filas}
     for fila in filas:
