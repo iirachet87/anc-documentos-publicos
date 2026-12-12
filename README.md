@@ -54,6 +54,18 @@ Los PDF no se copian, para no duplicar los archivos oficiales y para mantener el
 - **Pesos constantes:** `datos/ipc_empalme.csv` encadena el IPC-GBA del INDEC (serie histórica empalmada, hasta dic-2006), el IPC de San Luis (ene-2007 a jul-2012), el IPC de la Ciudad de Buenos Aires (ago-2012 a dic-2016) y el IPC nacional del INDEC (desde ene-2017), criterio que sugirió el INDEC al declarar la emergencia estadística. Las series originales están en `datos/fuentes_ipc/` y la serie se rehace con `python3 scripts/armar_ipc.py`. Control: la variación anual da 1.343,9% en 1990, 84,0% en 1991, 40,9% en 2002, 24,8% en 2017 y 211,4% en 2023, igual que las cifras oficiales.
 - Después de cada actualización del índice hay que correr `clasificar_conductas.py` y luego `actualizar_multas.py`; cuando se publique un IPC nuevo, primero `armar_ipc.py` con las series actualizadas.
 
+## Lista de casos
+
+`datos/casos.csv` tiene una fila por caso (expediente) y `datos/documentos_caso.csv` dice a qué caso pertenece cada documento. Los arma `python3 scripts/casos.py . datos`.
+
+- **Caso = sigla y número** (CONC, COND, OPI, DP, IM, RP). Nunca se fusionan dos siglas distintas.
+- **Expediente de cada documento:** el del índice; si falta, el que figura en la carátula; si no, el de los primeros 4.000 caracteres del texto (incluye la forma "(C. 431)" en conductas y concentraciones).
+- **Documentos sin sigla:** se asignan por número de expediente ministerial (064-, S01:, EX-) cuando ese número corresponde a una sola sigla. Si no, forman un caso propio (`MIN …` o `DOC …`).
+- **Fallos:** van al caso que revisan cuando el fallo cita el expediente de la autoridad (192 de 367). Los demás quedan como causa propia (`FALLO …`).
+- **Casos relacionados:** siglas que comparten número ministerial, por ejemplo una OPI que derivó en una notificación (`casos_relacionados`).
+- **Materia:** sale del tipo de documento, no de la sigla, porque hasta 2018 las investigaciones de mercado se numeraban como conductas (C. 967, C. 999, C. 1014, etc.).
+- **Límite:** los 287 casos `MIN`/`DOC` de concentraciones, conductas y OPI son documentos sin número de expediente identificable. Algunos pueden pertenecer a un caso ya listado, así que el total de casos de esas materias es un máximo.
+
 ## Cómo buscar
 
 - En GitHub: buscador del repositorio, por ejemplo `licitación path:texto/conductas`.
