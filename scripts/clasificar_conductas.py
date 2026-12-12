@@ -189,10 +189,10 @@ CONCLUSION = re.compile(r"\b(?:[ivx]+\s*[\.\-]\s*)?conclusi(?:on|ones)\b")
 ARTICULADO = re.compile(r"art(?:iculo|\.)\s*\d+\s*[°ºo\*]?\s*[\.\-:]+\s*-?\s*[a-z].{0,1500}")
 RESUELVE = re.compile(r"\b(resuelve|dispone|decide)\s*:")
 RESULTADOS = [
-    ("sancion", re.compile(r"(impon|aplic)\w*\s+(\w+\s+){0,5}multa|sancion\w*\s+(con|de)\s+multa|multa\s+de\s+(pesos|\$)")),
+    ("sancion", re.compile(r"(impon|aplic)\w*\s+(\w+\s+){0,5}mul\s?ta|sancion\w*\s+(con|de)\s+multa|mul\s?ta\s+de\s+(pesos|\$)|(impon|aplic)\w*\s+(\S+\s+){0,30}la\s+(sancion|pena)\s+de\s+(\S+\s+){0,12}multa")),
     ("compromiso", re.compile(r"(acept|aprob|homolog|subordin)\w*\s+(\w+\s+){0,5}compromiso|compromiso\s+(\w+\s+){0,4}(aceptad|aprobad|ofrecid)")),
-    ("prescripcion", re.compile(r"(declar|hac)\w*\s+(\w+\s+){0,4}prescrip|extincion de la accion|prescripcion de la accion")),
-    ("archivo", re.compile(r"(orden|dispon|dispong|correspond|proced|aconsej|recomend)\w*\s+(\w+\s+){0,3}archivo|archivo\s+de\s+(las|la|el|los|estas|estos)\b|archivar\s+(las|la|el|los|estas|estos)\b|desestim\w*|cierre de la (presente )?instruccion|no hacer lugar a la denuncia")),
+    ("prescripcion", re.compile(r"(declar|hac)\w*\s+(\w+\s+){0,4}prescrip|extincion de la accion|prescripcion de la accion|archivo\s+(\S+\s+){0,10}(articulos|arts?\.?)\s*54\s*y\s*55\s+de\s+la\s+ley\s+(n\S{0,2}\s*)?25\.?156")),
+    ("archivo", re.compile(r"(orden|dispon|dispong|correspond|proced|aconsej|recomend)\w*\s+(\w+\s+){0,3}archivo|archivo\s+de\s+(las|la|el|los|estas|estos)\b|archivar(se)?\s+(las|la|el|los|estas|estos|ias)\b|acept\w*\s+(\w+\s+){0,3}explicaciones|desestim\w*|cierre de la (presente )?instruccion|no hacer lugar a la denuncia")),
     ("imputacion", re.compile(r"\bimput(ar|ese|ase|acion)\w*|correr\s+(el\s+)?traslado|instru\w+\s+sumario|apertura\s+(del\s+)?sumario")),
     ("cautelar", re.compile(r"medida\s+(cautelar|preventiva)|(orden|dispon)\w*\s+(\w+\s+){0,4}(cese|abstenerse|abstencion)")),
     ("procesal", re.compile(r"(rechaz|desestim|hac\w*\s+lugar|no\s+hac\w*\s+lugar|conced|deneg)\w*\s+(\w+\s+){0,6}(planteo|nulidad|recusacion|incompetencia|reposicion|recurso|revision|excepcion|apelacion|suspension|vista|queja)|vuelva[n]?\s+a\s+la\s+comision|remit\w*\s+(las\s+)?(presentes\s+)?actuaciones|elev\w*\s+(las\s+)?actuaciones")),

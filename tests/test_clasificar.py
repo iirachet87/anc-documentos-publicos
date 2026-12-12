@@ -84,3 +84,24 @@ def test_numero_en_palabras_y_cifras_truncadas():
     f = "imponer a los laboratorios una multa de pesos diez millones ($10.000.00 ) a cada uno"
     txt, _, _, _, notas, _ = cla.multas(f, "2016-01-01", "25.156")
     assert txt == "$ 10.000.000" and "monto tomado de las letras" in notas
+
+
+def test_resultado_aceptar_explicaciones_es_archivo():
+    t = "resuelve: articulo 1.- aceptar las explicaciones brindadas por la firma x. articulo 2.- vuelva a la comision para la prosecucion del tramite."
+    assert cla.clasificar_doc("X", t, "1999-01-01")["resultado"] == "archivo"
+
+
+def test_resultado_archivo_por_arts_54_y_55_es_prescripcion():
+    t = "resuelve: articulo 1.- ordenase el archivo de las presentes actuaciones, conforme lo dispuesto en los articulos 54 y 55 de la ley n 25.156."
+    assert cla.clasificar_doc("X", t, "2017-01-01")["resultado"] == "prescripcion"
+
+
+def test_resultado_sancion_con_nombre_largo_entre_verbo_y_multa():
+    t = ("resuelve: articulo 1.- imponer a la sociedad propietarios de panaderias de la provincia de santa fe "
+         "la sancion de treinta millones de pesos ($ 30.000.000.-) de multa por haber restringido la competencia.")
+    assert cla.clasificar_doc("X", t, "1983-01-01")["resultado"] == "sancion"
+
+
+def test_resultado_multa_partida_por_ocr():
+    t = "aconseja: 1) imponer ai circulo medico la mul ta de pesos treinta y ocho mil quinientos ($ 38.500)"
+    assert cla.clasificar_doc("X", t, "1992-01-01")["resultado"] == "sancion"
