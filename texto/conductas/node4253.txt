@@ -1,0 +1,2505 @@
+# (C. 1767) WHATSAPP INC. S/ INFRACCION LEY N° 27.442
+# Tipo: conductas | Dictamen: 71444906 | Resolución: 275 | Fecha: 2025-07-02
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/COND.%201767.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                            República Argentina - Poder Ejecutivo Nacional
+                      AÑO DE LA RECONSTRUCCIÓN DE LA NACIÓN ARGENTINA
+
+                                                   Resolución
+
+Número: RESOL-2025-275-APN-SIYC#MEC
+
+                                                                                  CIUDAD DE BUENOS AIRES
+                                                                                    Miércoles 2 de Julio de 2025
+
+Referencia: EX-2021-42558303-APN-DGD#MDP - COND. 1767
+
+
+
+VISTO el Expediente N° EX-2021-42558303-APN-DGD#MDP, y
+
+
+
+CONSIDERANDO:
+
+Que el expediente citado en el Visto, se inició el 13 de mayo de 2021, en virtud de lo ordenado por la ex
+SECRETARÍA DE COMERCIO INTERIOR del ex MINISTERIO DE DESARROLLO PRODUCTIVO, a fin de
+que se investigue si las Condiciones de Servicio y Política de Privacidad de WhatsApp Messenger, impuestas por
+WHATSAPP LLC y META PLATFORTMS, INC., y otras prácticas de empresas del Grupo Meta vinculadas con
+dicho servicio, podrían configurar una conducta anticompetitiva de abuso de posición dominante en los términos
+de los Artículos 1° y 3° de la Ley N° 27.442, por la presunta comisión de conductas anticompetitivas, en
+violación a la Ley de Defensa de la Competencia.
+
+Que, el 9 de junio de 2021, la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, organismo
+desconcentrado en el ámbito de la entonces SECRETARÍA DE COMERCIO INTERIOR del ex MINISTERIO
+DE DESARROLLO PRODUCTIVO, dictó la Disposición N° 58/21, en cuyo Anexo obra la Relación de Hechos
+de la que se corrió traslado a FACEBOOK ARGENTINA S.R.L., FACEBOOK GLOBAL HOLDINGS II LLC y,
+por su intermedio, también a META PLATFORMS, INC., FACEBOOK IRELAND LIMITED, actualmente
+denominada META PLATFORMS IRELAND LIMITED, WHATSAPP INC., WHATSAPP LLC y WHATSAPP
+IRELAND LIMITED, para que brindaran las explicaciones que estimasen corresponder, de conformidad con lo
+previsto en el Artículo 38 de la Ley N° 27.442.
+
+Que el 2 de julio de 2021, 12 de julio de 2021 y 20 de julio de 2021, FACEBOOK ARGENTINA S.R.L.,
+FACEBOOK GLOBAL HOLDINGS II LLC, WHATSAPP IRELAND LIMITED, META PLATFORMS
+IRELAND LIMITED, META PLATFORMS INC presentaron respectivamente sus explicaciones conforme lo
+previsto en el Artículo 38 de la Ley N° 27.442.
+
+Que, el 27 de agosto de 2021, la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, dictó la
+Disposición N° 82/21, mediante la cual se dispuso la apertura de sumario en las presentes actuaciones, en relación
+con la presunta infracción a los Artículos 1° y 3° de la Ley N° 27.442, conforme a lo establecido en el Artículo 39
+de la precitada ley.
+
+Que durante la instrucción de sumario se produjeron distintas medidas de prueba, tales como requerimientos de
+información a distintos agentes económicos, y audiencias testimoniales, entre otra medidas.
+
+Que el 23 de mayo de 2023, la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, organismo
+desconcentrado en el ámbito de la entonces SECRETARÍA DE COMERCIO del MINISTERIO DE
+ECONOMÍA, dictó la Disposición N° 39/23, mediante la cual se ordenó la clausura de la etapa de la instrucción
+sumarial e imputó a las empresas investigadas por la comisión de conductas anticompetitivas, en infracción a los
+Artículos 1° y 3°, incisos a) y h), la Ley N° 27.442.
+
+Que, al efecto, se corrió el traslado pertinente a fin de que las compañías presentaran sus descargos y ofrecieran la
+prueba que estimasen corresponder, de conformidad con lo previsto en el Artículo 41 de la Ley N° 27.442.
+
+Que el 28 de junio de 2023, WHATSAPP LLC, META PLATFORMS INC., WHATSAPP IRELAND LIMITED,
+META PLATFORMS IRELAND LIMITED y FACEBOOK ARGENTINA S.R.L., presentaron sus descargos, en
+legal tiempo y forma, de conformidad con lo previsto en el Artículo 41 de la Ley N° 27.442.
+
+Que WHATSAPP LLC, como así también META PLATFORMS, INC., FACEBOOK ARGENTINA SRL,
+META PLATFORMS IRELAND LIMITED y WHATSAPP IRELAND LIMITED coinciden, con mínimas
+variaciones en la literalidad de sus descargos, en plantear que la Disposición N° 39/23 de la COMISIÓN
+NACIONAL DE DEFENSA DE LA COMPETENCIA resultaría violatoria del principio de congruencia y, por
+ello, de los derechos de defensa y debido proceso.
+
+Que teniendo en consideración la solución a la que se arriba en la presente medida los planteos efectuados
+devienen abstractos.
+
+Que, el 20 de julio de 2023, la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA dictó la
+Disposición N° 60/23, mediante la cual, en lo sustancial, se decidió: (I) tener por presentada y admitida la prueba
+documental ofrecida por WHATSAPP LLC, de conformidad con lo previsto en el Artículo 41 de la Ley N°
+27.442; (II) desestimar por improcedente la prueba informativa ofrecida por FACEBOOK ARGENTINA S.R.L.,
+de conformidad con lo previsto en el Artículo 42 de la Ley N° 27.442; (III) declarar innecesaria la apertura del
+período de prueba, de conformidad con lo previsto en el Artículo 43 de la Ley N° 27.442; y (IV) dar inicio a la
+etapa de los alegatos, por el plazo común de 6 (seis) días, de conformidad con lo previsto en el Artículo 43 de la
+Ley N° 27.442.
+
+Que el 1° de agosto de 2023, WHATSAPP LLC, META PLATFORMS, INC., WHATSAPP IRELAND
+LIMITED, META PLATFORMS IRELAND LIMITED y FACEBOOK ARGENTINA S.R.L. presentaron sus
+alegatos, en legal tiempo y forma, de conformidad con lo previsto en el Artículo 43 de la Ley N° 27.442.
+
+Que el 14 de mayo de 2021, la ex SECRETARÍA DE COMERCIO INTERIOR dictó la Resolución N° 492/21,
+mediante la cual se ordenó a FACEBOOK ARGENTINA S.R.L., WHATSAPP LLC., META PLATFORMS
+INC. y otras empresas del Grupo Meta que: (i) se abstuvieran de implementar y/o suspendieran la
+implementación de la última actualización de las Condiciones de Servicio y Política de Privacidad de WhatsApp
+Messenger en la República Argentina, por el término de 180 (ciento ochenta) días o hasta la finalización de la
+presente investigación, lo que sucediera primero; (ii) se abstuvieran de intercambiar datos de los usuarios en el
+sentido establecido en la actualización antes mencionada, incluso en los casos en los que los usuarios de
+WhatsApp Messenger la hubieran aceptado; y (iii) comunicaran a sus usuarios a través de la aplicación
+WhatsApp Messenger, o mediante el sitio web oficial de la compañía, el texto completo de la medida adoptada.
+
+Que la medida de tutela anticipada antes referida fue impugnada y ratificada el 26 de abril de 2022 en sede
+judicial.
+
+Que, el 13 de marzo de 2022, fue extendida en su vigencia temporal, mediante la Resolución N° 224/22 de la ex
+SECRETARÍA DE COMERCIO INTERIOR del ex MINISTERIO DE DESARROLLO PRODUCTIVO, hasta la
+finalización del procedimiento principal, acto que también fue confirmado en sede judicial, el 11 de agosto de
+2023.
+
+Que, respecto de los hechos investigados, a finales de 2020, WHATSAPP LLC anunció a sus usuarios la
+actualización de las Condiciones de Servicio y Política de Privacidad de WhatsApp Messenger para el uso de su
+aplicación WhatsApp Messenger, cuya entrada en vigencia estaba prevista originalmente para el 4 de enero de
+2021.
+
+Que la preocupación inicial de la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA se centró
+en que la Actualización podría constituir un abuso de posición dominante, particularmente en lo que respecta a la
+magnitud de la recopilación y al tratamiento de los datos de los usuarios de WhatsApp Messenger, donde
+WHATSAPP LLC podría estar aprovechando su posición de mercado para imponer condiciones contractuales
+que no serían viables en un entorno competitivo.
+
+Que la imputación efectuada mediante la Disposición N° 39/23 de la COMISIÓN NACIONAL DE DEFENSA
+DE LA COMPETENCIA, delimitó los hechos investigados estructurando una teoría de daño anticompetitivo que
+identificó un abuso explotativo de posición dominante con base en cuatro dimensiones sistemáticas e
+interrelacionadas de la conducta imputada.
+
+Que la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA imputó concretamente la comisión de
+un abuso explotativo de posición dominante que se habría materializado mediante: (i) evidencia de abuso en
+virtud del tratamiento anticompetitivo de datos de los usuarios de WhatsApp Messenger, que posteriormente son
+monetizados en el mercado de publicidad online; (ii) evidencia de abuso por falta de opciones para el gobierno de
+datos por parte de los usuarios de WhatsApp Messenger; y (iii) evidencia de abuso por imposición de una política
+de aceptación coactiva que incluye la degradación de la calidad y el cese del servicio.
+
+Que la teoría de daño anticompetitivo se estructuró en cuatro componentes específicos.
+
+Que, en primer lugar, la extracción abusiva y acumulativa de datos se centró en la creciente recopilación de datos
+impuesta a los usuarios de WhatsApp Messenger, tanto en comparación con las propias prácticas históricas de la
+empresa como respecto de las políticas de competidores del mercado de mensajería instantánea.
+
+Que, en segundo lugar, la falta de opciones para el gobierno de datos se habría materializado mediante el
+incremento del tratamiento de datos que se remonta al año 2016, momento a partir del cual se habría concretado
+la compartición de datos de los usuarios de WhatsApp Messenger con otras empresas del Grupo Meta y terceros,
+sin proporcionar a los usuarios herramientas efectivas para limitar o controlar dicho tratamiento.
+
+Que, en tercer lugar, la política de aceptación coactiva, degradación de la calidad y cese del servicio habría
+constituido una modalidad sistemática del “tómalo o déjalo” registrada desde 2012 y que habría continuado hasta
+la actualidad.
+Que, en cuarto lugar, la monetización de datos anticompetitiva habría explicado la racionalidad económica del
+tratamiento anticompetitivo de los datos, abarcando tanto la faz de explotación en el tratamiento de datos de
+usuarios de WhatsApp Messenger como la faz de monetización de dichos datos.
+
+Que la imputación estableció “premisas analíticas fundamentales” para el abordaje de casos que involucran el
+tratamiento de datos en el contexto de defensa de la competencia: (i) el valor y dependencia de los datos; (ii) la
+protección de datos, privacidad y autodeterminación informativa como variables de competencia; y (iii) la
+racionalidad económica de una práctica anticompetitiva sistemática basada en datos.
+
+Que en la imputación se identificó dos mercados relevantes involucrados en la conducta investigada: (i) el
+mercado de mensajería instantánea, donde se habría configurado el abuso explotativo de posición dominante; y
+(ii) el mercado de publicidad online, donde se habría monetizado los datos anticompetitivamente obtenidos.
+
+Que la delimitación de estos mercados relevantes constituyó una base fundamental para el análisis de la conducta
+imputada y la determinación de la posición dominante alegada y en cuanto al mercado geográfico relevante del
+mercado de mensajería instantánea, la imputación definió un alcance nacional argentino.
+
+Que el 28 de junio de 2023, WHATSAPP LLC presentó su descargo a la imputación realizada el 23 de mayo de
+2023.
+
+Que, en su descargo, WHATSAPP LLC desarrolló extensas objeciones contra las definiciones de mercado
+relevante adoptadas por la imputación, cuestionando tanto la metodología empleada como las conclusiones
+alcanzadas respecto al mercado de producto y geográfico.
+
+Que, respecto al mercado de producto, WHATSAPP LLC sostuvo que la definición de “servicios de mensajería
+personal instantánea” adoptada por la imputación era artificialmente estrecha y defectuosa.
+
+Que, asimismo, WHATSAPP LLC criticó que la imputación no incluyera un test económico apropiado para
+mercados de “precio cero”, donde se habría omito considerar las dinámicas competitivas específicas de servicios
+gratuitos como WhatsApp Messenger.
+
+Que la empresa señaló que la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA no analizó las
+funcionalidades, características, experiencia del usuario y finalidad de cada competidor potencial, ofreciendo en
+su lugar afirmaciones concluyentes infundadas sobre por qué ciertos servicios no podían ser sustitutos.
+
+Que el 1° de agosto de 2023, WHATSAPP LLC presentó sus alegatos conforme al Artículo 43 de la Ley N°
+27.442, desarrollando una extensa argumentación dirigida a refutar las conclusiones contenidas en la imputación
+y solicitando su desestimación.
+
+Que cabe remarcar que si bien la Relación de Hechos había identificado dos hipótesis de abuso de posición
+dominante —una de tipo explotativo y otra de tipo exclusorio—, la instrucción del expediente se orientó
+exclusivamente hacia el análisis de la hipótesis explotativa, quedando la hipótesis exclusoria sin el desarrollo
+probatorio correspondiente.
+
+Que la hipótesis exclusoria planteaba que la conducta investigada podría proyectarse hacia la extensión de la
+posición dominante del Grupo Meta al mercado de publicidad online, donde el incremento en la recopilación de
+datos de usuarios de WHATSAPP fortalecería las capacidades de segmentación y targeting publicitario,
+generando ventajas competitivas difícilmente replicables por competidores a través del perfilamiento cruzado de
+usuarios.
+
+Que el desarrollo de esta línea investigativa habría requerido un análisis específico sobre los efectos de la
+integración de datos en el mercado de publicidad online, incluyendo la evaluación de potenciales barreras de
+entrada, un análisis de replicabilidad y la consolidación de ventajas que podrían incrementar los costos para
+competidores en dicho mercado.
+
+Que esta línea investigativa es por la que efectivamente WHATSAPP LLC y otras empresas del Grupo Meta han
+sido sancionadas por otras agencias de competencia.
+
+Que dichas decisiones se centraron en el carácter exclusorio del tratamiento de datos, es decir, en los posibles
+efectos de cierre de mercado o barreras de entrada que la acumulación informacional podría generar en el sector
+de publicidad online.
+
+Que, en cambio, la extracción progresiva o intensiva de datos personales como fenómeno aislado, sin efectos
+anticompetitivos demostrables, no ha sido objeto de sanción por parte de ninguna autoridad reguladora.
+
+Que la jurisprudencia comparada no ha considerado a la acumulación de datos per se anticompetitiva, sino que su
+reproche jurídico bajo el régimen de defensa de la competencia exige la acreditación de un perjuicio efectivo al
+proceso competitivo —ya sea por exclusión o por explotación relevante—, lo que en el presente caso no ha sido
+verificado.
+
+Que la Imputación estructuró la evidencia de abuso explotativo en cuatro grandes dimensiones que operarían de
+manera sistemática e interrelacionada: (i) extracción acumulativa de datos de los usuarios de WhatsApp
+Messenger; (ii) afectación al autogobierno de datos; (iii) política de aceptación coactiva; y (iv) degradación de la
+calidad y cese del servicio.
+
+Que el abuso de posición dominante de tipo explotativo se configura cuando una empresa que goza de posición
+dominante en un mercado relevante extrae valor de manera excesiva de los consumidores, aprovechando su poder
+de mercado para imponer condiciones que no serían viables en un entorno competitivo.
+
+Que esta conducta debe resultar en un perjuicio al interés económico general y al proceso competitivo.
+
+Que la Ley de Defensa de la Competencia exige distinguir las situaciones en las que una conducta y el abuso de
+posición dominante perjudica al interés económico general de aquellas otras en las que sólo se ven afectados
+intereses particulares de los agentes económicos implicados.
+
+Que para que se configure una infracción sancionable, debe acreditarse que la conducta tiene por objeto o efecto
+distorsionar, restringir o falsear la competencia.
+
+Que las constancias del expediente no permiten sostener que las prácticas imputadas configuren un abuso de
+posición dominante.
+
+Que la imputación sostuvo que las empresas investigadas habrían incrementado progresivamente la recopilación
+de datos de usuarios de WhatsApp Messenger a través de las sucesivas actualizaciones de políticas
+implementadas en 2012, 2016 y 2021.
+
+Que, del análisis de las constancias del expediente, la COMISIÓN NACIONAL DE DEFENSA DE LA
+COMPETENCIA observa que no surge evidencia suficiente que permita concluir que la recopilación de datos por
+parte de WHATSAPP constituya una práctica abusiva.
+
+Que la jurisprudencia comparada ha establecido que la acumulación de datos personales no genera por sí sola una
+ventaja competitiva relevante, salvo que dicha acumulación se traduzca en una capacidad de exclusión o
+explotación en el mercado imputado.
+
+Que, en efecto, no es la cantidad de datos lo que configura una ventaja, sino su interacción estructural y su
+capacidad de generar efectos anticompetitivos verificables.
+
+Que, en el presente caso, no se ha acreditado que el conjunto de datos recolectados por WHATSAPP haya
+derivado en una afectación al proceso competitivo en el mercado de mensajería instantánea, sino que el planteo de
+la imputación es que la ventaja competitiva de WHATSAPP tendrían lugar en el mercado de publicidad, mercado
+no imputado en la presente conducta.
+
+Que, además, el incremento en la recopilación de datos a lo largo del tiempo aparece objetivamente justificado
+por la evolución de las funcionalidades del servicio y las necesidades operativas inherentes a la prestación de un
+servicio de mensajería instantánea moderno.
+
+Que la imputación reconoce que la ventaja competitiva de WHATSAPP deriva de la agregación informacional
+entre múltiples plataformas, lo cual le daría una ventaja competitiva en el mercado de publicidad, mercado no
+imputado. Entonces, aunque exista explotación informacional, su impacto se da en un espacio no imputado y no
+puede ser calificado como abuso.
+
+Que el modelo de negocios de plataformas digitales que ofrecen servicios gratuitos a usuarios financiados
+mediante publicidad dirigida constituye una práctica comercial ampliamente extendida y legítima en la economía
+digital contemporánea.
+
+Que la monetización de datos para fines publicitarios no configura, en principio, una conducta reprochable bajo la
+Ley de Defensa de la Competencia, siempre que se realice dentro de los márgenes de la normativa aplicable.
+
+Que la circunstancia de que una empresa con posición dominante implemente políticas contractuales que puedan
+resultar desfavorables para los usuarios no convierte automáticamente tales prácticas en abusivas desde la
+perspectiva del derecho de la competencia.
+
+Que para que una conducta sea sancionable bajo la Ley de Defensa de la Competencia, debe acreditarse que la
+misma tiene impacto negativo sobre la competencia en el mercado relevante, o en otros conexos que no han sido
+objeto de imputación.
+
+Que la práctica de requerir la aceptación de términos y condiciones actualizados constituye una práctica estándar
+en la industria de servicios digitales y la necesidad de actualizar políticas de privacidad y condiciones de servicio
+responde frecuentemente a cambios regulatorios, evolución tecnológica, incorporación de nuevas
+funcionalidades, o requerimientos de mayor transparencia hacia los usuarios.
+
+Que las constancias del expediente no evidencian que esta práctica haya resultado en barreras de entrada para
+competidores, exclusión de rivales, o deterioro de las condiciones competitivas en el mercado de mensajería
+instantánea y los usuarios mantienen la posibilidad de migrar hacia servicios alternativos, existiendo múltiples
+opciones disponibles para satisfacer sus necesidades de comunicación.
+Que, en el presente caso, las constancias del expediente no evidencian que las prácticas cuestionadas hayan tenido
+impacto negativo sobre la competencia en el mercado de mensajería instantánea o en mercados relacionados.
+
+Que no se ha demostrado que dichas conductas hayan resultado en aumento de precios (monetarios o no
+monetarios), reducción de la calidad del servicio, disminución de la innovación, o afectación de las opciones
+disponibles para los consumidores.
+
+Que, en consecuencia, ninguna de las dimensiones de conducta imputadas a las empresas del Grupo Meta
+configura un abuso de posición dominante sancionable bajo la Ley de Defensa de la Competencia.
+
+Que las prácticas analizadas no han demostrado generar efectos anticompetitivos en el mercado relevante ni
+perjuicio al interés económico general, y las cuestiones planteadas corresponden más apropiadamente al ámbito
+de la protección de datos personales y defensa del consumidor.
+
+Que, en consecuencia, la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, organismo
+desconcentrado en el ámbito de esta Secretaría, emitió el Dictamen identificado como IF-2025-71444906-APN-
+CNDC#MEC de fecha 2 de julio de 2025 correspondiente a la “COND. 1767”, en el cual recomienda a esta
+Secretaría resolver, en los términos del Artículo 43 in fine de la Ley N° 27.442, el archivo de las presentes
+actuaciones y, de adoptar el criterio propiciado, dar por concluida la vigencia de las Resoluciones Nros. 492/21 y
+224/22, ambas de la ex SECRETARÍA DE COMERCIO INTERIOR del ex MINISTERIO DE DESARROLLO
+PRODUCTIVO.
+
+Que ha tomado intervención el servicio jurídico competente.
+
+Que la presente medida se dicta en virtud de lo establecido en la Ley N° 27.442, y en los Decretos Nros. 480 de
+fecha 23 de mayo de 2018 y 50 de fecha 19 de diciembre de 2019 y sus modificatorios.
+
+
+
+Por ello,
+
+                              EL SECRETARIO DE INDUSTRIA Y COMERCIO
+
+                                                  RESUELVE:
+
+ARTÍCULO 1°.- Ordénase el archivo de las presentes actuaciones en los términos de lo establecido en el Artículo
+43 in fine de la Ley N° 27.442, en virtud de los motivos expuestos en los considerandos de la presente medida.
+
+ARTÍCULO 2°.- Dése por concluida la vigencia de las Resoluciones Nros. 492 de fecha 14 de mayo de 2021 y
+224 de fecha 13 de marzo de 2022, ambas de ex SECRETARÍA DE COMERCIO INTERIOR del ex
+MINISTERIO DE DESARROLLO PRODUCTIVO.
+
+ARTÍCULO 3°.- Autorízase a la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, organismo
+desconcentrado en el ámbito de la SECRETARÍA DE INDUSTRIA Y COMERCIO del MINISTERIO DE
+ECONOMÍA, a publicar el Dictamen de fecha 2 de julio de 2025, correspondiente a la “COND. 1767”,
+identificado como Anexo (IF-2025-71444906-APN-CNDC#MEC), en la página web oficial del organismo.
+
+ARTÍCULO 4°.- Notifíquese a las partes interesadas de la presente medida.
+ARTÍCULO 5°.- Comuníquese y archívese.
+
+
+
+
+Digitally signed by MARZORATI Esteban
+Date: 2025.07.02 17:09:30 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Esteban Marzorati
+Secretario
+Secretaría de Industria y Comercio
+Ministerio de Economía
+
+
+
+
+                                            Digitally signed by GESTION DOCUMENTAL
+                                            ELECTRONICA - GDE
+                                            Date: 2025.07.02 17:09:38 -03:00
+                            República Argentina – Poder Ejecutivo Nacional
+                         2025 - Año de la Reconstrucción de la Nación Argentina
+                                               Dictamen
+
+
+AL SEÑOR SECRETARIO DE INDUSTRIA Y COMERCIO:
+
+Elevamos para su consideración el presente dictamen, en el marco de las actuaciones que tramitan
+bajo el expediente EX–2021-42558303- -APN-DGD#MDP, caratulado: “C. 1767 –
+WHATSAPP INC. S/ INFRACCION LEY N° 27.442”.
+
+I       SUJETOS INVESTIGADOS
+1.      META PLATFORMS, INC. (“META”) es la matriz de Grupo META (ex Facebook) que
+        desarrolla plataformas de redes sociales y dispositivos de realidad virtual/aumentada para
+        conectar personas y empresas a nivel global. META controla todas las operaciones de negocio
+        y a todas las subsidiarias del grupo.
+2.      META estructura sus unidades de negocio en dos segmentos principales:
+        (a) El primero lo constituye un conjunto de aplicaciones (o “Family of Apps”), que
+            incluye a Facebook (red social para construir comunidades y conectar con el mundo),
+            Instagram (plataforma de fotos y videos que conecta personas con sus intereses),
+            Messenger (aplicación de mensajería para comunicación entre personas y empresas),
+            Threads (aplicación para conversaciones públicas basadas en texto) y WhatsApp
+            (aplicación de mensajería global).
+        (b) Por otro lado, el segmento “Reality Labs” desarrolla productos de realidad virtual y
+            aumentada, incluyendo Meta Quest y Facebook Portal, orientados a experiencias
+            inmersivas y conectividad a distancia.
+3.      META PLATFORMS IRELAND LIMITED opera y mantiene las plataformas de redes
+        sociales, se encarga de la venta de espacios publicitarios y comercializa productos digitales. Esta
+        subsidiaria de META es responsable de la facturación y cobro a anunciantes con domicilio de
+        facturación en Argentina.
+4.      WHATSAPP LLC (“WHATSAPP”) presta servicios de mensajería instantánea, llamadas por
+        internet y servicios relacionados. La firma —también subsidiaria de META— opera WhatsApp
+        Messenger para usuarios fuera de la región europea, incluyendo Argentina, desde enero de 2020.
+5.      WHATSAPP IRELAND LIMITED se dedica a la prestación de servicios de mensajería
+        instantánea pero exclusivamente para el mercado europeo. Esta subsidiaria de META opera
+        WhatsApp Messenger únicamente para usuarios que residen permanente, temporal o
+        transitoriamente en la región europea.
+6.      FACEBOOK ARGENTINA S.R.L. brinda servicios de soporte de ventas, marketing,
+        relaciones públicas y comunicaciones. Constituida bajo legislación argentina, esta subsidiaria
+        asiste y asesora a META PLATFORMS IRELAND LIMITED para el desarrollo del negocio
+        en territorio argentino, ayudando especialmente a anunciantes locales a comprender el uso
+        efectivo de las herramientas publicitarias de META.
+
+II      PROCEDIMIENTO
+
+II.1.   Inicio de la investigación de oficio
+7.      El 12 de mayo de 2021, esta CNDC aconsejó a la (ex) SECRETARÍA DE COMERCIO
+        INTERIOR iniciara una investigación de oficio, con el propósito de investigar: (i) las
+
+                                                                      IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                      Página 1 de 41
+         Condiciones de Servicio y Política de Privacidad del servicio de mensajería personal instantánea
+         WhatsApp Messenger; (ii) las características de la actualización de dichas condiciones y política,
+         cuya entrada en vigencia estaba prevista para el 4 de enero de 2021 y que se prorrogó hasta el
+         15 de mayo de 2021; y (iii) los posibles efectos anticompetitivos en el mercado argentino que
+         podrían derivarse del comportamiento de las empresas que, directa o indirectamente, participan
+         en la provisión del mencionado servicio de mensajería.
+8.       El 13 de mayo de 2021, la (ex) SECRETARÍA DE COMERCIO INTERIOR ordenó la
+         formación del expediente principal de marras a fin de que se investigue si las Condiciones de
+         Servicio y Política de Privacidad de WhatsApp Messenger, impuestas por WHATSAPP y META, y
+         otras prácticas de empresas del Grupo Meta vinculadas con dicho servicio, podrían configurar
+         una conducta anticompetitiva de abuso de posición dominante en los términos de los artículos
+         1° y 3° de la Ley 27.442
+II.2.    Traslado del artículo 38 de la LDC
+9.       El 9 de junio de 2021, se dictó la Disposición CNDC 58/2021, en cuyo Anexo obra la
+         “Relación de Hechos”1 de la que se corrió traslado a FACEBOOK ARGENTINA S.R.L.,
+         FACEBOOK GLOBAL HOLDINGS II, LLC. y, por su intermedio2, también a META,
+         FACEBOOK IRELAND LIMITED (actualmente y en adelante, “META PLATFORMS
+         IRELAND LIMITED”3), WHATSAPP INC., WHATSAPP y WHATSAPP IRELAND
+         LIMITED, para que brindaran las explicaciones que estimasen corresponder, de conformidad
+         con lo previsto en el artículo 38 de la Ley 27.442.4
+10.      El 16 de junio de 2021, FACEBOOK ARGENTINA S.R.L. planteó recurso de
+         reconsideración, con jerárquico en subsidio, en los términos de la Ley 19.549 y su decreto
+         reglamentario, para que se deje sin efecto los artículos 2° y 3° de la Disposición
+         CNDC 58/2021.5
+11.      El planteo fue rechazado por la Disposición CNDC 77/216 del 29 de julio de 2021. El acto se
+         encuentra firme.
+12.      El 23 de junio de 2021, FACEBOOK GLOBAL HOLDINGS II, LLC. planteó recurso de
+         reposición, con apelación en subsidio, en los términos de los artículos 446 y 448 del Código
+         Procesal Penal de la Nación, contra los artículos 2° y 3° de la Disposición CNDC 58/217.
+13.      Este planteo también fue rechazado mediante la Disposición CNDC 77/21.
+
+
+
+
+     1   Ver IF-2021-51802466-APN-CNDC#MDP
+     2   El 25 de junio de 2021, FACEBOOK ARGENTINA S.R.L. informó que remitió copia de la
+         Disposición CNDC 58/2021, conforme lo previsto en su artículo 2°, a FACEBOOK INC., FACEBOOK
+         IRELAND LIMITED, WHATSAPP LLC. y WHATSAPP IRELAND LIMITED. En dicha ocasión,
+         también informó que WHATSAPP INC. no existe, por lo que no efectuó la notificación a esa firma.
+     3   El 12 de abril de 2022, se acreditó el cambio de denominación (ver IF-2022-35637423-APN-DR#CNDC).
+     4   El 19 de julio de 2021, FACEBOOK ARGENTINA S.R.L. informó que, con fecha 28 de junio de 2021,
+         FACEBOOK INC., FACEBOOK IRELAND LIMITED, WHATSAPP LLC. y WHATSAPP IRELAND
+         LIMITED, se habían notificado de la Disposición CNDC 58/2021.
+     5   Ver IF-2021-54074719-APN-DR#CNDC
+     6   Ver DISFC-2021-77-APN-CNDC#MDP
+     7   Ver IF-2021-55971497-APN-DR#CNDC.
+
+
+
+                                                                      IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                      Página 2 de 41
+II.3.   Explicaciones
+14.     El 2 de julio de 2021, FACEBOOK ARGENTINA S.R.L. presentó sus explicaciones,
+        conforme lo previsto en el artículo 38 de la Ley 27.442.
+15.     En dicha oportunidad, interpuso excepción de falta de legitimación pasiva8, que fue rechazada
+        mediante la Resolución (ex) SCI 1083/219 del 9 de diciembre de 2021. El acto se encuentra
+        firme respecto de esa parte.
+16.     El 12 de julio de 2021, FACEBOOK GLOBAL HOLDINGS II, LLC. presentó sus
+        explicaciones, de conformidad con lo previsto en el artículo 38 de la Ley 27.442.
+17.     En esa oportunidad, también planteó la excepción de falta de legitimación pasiva, la cual fue
+        rechazada mediante la Resolución (ex) SCI 1083/21.10 El acto se encuentra firme respecto de
+        esta parte.11
+18.     El 20 de julio de 2021, WHATSAPP IRELAND LIMITED12, META PLATFORMS
+        IRELAND LIMITED13, META y presentaron sus explicaciones, de conformidad con lo
+        previsto en el artículo 38 de la Ley 27.442.
+19.     En dicha ocasión, WHATSAPP IRELAND LIMITED y META PLATFORMS IRELAND
+        LIMITED plantearon la excepción de falta de legitimación pasiva, que fue rechazada mediante
+        la Resolución (ex) SCI 1083/21.
+20.     Contra dicha resolución interpusieron recursos de apelación, que fueron rechazados por
+        Resolución (ex) SC 862/23 del 10 de mayo de 2023. Posteriormente, ambas empresas
+        promovieron recurso de queja en sede judicial, los que fueron rechazados mediante sentencias
+        firmes.
+II.4.   La apertura de sumario
+21.     El 27 de agosto de 2021, se dictó la Disposición CNDC 82/2021,14 mediante la cual se dispuso
+        la apertura de sumario en las presentes actuaciones, en relación con la presunta infracción a los
+        artículos 1° y 3° de la Ley 27.442, conforme a lo establecido en el de artículo 39 de dicho
+        cuerpo normativo.
+II.5.   Medidas dispuestas durante la instrucción
+22.     En virtud de las consideraciones precedentes, durante la etapa de instrucción del sumario se
+        ordenó la producción de diversas medidas probatorias tendientes a esclarecer los hechos y así
+        poder arribar a la verdad material.
+
+
+  8     Este planteo originó el expediente EX-2021-61157211- -APN-DGD#MDP, caratulado: “INC. COND. 1767
+        - FACEBOOK ARGENTINA SRL Y OTROS S/ EXCEPCIÓN DE FALTA DE LEGITIMACIÓN
+        PASIVA”, en el cual también tramitaron el resto de los planteos basados en esta defensa.
+  9     Ver RESOL-2021-1083-APN-SCI#MDP
+  10    Ver IF-2021-61709798-APN-DR#CNDC
+  11    No obstante, cabe remarcar que, concomitantemente con la particularidad de que se trata de una sociedad
+        holding, con el devenir de la investigación no se encontraron elementos suficientes como para imputar a esta
+        compañía en los términos del artículo 41 de la Ley 27.442
+  12    Ver IF-2021-65531194-APN-DR#CNDC.
+  13    Ver IF-2021-66117339-APN-DR#CNDC
+  14    Ver DISFC-2021-82-APN-CNDC#MDP.
+
+
+
+                                                                            IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                            Página 3 de 41
+23.     Algunas de dichas medidas consistieron en: (i) requerimiento de información dirigidos a
+        distintos agentes económicos entre ellos: (a) las empresas investigadas, WHATSAPP, META,
+        WHATSAPP IRELAND LIMITED, META PLATFORMS IRELAND LIMITED y
+        FACEBOOK ARGENTINA S.R.L.; (b) empresas de telefonía TELECOM PERSONAL S.A.,
+        AMX ARGENTINA S.A. y TELEFÓNICA MÓVILES ARGENTINA S.A.; (c) la consultora
+        CARRIER & ASOCIADOS; etc.; (ii) pedidos de informes a la FUNDACIÓN SADOSKY,
+        entidad que promueve la articulación entre el sistema científico tecnológico y la estructura
+        productiva en todo lo referido al sector TIC15; (iii) audiencias testimoniales, entre las cuales se
+        recibieron declaraciones de las siguientes personas: (a) Johanna Caterina FALIERO, directora
+        del Programa de Actualización en Data Governance, Data Compliance, Infosec & Ciberseguridad, de la
+        Universidad de Buenos Aires; (b) Paloma SZERMAN, Gerente de Políticas Públicas de
+        WHATSAPP para América Latina; y (c) Paula VARGAS, Directora en Privacidad en el equipo
+        de Políticas Públicas de META, América Latina; (iv) una constatación notarial ante la
+        ESCRIBANIA GENERAL DEL GOBIERNO DE LA NACIÓN; etc.
+II.6.   La imputación y descargos de las empresas imputadas
+24.     El 23 de mayo de 2023, se dictó la Disposición CNDC 39/2316, mediante la cual se clausuró la
+        etapa de la instrucción sumarial e imputó a las empresas investigadas la comisión de conductas
+        anticompetitivas, en infracción a los artículos 1° y 3°, incisos a) y h), la Ley 27.442.
+25.     Al efecto, se corrió el traslado pertinente a fin de que las compañías presentaran sus descargos
+        y ofrecieran la prueba que estimasen corresponder, de conformidad con lo previsto en el
+        artículo 41 de la Ley 27.442.
+26.     El 28 de junio de 2023, WHATSAPP17, META18, WHATSAPP IRELAND LIMITED19,
+        META PLATFORMS IRELAND LIMITED20 y FACEBOOK ARGENTINA S.R.L.21,
+        presentaron sus descargos, en legal tiempo y forma, de conformidad con lo previsto en el
+        artículo 41 de la Ley 27.442.
+27.     WHATSAPP, como así también META, FACEBOOK ARGENTINA SRL, META
+        PLATFORMS IRELAND LIMITED y WHATSAPP IRELAND LIMITED coinciden, con
+        mínimas variaciones en la literalidad de sus descargos, en plantear que la Disposición
+        CNDC 39/23 resultaría violatoria del principio de congruencia y, por ello, de los derechos de
+        defensa y debido proceso.
+28.     Teniendo en consideración la solución que se propiciara el tratamiento de los planteos
+        efectuados devienen abstractos.
+II.7.   Disposición sobre prueba de descargo (art. 42 de la Ley 27.442)
+29.     El 20 de julio de 2023, se dictó la Disposición CNDC 60/2322, mediante la cual, en lo
+        sustancial, se decidió: (I) tener por presentada y admitida la prueba documental ofrecida por
+
+  15
+        Para más información se puede consultar su sitio web (https://fundacionsadosky.org.ar/).
+  16    Ver DISFC-2023-39-APN-CNDC#MEC.
+  17    Ver IF-2023-73844658-APN-DR#CNDC.
+  18    Ver IF-2023-73827722-APN-DR#CNDC.
+  19    Ver IF-2023-73813929-APN-DR#CNDC.
+  20    Ver IF-2023-73833388-APN-DR#CNDC.
+  21    Ver IF-2023-73820620-APN-DR#CNDC.
+  22    Ver DISFC-2023-60-APN-CNDC#MEC.
+
+
+
+                                                                           IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                           Página 4 de 41
+          WHATSAPP LLC 23, 24 de conformidad con lo previsto en el artículo 41 de la Ley 27.442; (II)
+          desestimar por improcedente la prueba informativa ofrecida por FACEBOOK ARGENTINA
+          S.R.L., de conformidad con lo previsto en el artículo 42 de la Ley 27.442; (III) declarar
+          innecesaria la apertura del período de prueba, de conformidad con lo previsto en el artículo 43
+          de la Ley 27.442; y (IV) dar inicio a la etapa de los alegatos, por el plazo común de 6 (seis) días,
+          de conformidad con lo previsto en el artículo 43 de la Ley 27.442.
+II.8.     Los alegatos
+30.       El 1 de agosto de 2023, WHATSAPP25, META26, WHATSAPP IRELAND LIMITED27,
+          META PLATFOMRS IRELAND LIMITED28 y FACEBOOK ARGENTINA S.R.L.29
+          presentaron sus alegatos, en legal tiempo y forma, de conformidad con lo previsto en el artículo
+          43 de la Ley 27.442.
+II.9.     Las medidas de tutela anticipada
+II.9.1.    La Resolución (ex) SCI 492/21
+31.       El 14 de mayo de 2021, se dictó la Resolución (ex) SCI 492/21, mediante la cual se ordenó a
+          FACEBOOK ARGENTINA S.R.L., WHATSAPP LLC., META PLATFORMS INC. y otras
+          empresas del GRUPO META que: (i) se abstuvieran de implementar y/o suspendieran la
+          implementación de la última actualización de las Condiciones de Servicio y Política de Privacidad de
+          WhatsApp Messenger en la República Argentina, por el término de 180 (ciento ochenta) días o
+          hasta la finalización de la presente investigación, lo que sucediera primero; (ii) se abstuvieran de
+          intercambiar datos de los usuarios en el sentido establecido en la actualización antes
+          mencionada, incluso en los casos en los que los usuarios de WhatsApp Messenger la hubieran
+          aceptado; y (iii) comunicaran a sus usuarios a través de la aplicación WhatsApp Messenger, o
+          mediante el sitio web oficial de la compañía, el texto completo de la medida adoptada.
+32.       La medida de tutela anticipada fue impugnada y ratificada el 26 de abril de 2022 en sede
+          judicial.30
+II.9.2.    Resolución (ex) SCI 224/22
+33.       El 13 de marzo de 2022 fue extendida en su vigencia temporal, mediante la Resolución (ex)
+          SCI 224/202231, hasta la finalización del procedimiento principal, acto que también fue
+          confirmado en sede judicial, el 11 de agosto de 2023.32
+
+
+
+  23      Ver IF-2023-73844658-APN-DR#CNDC. “Comparative analaysis of the privacy policies of WhatsApp and other digital
+          servicie providers”.
+  24      Sitio web disponible en: https://www.frontier-economics.com/uk/en/home/
+  25
+          Ver IF-2023-88749515-APN-DR#CNDC.
+  26      Ver IF-2023-88754653-APN-DR#CNDC.
+  27      Ver IF-2023-88692774-APN-DR#CNDC.
+  28      Ver IF-2023-88711974-APN-DR#CNDC.
+  29      Ver IF-2023-88706858-APN-DR#CNDC.
+  30      Ver Expte 10026/2021 caratulado “WHATSAPP LLC C/ ESTADO NACIONAL MINISTERIO DE
+          DESARROLLO PRODUCTIVO COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA
+          S/APEL RESOL COMISIÓN NAC DEFENSA DE LA COMPET”, CAM. CIVIL Y COM FED -SALA II
+  31      Ver RESOL-2022-224-APN-SCI#MDP.
+
+
+
+                                                                               IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                               Página 5 de 41
+II.10. Las solicitudes de confidencialidad
+
+34.   Durante la sustanciación del presente expediente, tanto en la etapa de medidas previas al
+      traslado del artículo 38 de la Ley 27.442, como en la etapa sumarial de este procedimiento, esta
+      CNDC efectuó múltiples pedidos de información a diversas entidades, entre ellas, a empresas
+      del Grupo Meta.
+35.   En ocasión de responder los requerimientos de información practicados, las empresas
+      solicitaron el tratamiento confidencial de diversa información, fundamentando sus peticiones
+      en que se trataba de información no disponible públicamente, no revelada típicamente a
+      competidores, conocida solo por determinados empleados dentro de las empresas, y cuya
+      divulgación podría causar desventaja competitiva.
+36.   Para el tratamiento de estas solicitudes se formaron expedientes incidentales específicos,
+      conforme se detalla a continuación:
+37.   Las solicitudes de confidencialidad de WHATSAPP se sustanciaron en el expediente EX-2021-
+      102313980- -APN-DGD#MDP. WHATSAPP presentó solicitudes el 12 de octubre de 2021,
+      10 de noviembre de 2021, 25 de enero de 2022, 21 de marzo de 2022, 1 de marzo de 2023 y 15
+      de marzo de 2023, abarcando información relativa a estructura societaria, estados de resultados,
+      cantidad de usuarios activos, datos de conversión empresarial y compartición de datos con
+      empresas del Grupo Meta.
+38.   Las solicitudes de confidencialidad de META se sustanciaron en el expediente EX-2021-
+      124007821- -APN-DGD#MDP. META presentó solicitudes el 10 de diciembre de 2021, 7 de
+      abril de 2022 y 1 de marzo de 2023, referidas a usuarios activos mensuales de las plataformas
+      Facebook e Instagram, ingresos por publicidad online y principales clientes publicitarios en
+      Argentina.
+39.   Las solicitudes de confidencialidad de FACEBOOK ARGENTINA S.R.L. se sustanciaron en
+      el expediente EX-2023-11674737- -APN-DGD#MDP. FACEBOOK ARGENTINA S.R.L.
+      presentó solicitudes el 25 de enero de 2023 y 1 de marzo de 2023, concernientes al listado de
+      gerentes de la empresa, organigrama de control societario y acuerdo comercial con META
+      PLATFORMS IRELAND LIMITED.
+40.   Las solicitudes de confidencialidad de META PLATFORMS IRELAND LIMITED se
+      sustanciaron en el expediente EX-2023-23412519- -APN-DGD#MDP. META PLATFORMS
+      IRELAND LIMITED presentó solicitudes el 1 de marzo de 2023, 15 de marzo de 2023 y 13
+      de abril de 2023, abarcando su modelo de negocio, principales clientes publicitarios e ingresos
+      por publicidad online en Argentina.
+41.   Finalmente, las solicitudes de confidencialidad de WHATSAPP IRELAND LIMITED se
+      sustanciaron en el expediente EX-2023-23427333- -APN-DGD#MDP. WHATSAPP
+      IRELAND LIMITED presentó una solicitud el 1 de marzo de 2023, referida a información
+      sobre su relación contractual con usuarios argentinos de WhatsApp Messenger.
+42.   Todas las solicitudes de confidencialidad fueron resueltas por Disposición CNDC 42/25
+      (DISFC-2025-42-APN-CNDC#MEC) del 2 de julio de 2025, en uso de las facultades
+      delegadas en la Resolución (ex) SC 359/18.
+
+
+ 32   Ver sentencia del 11 de agosto de 2023, en el marco de la causa caratulada: “WHATSAPP LLC Y OTROS c/
+      ESTADO NACIONAL MINISTERIO DE DESARROLLO PRODUCTIVO SCI CNDC s/APEL RESOL
+      COMISION NAC DEFENSA DE LA COMPET”.
+
+
+
+                                                                     IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                     Página 6 de 41
+III   HECHOS INVESTIGADOS
+43.   A finales de 2020, WHATSAPP anunció a sus usuarios la actualización de las Condiciones de
+      Servicio y Política de Privacidad de WhatsApp Messenger (la “Actualización”) para el uso de su
+      aplicación WhatsApp Messenger, cuya entrada en vigencia estaba prevista originalmente para el 4
+      de enero de 2021.33
+44.   El 12 de mayo de 2021, esta COMISIÓN NACIONAL DE DEFENSA DE LA
+      COMPETENCIA (CNDC) aconsejó a la entonces Secretaría de Comercio Interior —por
+      entonces Autoridad de Aplicación de la Ley 27.442— que se iniciara una investigación de oficio
+      para examinar las características de la Actualización y los posibles efectos anticompetitivos en el
+      mercado argentino que podrían derivarse del comportamiento de las empresas del Grupo Meta.
+45.   El 13 de mayo de 2021, mediante la formación del presente expediente, la entonces Autoridad
+      de Aplicación ordenó investigar si la Actualización y otras prácticas vinculadas con el servicio
+      podrían configurar una conducta anticompetitiva de abuso de posición dominante en los
+      términos de los artículos 1° y 3° de la Ley 27.442 (LDC).
+46.   La preocupación inicial de la CNDC se centró en que la Actualización podría constituir un
+      abuso de posición dominante, particularmente en lo que respecta a la magnitud de la
+      recopilación y al tratamiento de los datos de los usuarios de WhatsApp Messenger, donde
+      WHATSAPP podría estar aprovechando su posición de mercado para imponer condiciones
+      contractuales que no serían viables en un entorno competitivo.
+47.   En su nota a la entonces Autoridad de Aplicación de la LDC, la CNDC manifestó que “En
+      enero de 2021 Whatsapp actualizó sus condiciones de servicio, su política de privacidad y amplió sus prácticas
+      en relación con el intercambio de datos con otras empresas con fines de marketing. Los usuarios de Whatsapp
+      recibieron una notificación obligándolos a aceptar los nuevos términos para poder continuar usando la aplicación
+      o bien abandonar la plataforma. A diferencia de lo ocurrido en 2016, en esta oportunidad no había ninguna
+      opción de exclusión voluntaria disponible. En efecto, para quienes deseen seguir utilizando la
+      plataforma, Whatsapp compartirá los datos de sus clientes con Facebook con fines de
+      marketing. Esta política de actualización de privacidad y de condiciones de servicio entrarán en vigencia el 15
+      de mayo de 2021. Si a esa fecha las nuevas condiciones no son aceptadas, los usuarios no podrán acceder a todas
+      las funciones que tiene la plataforma, tales como leer y enviar mensajes desde la aplicación.” (el destacado nos
+      pertenece)
+48.   El 9 de junio de 2021, la CNDC dictó la Disposición 58/21 y su Anexo (la “Relación de
+      Hechos”), para que las empresas del Grupo Meta brindaran las explicaciones que estimasen
+      corresponder, conforme al artículo 38 de la Ley 27.442.34
+
+
+ 33   Este anuncio fue difundido en medios de comunicación masiva y generó preocupaciones en términos de
+      defensa de la competencia en múltiples jurisdicciones. Cabe remarcar que el mismo anuncio motivó
+      investigaciones similares por parte de agencias de competencia de India, Turquía y Chile, así como
+      recomendaciones de la Autoridad de Defensa de Competencia (CADE) y otras agencias brasileñas. También
+      la Federal Trade Commission de los Estados Unidos adoptó medidas a raíz de la Actualización con respecto de
+      META y WHATSAPP.
+ 34   Dado que META, META PLATFORMS IRELAND LIMITED, WHATSAPP INC., WHATSAPP y
+      WHATSAPP IRELAND LIMITED no tenían domicilio conocido constituido en la Argentina, la CNDC
+      implementó un mecanismo de “notificación indirecta” mediante el artículo 2° de la Disposición CNDC
+      58/21, ordenando a FACEBOOK ARGENTINA S.R.L. y a FACEBOOK GLOBAL HOLDINGS II, LLC.
+      que comunicaran fehacientemente la disposición a dichas empresas en un plazo de diez (10) días hábiles, bajo
+      apercibimiento de lo previsto en el artículo 59 de la LDC. Ver sección II.2.
+
+
+
+                                                                            IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                            Página 7 de 41
+49.   En la Relación de Hechos, la CNDC remarca que los mercados digitales se caracterizan por
+      estructuras de plataformas de dos o más lados, donde coordinan la demanda interdependiente
+      de múltiples grupos de usuarios y se financian principalmente a través de publicidad. Estas
+      plataformas presentan externalidades de red indirectas que incrementan el valor para un lado
+      del mercado cuando aumenta el número de usuarios del lado opuesto.
+50.   La Relación de Hecho señala que el Grupo Meta opera bajo un modelo de plataforma de
+      publicidad, donde el modelo consiste en atraer usuarios para generar valor hacia los anunciantes
+      que pagan por espacios publicitarios. Las plataformas del Grupo Meta se beneficiarían
+      entonces de economías de red directas, economías de alcance y economías de escala.
+51.   En base a la evidencia recabada, la CNDC remarcó que las aplicaciones del Grupo Meta
+      tendrían una participación significativa en los mercados de redes sociales y mensajería
+      instantánea. En redes sociales, Facebook e Instagram alcanzaron 33,9 millones y 18,1 millones de
+      usuarios respectivamente, con Facebook acumulando el 91,5% del share de interacciones y
+      representando el 84% de las visitas durante el primer semestre de 2020. En mensajería
+      instantánea, WhatsApp Messenger registra una penetración del 83% entre usuarios argentinos y
+      del 76% a nivel regional latinoamericano.
+52.   Sobre esta base, la CNDC concluyó que existían indicios de que META gozaba de posición
+      dominante en el mercado de redes sociales —a través de Facebook e Instagram—, y en el
+      mercado de mensajería instantánea, a través de WhatsApp Messenger.
+53.   En su Relación de Hechos, la CNDC postula dos hipótesis de abuso de posición dominante.
+      (a) El primer elemento de la hipótesis explotativa se centra en la recopilación
+          irrazonable y excesiva de información de los usuarios de las plataformas. La CNDC
+          considera que existiría un desequilibrio entre la información efectivamente requerida
+          para la prestación del servicio de mensajería y la cantidad de datos que las empresas
+          del grupo obtienen de sus usuarios, configurando una extracción de valor
+          desproporcionada que aprovecha la posición dominante establecida.
+          El segundo componente de la teoría explotativa se fundamenta en la ausencia de
+          opciones reales para que los usuarios limiten el tratamiento de su información por
+          fuera de la plataforma en la que fue originalmente requerida u obtenida. Esta
+          carencia de herramientas de control efectivo colocaría a los usuarios en una situación
+          de indefensión, donde no pueden restringir el uso de sus datos más allá del servicio
+          específico que utilizan, permitiendo al grupo empresario expandir la utilización de la
+          información sin consentimiento granular del titular.
+          La tercera dimensión explotativa se materializa en la subordinación de la prestación
+          del servicio de mensajería de WhatsApp a la aceptación obligatoria de la
+          Actualización. Esta práctica configuraría una imposición coactiva donde los usuarios
+          se ven compelidos a aceptar nuevas condiciones de tratamiento de datos como
+          prerrequisito para mantener el acceso al servicio, aprovechando la dependencia de
+          los usuarios y los costos de cambio asociados con la pérdida de conectividad social.
+      (b) Desde una perspectiva exclusoria, la conducta investigada podría reforzar la posición
+          dominante del Grupo Meta en los mercados de redes sociales y mensajería
+          instantánea, pero específicamente se proyecta hacia la extensión de dicha posición al
+          mercado de publicidad online. El incremento en la recopilación de datos de usuarios
+          de WhatsApp podría fortalecer las capacidades de segmentación y targeting publicitario
+          del grupo, creando ventajas competitivas en el mercado de publicidad digital que
+          resultan difícilmente replicables por competidores.
+
+                                                                  IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                  Página 8 de 41
+          La hipótesis exclusoria central gira alrededor de que la integración de datos entre
+          WhatsApp y las plataformas publicitarias del Grupo Meta genera barreras de entrada
+          en el mercado de publicidad online, donde los anunciantes obtienen mayor precisión y
+          efectividad a través del perfilamiento cruzado de usuarios. Esta ventaja
+          informacional consolidaría la posición del grupo en publicidad digital, e
+          incrementaría los costos para competidores que carecen de acceso a volúmenes
+          equivalentes de datos de usuarios a través de múltiples plataformas.
+54.   El 2 de julio de 2021, FACEBOOK ARGENTINA SRL —subsidiaria local de META—
+      brindó las explicaciones a la Relación de Hechos.
+55.   El FACEBOOK ARGENTINA SRL sostuvo que la Relación de Hechos se basaba en
+      asunciones fácticas incorrectas sobre el alcance real de la Actualización, sosteniendo que no
+      ampliaba la capacidad de WHATSAPP para compartir datos con otras empresas del grupo,
+      contrariamente a lo sugerido por la CNDC en sus hipótesis anticompetitivas.
+56.   En particular, el FACEBOOK ARGENTINA SRL explicó que los cambios introducidos por
+      la Actualización estaban relacionados exclusivamente con funciones comerciales opcionales en
+      WhatsApp Messenger y tenían por objeto brindar mayor transparencia sobre la recopilación y uso
+      de datos, sin afectar la privacidad de los mensajes entre usuarios ni incrementar las capacidades
+      de compartición de información con empresas del grupo o terceros.
+57.   Adicionalmente, FACEBOOK ARGENTINA SRL controvirtió la premisa de la CNDC
+      respecto a que los usuarios que no aceptaran la Actualización perderían funcionalidades o
+      verían canceladas sus cuentas. Sostuvo que WHATSAPP había declarado públicamente que no
+      se eliminaría la cuenta de ningún usuario ni se quitaría el acceso a las funciones de WhatsApp
+      Messenger debido a la Actualización, en referencia a la supuesta “coactiva” para del servicio.
+58.   A partir de esta base fáctica, FACEBOOK ARGENTINA SRL concluyó que la hipótesis
+      explotativa postulada por la CNDC carecía de sustento, toda vez que no existía expansión
+      alguna en la recopilación de datos que pudiera configurar una “extracción de valor
+      desproporcionada” ni “ausencia de opciones reales” para el control de datos por parte de los
+      usuarios, dado que la Actualización no modificaba sustantivamente el tratamiento de
+      información preexistente.
+59.   Respecto a la hipótesis exclusoria, el FACEBOOK ARGENTINA SRL argumentó que, al no
+      existir incremento en la capacidad de recopilación o compartición de datos de usuarios de
+      WhatsApp Messenger, no podía haber fortalecimiento de las “capacidades de segmentación y
+      targeting publicitario”, ni creación de “barreras de entrada en el mercado de publicidad online”
+      que resultaran difícilmente replicables por competidores.
+60.   FACEBOOK ARGENTINA SRL concluyó que todas las hipótesis de afectación a la
+      competencia planteadas por la CNDC descansaban en un entendimiento incorrecto de la
+      Actualización, sus alcances y sus efectos.
+61.   El 20 de julio de 2021, WHATSAPP brindo sus propias explicaciones a la Relación de Hechos
+      elaborada por esta CNDC.
+62.   En sus explicaciones, y al igual que lo hiciera antes FACEBOOK ARGENTINA S.R.L.,
+      WHATSAPP reiteró que la Relación de Hechos descansaba en supuestos fácticos incorrectos
+      sobre el alcance e impacto de la Actualización.
+63.   WHATSAPP explicó que la Actualización había sido anunciada con tres objetivos específicos:
+      facilitar la comprensión de las políticas mediante reformulaciones que facilitaran la lectura e
+      incluyeran nuevos ejemplos basados en desarrollos de productos ocurridos desde 2016;
+
+
+                                                                   IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                   Página 9 de 41
+      proporcionar información adicional sobre servicios opcionales para mensajería y
+      funcionalidades de negocios; y ofrecer ejemplos más actualizados de integraciones específicas y
+      opcionales entre Facebook y WhatsApp Messenger.
+64.   La empresa enfatizó que la Actualización no incrementaba la capacidad de WhatsApp Messenger
+      para recolectar información de sus usuarios o para compartir dicha información con otras
+      compañías de META ni con terceros, sino que buscaba mejorar el entendimiento del usuario
+      mediante la reformulación de varias secciones, agregando enlaces a preguntas frecuentes,
+      materiales de apoyo e instrucciones para que los usuarios pudieran administrar mejor su
+      información en WhatsApp Messenger.
+65.   Asimismo, y al igual que lo había hecho FACEBOOK ARGENTINA S.R.L. en su
+      oportunidad, WHATSAPP controvirtió categóricamente la afirmación de la CNDC respecto a
+      que los usuarios que no aceptaran la Actualización sufrirían una degradación gradual del
+      servicio y eventualmente verían canceladas sus cuentas, calificando esta premisa como
+      incorrecta desde la fecha misma de la Relación de Hechos y aclarando que la Actualización no
+      buscaba condicionar el funcionamiento del servicio a la aceptación de nuevos términos.
+66.   WHATSAPP desarrolló extensamente sus objeciones respecto a la definición preliminar de
+      mercados relevantes planteada por la CNDC en la Relación de Hechos. La empresa sostuvo
+      que las definiciones preliminares de “servicios de redes sociales” y “plataformas de mensajería
+      instantánea” no reflejaban la realidad de la dinámica competitiva ni la intensa competencia
+      entre los servicios en línea, criticando que la CNDC no hubiera evaluado los criterios
+      estándares de sustitución del lado de la demanda y la oferta.
+67.   La empresa argumentó que WhatsApp Messenger disputaba por la atención del usuario en un
+      mercado global mucho más amplio que el sugerido por la CNDC, y que competía ampliamente
+      con todos los productos y servicios digitales que buscaban captar la atención del usuario,
+      incluyendo servicios para compartir videos, servicios de streaming, juegos, plataformas de música
+      digital, y una extensa lista de aplicaciones como Google, YouTube, Amazon, Twitter, Snapchat,
+      TikTok, Netflix, Spotify, y muchos otros.
+68.   WHATSAPP explicó que los usuarios intercambiaban fluidamente su atención entre distintas
+      plataformas mediante el fenómeno del multi-homing, facilitado por la gratuidad de las
+      aplicaciones, los procesos de registro sencillos y la ausencia de necesidad de adquirir nuevo
+      hardware. Argumentó que esta facilidad de sustitución del lado de la demanda requería
+      considerar todas estas aplicaciones dentro del mismo mercado relevante, independientemente
+      de sus funcionalidades específicas.
+69.   Respecto al mercado geográfico, WHATSAPP sostuvo que los servicios investigados operaban
+      a nivel mundial, con decisiones de productos consideradas globalmente, configurando un
+      ejemplo de mercado global que la CNDC había incorrectamente limitado al ámbito nacional
+      argentino.
+70.   En relación al mercado de publicidad online al que aludía la CNDC, WHATSAPP argumentó
+      que no existía un mercado diferenciado de publicidad online, sino que cualquier análisis debía
+      considerar la presión competitiva de la publicidad offline de múltiples canales, incluyendo
+      televisión, radio, medios impresos, publicidad directa, patrocinios y otras formas de
+      comunicaciones de marketing que disciplinaban los precios y enfoques de los anunciantes.
+71.   Finalmente, WHATSAPP concluyó que la definición de mercado relevante podía dejarse
+      abierta, toda vez que bajo cualquier definición posible, la Actualización no tenía potencial para
+      obstaculizar la competencia al no ampliar las capacidades de recolección o compartición de
+
+
+
+                                                                   IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                   Página 10 de 41
+      datos, y que la competencia era tan intensa que no sería posible afectar la competencia o
+      extender posiciones de mercado al ámbito publicitario.
+72.   En cuanto a las hipótesis de abuso de posición dominante explotativo y exclusorio que fueron
+      planteadas en la Relación de Hecho, WHATSAPP argumentó que la afirmación de la CNDC
+      sobre la cantidad “irrazonable o excesiva” de información no permitía establecer una infracción
+      a la LDC. La empresa sostuvo que la recolección de información por parte de WHATSAPP y
+      la forma en que compartía información con otras empresas de META no podían ser
+      consideradas un abuso explotativo de posición dominante.
+73.   WHATSAPP reiteró que la Actualización no incrementaba la capacidad de recolección de
+      información, señalando que resultaba “… difícil apreciar cómo la información recolectada o el hecho de
+      que la comparta con Facebook como consecuencia de la Actualización puede ser 'irrazonable' o 'excesiva'… ”
+      cuando dicha capacidad permanecía inalterada. La empresa argumentó que los términos
+      relativos a la recolección y procesamiento de información constituían “… prácticas estándar en la
+      economía digital, incluso entre los proveedores más pequeños… ”, citando como ejemplos las políticas de
+      privacidad de YouTube, Skype, Yahoo y LinkedIn.
+74.   WHATSAPP criticó que la CNDC hubiera omitido considerar los beneficios pro-competitivos
+      de las supuestas prácticas de recolección de información, particularmente los beneficios de
+      seguridad y protección. La empresa explicó que la combinación de información entre distintos
+      servicios era “… necesaria para poder proporcionar funciones de seguridad y protección que son valoradas por
+      los usuarios… ”, advirtiendo que sin esta capacidad, “… la seguridad de la red sería vulnerable y crearía
+      huecos potenciales para actividades ilegales, lo cual podría llevar a un incremento de la criminalidad online en
+      todo el mundo, incluyendo Argentina”.
+75.   Asimismo, WHATSAPP sostuvo que la afirmación según la cual la cantidad de información
+      recolectada afectaba a los usuarios era problemática. La empresa argumentó que la analogía
+      entre el pago en información y el pago en moneda era “sumamente problemática” porque, a
+      diferencia de la moneda, “… la información no es escasa, su uso se caracteriza por la no-
+      rivalidad y no es excluyente; y la información no es necesariamente valiosa”.
+76.   WHATSAPP señaló que el intento de la CNDC de argumentar que la información recolectada
+      era “irrazonable” o “excesiva” requería de un estándar que estableciera qué nivel de recolección
+      de información era “razonable” desde una perspectiva de defensa de la competencia, estándar
+      que la Relación de Hechos no había intentado definir. La empresa citó doctrina especializada
+      indicando que “… resulta opinable que las autoridades de defensa de la competencia estén en posición de
+      tratar con esta clase de restricciones y de identificar términos de privacidad óptimos y términos de privacidad no
+      competitivos”.
+77.   WHATSAPP argumentó que cualquier alegación de que la recolección de información
+      resultante de la Actualización constituía una conducta explotativa derivada de su posición de
+      mercado era incorrecta. La empresa sostuvo que la CNDC no había establecido que la
+      recolección de información por parte de WHATSAPP guardara relación con su poder de
+      mercado, señalando que “… conceptualmente resulta muy difícil encontrar evidencia convincente de que
+      recolectar y combinar información de usuarios constituye un abuso explotativo de poder de mercado, especialmente
+      considerando que muchas plataformas y proveedores de servicios de internet sin poder de mercado también
+      adoptan prácticas similares.”
+
+
+
+
+                                                                             IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                             Página 11 de 41
+78.   WHATSAPP aclaró que no tenía vinculación alguna con las decisiones de zero-rating de las
+      empresas de telecomunicaciones, deslindando responsabilidad respecto a prácticas comerciales
+      de terceros operadores de red que pudieran favorecer el tráfico de WhatsApp Messenger.35
+79.   WHATSAPP sostuvo que la única explicación razonable del éxito del servicio de WhatsApp
+      Messenger era que ofrecía un servicio superior a los usuarios, rechazando cualquier atribución de
+      su posición de mercado a prácticas anticompetitivas o al ejercicio abusivo de poder de
+      mercado.
+80.   WHATSAPP desarrolló extensamente su crítica a la analogía entre pago en moneda y “pago”
+      con información planteada por la CNDC en la Relación de Hecho, sosteniendo que esta
+      analogía era conceptualmente errónea porque la información no compartía las características
+      económicas fundamentales de la moneda, particularmente en términos de escasez, rivalidad y
+      exclusividad.
+81.   WHATSAPP concluyó que las asimetrías de información no constituían un problema de
+      defensa de la competencia. La empresa respaldo su posición en un precedente alemán de 2016,
+      en el que se había determinado que “… el procesamiento de información objetado fue llevado a cabo con el
+      conocimiento de los usuarios, y no hubo evidencia para dar apoyo a la afirmación de que Facebook obtenía ese
+      consentimiento a través de coerción, presión, explotación de una debilidad de voluntad o por otros medios
+      desleales”, estableciendo que los usuarios podían “… llevar a cabo ese ejercicio de balance sin ser
+      influenciados en forma indebida, y pueden hacerlo de modo completamente autónomo de conformidad con sus
+      propias preferencias y valores”.36
+82.   El 27 de agosto de 2021, a través de la Disposición 82/2021 (DISFC-2021-82-APN-
+      CNDC#MDP), esta CNDC dispuso la apertura de sumario en los términos del artículo 39 de
+      la LDC.
+83.   La CNDC determinó que las explicaciones proporcionadas por las empresas del Grupo Meta
+      no resultaron satisfactorias para desvirtuar las hipótesis de conducta anticompetitiva por
+      múltiples razones fundamentales.
+84.   En primer lugar, subsistía una duda razonable respecto a que la Actualización no ampliara la
+      cantidad de datos personales recopilados de los usuarios o la capacidad de WHATSAPP de
+      compartir esos datos con otras empresas del Grupo Facebook. Esta incertidumbre se agravaba
+      por la falta de claridad sobre si tales condiciones eran de aceptación obligatoria y si la
+      posibilidad de degradación de las condiciones del servicio había sido definitivamente excluida
+      como política empresarial.
+85.   CNDC tampoco encontró convincentes las explicaciones respecto a cuáles eran las opciones
+      reales que tendrían los usuarios de las plataformas del Grupo Facebook para limitar el
+      tratamiento de sus datos personales por fuera de la plataforma donde fueron obtenidos.
+86.   Adicionalmente, la CNDC entendió que resultaba inconsistente que las empresas afirmaran que
+      la información compartida por WhatsApp Messenger con Facebook era irrelevante para determinar
+
+
+ 35   En la Relación de Hechos, esta CNDC indico que debía tenerse en cuenta que “… WhatsApp [Messenger] y
+      Facebook son las únicas aplicaciones patrocinadas o con ‘zero rating’, calificación que implica que el usuario puede navegar en
+      ellas sin consumir datos. Por esto, a primera vista, en la República Argentina las aplicaciones alternativas como Telegram u
+      otras no aparecen como sustitutos inmediatos, ni se advierte una competencia sustancial por alguna de ellas.”
+ 36   OLG Düsseldorf, 26 de agosto de 2019, Case VI-Kart 1/19 (V). Este caso se refiere a la decisión del
+      Oberlandesgericht (Alto Tribunal Regional) de Düsseldorf que suspendió la orden emitida por la
+      Bundeskartellamt (Oficina Federal de Carteles de Alemania - FCO) contra META (entonces Facebook).
+
+
+
+                                                                                      IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                                      Página 12 de 41
+      los intereses de los usuarios, cuando simultáneamente reconocían que dichos datos se
+      utilizaban para mejorar la experiencia publicitaria de los usuarios.
+87.   Las definiciones de mercado de producto aportadas por las empresas investigadas tampoco
+      resultaron satisfactorias para la autoridad de competencia, ya que no estaban basadas en el
+      enfoque de la demanda ni respondían a parámetros razonables desde el punto de vista de
+      satisfacción de necesidades específicas.
+88.   La CNDC consideró que no se había proporcionado un argumento convincente para sostener,
+      por ejemplo, que WhatsApp y Netflix serían servicios sustitutos cercanos para satisfacer la
+      necesidad de comunicación instantánea entre personas, o que Facebook y Duolingo
+      constituyeran sustitutos como medios de interacción social.
+89.   En cuanto a las declaraciones de WHATSAPP en las que manifiesta que “… las Políticas de
+      Privacidad 2021 no introducen modificaciones sustantivas con respecto a la descripción de recolección de
+      información…” y que “… solo se han introducido actualizaciones no significativas… ”, estas
+      afirmaciones implicaban que los comportamientos descriptos en la Relación de Hechos
+      hipotéticamente podían haberse desarrollado con anterioridad a 2021, lo que justificaba un
+      análisis retrospectivo del comportamiento de las empresas del Grupo Meta.
+90.   Por todo lo anterior, la CNDC dispuso la apertura de sumario contra FACEBOOK INC.,
+      FACEBOOK IRELAND LIMITED, FACEBOOK GLOBAL HOLDINGS II LLC,
+      FACEBOOK ARGENTINA S.R.L., WHATSAPP INC., WHATSAPP IRELAND LIMITED
+      y WHATSAPP LLC por la presunta infracción a los artículos 1° y 3° de la LDC.
+
+IV    LA IMPUTACIÓN Y SU CONTESTACIÓN
+91.   Esta sección expone la imputación formulada contra las empresas del Grupo META y sus
+      respectivos descargos. Se estructura en tres partes: la teoría de daño anticompetitivo de la
+      imputación, los descargos de WHATSAPP y sus alegatos finales (IV.3).
+92.   Las cuestiones de definición de mercado relevante y posición dominante se tratan de manera
+      limitada en esta sección, dado que —como se desarrolla en la sección V.1— la conclusión
+      sobre la inexistencia de conductas abusivas torna innecesario un pronunciamiento definitivo
+      sobre estas materias, las cuales pueden quedar abiertas sin afectar la resolución del caso.
+93.   Si bien fueron imputadas META, META PLATFORMS IRELAND LIMITED, WHATSAPP,
+      WHATSAPP IRELAND LIMITED y FACEBOOK ARGENTINA S.R.L., se reseñan
+      únicamente los descargos y alegatos de WHATSAPP, cuyos argumentos abarcan las defensas
+      de todas las empresas imputadas, evitando reiteraciones.
+IV.1. La imputación
+
+94.   El 23 de mayo de 2023, a través de la Disposición 39/23 (DISFC-2023-39-APN-
+      CNDC#MEC), esta CNDC imputó a META, META PLATFORMS IRELAND LIMITED,
+      WHATSAPP, WHATSAPP IRELAND LIMITED y FACEBOOK ARGENTINA S.R.L., por
+      la presunta comisión de un abuso de posición dominante, en los términos de los artículos 1°
+      y 3°, incs. a) y h), de la LDC (la “Imputación”), todo ello de conformidad con el artículo 41 de
+      la LDC y el artículo 41 del Decreto PEN 480/2018.
+95.   La Imputación delimitó los hechos investigados estructurando una teoría de daño
+      anticompetitivo que identificó un abuso explotativo de posición dominante con base en cuatro
+      dimensiones sistemáticas e interrelacionadas de la conducta imputada.
+
+
+
+                                                                       IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                       Página 13 de 41
+96.    En este sentido, la CNDC imputó concretamente la comisión de un abuso explotativo de
+       posición dominante que se habría materializado mediante: (i) evidencia de abuso en virtud del
+       tratamiento anticompetitivo de datos de los usuarios de WhatsApp Messenger, que
+       posteriormente son monetizados en el mercado de publicidad online; (ii) evidencia de abuso por
+       falta de opciones para el gobierno de datos por parte de los usuarios de WhatsApp Messenger; y
+       (iii) evidencia de abuso por imposición de una política de aceptación coactiva que incluye la
+       degradación de la calidad y el cese del servicio.
+97.    La teoría de daño anticompetitivo se estructuró en cuatro componentes específicos.
+98.    En primer lugar, la extracción abusiva y acumulativa de datos se centró en la creciente
+       recopilación de datos impuesta a los usuarios de WhatsApp Messenger, tanto en comparación con
+       las propias prácticas históricas de la empresa como respecto de las políticas de competidores
+       del mercado de mensajería instantánea.
+99.    Esta práctica se habría manifestado en condiciones contractuales que implicarían un ejercicio
+       de poder de mercado en detrimento de las variables competitivas de calidad (privacidad) y
+       opciones del usuario (autodeterminación informativa).
+100.   En segundo lugar, la falta de opciones para el gobierno de datos se habría materializado
+       mediante el incremento del tratamiento de datos que se remonta al año 2016, momento a partir
+       del cual se habría concretado la compartición de datos de los usuarios de WhatsApp Messenger
+       con otras empresas del Grupo Meta y terceros, sin proporcionar a los usuarios herramientas
+       efectivas para limitar o controlar dicho tratamiento.
+101.   En tercer lugar, la política de aceptación coactiva, degradación de la calidad y cese del servicio
+       habría constituido una modalidad sistemática del “tómalo o déjalo” registrada desde 2012 y que
+       habría continuado hasta la actualidad. Esta práctica habría subordinado la prestación del
+       servicio de WhatsApp Messenger a la aceptación de actualizaciones de las Condiciones de Servicio y
+       Política de Privacidad bajo modalidad coactiva, con amenaza de degradación en la calidad e
+       incluso cese del servicio, colocando a los usuarios ante alternativas que en todos los casos
+       habrían resultado perjudiciales para su derecho de autodeterminación informativa.
+102.   En cuarto lugar, la monetización de datos anticompetitiva habría explicado la racionalidad
+       económica del tratamiento anticompetitivo de los datos, abarcando tanto la faz de explotación
+       en el tratamiento de datos de usuarios de WhatsApp Messenger como la faz de monetización de
+       dichos datos.
+103.   La Imputación estableció “premisas analíticas fundamentales” para el abordaje de casos que
+       involucran el tratamiento de datos en el contexto de defensa de la competencia: (i) el valor y
+       dependencia de los datos; (ii) la protección de datos, privacidad y autodeterminación
+       informativa como variables de competencia; y (iii) la racionalidad económica de una práctica
+       anticompetitiva sistemática basada en datos.
+104.   En primer lugar, respecto al valor y dependencia de los datos, la Imputación incorporó la
+       taxonomía desarrollada por Schneier (2010) que diferencia seis tipos de datos personales en los
+       denominados “social networking sites”: (i) datos de servicio, proporcionados para abrir una
+       cuenta (nombre, dirección, información de tarjeta de crédito, etc.); (ii) datos divulgados,
+       ingresados voluntariamente por el usuario; (iii) datos encomendados, como comentarios en
+       entradas de otras personas; (iv) datos incidentales, relativos a un usuario específico pero
+       subidos por otra persona; (v) datos de comportamiento, que contienen información sobre las
+       acciones de los usuarios al usar una plataforma y pueden usarse para publicidad dirigida; y (vi)
+       datos inferidos, que constituyen información deducida de los datos, el perfil o las actividades
+       divulgadas de alguien.
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 14 de 41
+105.   La Imputación destacó que el avance tecnológico ha permitido que las empresas acumulen
+       grandes cantidades de datos de usuarios, considerando dos dimensiones para determinar si los
+       datos pueden proporcionar poder de mercado: (i) el costo de adquirir los datos; y (ii) la tasa a la
+       que se deprecian.
+106.   En este marco, la literatura especializada reseñada en la Imputación remarca existen datos
+       generalmente duraderos (como una fecha de nacimiento) que son de poco valor y fáciles de
+       reproducir, pero también datos breves y precisos que revelan intenciones de los consumidores
+       (como buscar un restaurante cercano) que son muy valiosos y de difícil reproducción.
+107.   Según la Imputación, en los mercados digitales donde no existe precio monetario directo, la
+       variable precio no monetario estaría dada por la cantidad y calidad de datos que los usuarios
+       entregan (voluntaria o compulsivamente) para la utilización de determinada plataforma o como
+       contraprestación de un servicio. Estas estructuras de mercado se financian, por lo general, a
+       través de publicidad y abarcan, por ejemplo, los motores de búsqueda, las redes sociales,
+       algunos portales de comercio, algunos servicios de contenido audiovisual, entre otros.
+108.   La Imputación también hace una digresión sobre la expresión precio cero, precisando que no
+       necesariamente refiere a la obtención de productos o servicios mediante una contraprestación
+       monetaria o dineraria. La Imputación entiende más apropiado referirse a modelos como el de
+       WhatsApp Messenger como basados en un precio no monetario.
+109.   Los modelos de negocios basados en precios no monetarios no carecen de racionalidad
+       económica. Por el contrario, las principales motivaciones de las empresas para ofrecer bienes y
+       servicios bajo esa modalidad incluyen (aunque no se limitan) a la recolección de datos de los
+       consumidores y usuarios, que posibilitan su perfilamiento y la venta de espacios para la
+       publicidad direccionada, la cual cuenta con mayor capacidad de éxito de consumo en
+       comparación con los espacios de publicidad tradicional.
+110.   WhatsApp Messenger se proporciona, según la Imputación, en la medida que los usuarios acepten
+       sus Condiciones de Servicio y Política de Privacidad, es decir, a cambio de que los usuarios “… se
+       sometan a la extracción de sus datos”.
+111.   En segundo lugar, la Imputación abordó la protección de datos, privacidad y
+       autodeterminación informativa como variables de competencia. En relación con las variables
+       calidad y opciones de elección, la CNDC sostuvo que la protección de datos personales
+       concibe como objeto de protección los derechos humanos fundamentales a (i) la privacidad y
+       (ii) la autodeterminación informativa, es decir, el derecho de todo titular de gobernar los datos
+       a él referidos, lo cual supone: la autonomía de la voluntad del titular de los datos; el deber-
+       derecho de información hacia el titular sobre las acciones y condiciones de su tratamiento; y la
+       información como sinónimo del objeto jurídico protegido.
+112.   En cuanto a la privacidad, la Imputación reconoció el consenso creciente respecto a que la
+       toma de decisiones del consumidor puede verse influenciada por el nivel de privacidad ofrecido
+       cuando adquieren bienes o servicios. Por ello, se argumentó que las empresas pueden participar
+       en una “competencia en materia de privacidad” que se considera un elemento de la
+       competencia en calidad.
+113.   Respecto a la autodeterminación informativa (o autogobierno de datos), la Imputación sostuvo
+       que permite al titular del dato no solo proteger cuándo, qué y cómo su información puede ser
+       objeto de procesamiento, sino también todo dato referido a él, aun cuando no constituya
+       información por no haber sido procesada. La Imputación refirió al consenso existente en que
+       las empresas pueden participar en una “competencia en pro del autogobierno de datos” que se
+
+
+
+                                                                     IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                     Página 15 de 41
+       considera un elemento de la competencia por elección, es decir, de opciones para que los
+       consumidores o usuarios expresen sus preferencias.
+114.   Luego de citar múltiples precedentes internacionales, la Imputación afirma que la CNDC
+       considera que “… tanto la privacidad como el autogobierno de datos son elementos vinculados con las
+       variables de competencia calidad y opciones de elección, respectivamente. Es decir, como parámetros que se pueden
+       considerar tanto en el análisis de operaciones de concentración económica como en el de potenciales prácticas
+       anticompetitivas.”
+115.   En tercer lugar, la Imputación desarrolló la racionalidad económica de una práctica
+       anticompetitiva sistemática basada en datos. Con la adquisición de WHATSAPP en 2014,
+       META (entonces Facebook) habría sumado una nueva plataforma a su portfolio que ya incluía
+       Facebook, Instagram y Facebook Messenger, entre otros. Esta operación de concentración
+       económica habría sido consistente, según la Imputación, con la noción de “… efectos de red
+       basados en datos…”, que refiere al valor agregado que la recolección y procesamiento de datos
+       genera en los distintos lados de las plataformas.37
+116.   En razón de esto, la adquisición de WhatsApp Messenger —que entonces tenía más de 450
+       millones de usuarios mundiales—, se explicaría como una expansión de META con la finalidad
+       de acaparar nuevas fuentes de datos susceptibles de monetización —hecho que habría quedado
+       en evidencia cuando en 2016 se abandonó el modelo de negocio basado en suscripciones
+       pagas.
+117.   La Imputación destacó que tanto los datos extraídos por las plataformas del Grupo Meta como
+       los datos aportados por terceros conformarían el “activo sustancial” que permite la mejora de
+       los algoritmos para la publicidad direccionada que permitirían la creación de economías de
+       aprendizaje que favorecen la efectividad de la personalización de la publicidad.
+118.   La Imputación afirma que un modelo de negocio basado en la monetización de datos de
+       usuarios de una plataforma no configura de por sí un accionar reprochable, pero que “… cuando
+       en ese modelo de negocio los datos son obtenidos por una empresa con posición dominante, a través de maniobras
+       que implican un ejercicio de poder de mercado y el deterioro de variables competitivas…, en perjuicio de los
+       usuarios, se configura un abuso explotativo de posición dominante.”
+119.   De acuerdo a la Imputación, “… la sistematicidad de la conducta anticompetitiva basada en el tratamiento
+       de datos se articuló por medio de un engranaje complejo que involucró: (i) una faceta de desinformación que, con
+       diferente intensidad a lo largo del tiempo, facilitó el abuso en perjuicio de los usuarios de WhatsApp Messenger;
+       (ii) una coacción constante para entregar y compartir datos bajo la amenaza de una política de "tómalo o déjalo"
+       y de degradación de calidad y cese del servicio de mensajería; y (iii) una falta de opciones reales para el
+       autogobierno de datos de los usuarios de WhatsApp Messenger; todo lo cual culminó con la monetización de los
+       datos anticompetitivamente obtenidos.”
+120.   En la Imputación se identificó dos mercados relevantes involucrados en la conducta
+       investigada: (i) el mercado de mensajería instantánea, donde se habría configurado el abuso
+       explotativo de posición dominante; y (ii) el mercado de publicidad online, donde se habría
+       monetizado los datos anticompetitivamente obtenidos. La delimitación de estos mercados
+       relevantes constituyó una base fundamental para el análisis de la conducta imputada y la
+       determinación de la posición dominante alegada.
+
+ 37    Los efectos de red basados en datos determinarían que: (i) los datos recolectados por una plataforma sean
+       primordialmente compartidos con los demás negocios que forman parte de su matriz; y (ii) la acumulación de
+       datos sea un factor extremadamente relevante para competir, por el potencial de monetizarlos en el mercado
+       de la publicidad online.
+
+
+
+                                                                              IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                              Página 16 de 41
+121.   Respecto al mercado de mensajería instantánea, la Imputación definió el mercado relevante del
+       producto como aquel donde operaba WhatsApp Messenger, investigando enfoques aplicados por
+       agencias de competencia extranjeras para su delimitación. Así, por ejemplo, la Imputación hace
+       referencia a la definición de la Comisión Europea en el proceso de adquisición de WHATSAPP
+       META (2014), donde se había considerado que los servicios de mensajería instantánea
+       permiten a los usuarios comunicarse en tiempo real a través de texto, permitiendo intercambiar
+       mensajes directos entre individuos o grupos. La Imputación sostuvo que estos servicios se
+       distinguían de las redes sociales tradicionales por su enfoque en la comunicación privada y
+       directa entre usuarios, más que en la compartición pública de contenidos.
+122.   En cuanto al mercado geográfico relevante del mercado de mensajería instantánea, la
+       Imputación definió un alcance nacional argentino.
+123.   Esta delimitación se basó en varios factores específicos: (i) el contenido compartido sobre
+       temas regionales o nacionales que abordan los intereses de los consumidores argentinos; (ii)
+       aspectos referidos al idioma, cuestiones climáticas y de preferencias locales; (iii) el hecho de que
+       las empresas oferentes de bienes y servicios en el ámbito geográfico argentino realizan sus
+       ofertas mediante anuncios dirigidos específicamente a usuarios argentinos; y (iv) el modelo de
+       negocios del Grupo Meta que influye directamente en el alcance nacional de la definición del
+       mercado. La Imputación destacó que todos los usuarios de WhatsApp Messenger deben
+       registrarse con su número de teléfono ingresando el Código País correspondiente, lo que
+       permite identificar nacionalmente a los usuarios, e inferir que los datos recolectados de usuarios
+       registrados con Código País de Argentina son tratados con finalidades publicitarias
+       específicamente para anunciantes que ofrecen productos y servicios en la República Argentina.
+124.   Respecto al mercado de publicidad online y modelo de negocios del Grupo Meta, la Imputación
+       sostuvo que el consumo de contenidos digitales se puede realizar a través de diversos
+       dispositivos (notebooks, computadoras de escritorio, teléfonos móviles) y que los canales de
+       consumo se materializan en plataformas informativas, de servicios audiovisuales, plataformas
+       de retail y aplicaciones móviles.
+125.   La publicidad en línea constituiría la principal fuente de financiación del contenido que los
+       usuarios consumen en internet. La Imputación identificó que el mercado de publicidad online
+       se divide en segmentos, destacándose el segmento de display (donde operan Facebook e Instagram)
+       y search (donde Google sería el actor más importante). Dentro del segmento de display se
+       encuentra el subsegmento de open display, que incluye servicios vinculados a aplicaciones de
+       streaming, plataformas de delivery, juegos, plataformas informativas digitales y plataformas locales
+       de retailers y turismo.
+126.   Como se dijo, la delimitación de estos mercados relevantes constituyó una base fundamental
+       para el análisis de la conducta imputada y la determinación de la posición dominante alegada.
+127.   La Imputación estructuró la evidencia de posición dominante de WhatsApp Messenger en cuatro
+       pilares principales: (i) investigaciones internacionales de otras agencias de competencia que
+       establecieron pautas para determinar dominancia en plataformas digitales; (ii) investigaciones de
+       mercado del sector privado que revelaron el nivel de preferencia de los usuarios por WhatsApp
+       Messenger a nivel mundial, regional y nacional; (iii) información de las empresas investigadas
+       que demostró el incremento incesante de usuarios a lo largo del tiempo; y (iv) información
+       aportada por empresas de telefonía móvil que evidenció las políticas de "cero rating" como
+       indicador de preferencia de los consumidores argentinos.
+128.   Respecto a las investigaciones internacionales, la Imputación destacó dos precedentes
+       relevantes. La Bundeskartellamt (Agencia de Competencia Alemana) en su decisión del 6 de
+
+
+                                                                      IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                      Página 17 de 41
+       febrero de 2019 en el caso Facebook estableció que para evaluar la posición de mercado de una
+       empresa líder, su cuota de mercado relativa (es decir, su ventaja sobre sus competidores)
+       constituye un indicador más relevante que cualquier valor absoluto, además del desarrollo
+       dinámico de las cuotas de mercado como elemento para evaluar la sostenibilidad de la posición.
+129.   Por su parte, la Agencia de Competencia de la India en Harshita Chawla (18 de agosto de 2020)
+       concluyó que WhatsApp Messenger era la aplicación de mensajería social más utilizada,
+       destacando que funciona con efectos de red directos y que, dada su popularidad y amplio uso,
+       aparenta ser dominante. Posteriormente, en Suo Moto (24 de marzo de 2021), la misma agencia
+       remarcó que a pesar del aumento en descargas de aplicaciones competidoras como Signal y
+       Telegram tras los anuncios de actualización 2021, WhatsApp Messenger no sufrió pérdida
+       significativa de usuarios.
+130.   En cuanto a otros estudios de mercado, la Imputación incorporó evidencia del elevado nivel de
+       penetración de WhatsApp Messenger.
+131.   Según el estudio de Corporación Latinobarómetro (2018), la penetración en América Latina
+       superó el 64% en todos los países relevados, alcanzando 76% en Argentina. El Digital News
+       Report (2020) mostró que la penetración en Argentina se incrementó a 83%. La Imputación
+       hizo referencia también a un estudio de la consultora Carrier & Asociados (2020) reveló altos
+       niveles de uso por corte generacional: 88% en centennials, 89% en generación X, 73% en baby
+       boomers y 94% en millennials.
+132.   Por último, la Imputación remarcó que la propia WHATSAPP informó un crecimiento
+       sostenido de usuarios activos mensuales desde 2014, alcanzando más de 2.000 millones de
+       usuarios mundiales en 2021.
+133.   Finalmente, las respuestas de los operadores de telefonía móvil evidenciaron las políticas de cero
+       rating o special pricing que beneficiarían específicamente a los usuarios de WhatsApp Messenger,
+       constituyendo un indicador adicional de la clara preferencia de los consumidores argentinos
+       por esta aplicación sobre sus competidores.
+134.   La Imputación concluyó que todos estos elementos ponían de relieve que WhatsApp Messenger
+       no estaba expuesto a competencia sustancial en Argentina y que WHATSAPP podía influir
+       unilateralmente en la formación de precios no monetarios en el mercado de mensajería
+       personal instantánea.
+135.   La Imputación estructuró la evidencia de abuso explotativo de posición dominante
+       sustentándola en una multiplicidad de elementos probatorios de diversa naturaleza y origen
+       temporal. Entre los elementos de prueba incorporados se destacaron: (i) las Condiciones de
+       Servicio de WhatsApp Messenger y las Políticas de Privacidad de WhatsApp Messenger, examinadas desde
+       2012 hasta la actualidad; (iii) las Políticas de Privacidad de las aplicaciones; (iv) audiencias
+       testimoniales con distintos expertos; e (vii) informes técnicos elaborados por la FUNDACIÓN
+       SADOSKY; entre otros elementos probatorios que permitieron a la CNDC sustentar las
+       conclusiones vertidas en la Imputación.
+136.   La Imputación estableció que el análisis del abuso explotativo se organizaría en cuatro grandes
+       dimensiones de evidencia que operarían de manera sistemática e interrelacionada.
+137.   En primer lugar, la evidencia de abuso por extracción acumulativa de datos de los usuarios de
+       WhatsApp Messenger, que se demostraría mediante análisis comparativo tanto diacrónico
+       (evolución temporal de las propias políticas de WHATSAPP) como sincrónico (comparación
+       con las políticas de competidores como Telegram y Signal).
+
+
+
+                                                                      IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                      Página 18 de 41
+138.   En segundo lugar, la evidencia de afectación al autogobierno de datos, que abarcaría múltiples
+       presupuestos de vulneración del derecho de autodeterminación informativa, incluyendo el
+       tratamiento de datos sin fundamento objetivo, contenido contractual ininteligible, finalidades
+       indefinidas, descargos y exclusiones de responsabilidad, imposición unilateral de compartición
+       de datos, falta de opciones para limitación de cookies, imposibilidad de limitar el tratamiento
+       transfronterizo e imposibilidad de limitar el tratamiento de datos de localización.
+139.   En tercer lugar, la evidencia de política de aceptación coactiva que habría subordinado la
+       prestación del servicio a la aceptación de condiciones abusivas y, en cuarto lugar, la evidencia
+       de degradación de la calidad y cese del servicio como mecanismo de presión hacia los usuarios
+       renuentes a aceptar las actualizaciones contractuales.
+140.   La Imputación estructuró la evidencia de abuso por extracción acumulativa de datos mediante
+       dos parámetros objetivos de comparación. El primero consistió en el análisis diacrónico de la
+       evolución de las propias políticas de WHATSAPP, examinando el incremento en la
+       recopilación de datos desde 2012 hasta la actualidad. El segundo parámetro involucró un
+       análisis sincrónico comparativo con las políticas de privacidad de competidores en el mercado
+       de mensajería instantánea, específicamente Telegram y Signal.
+141.   La CNDC sostuve que esta evidencia demostraría un incremento sustancial y progresivo en la
+       cantidad y calidad de datos extraídos de los usuarios de WhatsApp Messenger, configurando un
+       ejercicio abusivo de poder de mercado que habría deteriorado las variables competitivas de
+       calidad (privacidad) y opciones del usuario (autodeterminación informativa).
+142.   La Imputación estableció una metodología de análisis basada en la categorización de los datos
+       recopilados por WhatsApp Messenger en siete categorías específicas, cada una reflejando
+       diferentes patrones de evolución temporal en las prácticas de recolección de información.
+143.   La primera categoría (D1) incluyó datos que se habrían recolectado consistentemente desde
+       2012 hasta la actualidad, sobre los cuales se habría informado a los usuarios con un nivel de
+       detalle “relativamente” adecuado. Esta categoría abarcó elementos como cookies, información
+       de archivo de registro, dirección IP, tipo de navegador, idioma, número de teléfono,
+       información de estado, facturación, dispositivo móvil, nombre de perfil, estado de conexión y
+       libreta de contactos.
+144.   La segunda categoría (D2) identificó datos que en la Política de Privacidad de 2012 se informaban
+       expresamente como recolectados, pero que desde 2016 la empresa habría dejado de informar
+       como tales, “generando incertidumbre” sobre su tratamiento. Esta categoría incluyó
+       información como páginas de referencia, tipo de plataforma, número de clics, nombres de
+       dominio, páginas visitadas, tiempo por página, fechas de visita, solicitudes web, identificadores
+       únicos del navegador y estado de conexión de contactos.
+145.   La tercera categoría (D3) comprendió datos que no se informaban como recolectados en 2012
+       pero que comenzaron a reportarse como tales a partir de 2016. Entre estos se encontraron
+       fallos y diagnósticos, identificadores del dispositivo, modelo de hardware, información del
+       sistema operativo, información de transacciones, foto de perfil, confirmación de lectura de
+       mensajes, listas de difusión, grupos de contacto y listas de favoritos.
+146.   La cuarta categoría (D4) incluyó datos que no se informaban en las políticas de 2012 y 2016,
+       pero que recién en 2021 se incorporaron expresamente como recolectados. Esta categoría
+       abarcó ajustes para interacción con empresas, tiempo y frecuencia de interacciones, nombres y
+       descripciones de grupos, opciones de pago, nivel de carga de batería, potencia de señal, versión
+       de aplicación, operadores de telefonía e internet, idioma y zona horaria.
+
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 19 de 41
+147.   La quinta categoría (D5) identificó datos que en 2012 se clasificaban expresamente como “no
+       recolectados” pero que desde 2016 la empresa habría dejado de informar sobre su estatus,
+       incluyendo nombres, correos electrónicos, otra información de contactos y datos de menores
+       de 16 años.
+148.   La sexta categoría (D6) se refirió específicamente a la ubicación del dispositivo, que en 2012 se
+       informaba como “dato no recolectado” pero que desde 2016 pasó a ser recolectado, con
+       expansión adicional en 2021 para incluir recopilación incluso cuando los usuarios no utilizaran
+       funciones relacionadas con ubicación.
+149.   La séptima categoría (D7) concernió al contenido de los mensajes, respecto del cual la
+       Imputación identificó discrepancias entre la Política de Privacidad de 2016 (que indicaba no
+       conservar mensajes) y las Condiciones de Servicio del mismo período (que otorgaban licencia
+       para usar, reproducir y distribuir el contenido).
+150.   La Imputación concluyó que el análisis cuantitativo reveló un incremento sustancial: mientras
+       en 2012 se recolectaban aproximadamente 25 tipos de datos, en 2016 esta cifra se incrementó a
+       aproximadamente 37, y en 2021 alcanzó aproximadamente 48 unidades de información.
+151.   La Imputación incorporó evidencia comparativa basada en un informe de ESET Latinoamérica
+       del 28 de mayo de 2021, contrastado con el análisis directo de las Políticas de Privacidad de
+       Telegram y Signal, para demostrar que WhatsApp Messenger extraería una mayor cantidad y mejor
+       calidad de datos en comparación con sus competidores en el mercado de mensajería
+       instantánea.
+152.   El análisis cuantitativo reveló diferencias significativas en el volumen de datos recopilados.
+       Mientras WhatsApp Messenger recolectaría múltiples categorías de información personal, Telegram
+       y Signal mantendrían políticas de recopilación considerablemente más restrictivas en términos
+       tanto de cantidad como de diversidad de datos solicitados a sus usuarios.
+153.   Desde una perspectiva cualitativa, la Imputación destacó que WhatsApp Messenger recopilaría
+       tipos de datos particularmente valiosos para perfilamiento publicitario, incluyendo ubicación
+       aproximada calculada a través de IP y número de teléfono, información detallada sobre
+       dispositivos y conexiones, y registros comprehensivos de actividad e interacciones de usuarios.
+       Estos elementos no tendrían equivalentes en las políticas de privacidad de Telegram y Signal.
+154.   La Imputación concluyó que esta evidencia comparativa demostraría que las prácticas de
+       recopilación de datos de WHATSAPP excederían significativamente los estándares del
+       mercado de mensajería instantánea, sugiriendo un ejercicio de poder de mercado que habría
+       permitido imponer condiciones de recolección de datos que no serían viables en un entorno
+       más competitivo.
+155.   La Imputación desarrolló una segunda dimensión de la evidencia de abuso explotativo centrada
+       en la presunta afectación al derecho de autodeterminación informativa de los usuarios de
+       WhatsApp Messenger. Esta línea argumentativa se estructuró sobre la premisa de que las
+       empresas imputadas habrían limitado sistemáticamente las capacidades de los usuarios para
+       ejercer control efectivo sobre el tratamiento de sus datos personales.
+156.   La Imputación sostuvo que estas limitaciones configurarían un deterioro de la variable
+       competitiva de opciones de elección, manifestándose a través de múltiples presupuestos de
+       vulneración a “principios fundamentales del tratamiento de datos personales” y mediante la
+       imposición de condiciones contractuales que restringirían el ejercicio del autogobierno de
+       datos.
+
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 20 de 41
+157.   La Imputación identificó diversos presupuestos que habrían configurado condiciones
+       contractuales generadas por WHATSAPP y META que vulnerarían principios de tratamiento
+       de datos y repercutirían negativamente en el derecho de autodeterminación informativa de los
+       usuarios.
+158.   Estos presupuestos incluyeron violaciones a ocho principios fundamentales: (i) limitación de
+       recogida; (ii) calidad de los datos; (iii) especificación del propósito y minimización; (iv)
+       limitación de uso y plazo de conservación; (v) salvaguardia de la seguridad; (vi) transparencia;
+       (vii) participación individual; y (viii) responsabilidad.
+159.   La CNDC estructuró el análisis de estos presupuestos en cuatro categorías principales:
+       tratamiento de datos sin fundamento objetivo, objeto y contenido contractual ininteligible,
+       finalidades indefinidas, y descargos y exclusiones de responsabilidad.
+160.   La Imputación sostuvo que existió un tratamiento de datos de usuarios de WhatsApp
+       Messenger “sin justificación objetiva” en relación con la ejecución del contrato de mensajería.
+       Esta conclusión se basó en el análisis de las Condiciones de Servicio y Política de Privacidad vigentes
+       desde el 25 de agosto de 2016, información presentada por WHATSAPP, informes de la
+       FUNDACIÓN SADOSKY, y testimonios de expertas en la materia.
+161.   La CNDC argumentó que no existía un vínculo contractual entre todos los productos y
+       servicios de META que justificara la exigencia del tratamiento integral de datos de usuarios de
+       WhatsApp Messenger con los obtenidos por otras fuentes o plataformas del Grupo Meta.
+162.   La Imputación estableció que el tratamiento integral de datos de todos los productos y
+       servicios de META no sería necesario para la ejecución del contrato de WhatsApp Messenger, y
+       que tal tratamiento no podría exigirse debido a las definiciones amplias, vagas e ilimitadas
+       contenidas en las Condiciones de Servicio.
+163.   Respecto a la determinación del objeto contractual, la Imputación sostuvo que, siendo
+       WHATSAPP una empresa dominante en el mercado, el objeto del contrato con los usuarios
+       debía ser limitado y la necesidad del procesamiento de datos para la ejecución del contrato
+       debía estar sujeta a una interpretación estrecha.
+164.   La CNDC concluyó que el uso de WhatsApp Messenger no incluía necesariamente el uso de otros
+       servicios propiedad de META, y que si los usuarios no estaban obligados a utilizar otros
+       servicios del grupo, no resultaba claro por qué estos productos deberían formar parte de la
+       experiencia del usuario como objetivo principal del servicio de mensajería.
+165.   La Imputación criticó que el objeto del contrato vinculado con el procesamiento de datos
+       estuviera redactado de manera tan vaga que resultaba virtualmente imposible evaluar si era
+       necesario para la ejecución del contrato, citando como ejemplos propósitos como “proveer un
+       servicio personalizado”, “mejorar la experiencia del usuario”, “combatir conductas dañinas”,
+       “proteger y apoyar a la comunidad”, e “investigar formas de mejorar los servicios”.
+166.   La Imputación destacó que las Condiciones de Servicio y Política de Privacidad de WhatsApp Messenger
+       vigentes desde el 7 de julio de 2012 estuvieron disponibles únicamente en idioma inglés,
+       imposibilitando a los usuarios argentinos el cabal conocimiento del objeto, contenido y alcance
+       del contrato.
+167.   La CNDC sostuvo que las versiones posteriores a 2012 establecían que “Nuestras Condiciones
+       están escritas en inglés de los Estados Unidos. Cualquier versión traducida se proporciona exclusivamente para
+       tu conveniencia. En caso de que existan discrepancias entre la versión original en inglés y una versión traducida
+       de nuestras Condiciones, la versión original en inglés es el documento vinculante”.
+
+
+
+                                                                              IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                              Página 21 de 41
+168.   La Imputación “documentó” que, aún cambiando los ajustes de idioma en el sitio de
+       WhatsApp, las Condiciones de Servicio y Política de Privacidad de 2012 permanecieron disponibles
+       solamente en idioma inglés, imposibilitando a los usuarios argentinos que no comprendían
+       inglés el acceso a información fundamental sobre el contrato.
+169.   La CNDC concluyó que hasta el 25 de agosto de 2016, los usuarios de WhatsApp Messenger no
+       tuvieron a disposición un contrato redactado en idioma nacional, desconociendo el precio no
+       monetario (datos) que debían entregar y la finalidad y destino concreto de sus datos.
+170.   La Imputación desarrolló un análisis cuantitativo de las finalidades declaradas para el
+       tratamiento de datos en las diversas versiones de las Condiciones de Servicio y Política de Privacidad
+       de WhatsApp Messenger, concluyendo que ninguna de estas finalidades había sido definida,
+       determinada o precisada adecuadamente.
+171.   La Imputación consignó tambein la frecuencia de aparición de términos como “operar”,
+       “proporcionar”, “mejorar”, “entender”, “personalizar”, “respaldar” y “promocionar” en los
+       documentos contractuales de 2016 y 2021, junto con los apartados específicos donde aparecían
+       y la ausencia total de definiciones o aclaraciones.
+172.   La Imputación destacó que la finalidad de “promocionar”, así como referencias específicas a
+       aspectos de publicidad, recién fueron introducidas en la actualización de la Política de
+       Privacidad de 2021, lo cual contradeciría las aseveraciones de las empresas imputadas respecto
+       a que la actualización no amplió la capacidad ni cantidad de datos recolectados.
+173.   La Imputación concluyó que esta “falta de transparencia” en el procesamiento de datos se vería
+       considerablemente exacerbada por el poder de mercado, que haría posible el procesamiento de
+       datos incluso contra la voluntad de los usuarios, aumentando claramente la medida en que se
+       procesan los datos.
+174.   La Imputación analizó las extensas cláusulas de descargo de responsabilidad incluidas en las
+       Actualización, que literalmente establecían que los usuarios utilizan los servicios BAJO TU
+       PROPIO RIESGO y SIN NINGÚN TIPO DE GARANTÍA.
+175.   La Imputación destacó que estas cláusulas especificaban que la empresa no garantizaba que
+       “NINGUNA INFORMACIÓN PROPORCIONADA POR NOSOTROS SEA PRECISA,
+       COMPLETA O ÚTIL”, lo que convertiría en “letra muerta” cualquier otra obligación y
+       consecuente responsabilidad de la empresa.
+176.   La Imputación criticó que después de más de 40 minutos de lectura requeridos para las
+       Condiciones de Servicio y Política de Privacidad, sin precisiones sobre el alcance y contenido del
+       contrato, los usuarios de WhatsApp Messenger “carecen de todo tipo de garantía” respecto a la
+       provisión del servicio y el tratamiento de datos.
+177.   La Imputación documentó que el 25 de agosto de 2016 entraron en vigencia nuevas Condiciones
+       de Servicio y Política de Privacidad que daban cuenta de la adquisición de WHATSAPP INC. por
+       parte de META PLATFORMS, INC., estableciendo por primera vez la compartición de datos
+       con empresas del grupo.
+178.   La CNDC describió detalladamente el proceso mediante el cual los usuarios fueron notificados
+       de estos cambios a través de ventanas emergentes en la aplicación, donde se les otorgaron 30
+       días para leer y aceptar la actualización.
+179.   La Imputación estableció que antes de los cambios, los usuarios enfrentaban una primera
+       ventana emergente informando sobre la actualización, seguida de una segunda pantalla donde
+       aparecía un casillero marcado “por defecto” que permitía “Compartir la información de mi
+
+
+
+                                                                       IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                       Página 22 de 41
+       cuenta de WhatsApp con Facebook para mejorar mi experiencia con los productos y
+       publicidad en Facebook”.
+180.   La Imputación sostuvo que si el usuario hacía clic directamente en “Aceptar” en la primera
+       ventana, sus datos eran compartidos por defecto con empresas del Grupo Meta y terceros,
+       requiriendo procedimientos adicionales para revertir esta configuración.
+181.   La Imputación documentó que las opciones para excluirse de la compartición de datos dejaron
+       de existir para usuarios dados de alta después del 25 de septiembre de 2016, citando
+       publicaciones periodísticas contemporáneas que confirmaron esta limitación.
+182.   La Imputación analizó también la evolución de la información proporcionada sobre cookies
+       desde 2012, concluyendo que la calidad de esta información se degradó progresivamente y
+       afectó la calidad del servicio medida en esos términos.
+183.   La CNDC contrastó la Política de Privacidad de 2012, que proporcionaba información detallada
+       sobre cookies temporales y permanentes con instrucciones específicas para su gestión, con las
+       versiones posteriores que remitían a hipervínculos para información adicional.
+184.   La Imputación criticó tambien que, desde 2016, la información sobre cookies requiere que los
+       usuarios efectúen clics en hipervínculos que conducen a ventanas emergentes del sitio de
+       WHATSAPP, cuyo contenido no puede considerarse parte del contrato con los usuarios.
+       También fue documentado que las opciones supuestamente disponibles para limitar cookies a
+       través de navegadores se presentan frecuentemente solo en idioma inglés (Internet Explorer,
+       Firefox, Safari, Opera), con excepción de Google Chrome, violando el artículo 985 del Código
+       Civil y Comercial de la Nación.
+185.   La Imputación concluyó que la aplicación WhatsApp Messenger no tiene opciones internas para
+       que los usuarios conozcan específicamente qué cookies son recolectadas y compartidas, ni
+       herramientas propias que impidan el rastreo y uso de cookies.
+186.   La Imputación documentó la evolución de las políticas de transferencia internacional de datos
+       desde 2012, estableciendo un patrón de imposición unilateral progresivamente más amplia del
+       tratamiento transfronterizo. Aquí se analizó la Política de Privacidad de 2012, que establecía una
+       presunción de consentimiento para transferencia de datos a Estados Unidos mediante el uso
+       continuo de la aplicación, extendiéndose la jurisdicción aplicable a las leyes del Estado de
+       California.
+187.   La Imputación destacó que las Condiciones de Servicio de 2016 expandieron la imposición
+       unilateral del tratamiento de datos no solo en Estados Unidos sino también en “otros países:”,
+       sin identificación concreta de esos países, proveedores de servicios, socios o afiliadas
+       destinatarios. La CNDC documentó que las versiones de 2021 mantienen la transferencia
+       internacional obligatoria sin identificación específica de países de tratamiento, declarando que
+       tales transferencias “son necesarias para proveer los servicios a nivel mundial”.
+188.   La Imputación concluyó que la imposición de transferencia y tratamiento transfronterizo afecta
+       tanto la variable calidad (por empeoramiento de condiciones de transferencia al involucrar cada
+       vez más países y personas), como la variable opciones (por coartar el autogobierno de datos).
+189.   Por otra parte, la Imputación estableció que los usuarios de WhatsApp Messenger carecen de
+       posibilidad de limitar el tratamiento de datos referidos a su localización, tanto por ausencia de
+       herramientas de limitación efectiva dentro de la aplicación como por imposición unilateral de
+       no utilizar herramientas externas. Se destacó que la recolección de ubicación es bidireccional,
+       abarcando tanto la localización de contactos del usuario por número como la localización del
+
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 23 de 41
+       dispositivo del usuario basada en IP o red, incluso cuando no se utiliza la opción de “compartir
+       ubicación”.
+190.   La Imputación citó la Política de Privacidad de 2021, que establece recopilación de “… información
+       de ubicación precisa de tu dispositivo con tu permiso…” cuando se usan opciones relacionadas con
+       ubicación, pero también “… dirección IP y otra información, como los códigos de área de números de
+       teléfono, para estimar cuál es tu ubicación general…” incluso cuando no se usan esas opciones. Se
+       documentó que los usuarios con dispositivos iOS reciben mensajes indicando que la
+       información sobre localización puede recopilarse "en segundo plano" y extenderse más allá de
+       las limitaciones de compartición en tiempo real.
+191.   La Imputación concluyó que los usuarios enfrentan restricciones tanto por falta de
+       herramientas propias de WhatsApp Messenger para limitar tratamiento de datos de localización
+       como por expresa imposición contractual que prohíbe ocultar ubicación “… mediante proxies de
+       IP u otros métodos”.
+192.   La Imputación desarrolló una tercera dimensión de evidencia de abuso explotativo centrada en
+       la presunta imposición de términos contractuales imperativos que habrían colocado
+       sistemáticamente a los usuarios de WhatsApp Messenger ante una disyuntiva perjudicial en todos
+       los escenarios posibles.
+193.   Según la Imputación, esta política coactiva del tipo “tómalo o déjalo” habría operado a lo largo
+       del tiempo, presentando a los usuarios dos alternativas que la CNDC consideró igualmente
+       problemáticas: (i) considerarse aceptantes tácitos de un contrato de objeto, alcance y contenido
+       indeterminados por el solo hecho de continuar usando el servicio; o (ii) eliminar
+       definitivamente la cuenta de WhatsApp Messenger como única forma de expresar
+       disconformidad con las previsiones contractuales.
+194.   La Imputación documentó la evolución histórica de estas prácticas mediante el análisis de las
+       sucesivas Condiciones de Servicio y Políticas de Privacidad desde 2012. La CNDC citó la Política de
+       Privacidad de 2012, que establecía: “Si no estás de acuerdo con nuestra Política de Privacidad o las
+       Condiciones del Servicio, elimina tu cuenta, desinstala la aplicación móvil WhatsApp y deja de utilizar el
+       Servicio de WhatsApp. De lo contrario, tu uso continuado del Servicio de WhatsApp implicará que has
+       consentido y aceptado nuestra Política de Privacidad y nuestras Condiciones del Servicio.”
+195.   Las Condiciones de Servicio de 2016 habrían mantenido esta estructura coactiva, estableciendo
+       que “Al continuar tu uso de nuestros Servicios, confirmas tu aceptación de nuestras Condiciones, con cualquier
+       modificación. Si no estás de acuerdo con nuestras Condiciones y con sus modificaciones, debes dejar de usar
+       nuestros Servicios”. La Política de Privacidad de ese mismo año reiteró estos términos en forma
+       casi idéntica.
+196.   La Imputación destacó que las Condiciones de Servicio de 2021 intensificaron esta política,
+       estableciendo que “Esperamos que sigas usando nuestros Servicios. No obstante, si no aceptas nuestras
+       Condiciones y las modificaciones que se realicen en ellas, tendrás que eliminar tu cuenta para dejar de usar
+       nuestros Servicios”.
+197.   Según la Imputación, la eliminación de cuenta conllevaría consecuencias significativas más allá
+       de la pérdida de comunicación con contactos. De acuerdo con la información del sitio de
+       WhatsApp analizada en la Imputación, la eliminación resultaría en: (i) pérdida del historial de
+       mensajes; (ii) remoción de todos los grupos de WhatsApp; (iii) eliminación de la copia de
+       seguridad de Google Drive; (iv) imposibilidad de recuperar el acceso a la cuenta; y (v)
+       conservación de información durante hasta 90 días para el proceso de eliminación, más 90 días
+       adicionales en almacenamiento de respaldo.
+
+
+
+                                                                            IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                            Página 24 de 41
+198.   La Imputación señaló las incertidumbres en los plazos de conservación de datos posteriores a
+       la eliminación de cuenta. Mientras la Política de Privacidad de 2021 mencionaría únicamente los
+       “mensajes no entregados” con conservación máxima de 30 días, el sitio de WhatsApp ampliaría
+       estos períodos significativamente y reconocería conservación por "tiempo indeterminado" para
+       datos de registro, asuntos legales, infracciones de condiciones e iniciativas de prevención de
+       daños.
+199.   La Imputación concluyó que desde el 7 de julio de 2012, la eliminación de cuenta habría sido el
+       único mecanismo disponible para que los usuarios expresaran disconformidad con
+       imposiciones contractuales unilaterales, caracterizando esta alternativa no como una verdadera
+       opción sino como una imposición adicional.
+200.   Según la Imputación, todos los usuarios de WhatsApp Messenger, independientemente de su
+       comportamiento respecto a actualizaciones contractuales, habrían sido considerados aceptantes
+       tácitos de las sucesivas Condiciones de Servicio y Política de Privacidad durante toda la relación
+       contractual hasta la actualidad.
+201.   La Imputación documentó una cuarta dimensión de abuso explotativo que se habría
+       materializado específicamente en relación con la Actualización, consistente en la presunta
+       implementación de una estrategia progresiva de degradación de funcionalidades dirigida a
+       usuarios que no aceptaron las nuevas Condiciones de Servicio y Política de Privacidad.
+202.   Según la Imputación, esta estrategia se habría estructurado en cuatro fases escalonadas: (i)
+       anuncio público de consecuencias a través del sitio de WHATSAPP; (ii) envío personalizado de
+       recordatorios persistentes; (iii) implementación de funcionalidad limitada; y (iv) imposición de
+       restricciones asimilables al cese del servicio.
+203.   La Imputación controvirtió específicamente las manifestaciones de WHATSAPP respecto a
+       que “… no ha limitado las funcionalidades existentes ni ha eliminado las cuentas en el servicio de WhatsApp
+       para los usuarios que no aceptaron la Actualización 2021” y que “WhatsApp tomó medidas para garantizar
+       que no se eliminaría la cuenta de ningún usuario ni se perderían funcionalidades del Servicio WhatsApp como
+       resultado de la Actualización 2021.”
+204.   Según la Imputación, habría evidencia de que hubo usuarios que, sin haber aceptado la
+       Actualización, fueron fácticamente compelidos a hacerlo por el “… intempestivo cese del servicio que
+       provocó la caducidad de la versión anterior, violentándose así la legítima confianza generada en los usuarios en
+       cuanto a que aquello no sucedería.”
+205.   La Imputación incluyó evidencia específica de la presunta eliminación de la opción “Descartar”
+       que anteriormente permitiría a los usuarios continuar utilizando el servicio sin aceptar
+       actualizaciones. Según la Imputación, llegada la fecha de caducidad comunicada a los usuarios,
+       esta opción habría desaparecido completamente, obligándolos a aceptar la actualización o
+       experimentar el cese fáctico del servicio.
+206.   La Imputación concluyó que los usuarios de WhatsApp Messenger que no aceptaron la
+       Actualización se habrían visto “compelidos a aceptar” no solo por las señales enviadas
+       mediante recordatorios persistentes, sino también por la confirmación del cese del servicio tras
+       la caducidad de la versión anterior, lo que constituiría una manifestación de ejercicio de poder
+       de mercado.
+207.   La Imputación caracterizó este conjunto de prácticas como parte de un “… engranaje sistemático
+       de la conducta imputada que no solo propició la explotación de los usuarios de WhatsApp Messenger, sino que
+       implicó en sí misma un progresivo deterioro de las variables competitivas de calidad y opciones de elección.”
+
+
+
+                                                                             IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                             Página 25 de 41
+208.   La Imputación concluyó que disponía de elementos de convicción suficientes para proceder a
+       imputar a WHATSAPP, META, META PLATFORMS IRELAND LIMITED, FACEBOOK
+       ARGENTINA S.R.L. y WHATSAPP IRELAND LIMITED por la presunta infracción a los
+       artículos 1° y 3°, incisos a) y h), de la Ley N.º 27.442.
+209.   Según la Imputación, las prácticas imputadas habrían estado asentadas en significativas
+       asimetrías de información que se habrían registrado en materia de recopilación de datos de los
+       usuarios de WhatsApp Messenger. Esta relación de desigualdad entre la compañía y los usuarios
+       habría comenzado, al menos, a partir del día 7 de julio de 2012 cuando se materializaron unas
+       Condiciones de Servicios y Política de Privacidad que la Imputación caracterizó como ininteligibles.
+210.   La Imputación sostuvo que esto habría constituido el inicio de una práctica continua de
+       desinformación que se habría mantenido incluso en las actualizaciones posteriores, con la
+       introducción de términos contractuales que calificó como vagos e indeterminados, y que
+       habrían imposibilitado a los usuarios conocer cabalmente el alcance y contenido del contrato.
+211.   Según la Imputación, la adquisición de WHATSAPP por parte de META en el año 2014 habría
+       constituido una “maniobra” que le habría permitido a esta última empresa hacerse de una
+       plataforma de mensajería con potencial casi ilimitado en materia de recolección de datos. El
+       efecto de la operación habría sido evidente cuando dos años más tarde se habría migrado del
+       modelo de negocio de suscripción paga a uno de extracción de datos de los usuarios del
+       servicio, para su posterior monetización vía publicidad.
+212.   La Imputación destacó que este accionar se habría perfeccionado al establecerse “por defecto”
+       la compartición de datos de los usuarios de WhatsApp Messenger con META, otras empresas del
+       Grupo Meta y terceros, lo que constituiría un cambio radical respecto a los compromisos
+       públicos previos de la compañía.
+213.   Según la Imputación, la decisión de presuntamente desinformar a los usuarios WhatsApp
+       Messenger sobre los datos que efectivamente se recolectaron durante el periodo 2012-2016
+       habría permitido que en la actualización de 2016 pasara desapercibida la mayor cantidad de
+       datos recolectados y también habría imposibilitado que los usuarios se percataran de todo
+       aquello que se dejó de informar.
+214.   La Imputación sostuvo que la maniobra de desinformación habría tenido como objetivo
+       primordial facilitar la explotación de los usuarios, quienes se habrían visto compelidos a
+       entregar cada vez más información para no perder el servicio.
+215.   Según la Imputación, existirían dos puntos de inflexión ineludibles en esta conducta.
+216.   El primero, en el año 2016, cuando los usuarios no solamente habrían debido entregar más
+       datos para seguir utilizando el servicio de mensajería, sino también someterse a una
+       compartición de datos “por defecto” con las empresas del Grupo Meta y terceros. El segundo,
+       en el año 2021, cuando se habría informado la Actualizacio2n, que habría revelado la extracción
+       de más datos de los usuarios de WhatsApp Messenger, consagrando su “histórica política”
+       coactiva de "tómalo o déjalo" con anuncios de degradación de funcionalidades de la aplicación
+       y de incluso cese del servicio.
+217.   La Imputación imputó a WHATSAPP, WHATSAPP IRELAND LIMITED, y META por un
+       presunto abuso de posición dominante en el tratamiento de datos de los usuarios de WhatsApp
+       Messenger que habría consistido en dos componentes principales.
+218.   El primer componente habría sido un incremento en la recopilación de datos personales de los
+       usuarios que habría comenzado el día 25 de agosto de 2016 y se habría agravado a partir del 4
+       de enero de 2021. Según la Imputación, esto habría consistido en un incremento sustancial de
+
+
+                                                                      IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                      Página 26 de 41
+       datos recolectados de los usuarios de WhatsApp Messenger, a partir de una presunta maniobra
+       sistemática de desinformación, exceso que habría sido valorado bajo parámetros objetivos de
+       conducta de WHATSAPP y de otros agentes del mercado de mensajería.
+219.   La Imputación destacó la particular gravedad sobre la capacidad de acceso al “contenido” de
+       los usuarios, señalando discrepancias entre la Política de Privacidad de 2016 (que indicaría no
+       conservar mensajes) y las Condiciones de Servicio del mismo período (que otorgarían licencia para
+       usar, reproducir y distribuir el contenido).
+220.   El segundo componente habría sido un procesamiento de datos personales de los usuarios sin
+       fundamento objetivo que, como mínimo, habría comenzado el 25 de agosto de 2016. Según la
+       Imputación, esto habría consistido en la imposición unilateral del tratamiento de datos
+       extraídos de los usuarios de WhatsApp Messenger, en conjunto con los que surgen de otras
+       fuentes del Grupo Meta, sin que ello fuera indispensable o necesario para la ejecución del
+       contrato del servicio de mensajería.
+221.   Adicionalmente, la Imputación imputó a META PLATFORMS IRELAND LIMITED,
+       FACEBOOK ARGENTINA S.R.L., META, WHATSAPP y WHATSAPP IRELAND
+       LIMITED, dentro de la misma práctica anticompetitiva, por presuntamente llevar adelante la
+       monetización en el mercado de publicidad online de los datos referidos en los puntos
+       precedentes.
+222.   Según la Imputación, habría quedado demostrado que META PLATFORMS IRELAND
+       LIMITED sería quien contrata con los anunciantes argentinos de publicidad online como parte
+       de una política comercial diseñada por META, y que FACEBOOK ARGENTINA SRL sería
+       quien localmente ejecuta las acciones necesarias para que el negocio de la publicidad del Grupo
+       Meta pueda desarrollarse en la República Argentina.
+223.   La Imputación sostuvo que todo esto no podría llevarse a cabo sin la recopilación de datos
+       efectuada por WHATSAPP y WHATSAPP IRELAND LIMITED, concluyendo que tanto
+       META PLATFORMS IRELAND LIMITED, FACEBOOK ARGENTINA S.R.L. y META,
+       como WHATSAPP y WHATSAPP IRELAND LIMITED, serían “coautores de la práctica
+       anticompetitiva sistemática imputada en la faz de monetización.”
+224.   La Imputación formuló cargos contra WHATSAPP LLC, WHATSAPP IRELAND LIMITED
+       y META PLATFORMS, INC., por un presunto abuso por falta de opciones para el gobierno
+       de datos que habría consistido en cinco componentes específicos.
+225.   El primer componente habría sido la imposición unilateral de compartición de datos que habría
+       comenzado el día 25 de agosto de 2016 y habría consistido en establecer la compartición de
+       datos de los usuarios de WhatsApp Messenger por defecto con META PLATFORMS, INC., las
+       empresas del Grupo Meta y con terceros.
+226.   El segundo componente habría sido la discriminación entre usuarios de WhatsApp Messenger, al
+       haberse presuntamente imposibilitado la exclusión de compartición de datos a los usuarios
+       dados de alta en el servicio de mensajería con posterioridad al 25 de agosto de 2016.
+227.   El tercer componente habría sido la falta de opciones y degradación de la información para
+       limitar el uso de cookies que se remontaría cuando menos al 25 de agosto de 2016, práctica que
+       se mantendría hasta la actualidad y que habría consistido en la presunta ausencia de
+       herramientas dentro de la misma aplicación de mensajería para limitar la recolección de
+       cookies, junto con el efecto que la Imputación calificó como inocuo que tendría la remisión a
+       información disponible solo en idioma inglés.
+
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 27 de 41
+228.   El cuarto componente habría sido la imposibilidad de limitar el tratamiento transfronterizo de
+       datos y el empeoramiento de las condiciones de tratamiento internacional de los datos, cuando
+       menos desde el 2016 a la actualidad. Según la Imputación, esta práctica habría consistido en la
+       imposición unilateral del tratamiento transfronterizo de la información de los usuarios de
+       WhatsApp Messenger y se habría exacerbado a lo largo del tiempo, a tal extremo que la
+       información generada por los usuarios argentinos de WhatsApp Messenger se dirigiría, pasaría,
+       alojaría o trataría por una multiplicidad de países y personas indeterminados, sin posibilidad de
+       oposición por parte de los usuarios, ni garantías de cumplimiento de los estándares de
+       protección de datos.
+229.   El quinto componente habría sido la imposibilidad de limitar el tratamiento de datos de
+       localización del usuario, cuando menos desde el 2016 y hasta la actualidad, por presunta falta de
+       herramientas propias de WhatsApp Messenger para limitar la recolección de esos datos y por
+       expresa exclusión de herramientas externas útiles a tal fin.
+230.   La Imputación formuló cargos contra WHATSAPP, WHATSAPP IRELAND LIMITED y
+       META, por un presunto abuso por imposición de una política de aceptación coactiva, cuyo
+       agravamiento se remontaría cuando menos al 25 de agosto de 2016, práctica que se mantendría
+       hasta la actualidad y que habría consistido en coaccionar a los usuarios de WhatsApp Messenger a
+       aceptar los términos contractuales que la Imputación calificó como abusivos e indeterminados
+       del servicio de mensajería como única manera de poder continuar usando el servicio de
+       WhatsApp Messenger.
+231.   Adicionalmente, la Imputación formuló cargos contra WHATSAPP, WHATSAPP IRELAND
+       LIMITED y META por un presunto abuso por degradación de la calidad y cese del servicio
+       que, cuando menos, habría comenzado a partir del 16 de mayo de 2021, y que habría consistido
+       en el envío de recordatorios persistentes a los usuarios de WhatsApp Messenger para que acepten
+       la última actualización de las Condiciones de Servicio y Política de Privacidad, como el anuncio a
+       manera de advertencia de otras futuras degradaciones a la calidad del servicio y el cese del
+       mismo en algunos casos.
+232.   De acuerdo a todos los puntos reseñados, la Imputación sostuvo que la sistematicidad de la
+       práctica anticompetitiva sería evidente. Según la Imputación, se habría desplegado una
+       maniobra de desinformación que habría facilitado a lo largo de los años la explotación de los
+       usuarios de WhatsApp Messenger, a quienes se les habría impuesto un tratamiento
+       anticompetitivo de sus datos.
+233.   La Imputación caracterizó este tratamiento como consistente en: (i) una degradación en
+       términos de calidad y opciones del servicio, así como la creciente cantidad de datos que se les
+       habría extraído con las sucesivas actualizaciones de las Condiciones de Servicio y Política de Privacidad
+       de la aplicación; y (ii) la imposibilidad de ejercer opciones concretas para preservar su
+       privacidad y ejercer el autogobierno de sus propios datos; todo ello, bajo una presunta coacción
+       constante para, entre otras cosas, compartir datos con otras empresas del Grupo Meta y
+       terceros.
+234.   Según la Imputación, el accionar del Grupo Meta que habría determinado la mayor
+       recopilación de datos de los usuarios de WhatsApp Messenger, su capacidad técnica para
+       procesarlos y las economías de aprendizaje que habría logrado con su tratamiento, le habría
+       permitido monetizar esos datos que, por las circunstancias descriptas, habrían sido producto de
+       una explotación anticompetitiva.
+235.   La Imputación concluyó que se trataría de una única conducta anticompetitiva ejecutada en: (i)
+       una faz de explotación, que se daría en el mercado de mensajería personal instantánea; y (ii) una
+
+
+                                                                         IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                         Página 28 de 41
+       faz de monetización, que se materializaría en el mercado de publicidad online. Según la
+       Imputación, sería una práctica compleja que se compondría de varios elementos que deberían
+       valorarse como un todo, es decir, como una unidad de acción que perseguiría un mismo fin
+       anticompetitivo.
+IV.2. El descargo de WHATSAPP
+
+236.   El 28 de junio de 2023, WHATSAPP presentó su descargo a la Imputación realizada el 23 de
+       mayo de 2023.38
+237.   En su descargo, WHATSAPP desarrolló extensas objeciones contra las definiciones de
+       mercado relevante adoptadas por la Imputación, cuestionando tanto la metodología empleada
+       como las conclusiones alcanzadas respecto al mercado de producto y geográfico.
+238.   Respecto al mercado de producto, WHATSAPP sostuvo que la definición de “servicios de
+       mensajería personal instantánea” adoptada por la Imputación era artificialmente estrecha y
+       defectuosa. La empresa argumentó que la Imputación falló en realizar un análisis económico
+       riguroso para definir el mercado, limitándose a seleccionar cuidadosamente ciertas empresas de
+       mensajería mientras excluía muchas otras, con el aparente fin de producir una definición
+       extremadamente acotada.
+239.   WHATSAPP criticó que la Imputación no incluyó un test económico apropiado para mercados
+       de “precio cero”, donde se habría omito considerar las dinámicas competitivas específicas de
+       servicios gratuitos como WhatsApp Messenger. La empresa señaló que la CNDC no analizó las
+       funcionalidades, características, experiencia del usuario y finalidad de cada competidor
+       potencial, ofreciendo en su lugar afirmaciones concluyentes infundadas sobre por qué ciertos
+       servicios no podían ser sustitutos.
+240.   La empresa argumentó que la Imputación ignoró la naturaleza multifuncional de las
+       plataformas digitales que compiten en el mercado dinámico de la atención del usuario.
+       WHATSAPP sostuvo que competía ampliamente con todos los productos y servicios digitales
+       que buscaban captar la atención del usuario, incluyendo redes sociales, mensajería, juegos,
+       servicios de streaming, plataformas de música digital y una extensa variedad de aplicaciones
+       como Google, YouTube, Amazon, Twitter, Snapchat, TikTok, Netflix y Spotify.
+241.   WHATSAPP explicó que los usuarios intercambiaban fluidamente su atención entre distintas
+       plataformas mediante el fenómeno del multi-homing, facilitado por la gratuidad de las
+       aplicaciones, los procesos de registro sencillos y la ausencia de necesidad de adquirir nuevo
+       hardware. Argumentó que esta facilidad de sustitución del lado de la demanda requería
+       considerar todas estas aplicaciones dentro del mismo mercado relevante, independientemente
+       de sus funcionalidades específicas.
+242.   La empresa también cuestionó la exclusión indebida de servicios de comunicación alternativos
+       como SMS y funciones de mensajería incluidas en plataformas de redes sociales, sosteniendo
+       que la Imputación basó estas exclusiones únicamente en afirmaciones concluyentes sobre
+       funcionalidades dispersas y supuestamente diferentes, sin ningún análisis probatorio o
+       económico.
+243.   Respecto al mercado geográfico, WHATSAPP sostuvo que la definición que limitaba el
+       mercado relevante a Argentina era errónea e inconsistente con la realidad. La empresa
+       argumentó que el mercado geográfico relevante era global, criticando que la Imputación no
+
+38
+
+
+
+
+                                                                  IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                  Página 29 de 41
+       proporcionó sustento a sus conclusiones con ningún análisis o estudio sobre cómo funciona la
+       competencia en los mercados digitales.
+244.   WHATSAPP señaló que la Imputación ignoraba las realidades competitivas de los servicios
+       online que operan sin barreras geográficas, y que los propios Lineamientos para el Control de
+       Concentraciones de la CNDC establecían que, en determinadas circunstancias, los mercados de
+       referencia pueden exceder el territorio nacional. La empresa enfatizó que las decisiones sobre el
+       producto WhatsApp se realizaban a escala global.
+245.   Finalmente, WHATSAPP concluyó que la definición de mercado relevante podía dejarse
+       abierta, toda vez que bajo cualquier definición posible, las prácticas investigadas no tenían
+       potencial para obstaculizar la competencia, y que la competencia era tan intensa que no sería
+       posible afectar la competencia o extender posiciones de mercado.
+246.   WHATSAPP desarrolló argumentos centrales para refutar las conclusiones de la Imputación
+       sobre su supuesta posición dominante, estructurando su defensa en torno al incumplimiento
+       del estándar de prueba legal requerido.
+247.   La empresa sostuvo que la Imputación no logró cumplir con el estándar de prueba establecido
+       por la LDC para determinar un abuso de posición dominante, porque no probó que WhatsApp
+       Messenger fuera dominante en ningún mercado. WHATSAPP enfatizó que para configurar una
+       infracción, la empresa debe tener posición dominante en el mercado de referencia, y que la
+       única forma de determinar esto es mediante investigaciones económicas y empíricas rigurosas.
+248.   WHATSAPP criticó que la Imputación no aportó datos ni análisis sobre las participaciones de
+       mercado reales en el supuesto mercado de referencia. En su lugar, la Imputación se basó en
+       información desactualizada, incongruente y sin alcance adecuado, recurriendo principalmente a
+       referencias de decisiones de autoridades extranjeras que no tienen peso como precedente en
+       Argentina, y que ignoran las dinámicas del espacio digital innovador.
+249.   La empresa señaló que la Imputación no analizó adecuadamente los factores legales
+       establecidos en la ley argentina para determinar posición dominante, incluyendo: (i) el grado de
+       sustituibilidad del bien o servicio; (ii) las condiciones de sustitución; (iii) las restricciones
+       regulatorias que limitan el acceso al mercado; y (iv) la capacidad de influir unilateralmente en
+       precios o restringir oferta/demanda.
+250.   WHATSAPP argumentó que la Imputación confundía popularidad con dominancia,
+       sosteniendo que las preferencias de usuarios simplemente mostraban que WhatsApp Messenger
+       era la opción preferida para comunicarse debido a que proporcionaba un servicio de alta
+       calidad y atractivo. La empresa enfatizó que las métricas de popularidad ignoraban el fenómeno
+       del multi-homing (uso simultáneo de múltiples aplicaciones).
+251.   Respecto a la evidencia presentada por la Imputación, WHATSAPP cuestionó la metodología y
+       calidad de los estudios utilizados, argumentando que ninguno de estos estudios, individual o
+       conjuntamente, sustentaba la posición dominante alegada. La empresa criticó que los estudios
+       carecían de congruencia temporal y geográfica, y que se basaban en datos desactualizados de
+       hasta cuatro años.
+252.   WHATSAPP también objetó la relevancia asignada a las ofertas de zero rating de las empresas
+       telefónicas, argumentando que si la inclusión en estas ofertas fuera evidencia de dominancia,
+       entonces cada aplicación incluida (Snapchat, Twitter, TikTok, Netflix, YouTube, etc.) debería ser
+       considerada dominante también. La empresa sostuvo que estas decisiones reflejaban el deseo
+       de las operadoras de telecomunicaciones de ofrecer servicios atractivos a sus clientes, no
+       evidencia de posición dominante de la aplicación.
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 30 de 41
+253.   La empresa concluyó que la ausencia de decisiones extranjeras aplicables era problemática, ya
+       que la Imputación se basó en conclusiones de autoridades de Alemania e India sin explicar si
+       las condiciones que pueden mitigar las externalidades de red (como el multi-homing y el acceso
+       gratuito a aplicaciones) estaban presentes en Argentina.
+254.   WHATSAPP estructuró su defensa estableciendo que su éxito se debía únicamente a ofrecer
+       un producto superior en el mercado, y concluyó que la falta de prueba de dominio era motivo
+       suficiente para desestimar la Imputación.
+255.   En la sección V de su descargo, WHATSAPP desarrolló una extensa argumentación para
+       refutar las alegaciones de abuso de posición dominante explotativo en sus prácticas de
+       recolección e intercambio de información. La empresa estructuró su defensa cuestionando
+       tanto la metodología como las conclusiones fácticas de la Imputación, desarrollando nueve
+       líneas argumentales principales que buscaban demostrar la inexistencia del supuesto abuso.
+256.   WHATSAPP sostuvo que la metodología de la Imputación era errónea por múltiples
+       deficiencias fundamentales. La empresa argumentó que las objeciones sobre abuso de posición
+       dominante fallaban porque la Imputación no demostró cómo la recolección e intercambio de
+       información impactaban en la competencia, distorsionaban el funcionamiento de los mercados
+       o infringían la LDC. La empresa señaló que aunque la Imputación sostenía que la privacidad y
+       el “derecho de autodeterminación informativa” eran variables de competencia, falló en
+       demostrar cómo las prácticas de WhatsApp afectarían la competencia en algún mercado
+       específico.
+257.   La empresa cuestionó la analogía establecida por la Imputación entre la recopilación de
+       información y la fijación de precios supra competitivos, argumentando que adolecía de
+       numerosos defectos conceptuales. Explicó que la Imputación consideraba la recolección de
+       información como moneda de cambio pagada por los usuarios, pero no tenía en cuenta las
+       particularidades fundamentales de la información en los mercados digitales.
+258.   La empresa desarrolló cuatro distinciones clave: la información es no-rival y ubicua, a
+       diferencia del dinero que es escaso y de propiedad exclusiva; los consumidores pueden
+       compartir la misma información con múltiples servicios mediante multi-homing generalizado;
+       diversos conjuntos de datos pueden proporcionar información similar o sustituible; y lo
+       verdaderamente valioso no es el volumen de datos sino la capacidad de obtener información
+       útil a partir de ellos.
+259.   WHATSAPP sostuvo que la Imputación planteaba preocupaciones infundadas en materia de
+       protección de datos y privacidad que no guardaban relación con cuestiones de defensa de la
+       competencia. La empresa argumentó que las autoridades de competencia no disponían de
+       herramientas necesarias para analizar si la cantidad de información recopilada era irrazonable o
+       excesiva, o si la cantidad de privacidad ofrecida era competitiva en términos de calidad.
+       WHATSAPP señaló que si el problema principal era el impacto sobre la privacidad de los
+       usuarios o la falta de claridad sobre qué información se recopilaba, estos problemas
+       correspondían al ámbito de la Ley de Protección de Datos, no de la LDC.
+260.   La empresa argumentó que las asimetrías de información no constituían un problema de
+       defensa de la competencia. WHATSAPP sostuvo que aunque la Imputación objetaba
+       repetidamente la vaguedad de las políticas de privacidad, la simplicidad y transparencia de las
+       Actualizaciones de 2016 y 2021 no tenían precedente y eran suficientemente claras. La empresa
+       señaló que las asimetrías de información no se encontraban reguladas por la LDC y que la
+       Imputación fallaba en explicar cómo proporcionar información insuficiente a consumidores se
+       relacionaba con la supuesta posición dominante.
+
+
+                                                                   IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                   Página 31 de 41
+261.   WHATSAPP criticó también que la Imputación carecía del elemento esencial de motivación
+       porque no definía ningún parámetro para la recolección “razonable” de información desde el
+       punto de vista de defensa de la competencia. La empresa señaló que la Imputación no
+       establecía estándares sobre qué nivel de recolección debía calificarse como “competitivo”
+       versus “anticompetitivo”, excesivo o carente de calidad, configurando una deficiencia
+       fundamental en la teoría del daño planteada.
+262.   WHATSAPP dedicó una sección extensa a corregir lo que caracterizó como múltiples
+       inexactitudes fácticas incluidas en la Imputación sobre sus prácticas de recolección e
+       intercambio de información.
+263.   La empresa argumentó que la Imputación incorrectamente sostenía que la recolección de
+       información se incrementó con las sucesivas actualizaciones, cuando en realidad no fue así.
+       Para demostrar esta afirmación, WHATSAPP proporcionó un análisis detallado de siete
+       categorías de datos incluidas en los gráficos de la Imputación, explicando que las conclusiones
+       sobre incremento gradual estaban basadas en análisis erróneos e imprecisos de la comparación
+       entre políticas.
+264.   La empresa desarrolló respuestas específicas para cada categoría de datos cuestionada por la
+       Imputación, procurando demostrar que los cambios en las políticas reflejaban mayor
+       especificidad y transparencia en la comunicación a usuarios, no una expansión real de las
+       capacidades de recolección. WHATSAPP explicó que muchos de los datos que la Imputación
+       caracterizaba como "nuevos" en realidades ya estaban siendo recolectados bajo las políticas
+       anteriores, pero las actualizaciones posteriores los describían con mayor detalle para brindar
+       mayor transparencia a los usuarios.
+265.   La empresa investigada sostuvo enfáticamente que la Imputación malinterpretó la
+       Actualización, entendiendo erróneamente que expandía las prácticas de recolección e
+       intercambio de información. La empresa aclaró que la Actualización no amplió la capacidad de
+       Whatsapp para recopilar y/o compartir información con META, sino que había sido diseñada
+       con tres objetivos específicos: facilitar la comprensión de las políticas mediante
+       reformulaciones más claras; proporcionar información adicional sobre servicios opcionales para
+       mensajería y funcionalidades de negocios; y ofrecer ejemplos más actualizados de integraciones
+       específicas y opcionales entre Facebook y WhatsApp.
+266.   WHATSAPP aclaró que los usuarios siempre habían sido adecuadamente informados sobre sus
+       políticas de cookies desde las versiones anteriores, describió correctamente su proceso de
+       recolección de información de ubicación y sus finalidades específicas, refutó la objeción sobre
+       la supuesta falta de controles para transferencias transfronterizas de información, y corrigió la
+       afirmación incorrecta sobre retención de información identificatoria tras eliminación de
+       cuentas, explicando su proceso de desidentificación mediante identificadores de reemplazo.
+267.   WHATSAPP desarrolló argumentos sustantivos para demostrar que sus prácticas de
+       recolección e intercambio de información no eran irrazonables ni excesivas. La empresa
+       sostuvo que sus prácticas se encontraban detalladas en una política de privacidad transparente
+       que seguía estrictamente los principios de minimización de datos y proporcionalidad,
+       recolectando únicamente el mínimo necesario de información para prestar sus servicios de
+       manera efectiva.
+268.   La empresa refutó sistemáticamente las objeciones de vaguedad e imprecisión formuladas por
+       la Imputación. WHATSAPP argumentó que respecto a la política anterior a 2012 no traducida
+       al español, esto se había corregido completamente con la Actualización de 2016, asegurando
+       que los usuarios ubicados en Argentina pudieran entender completamente el significado y
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 32 de 41
+       alcance de los términos. Sobre la supuesta indefinición de propósitos en las políticas de
+       privacidad, la empresa sostuvo que los usuarios no eran inducidos a error por las descripciones
+       proporcionadas. Respecto al alcance y limitaciones de responsabilidad, WHATSAPP
+       argumentó que eran coherentes con las normas del sector y reflejaban transparencia, no
+       oscuridad.
+269.   WHATSAPP enfatizó su compromiso inquebrantable con la privacidad de los usuarios y
+       destacó que mantenía parámetros de seguridad líder en el sector para los mensajes personales.
+       La empresa subrayó características distintivas como el cifrado de extremo a extremo, que
+       impedía que WhatsApp pudiera leer los mensajes personales de los usuarios o escuchar sus
+       llamadas, asegurando que solamente el usuario y la persona con quien se comunicaba pudieran
+       acceder al contenido de las comunicaciones.
+270.   La empresa argumentó que sus prácticas de recopilación e intercambio de información
+       superaban consistentemente los estándares del sector en materia de privacidad. WHATSAPP
+       sostuvo que para probar una infracción de la ley de defensa de la competencia, debía existir al
+       menos evidencia de que sus políticas de recolección fueran sustancialmente distintas a las de
+       sus competidores, elemento que la Imputación no había logrado demostrar de manera
+       convincente.
+271.   WHATSAPP desarrolló argumentos adicionales para reforzar su posición defensiva. La
+       empresa sostuvo que la falta de una alternativa para no aceptar el tratamiento de datos era
+       consistente con la práctica habitual del sector y no constituía abuso respecto de los usuarios,
+       representando una práctica estándar en la industria que no configuraba violación alguna de la
+       defensa de la competencia.
+272.   La empresa afirmó categóricamente que no tenía previsto limitar funcionalidades ni eliminar
+       cuentas de usuarios que no aceptaran las Actualizaciones de 2021 o 2016, refutando
+       directamente las alegaciones de la Imputación sobre supuestas estrategias progresivas de
+       degradación del servicio. WHATSAPP calificó estas premisas como incorrectas desde la fecha
+       misma de la Relación de Hechos, aclarando que las actualizaciones no buscaban condicionar el
+       funcionamiento del servicio a la aceptación de nuevos términos.
+273.   WHATSAPP argumentó que sus prácticas de recopilación e intercambio de datos
+       proporcionaban beneficios esenciales y pro-competitivos a sus usuarios. La empresa explicó
+       cómo la recolección de información permitía mejorar sustancialmente la calidad del servicio,
+       fortalecer la seguridad de la plataforma, y optimizar la experiencia general del usuario,
+       generando valor tangible para quienes utilizaban la aplicación.
+274.   La empresa sostuvo que ni la competencia ni los usuarios se veían perjudicados por la cantidad
+       de información recolectada. WHATSAPP argumentó que sus prácticas no generaban efectos
+       anticompetitivos y que los usuarios obtenían beneficios claros y evidentes del intercambio de
+       información, tomando decisiones informadas sobre el uso del servicio basándose en la
+       valoración de su calidad superior.
+275.   Por otra parte, WHATSAPP desarrolló críticas específicas al tratamiento que la Imputación
+       daba al supuesto mercado de publicidad online, argumentando que la discusión era superflua y
+       fácticamente inexacta respecto al uso que META hacía de los datos de usuarios de WhatsApp
+       Messenger con fines publicitarios. La empresa sostuvo que la Imputación fallaba en establecer
+       una conexión clara entre el supuesto mercado publicitario y el supuesto abuso explotativo, que
+       la segmentación del mercado publicitario propuesta era irrelevante para el análisis, y que la
+       Imputación asumía erróneamente que WHATSAPP compartía datos de usuarios con META
+       para servicios publicitarios como regla general.
+
+
+                                                                  IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                  Página 33 de 41
+276.   WHATSAPP concluyó que la Imputación no lograba explicar cómo la supuesta conducta
+       dañaba el interés económico general, estableciendo así una deficiencia adicional y fundamental
+       en la fundamentación de las alegaciones formuladas en su contra. La empresa sostuvo que esta
+       omisión constituía una falla estructural en la teoría del caso presentada en la Imputación.
+IV.3. El alegato de WHATSAPP
+
+277.   El 1 de agosto de 2023, WHATSAPP presentó sus alegatos conforme al artículo 43 de la LDC,
+       desarrollando una extensa argumentación dirigida a refutar las conclusiones contenidas en la
+       Imputación y solicitando su desestimación.
+278.   En términos generales, WHATSAPP estructuró su defensa sosteniendo que la prueba
+       producida durante los dos años de investigación resultaba escasa e insuficiente para sustentar
+       las objeciones formuladas en la Imputación, argumentando que las conclusiones de la CNDC
+       se basaban únicamente en “acusaciones abstractas y teorías que no tienen apoyo en ninguna
+       prueba”.
+279.   WHATSAPP identificó cuatro deficiencias fundamentales en la Imputación: (i) la ausencia de
+       evidencia que sustente las definiciones de mercado relevante de producto y geográfico; (ii) la
+       falta de prueba sobre la existencia de posición dominante; (iii) la inexistencia de evidencia de
+       abuso explotativo en las prácticas de recopilación e intercambio de datos; y (iv) la omisión de
+       demostrar daño al interés económico general.
+280.   Respecto a las definiciones de mercado relevante, WHATSAPP cuestionó tanto la delimitación
+       del mercado de producto como del mercado geográfico contenidas en la Imputación. En
+       cuanto al mercado de producto, argumentó que la definición de "servicios de mensajería
+       personal instantánea" era artificialmente estrecha y defectuosa, sosteniendo que la Imputación
+       falló en realizar un análisis económico riguroso y se limitó a excluir competidores sin
+       fundamento apropiado.
+281.   WHATSAPP argumentó que competía ampliamente con todos los productos y servicios
+       digitales que buscaban captar la atención del usuario, incluyendo redes sociales, servicios de
+       streaming, plataformas de música digital y una extensa variedad de aplicaciones, facilitado por el
+       fenómeno del multi-homing que permitía a los usuarios intercambiar fluidamente su atención
+       entre distintas plataformas.
+282.   En relación al mercado geográfico, WHATSAPP sostuvo que la definición limitada a Argentina
+       era errónea e inconsistente con la realidad competitiva de los servicios online, que operan sin
+       barreras geográficas. Argumentó que el mercado geográfico relevante era global, criticando que
+       la Imputación no proporcionó sustento con análisis sobre el funcionamiento de la competencia
+       en mercados digitales.
+283.   Sobre la alegada posición dominante, WHATSAPP desarrolló argumentos para refutar las
+       conclusiones de la Imputación, sosteniendo que no se cumplía con el estándar de prueba legal
+       requerido. La empresa enfatizó que la Imputación no aportó datos ni análisis sobre
+       participaciones de mercado reales, basándose en información desactualizada e incongruente
+       que recurría principalmente a decisiones de autoridades extranjeras sin peso como precedente
+       en Argentina.
+284.   WHATSAPP argumentó que la Imputación confundía popularidad con dominancia,
+       sosteniendo que las preferencias de usuarios simplemente mostraban que WhatsApp
+       Messenger era la opción preferida debido a que proporcionaba un servicio de alta calidad,
+       ignorando el fenómeno del multi-homing y las métricas reales de competencia en el mercado.
+
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 34 de 41
+285.   En cuanto a las alegaciones de abuso explotativo, WHATSAPP estructuró su defensa
+       cuestionando tanto la metodología como las conclusiones fácticas de la Imputación. La
+       empresa sostuvo que las objeciones sobre recopilación e intercambio de información fallaban
+       porque la Imputación no demostró cómo estas prácticas impactaban en la competencia o
+       distorsionaban el funcionamiento de los mercados.
+286.   WHATSAPP desarrolló argumentos específicos para demostrar que las acusaciones de la
+       Imputación estaban basadas en errores de hecho, particularmente respecto a dos afirmaciones
+       centrales: (i) que las actualizaciones de políticas de privacidad incrementaron gradualmente la
+       capacidad de recopilación de datos; y (ii) que WhatsApp Messenger compartía generalmente datos
+       personales de usuarios con Meta para servicios publicitarios.
+287.   Respecto al primer punto, WHATSAPP explicó que los cambios en las políticas reflejaban
+       mayor transparencia y especificidad en la comunicación a usuarios, no una expansión real de las
+       capacidades de recolección. Muchos datos caracterizados como "nuevos" por la Imputación ya
+       estaban siendo recolectados bajo políticas anteriores, pero las actualizaciones los describían con
+       mayor detalle para brindar mayor transparencia.
+288.   En relación al segundo punto, WHATSAPP aclaró que actualmente compartía información
+       personal de usuarios ubicados en Argentina con META para servicios de publicidad solamente
+       en dos escenarios limitados que involucraban funcionalidades opcionales: (i) cuando un usuario
+       eligiera publicar su estado de WhatsApp Messenger en las historias de Facebook; y (ii) en anuncios
+       de Click-to-WhatsApp, cuando un usuario de Facebook o Instagram eligiera deliberadamente
+       interactuar con un negocio en WhatsApp.
+289.   WHATSAPP desarrolló también objeciones específicas contra las alegaciones sobre
+       recolección de cookies, información de ubicación e intercambio transfronterizo de datos,
+       argumentando que estas se basaban en interpretaciones erróneas de la Política de Privacidad y en
+       un entendimiento equivocado de las funcionalidades operativas esenciales del servicio.
+290.   La empresa sostuvo que sus prácticas de recopilación e intercambio de datos no eran
+       irrazonables ni excesivas, argumentando que la Imputación no definía ningún estándar para
+       determinar qué nivel de recolección debía calificarse como “competitivo” versus
+       “anticompetitivo”. WHATSAPP enfatizó que sus políticas seguían estrictamente principios de
+       minimización de datos y proporcionalidad, recolectando únicamente el mínimo necesario para
+       prestar servicios de manera efectiva.
+291.   WHATSAPP presentó evidencia comparativa mediante un informe de Frontier Economics que
+       analizaba las políticas de privacidad de otros proveedores de servicios digitales, demostrando
+       que las prácticas de WhatsApp Messenger no solo eran consistentes con las prácticas habituales
+       del sector, sino que frecuentemente superaban los estándares del sector en términos de
+       transparencia y privacidad.
+292.   En relación a la discusión sobre el mercado de publicidad online, WHATSAPP argumentó que
+       era superflua y fácticamente inexacta. Sostuvo que la Imputación fallaba en establecer una
+       conexión clara entre el supuesto mercado publicitario y el supuesto abuso explotativo, y que
+       asumía erróneamente que WhatsApp compartía datos de usuarios con Meta para servicios
+       publicitarios como regla general.
+293.   WHATSAPP enfatizó que la Imputación no lograba explicar cómo la supuesta conducta
+       dañaba el Interés Económico General, estableciendo una deficiencia fundamental en la teoría
+       del caso. La empresa sostuvo que no existían pruebas de que las prácticas cuestionadas
+       hubieran resultado en aumento de precios, reducción de calidad del servicio, disminución de la
+       innovación, o afectación de las opciones disponibles para consumidores.
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 35 de 41
+294.   Finalmente, WHATSAPP destacó los beneficios pro-competitivos de sus prácticas de
+       recopilación e intercambio de datos, incluyendo mejoras en seguridad del servicio, optimización
+       del rendimiento, desarrollo de nuevas funcionalidades, y mantenimiento de un servicio gratuito
+       financiado mediante publicidad dirigida, concluyendo que ninguna de las dimensiones de
+       conducta imputadas configuraba un abuso de posición dominante sancionable bajo la LDC.
+
+V      ANÁLISIS DE LAS CONDUCTAS IMPUTADAS
+V.1.   Mercado relevante
+295.   El análisis de abuso de posición dominante bajo la LDC requiere, como paso metodológico
+       inicial, la adecuada delimitación del mercado relevante en sus dimensiones de producto y
+       geográfica. Una vez establecidos los contornos de este mercado, corresponde determinar si la
+       empresa investigada goza de posición dominante en dicho ámbito competitivo, para entonces
+       evaluar si las conductas objeto de investigación constituyen un ejercicio abusivo de dicha
+       posición.
+296.   En el presente caso, la Imputación definió el mercado relevante del producto como el de
+       “servicios de mensajería personal instantánea”, caracterizado por permitir la comunicación en
+       tiempo real a través de texto, incluyendo el intercambio de mensajes directos entre individuos o
+       grupos, mensajes de voz, videollamadas, mensajes de audio, capacidad de compartir fotos y
+       stickers, entre otras funcionalidades. La Imputación distinguió estos servicios de las redes
+       sociales tradicionales por su enfoque en la comunicación privada y directa entre usuarios, más
+       que en la compartición pública de contenidos.
+297.   En cuanto al mercado geográfico relevante, la Imputación estableció un alcance nacional
+       argentino, basándose en factores tales como: (i) el contenido compartido sobre temas
+       regionales o nacionales que abordan los intereses de los consumidores argentinos; (ii) aspectos
+       referidos al idioma, cuestiones climáticas y preferencias locales; (iii) el hecho de que las
+       empresas oferentes de bienes y servicios en el ámbito geográfico argentino realizan sus ofertas
+       mediante anuncios dirigidos específicamente a usuarios argentinos; y (iv) el modelo de negocios
+       del Grupo META que influye directamente en el alcance nacional de la definición del mercado.
+298.   Adicionalmente, la Imputación identificó un mercado de publicidad online donde se
+       materializaría la monetización de los datos recopilados, segmentado en categorías como search,
+       display, open display, social media y e-commerce, aunque sin formular alegaciones específicas respecto
+       a la posición dominante de las investigadas en dicho mercado.
+299.   Como se reseñó, en su descargo y alegato WHATSAPP formuló extensas objeciones a estas
+       definiciones de mercado, y desarrolló argumentaciones respecto a que las definiciones
+       preliminares no reflejaban la realidad de la dinámica competitiva ni la intensa competencia
+       entre servicios en línea, criticando que esta CNDC no hubiera evaluado los criterios estándares
+       de sustitución del lado de la demanda y la oferta.
+300.   La empresa argumentó que WhatsApp Messenger disputaba por la atención del usuario en un
+       mercado global mucho más amplio, compitiendo con todos los productos y servicios digitales
+       que buscan captar la atención del usuario, incluyendo servicios de streaming, juegos, plataformas
+       de música digital, redes sociales y una extensa gama de aplicaciones.
+301.   Asimismo, WHATSAPP cuestionó el alcance geográfico nacional, sosteniendo que los
+       servicios investigados operan a nivel mundial con decisiones de productos consideradas
+       globalmente. Respecto al mercado de publicidad online, argumentó que no existe un mercado
+       diferenciado de publicidad online, sino que cualquier análisis debe considerar la presión
+       competitiva de la publicidad offline de múltiples canales.
+
+                                                                       IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                       Página 36 de 41
+302.   Sin perjuicio de las múltiples objeciones formuladas por WHATSAPP respecto a la definición
+       de mercados relevantes y la determinación de posición dominante, y sin que ello implique
+       pronunciamiento sobre las mismas, esta CNDC procederá al análisis de la conducta bajo las
+       definiciones de mercado contenidas en la Imputación. Esta aproximación metodológica
+       permite concentrar el examen en la cuestión sustancial que constituye el núcleo de la
+       investigación: determinar si las prácticas objeto de análisis configuran efectivamente un abuso
+       de posición dominante en los términos de los artículos 1º y 3º de la LDC.
+303.   En consecuencia, el análisis que se realiza a continuación asume que: (i) existe un mercado
+       relevante de servicios de mensajería personal instantánea de alcance nacional argentino tal
+       como fue definido en la Imputación; y que (ii) que WHATSAPP, a través de WhatsApp
+       Messenger, detentan posición dominante en dicho mercado.
+304.   Esto permitirá que el análisis se concentre en evaluar si las conductas investigadas constituyen
+       un ejercicio abusivo de dicha posición dominante bajo los estándares establecidos por la LDC.
+305.   Como se expondrá en la sección siguiente, las conclusiones a las que arriba esta CNDC
+       respecto a la inexistencia de conductas abusivas tornan innecesario un pronunciamiento
+       definitivo sobre las cuestiones de definición de mercado relevante y determinación de posición
+       dominante, las cuales pueden quedar abiertas sin que ello afecte la resolución del presente caso.
+V.2.   Análisis de la conductas imputadas
+306.   Bajo las asunciones metodológicas establecidas en la sección precedente, corresponde analizar
+       si las conductas objeto de investigación constituyen efectivamente un abuso de posición
+       dominante de tipo explotativo en los términos de la LDC.
+307.   Ahora bien, cabe remarcar que si bien la Relación de Hechos había identificado dos hipótesis
+       de abuso de posición dominante —una de tipo explotativo y otra de tipo exclusorio—, la
+       instrucción del expediente se orientó exclusivamente hacia el análisis de la hipótesis explotativa,
+       quedando la hipótesis exclusoria sin el desarrollo probatorio correspondiente.
+308.   La hipótesis exclusoria planteaba que la conducta investigada podría proyectarse hacia la
+       extensión de la posición dominante del Grupo META al mercado de publicidad online, donde
+       el incremento en la recopilación de datos de usuarios de WHATSAPP fortalecería las
+       capacidades de segmentación y targeting publicitario, generando ventajas competitivas
+       difícilmente replicables por competidores a través del perfilamiento cruzado de usuarios.
+309.   El desarrollo de esta línea investigativa habría requerido un análisis específico sobre los efectos
+       de la integración de datos en el mercado de publicidad online, incluyendo la evaluación de
+       potenciales barreras de entrada, un análisis de replicabilidad y la consolidación de ventajas que
+       podrían incrementar los costos para competidores en dicho mercado.
+310.   Esta línea investigativa es por la que efectivamente WHATSAPP LLC y otras empresas del
+       Grupo Meta han sido sancionadas por otras agencias de competencia. Dichas decisiones se
+       centraron en el carácter exclusorio del tratamiento de datos, es decir, en los posibles efectos de
+       cierre de mercado o barreras de entrada que la acumulación informacional podría generar en el
+       sector de publicidad online. En cambio, la extracción progresiva o intensiva de datos
+       personales como fenómeno aislado, sin efectos anticompetitivos demostrables, no ha sido
+       objeto de sanción por parte de ninguna autoridad reguladora. En síntesis, la jurisprudencia
+       comparada no ha considerado a la acumulación de datos per se anticompetitiva, sino que su
+       reproche jurídico bajo el régimen de defensa de la competencia exige la acreditación de un
+       perjuicio efectivo al proceso competitivo —ya sea por exclusión o por explotación relevante—,
+       lo que en el presente caso no ha sido verificado.
+
+
+                                                                     IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                     Página 37 de 41
+311.   Con lo anterior aclarado, cabe adentrarse en el análisis de las conductas que si fueron
+       efectivamente imputadas. La Imputación estructuró la evidencia de abuso explotativo en cuatro
+       grandes dimensiones que operarían de manera sistemática e interrelacionada: (i) extracción
+       acumulativa de datos de los usuarios de WhatsApp Messenger; (ii) afectación al autogobierno de
+       datos; (iii) política de aceptación coactiva; y (iv) degradación de la calidad y cese del servicio.
+312.   El abuso de posición dominante de tipo explotativo se configura cuando una empresa que goza
+       de posición dominante en un mercado relevante extrae valor de manera excesiva de los
+       consumidores, aprovechando su poder de mercado para imponer condiciones que no serían
+       viables en un entorno competitivo. Esta conducta debe resultar en un perjuicio al interés
+       económico general y al proceso competitivo.
+313.   La LDC exige distinguir las situaciones en las que una conducta y el abuso de posición
+       dominante perjudica al interés económico general de aquellas otras en las que sólo se ven
+       afectados intereses particulares de los agentes económicos implicados. Para que se configure
+       una infracción sancionable, debe acreditarse que la conducta tiene por objeto o efecto
+       distorsionar, restringir o falsear la competencia.
+314.   En el presente caso, esta CNDC en su actual composición considera que las constancias del
+       expediente no permiten sostener que las prácticas imputadas configuren un abuso de posición
+       dominante.
+315.   La Imputación sostuvo que las empresas investigadas habrían incrementado progresivamente la
+       recopilación de datos de usuarios de WhatsApp Messenger a través de las sucesivas
+       actualizaciones de políticas implementadas en 2012, 2016 y 2021. Esta evolución configuraría,
+       según la teoría de la Imputación, una extracción de valor desproporcionada que aprovecha la
+       posición dominante establecida.
+316.   La CNDC estructuró este análisis mediante parámetros diacrónicos (evolución temporal de las
+       propias políticas de WHATSAPP) y sincrónicos (comparación con competidores como
+       Telegram y Signal), categorizando los datos en siete tipos específicos según diferentes patrones de
+       evolución temporal.
+317.   Del análisis de las constancias del expediente, esta CNDC observa que no surge evidencia
+       suficiente que permita concluir que la recopilación de datos por parte de WHATSAPP
+       constituya una práctica abusiva.
+318.   La jurisprudencia comparada39 ha establecido que la acumulación de datos personales no
+       genera por sí sola una ventaja competitiva relevante, salvo que dicha acumulación se traduzca
+       en una capacidad de exclusión o explotación en el mercado imputado. En efecto, no es la
+       cantidad de datos lo que configura una ventaja, sino su interacción estructural y su capacidad de
+       generar efectos anticompetitivos verificables. En el presente caso, no se ha acreditado que el
+       conjunto de datos recolectados por WHATSAPP haya derivado en una afectación al proceso
+       competitivo en el mercado de mensajería instantánea, sino que el planteo de la imputación es
+       que la ventaja competitiva de WHATSAPP tendrían lugar en el mercado de publicidad,
+       mercado no imputado en la presente conducta.
+
+
+
+ 39    “La ventaja competitiva no deriva de la cantidad de datos de salud recolectados por Fitbit, sino de la posibilidad de que Google
+       los combine con otros conjuntos de datos ya disponibles en su ecosistema, lo que podría permitirle reforzar su posición en el
+       mercado de publicidad online mediante una segmentación más precisa e irreplicable por competidores.” (Comisión Europea,
+       Decisión M.9660 – Google/Fitbit, párrafo 421)
+
+
+
+                                                                                       IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                                       Página 38 de 41
+319.   Además, el incremento en la recopilación de datos a lo largo del tiempo aparece objetivamente
+       justificado por la evolución de las funcionalidades del servicio y las necesidades operativas
+       inherentes a la prestación de un servicio de mensajería instantánea moderno.
+320.   Las funcionalidades que ofrece WhatsApp Messenger —incluyendo mensajería de texto y voz,
+       videollamadas, compartición de archivos multimedia, sincronización entre dispositivos,
+       funciones de seguridad avanzadas como el cifrado de extremo a extremo, servicios de respaldo
+       en la nube, detección de spam y comportamientos abusivos, optimización del rendimiento de la
+       aplicación, y desarrollo de nuevas características— requieren necesariamente el procesamiento
+       de diversos tipos de información técnica y de uso.
+321.   Las actualizaciones sucesivas de las políticas no evidencian una conducta anticompetitiva, sino
+       que reflejan la evolución natural de las funcionalidades del servicio y la necesidad de brindar
+       mayor transparencia a los usuarios respecto del tratamiento de su información. La mera
+       circunstancia de que las políticas de privacidad se hayan vuelto más extensas o detalladas a lo
+       largo del tiempo no constituye, por sí sola, evidencia de abusividad.
+322.   La imputación reconoce que la ventaja competitiva de WATSAPP deriva de la agregación
+       informacional entre múltiples plataformas, lo cual le daría una ventaja competitiva en el
+       mercado de publicidad, mercado no imputado. Entonces, aunque exista explotación
+       informacional, su impacto se da en un espacio no imputado y no puede ser calificado como
+       abuso.
+323.   Esta CNDC considera que el modelo de negocios de plataformas digitales que ofrecen
+       servicios gratuitos a usuarios financiados mediante publicidad dirigida constituye una práctica
+       comercial ampliamente extendida y legítima en la economía digital contemporánea. La
+       monetización de datos para fines publicitarios no configura, en principio, una conducta
+       reprochable bajo la LDC, siempre que se realice dentro de los márgenes de la normativa
+       aplicable.
+324.   Asimismo, el análisis comparativo con las políticas de competidores como Telegram y Signal no
+       resulta concluyente para demostrar abusividad, toda vez que estas plataformas operan bajo
+       modelos de negocios diferentes y ofrecen funcionalidades distintas, lo que naturalmente puede
+       requerir diferentes tipos y volúmenes de datos para su operación.
+325.   La Imputación identificó múltiples presupuestos de vulneración del derecho de
+       autodeterminación informativa, incluyendo: tratamiento de datos sin fundamento objetivo,
+       contenido contractual ininteligible, finalidades indefinidas, descargos y exclusiones de
+       responsabilidad, imposición unilateral de compartición de datos, falta de opciones para
+       limitación de cookies, imposibilidad de limitar el tratamiento transfronterizo, e imposibilidad de
+       limitar el tratamiento de datos de localización.
+326.   Esta CNDC en su actual composición considera que los comportamientos descriptos, aun
+       cuando pudieran configurar prácticas objetables, no constituyen conductas sancionables bajo la
+       LDC, y serían sancionables bajo otros plexos normativos. Las cuestiones vinculadas al
+       tratamiento de datos personales, transparencia contractual, consentimiento informado, y
+       autodeterminación informativa corresponden primariamente al ámbito de aplicación de la
+       normativa específica de protección de datos personales y defensa del consumidor.
+327.   El derecho de la competencia tiene por objeto proteger el proceso competitivo y el
+       funcionamiento eficiente de los mercados, sancionando aquellas conductas que distorsionan la
+       competencia en perjuicio del bienestar económico general. Las alegaciones contenidas en la
+       Imputación respecto a la afectación del autogobierno de datos se encuentran más
+
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 39 de 41
+       estrechamente vinculadas con la protección de derechos individuales de los usuarios en su
+       calidad de consumidores y titulares de datos personales.
+328.   La circunstancia de que una empresa con posición dominante implemente políticas
+       contractuales que puedan resultar desfavorables para los usuarios no convierte
+       automáticamente tales prácticas en abusivas desde la perspectiva del derecho de la
+       competencia. Para que una conducta sea sancionable bajo la LDC, debe acreditarse que la
+       misma tiene impacto negativo sobre la competencia en el mercado relevante, o en otros
+       conexos que no han sido objeto de imputación.
+329.   La Imputación sostuvo que las empresas investigadas habrían subordinado la prestación del
+       servicio a la aceptación obligatoria de condiciones abusivas, implementando una política
+       “tómalo o déjalo” con amenazas de degradación de funcionalidades e incluso cese del servicio
+       para usuarios renuentes a aceptar las actualizaciones contractuales.
+330.   Esta CNDC observa que la práctica de requerir la aceptación de términos y condiciones
+       actualizados constituye una práctica estándar en la industria de servicios digitales. La necesidad
+       de actualizar políticas de privacidad y condiciones de servicio responde frecuentemente a
+       cambios regulatorios, evolución tecnológica, incorporación de nuevas funcionalidades, o
+       requerimientos de mayor transparencia hacia los usuarios.
+331.   La subordinación de la continuidad del servicio a la aceptación de nuevos términos no
+       constituye, per se, una práctica anticompetitiva sancionable bajo la LDC. Esta modalidad
+       contractual es inherente a la naturaleza de los contratos de servicios digitales, donde la
+       prestación continua del servicio requiere el consentimiento del usuario respecto a las
+       condiciones bajo las cuales se presta dicho servicio.
+332.   Crucialmente, las constancias del expediente no evidencian que esta práctica haya resultado en
+       barreras de entrada para competidores, exclusión de rivales, o deterioro de las condiciones
+       competitivas en el mercado de mensajería instantánea. Los usuarios mantienen la posibilidad de
+       migrar hacia servicios alternativos, existiendo múltiples opciones disponibles para satisfacer sus
+       necesidades de comunicación.
+333.   Un elemento esencial para la configuración de un abuso de posición dominante es la
+       demostración de que la conducta investigada genera un perjuicio al interés económico general.
+       Como ha establecido la jurisprudencia, para que exista tal perjuicio debe producirse una
+       perturbación o distorsión del funcionamiento del mercado que afecte el proceso competitivo.
+334.   En el presente caso, las constancias del expediente no evidencian que las prácticas cuestionadas
+       hayan tenido impacto negativo sobre la competencia en el mercado de mensajería instantánea o
+       en mercados relacionados. No se ha demostrado que dichas conductas hayan resultado en
+       aumento de precios (monetarios o no monetarios), reducción de la calidad del servicio,
+       disminución de la innovación, o afectación de las opciones disponibles para los consumidores.
+335.   Las prácticas de recopilación e intercambio de datos de WHATSAPP proporcionan beneficios
+       pro-competitivos esenciales a los usuarios, incluyendo mejoras en la seguridad del servicio,
+       optimización del rendimiento, desarrollo de nuevas funcionalidades, y mantenimiento de un
+       servicio gratuito financiado mediante publicidad dirigida.
+336.   Esta CNDC considera fundamental precisar que la presente conclusión refleja la posición de la
+       CNDC en su actual composición. El análisis de las conductas investigadas debe realizarse bajo
+       los estándares propios del derecho de la competencia, evitando la expansión indebida de su
+       ámbito de aplicación hacia materias que cuentan con regulación específica y especializada.
+
+
+
+                                                                    IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                    Página 40 de 41
+337.   Como ha señalado la jurisprudencia, las herramientas con que cuentan las autoridades de
+       defensa de la competencia para resolver los problemas generados por el abuso de posición
+       dominante son la regulación indirecta de los mercados, pero en ningún caso implican el control
+       directo de precios, cantidades u otras variables cuantitativas. La imposición de variables
+       cuantitativas concretas supone un tipo de intervención directa que excede el marco de la LDC.
+338.   La aplicación de la LDC a controversias que corresponden primariamente a otras ramas del
+       derecho podría generar incertidumbre jurídica y afectar la seguridad jurídica de los agentes
+       económicos. Es fundamental mantener la especificidad y coherencia del sistema de defensa de
+       la competencia, reservando su aplicación para aquellos casos en que efectivamente se acredite
+       un daño al proceso competitivo.
+339.   En consecuencia, esta CNDC concluye que ninguna de las dimensiones de conducta imputadas
+       a las empresas del Grupo META configura un abuso de posición dominante sancionable bajo
+       la LDC. Las prácticas analizadas no han demostrado generar efectos anticompetitivos en el
+       mercado relevante ni perjuicio al interés económico general, y las cuestiones planteadas
+       corresponden más apropiadamente al ámbito de la protección de datos personales y defensa del
+       consumidor.
+
+VI     CONCLUSIONES
+
+340.   Por lo expuesto, esta COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA
+       aconseja al SEÑOR SECRETARIO DE INDUSTRIA Y COMERCIO resolver, en los
+       términos del artículo 43 in fine de la Ley 27.442, el archivo de las presentes actuaciones y, de
+       adoptar el criterio propiciado, dar por concluida la vigencia de la Resolución (ex) SCI 492/2021
+       y Resolución (ex) SCI 224/2022.
+
+341.   Elévese el presente dictamen al SEÑOR SECRETARIO DE INDUSTRIA Y COMERCIO,
+       para su conocimiento.
+
+
+
+
+                                                                   IF-2025-71444906-APN-CNDC#MEC
+
+
+                                                                   Página 41 de 41
+                                             República Argentina - Poder Ejecutivo Nacional
+                                     AÑO DE LA RECONSTRUCCIÓN DE LA NACIÓN ARGENTINA
+
+                                                            Hoja Adicional de Firmas
+                                                           Dictamen de Firma Conjunta
+
+Número: IF-2025-71444906-APN-CNDC#MEC
+
+                                                                                                               CIUDAD DE BUENOS AIRES
+                                                                                                                 Miércoles 2 de Julio de 2025
+
+Referencia: COND.1767 - Dictamen - Archivo
+
+
+El documento fue importado por el sistema GEDO con un total de 41 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE                 Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2025.07.02 12:55:57 -03:00                                         Date: 2025.07.02 12:56:56 -03:00
+
+
+Florencia Bogo                                                           Maria Paula Molina
+Vocal                                                                    Vocal
+Comisión Nacional de Defensa de la Competencia                           Comisión Nacional de Defensa de la Competencia
+
+
+
+
+Digitally signed by Lucas TREVISANI VESPA                                Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2025.07.02 12:58:54 ART                                            Date: 2025.07.02 13:02:09 -03:00
+Location: Ciudad Autónoma de Buenos Aires
+
+Lucas TREVISANI VESPA                                                    Eduardo Rodolfo Montamat
+Vocal                                                                    Presidente
+Comisión Nacional de Defensa de la Competencia                           Comisión Nacional de Defensa de la Competencia
+
+
+
+
+                                                                                                                 Digitally signed by GESTION DOCUMENTAL
+                                                                                                                 ELECTRONICA - GDE
+                                                                                                                 Date: 2025.07.02 13:02:10 -03:00
+

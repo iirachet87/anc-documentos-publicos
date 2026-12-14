@@ -1,0 +1,1080 @@
+# (CONC 2147) TRANSMISIÓN ELECTRICA S.A. S/NOTIFICACIÓN ART.9 DE LA LEY 27.442 (COMPAÑIA INVERSORA EN TRANSMISIÓN ELECTRICA CITELEC S.A.)
+# Tipo: concentraciones | Dictamen: 111257764 | Resolución: 65 | Fecha: 2026-11-17
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/conc%202147.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                               República Argentina - Poder Ejecutivo Nacional
+                                        Año de la Grandeza Argentina
+
+                                           Resolución firma conjunta
+
+Número: RESFC-2026-65-APN-TDC#ANC
+
+                                                                                   CIUDAD DE BUENOS AIRES
+                                                                                  Martes 17 de Noviembre de 2026
+
+Referencia: Conc. 2147 | Resolución TDC | Art. 14, inc. a), Ley 27.442
+
+
+
+VISTO:
+
+El expediente EX-2026-85429159- -APN-DR#CNDC, caratulado “TRANSMISIÓN ELECTRICA S.A.
+S/NOTIFICACIÓN ART. 9 DE LA LEY 27.442 (COMPAÑIA INVERSORA EN TRANSMISION ELECTRICA CI
+TELEC S.A.)” (Conc. 2147).
+
+La presentación de fecha 3 de septiembre de 2026 mediante la cual TRANSMISIÓN ELÉCTRICA S.A. notificó
+la operación de concentración económica consistente en la adquisición del 50% del capital social y votos de
+COMPAÑÍA INVERSORA EN TRANSMISIÓN ELÉCTRICA CITELEC S.A.
+
+El Dictamen de la Secretaría de Concentraciones Económicas de la Autoridad Nacional de la Competencia (RE-
+2026-111257764-APN-SCE#ANC), emitido el 17 de noviembre de 2026.
+
+El Reglamento para la Notificación de Operaciones de Concentración Económica, aprobado por Resolución (ex)
+SC 905/2023.
+
+Los Lineamientos para el Control de las Concentraciones Económicas, aprobados por Resolución (ex) SC
+208/2018.
+
+Lo dispuesto en los artículos 7º, 8º, 9º, 14, y 28, inc. b), de la Ley 27.442 y del Decreto PEN 480/2018.
+
+Y CONSIDERANDO:
+
+I. La operación notificada y las partes intervinientes
+
+La operación notificada consiste en la adquisición, por parte de TRANSMISIÓN ELÉCTRICA S.A.
+(“TRANSMISIÓN ELÉCTRICA”), de la totalidad de las acciones de titularidad de ENERGÍA ARGENTINA
+S.A. (“ENARSA”) en COMPAÑÍA INVERSORA EN TRANSMISIÓN ELÉCTRICA CITELEC S.A.
+(“CITELEC”), representativas del 50% de su capital social y votos.
+TRANSMISIÓN ELÉCTRICA es una sociedad creada para implementar la transacción y controlada por
+GENNEIA S.A. (“GENNEIA”) y EDISON TRANSMISIÓN S.A. (“EDISON TRANSMISIÓN”).
+
+La adquisición se realizó en el marco del Concurso Público Nacional e Internacional convocado para la
+compraventa de la participación que ENARSA tenía en CITELEC, adjudicado a EDISON TRANSMISIÓN y
+GENNEIA mediante la Resolución ME 673/2026. Se instrumentó en un Contrato de Compraventa de Acciones
+suscripto el 4 de junio de 2026 entre ENARSA y TRANSMISIÓN ELÉCTRICA.
+
+El 50% restante del capital social de CITELEC pertenece a PAMPA ENERGÍA S.A. (“PAMPA”). CITELEC es
+una sociedad de inversión titular del 52,65% del capital social de TRANSPORTE DE ENERGÍA ELÉCTRICA
+EN ALTA TENSIÓN TRANSENER S.A. (“TRANSENER”), concesionaria del servicio de transporte de energía
+eléctrica a través de la red de alta tensión de la República Argentina.
+
+TRANSENER y CITELEC son, respectivamente, accionista mayoritario y minoritario de EMPRESA DE
+TRANSPORTE DE ENERGÍA ELÉCTRICA POR DISTRIBUCIÓN TRONCAL DE LA PROVINCIA DE
+BUENOS AIRES S.A. (“TRANSBA”), empresa concesionaria del servicio público de transporte de energía
+eléctrica por distribución troncal en la provincia de Buenos Aires.
+
+A partir de la operación, CITELEC, TRANSENER y TRANSBA pasan a estar bajo el control conjunto de
+PAMPA, GENNEIA y EDISON TRANSMISIÓN.
+
+GENNEIA se dedica a la generación de energía eléctrica convencional o de fuentes renovables y a su
+comercialización en bloque. EDISON TRANSMISIÓN pertenece a un grupo económico que también se dedica a
+la generación de energía eléctrica.
+
+La notificación se realizó en tiempo y forma, de conformidad con lo dispuesto en los artículos 9º y 84 de la Ley
+27.442. La operación constituye una concentración económica en los términos del artículo 7°, inc. c), de dicha
+ley.
+
+II. El Dictamen elaborado por la Secretaría de Concentraciones Económicas
+
+La Secretaría de Concentraciones Económicas ha realizado un análisis técnico riguroso de la operación
+notificada, evaluando si la adquisición del 50% del capital social y votos de CITELEC por parte de
+TRANSMISIÓN ELÉCTRICA infringe el artículo 8º de la Ley 27.442.
+
+A partir de las actividades de las empresas involucradas, la Secretaría identificó dos relaciones verticales. La
+primera se da entre la generación de energía eléctrica, aguas arriba, que desarrollan GENNEIA y el grupo
+EDISON (en conjunto, los “grupos compradores”), y el transporte de energía eléctrica, aguas abajo, que prestan
+TRANSENER y TRANSBA.
+
+La segunda relación vertical se da entre el transporte de energía eléctrica, aguas arriba, que prestan
+TRANSENER y TRANSBA en forma separada, y la distribución de energía eléctrica, aguas abajo, que presta el
+grupo EDISON a través de EMPRESA DE ENERGÍA DE RÍO NEGRO S.A., EMPRESA DE DISTRIBUCIÓN
+ELÉCTRICA DE TUCUMÁN S.A. y EMPRESA JUJEÑA DE ENERGÍA S.A.
+
+Con relación a la definición del mercado relevante, la Secretaría recordó que, conforme a lo definido en casos
+anteriores (CONC. 1346, CONC. 450 y CONC. 388), la generación, el transporte y la distribución de energía
+eléctrica constituyen mercados relevantes separados. Mientras que la generación es una actividad en la que
+múltiples oferentes compiten entre sí, la distribución se presta en forma monopólica dentro de cada área de
+concesión y el transporte es un servicio concesionado en forma monopólica por el ENTE NACIONAL
+REGULADOR DEL GAS Y LA ELECTRICIDAD (ENReGE).
+
+TRANSENER y TRANSBA son concesionarias troncales del sistema de transporte de energía eléctrica en alta
+tensión y del sistema de transporte por distribución troncal, respectivamente, con zona de exclusividad asignada y
+tarifa aprobada por el regulador. Se trata de monopolios naturales de origen legal que ofrecen su servicio en un
+mercado geográfico delimitado.
+
+En razón del impacto poco significativo de la operación sobre la oferta de generación y directamente nulo sobre la
+distribución, y ante la ausencia de problemas de competencia, la Secretaría dejó abiertas las definiciones del
+mercado relevante de producto y geográfico. A los efectos del análisis consideró una dimensión regional,
+correspondiente a la provincia de Buenos Aires, donde opera TRANSBA, y una dimensión nacional, que abarca
+la red operada por TRANSENER y las provincias en las que actúan los grupos compradores en generación. El
+análisis vertical entre transporte y distribución se efectuó solo a nivel nacional, dado que el grupo EDISON no
+tiene actividad de distribución en la provincia de Buenos Aires.
+
+Respecto de la primera relación vertical, la Secretaría señaló que el grupo EDISON ya se encontraba integrado
+verticalmente antes de la operación, al participar en ambos mercados, por lo que se trata del reforzamiento de una
+relación preexistente.
+
+La participación conjunta de los grupos compradores en la generación de energía eléctrica a nivel nacional es
+reducida: del 6% en promedio durante el trienio 2023-2025. A nivel regional, en la provincia de Buenos Aires,
+también fue pequeña en ese período (inferior al 6%).
+
+En el mercado aguas abajo, TRANSENER y TRANSBA constituyen el 100% de la oferta en sus respectivos
+mercados. Sin embargo, ambas prestan un servicio público de naturaleza monopólica, en forma exclusiva dentro
+de su zona de concesión y sujeto a una regulación estatal pormenorizada en materia de tarifas, calidad del servicio
+y condiciones de acceso. Al tratarse de monopolios naturales de origen legal que están regulados, no pueden
+actuar unilateralmente en perjuicio de ninguna empresa aguas arriba.
+
+Su retribución se rige por los artículos 40, 41 y 44 de la Ley 24.065 y es determinada por el ENReGE, lo que
+impide la aplicación de tarifas diferenciadas o cargos discriminatorios entre agentes. Además, el marco legal
+impone a los transportistas, y también a los distribuidores, la obligación de permitir el acceso indiscriminado de
+terceros a la capacidad remanente de sus sistemas (artículos 2°, inc. c), y 22 de la Ley 24.065), aspecto ya
+analizado por la ex CNDC en su Dictamen (ex) CNDC 346 del 28 de abril de 2003 (CONC. 388).
+
+La Secretaría destacó que el ENReGE, al aprobar la operación mediante la Resolución ENReGE 130/2026,
+consideró que la capacidad de ejercer poder de mercado derivada de la nueva estructura societaria se encuentra
+sustancialmente mitigada por el diseño institucional del MERCADO ELÉCTRICO MAYORISTA, el régimen de
+acceso abierto de la Ley 24.065 y la naturaleza regulada de las actividades concesionadas.
+
+El organismo regulador identificó tres ejes de control regulatorio que limitan cualquier distorsión competitiva: las
+ampliaciones del sistema de transporte concesionado a TRANSENER, las tarifas aplicables a los usuarios del
+sistema de transporte y la remuneración de TRANSENER, y el libre acceso.
+
+Los artículos 31 y 33 de la Ley 24.065 impiden a un generador, distribuidor o gran usuario ser propietario o
+accionista mayoritario de un transportista o de su controlante. En este caso, el ENReGE entendió que, como el
+comprador no será el accionista mayoritario de CITELEC, dado que PAMPA posee el otro 50% de su capital
+social, se consolida un escenario de control conjunto sobre las empresas objeto.
+
+El ENReGE señaló, además, que el comprador se encuentra bajo el control conjunto de EDISON
+TRANSMISIÓN y GENNEIA, circunstancia que constituye un elemento adicional para descartar cualquier
+estrategia anticompetitiva de cierre de mercado, que de todos modos resultaría inviable en su aspecto normativo y
+regulatorio.
+
+Aun en el peor escenario, de cierre de la provisión del servicio de transporte por parte de TRANSENER y
+TRANSBA en perjuicio de generadores rivales, la Secretaría concluyó que esa estrategia sería ineficiente y
+antieconómica. Implicaría sacrificar la provisión del servicio de transporte a más del 90% de la oferta de
+generación, dado que la participación conjunta de los grupos compradores en esa actividad es inferior al 10%.
+
+Por ello, la Secretaría consideró que la concentración no despierta preocupación desde el punto de vista de la
+competencia en ninguno de los mercados relevantes, tanto en el marco del reforzamiento vertical con dimensión
+nacional como del efecto vertical a nivel regional (provincia de Buenos Aires).
+
+Respecto de la segunda relación vertical, la Secretaría señaló que se trata nuevamente del reforzamiento de una
+relación preexistente a nivel nacional, dado que el grupo EDISON ya participaba en ambos mercados antes de la
+operación. Lo hacía como transportista independiente, a través de LÍNEAS DE TRANSMISIÓN DEL LITORAL
+S.A. y LÍNEAS MESOPOTÁMICAS S.A., que operan en virtud de habilitaciones técnicas específicas y no
+revisten la condición de agentes del mercado eléctrico mayorista, y como distribuidor, a través de las empresas
+mencionadas. Al mercado aguas arriba le caben las consideraciones efectuadas respecto de la primera relación.
+
+En cuanto al mercado aguas abajo de distribución, la Secretaría indicó que, al tratarse de un servicio
+concesionado en forma exclusiva por regiones, cada oferente constituye un monopolio natural y legal en la zona
+geográfica adjudicada. El servicio que ofrece el grupo EDISON en las provincias de Río Negro, Tucumán y Jujuy
+está regulado y sujeto a las mismas limitaciones legales que el transporte, y cada concesionaria tiene sus propias
+tarifas.
+
+La ex CNDC se expidió en igual sentido en anteriores ocasiones (CONC. 1062 y CONC. 325). Señaló que la
+distribución eléctrica tiene, en todas las jurisdicciones, carácter de monopolio natural de capital intensivo y está
+sujeta a regulación federal o local, y que los clientes no pueden prescindir de la distribuidora concesionaria de su
+zona para optar por otra. Sostuvo, además, que cada distribuidor opera conforme a los respectivos contratos de
+concesión, que establecen el área de concesión, la calidad del servicio, las tarifas y la obligación de satisfacer la
+demanda.
+
+En consecuencia, la Secretaría consideró que el reforzamiento vertical producido por la transacción no representa
+una amenaza real o potencial a la competencia en los mercados relevantes, y concluyó que los efectos verticales
+analizados no revisten entidad en términos de eventuales efectos anticompetitivos.
+
+La Secretaría tampoco advirtió la presencia de cláusulas potencialmente restrictivas de la competencia en la
+documentación contractual acompañada por la parte notificante.
+
+El Dictamen concluye que la operación no restringe ni distorsiona la competencia de modo que pueda resultar en
+perjuicio al interés económico general, y recomienda su autorización conforme al artículo 14, inc. a), de la Ley
+27.442.
+III. Análisis y conclusión del Tribunal
+
+Tras examinar los antecedentes del expediente, este Tribunal comparte el análisis y las conclusiones alcanzadas
+por la Secretaría de Concentraciones Económicas en su Dictamen del 17 de noviembre de 2026.
+
+En consecuencia, este Tribunal concluye que la operación de concentración económica notificada no infringe el
+artículo 8º de la Ley 27.442, al no restringir o distorsionar la competencia de modo que pueda resultar perjuicio al
+interés económico general.
+
+Por lo tanto, corresponde autorizar la operación de concentración económica notificada conforme a lo establecido
+en el artículo 14, inc. a), de la Ley 27.442.
+
+Por ello,
+
+                                               EL TRIBUNAL DE DEFENSA DE LA COMPETENCIA
+                                                               RESUELVE:
+
+Artículo 1°.- Autorizar la operación de concentración económica consistente en la adquisición del 50% del
+capital social y votos de COMPAÑÍA INVERSORA EN TRANSMISIÓN ELÉCTRICA CITELEC S.A. por
+parte de TRANSMISIÓN ELÉCTRICA S.A., de conformidad con lo establecido en el artículo 14, inc. a), de la
+Ley 27.442.
+
+Artículo 2°.- Notifíquese a TRANSMISIÓN ELÉCTRICA S.A. la presente y el Dictamen de la SECRETARÍA
+DE CONCENTRACIONES ECONÓMICAS (RE-2026-111257764-APN-SCE#ANC).
+
+Artículo 3°.- Líbrese nota de estilo a la SECRETARÍA DE CONCENTRACIONES ECONÓMICAS.
+
+Artículo 4°.- Publíquese el presente y el Dictamen de la SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS en el sitio web de la Autoridad Nacional de la Competencia.
+
+
+
+
+Digitally signed by Marcelo D'Amore                                  Digitally signed by Lucas TREVISANI VESPA
+Date: 2026.11.17 14:54:51 ART                                        Date: 2026.11.17 15:05:58 ART
+Location: Ciudad Autónoma de Buenos Aires                            Location: Ciudad Autónoma de Buenos Aires
+Marcelo D'Amore                                                      Lucas TREVISANI VESPA
+Vocal                                                                Vocal
+Tribunal de Defensa de la Competencia                                Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia                                 Autoridad Nacional de la Competencia
+
+
+
+
+Digitally signed by Eduardo Rodolfo Montamat
+Date: 2026.11.17 18:07:45 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Eduardo Rodolfo Montamat
+Presidente
+Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                                 Digitally signed by GESTION DOCUMENTAL
+                                                                                                                 ELECTRONICA - GDE
+                                                                                                                 Date: 2026.11.17 18:08:54 -03:00
+AL TRIBUNAL DE DEFENSA DE LA COMPETENCIA:
+
+La SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (SCE) eleva para su consideración el
+presente dictamen, referido a la operación de concentración económica que tramita bajo expediente
+EX-2026-85429159- -APN-DR#CNDC, caratulado “TRANSMISIÓN ELECTRICA S.A.
+S/NOTIFICACIÓN ART. 9 DE LA LEY 27.442 (COMPAÑIA INVERSORA EN TRANSMISIÓN
+ELECTRICA CI TELEC S.A.)”.
+
+I     DESCRIPCIÓN DE LA OPERACIÓN Y ACTIVIDAD DE LAS PARTES
+1.    La operación notificada consiste en la adquisición del control conjunto sobre TRANSPORTE
+      DE ENERGÍA ELÉCTRICA EN ALTA TENSIÓN TRANSENER S.A. (“TRANSENER”) por
+      parte de GENNEIA S.A. (“GENNEIA”) y EDISON TRANSMISIÓN S.A. (“EDISON
+      TRANSMISIÓN”).
+2.    La transacción se instrumentó mediante la adquisición, por parte de TRANSMISIÓN
+      ELÉCTRICA S.A. (“TRANSMISIÓN ELÉCTRICA”), sociedad controlada por GENNEIA y
+      EDISON TRANSMISIÓN, de la totalidad de las acciones de titularidad de ENERGÍA
+      ARGENTINA S.A. (“ENARSA”) en COMPAÑÍA INVERSORA EN TRANSMISIÓN
+      ELÉCTRICA CITELEC S.A. (“CITELEC”), representativas del 50% de su capital social y
+      votos. CITELEC es, a su vez, titular del 52,65% del capital social de TRANSENER, mientras
+      que el 50% restante del capital social de CITELEC pertenece a PAMPA ENERGÍA S.A.
+      (“PAMPA”).
+3.    TRANSENER y CITELEC son accionistas (mayoritario y minoritario, respectivamente)
+      de EMPRESA DE TRANSPORTE DE ENERGÍA ELÉCTRICA POR DISTRIBUCIÓN
+      TRONCAL DE LA PROVINCIA DE BUENOS AIRES S.A. (“TRANSBA”).
+4.    En consecuencia, a partir de la operación, CITELEC, TRANSENER y TRANSBA pasan a
+      estar bajo el control conjunto de PAMPA, GENNEIA y EDISON TRANSMISIÓN.
+5.    La adquisición se realizó en el marco del Concurso Público Nacional e Internacional
+      convocado el 23 de diciembre de 2025 para la compraventa de la participación del 50% que
+      ENARSA tenía en CITELEC (la “Licitación”). El 8 de mayo de 2026, mediante la Resolución
+      ME 673/2026 (RESOL-2026-673-APN-MEC), se resolvió adjudicar la Licitación a EDISON
+      TRANSMISIÓN y GENNEIA.
+6.    El 4 de junio de 2026, ENARSA y TRANSMISIÓN ELÉCTRICA suscribieron el Contrato de
+      Compraventa de Acciones en el que se establecieron los términos y condiciones para la
+      adquisición del control conjunto sobre CITELEC, TRANSENER y TRANSBA.
+7.    Del lado de los compradores, TRANSMISIÓN ELÉCTRICA es una sociedad constituida de
+      acuerdo a las leyes de la República Argentina, creada para implementar la transacción y
+      controlada por GENNEIA y EDISON TRANSMISIÓN.
+8.    GENNEIA se dedica a la generación de energía eléctrica convencional o de fuentes
+      renovables y a su comercialización en bloque. Por su parte, EDISON TRANSMISIÓN
+
+
+
+
+                                                               RE-2026-111257764-APN-SCE#ANC
+
+
+                                                               Página 1 de 16
+      pertenece a un grupo económico que también se dedica a la generación de energía eléctrica.1
+9.    Por su parte, el objeto de la operación está conformado por CITELEC, TRANSENER y
+      TRANSBA. CITELEC es una sociedad de inversión, controlante de TRANSENER y de
+      TRANSBA. TRANSENER es la empresa titular de la concesión para la prestación del
+      servicio de transporte de energía eléctrica a través de la red de energía eléctrica de alta
+      tensión de la República Argentina, mientras que TRANSBA es la empresa concesionaria
+      del servicio público de transporte de energía eléctrica por distribución troncal en la
+      provincia de Buenos Aires.
+10.   La parte notificante informa que adhirió al acuerdo de accionistas actual de CITELEC el
+      27 de agosto de 2026.2
+11.   El perfeccionamiento de la transacción estuvo sujeto al cumplimiento de determinadas
+      condiciones, entre las cuales se encontraba la autorización del ENTE NACIONAL
+      REGULADOR DEL GAS Y LA ELECTRICIDAD (ENReGE).
+12.   El 22 de junio de 2026 se publicó en el Boletín Oficial la Resolución ENReGE 130/2026
+      (RESFC-2026-130-APN-DIRECTORIO#ENREGE), de fecha 19 de junio de 2026,
+      mediante la cual el organismo regulador aprobó la transacción.
+13.   El perfeccionamiento de la operación tuvo lugar el 27 de agosto de 2026, y su notificación
+      a la AUTORIDAD NACIONAL DE LA COMPETENCIA (ANC) se realizó el 3 de
+      septiembre de 2026.3
+
+II    ENCUADRAMIENTO JURÍDICO Y PROCEDIMIENTO
+
+14.   El 3 de septiembre de 2026, TRANSMISIÓN ELÉCTRICA notificó la operación de
+      concentración económica mediante la presentación del formulario F0+F1. La notificación
+      fue realizada en tiempo y forma, de acuerdo con lo estipulado en los artículos 9º y 84 de
+      la Ley 27.442 de Defensa de la Competencia (LDC).
+15.   La operación notificada constituye una concentración económica en los términos del
+      artículo 7º, inc. c), de la LDC.
+16.   La obligación de efectuar la notificación obedece a que el volumen de negocios de las firmas
+      afectadas supera la suma correspondiente a cien millones (100.000.000) de unidades móviles,
+      monto que, al momento de la notificación de la operación, equivalía a PESOS CIENTO
+      CUARENTA Y CINCO MIL CINCO MILLONES (AR$ 145.005.000.000). En efecto los
+      ingresos por ventas de TRANSENER, conforme el estado de resultados integrales
+      consolidados por el ejercicio económico finalizado al 31 de diciembre de 2025, asciende a
+      PESOS QUINIETOS SETENTA Y TRES MIL CIENTO CUARENTA Y CUATRO MILLONES
+      SEISCIENTOS TREINTA Y CUATRO MIL (AR$ 573.144.634 000) , lo cual se encuentra por
+      encima del umbral establecido en el artículo 9º de la LDC, y la transacción no encuadra en
+
+ 1    De la instrucción de las actuaciones surge que las controlantes acordaron que suscribirán un acuerdo de
+      accionistas sobre TRANSMISIÓN ELÉCTRICA que, al momento de la notificación, no fue suscripto toda vez
+      que continúa en negociación.
+ 2    El Acuerdo de Accionistas original de CITELEC celebrado el 11 de junio de 1997 entre NATIONAL GRID
+      FINANCE B.V., PEREZ COMPANC S.A. y MAIPU INVERSORA S.A., THE ARGENTINE INVESTMENT
+      COMPANY e INTER-RIO HOLDING ESTABLISHMENT, enmendado el 9 de agosto de 2007 entre
+      TRANSELEC ARGENTINA S.A., ELECTROINGENIERÍA S.A. y ENARSA, y el 12 de noviembre de 2025
+      por sus dos únicos accionistas PAMPA y ENARSA.
+ 3    Ver formulario F0 embebido en el IF-2026-85411286-APN-DR#CNDC agregado en el orden 3.
+
+
+                                                                      RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                      Página 2 de 16
+      ninguna de las excepciones previstas en dicha norma.4
+17.   El 17 de septiembre de 2026 —y tras analizar la presentación efectuada—, esta SCE consideró
+      que la información aportada se hallaba incompleta, formulando observaciones y
+      comunicando a la parte notificante que el plazo previsto en el artículo 14 de la LDC, que
+      había comenzado a correr el día hábil posterior a su presentación del 3 de septiembre de
+      2026, se encontraba suspendido desde la suscripción del requerimiento y así continuaría
+      hasta que la parte diera cumplimiento a lo solicitado. La providencia fue notificada el mismo
+      día.5
+18.   La operación notificada fue aprobada por el ENReGE, tal como surge de la Resolución
+      ENReGE 130/2026,6 donde se observa que además fue analizado el impacto sobre la
+      competencia y el cumplimiento del marco regulatorio respectivo, por lo que esta SCE
+      entiende que con ello se tiene por cumplida la intervención prevista en el artículo 17 de la
+      LDC.
+19.   El 9 de octubre de 2026, la parte notificante dio respuesta a lo solicitado, teniéndose por
+      completo el formulario F0+F1.
+20.   El plazo estipulado en el artículo 14 de la LDC reanudó su cómputo el día hábil posterior
+      a la fecha mencionada.
+
+III   EFECTOS DE LA OPERACIÓN NOTIFICADA
+
+III.1. Naturaleza de la operación
+
+21.   La operación notificada consiste en la adquisición del control conjunto sobre TRANSENER
+      por parte de GENNEIA y EDISON TRANSMISIÓN, quienes lo ejercerán junto con PAMPA.
+22.   A continuación, se presentan las empresas afectadas y la actividad económica que desarrolla
+      cada una en el país:
+
+
+
+
+ 4    La Ley 27.442 establece en su artículo 85 que “[a] los efectos de la presente ley defínase a la unidad móvil como
+      unidad de cuenta. El valor inicial de la unidad móvil se establece en veinte (20) pesos, y será actualizado
+      automáticamente cada un (1) año utilizando la variación del índice de precios al consumidor (IPC) que publica el
+      Instituto Nacional de Estadística y Censos (INDEC) o el indicador de inflación oficial que lo reemplace en el futuro. La
+      actualización se realizará al último día hábil de cada año, entrando en vigencia desde el momento de su publicación. La
+      Autoridad Nacional de la Competencia publicará el valor actualizado de la unidad móvil en su página web”. El 16 de
+      enero de 2026, el Tribunal de Defensa de la Competencia dictó la Resolución TDC 6/2026, que estableció el
+      valor de la unidad móvil en mil cuatrocientos cincuenta pesos con cinco centavos (AR$ 1.450,05).
+ 5    El 17 de noviembre de 2025, mediante Decreto PEN 810/2025, fue constituida la ANC con el nombramiento
+      de su Presidente, de dos vocales del Tribunal de Defensa de la Competencia, y de los Secretarios Instructores
+      de Conductas Anticompetitivas y de Concentraciones Económicas. Ahora bien, en lo que es pertinente, el
+      Decreto PEN 480/2025 establece en su artículo 6º que “[h]asta tanto la estructura organizativa de la
+      AUTORIDAD NACIONAL DE LA COMPETENCIA cuente con plena operatividad, la ex COMISIÓN
+      NACIONAL DE DEFENSA DE LA COMPETENCIA continuará actuando… con su estructura actual…”.
+ 6    Acompañada por la parte notificante y publicada en el Boletín Oficial el 19 de junio de 2026
+      https://www.boletinoficial.gob.ar/detalleAviso/primera/343371/20260622
+
+
+                                                                                 RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                                 Página 3 de 16
+            Tabla 1 | Actividades de las empresas afectadas en la República Argentina
+                        Empresa                                        Actividad económica
+
+                                          Grupo Comprador EDISON 7
+
+             Transmisión Eléctrica S.A.                                Empresa holding
+
+                 Edison Holding S.A.                                   Empresa holding
+
+              Edison Las Maderas S.A.                      Generación de energía eléctrica (Jujuy)
+
+         Parque Solar Cura Brochero S.A.                   Generación de energía solar (Córdoba)
+            Parque Solar CB Mater S.A.                     Generación de energía solar (Córdoba)
+          Parque Solar VMRS Mater S.A.                     Generación de energía solar (Córdoba)
+                                                          Servicios de energía eléctrica a través de
+     Empresa Jujeña de Sistemas Energéticos
+                                                         sistemas de generación y almacenamiento
+                 Dispersos S.A.
+                                                               para usuarios dispersos (Jujuy)
+                  Alma Energía S.A.                              Almacenamiento de energía
+                                                               Fabricación y distribución de
+                     Newsan S.A.
+                                                       electrodomésticos y electrónica de consumo
+                                                             Elaboración y comercialización de
+                                                           productos obtenidos de actividades
+                                                            agropecuarias, avícolas, ganaderas,
+                Newsan Food S.A.U.
+                                                               pesqueras, tamberas, apícolas,
+                                                       frutihortícolas, vitivinícolas y provenientes
+                                                       de operaciones de acuicultura y piscicultura
+              Gastronomía del Sur S.A.                      Servicios de catering y gastronomía
+                                                           Prestación de servicios de ingeniería,
+                                                        consultoría y diseño en el sector energético
+                  GN Solutions S.A.
+                                                           y desarrollo de proyectos de energías
+                                                                   alternativas/renovables
+                                                       Producción y comercialización de productos
+                   New PGA S.R.L.                         para la higiene de tocador, medicinales,
+                                                           odontológicos, químicos y cosméticos
+                                                        Recolección, procesamiento, clasificación y
+                Glaciar Pesquera S.A.
+                                                            congelamiento de vieira patagónica
+
+
+
+7   Posee las siguientes empresas sin actividad en el país: Newsan Hong Kong Trade Ltd., Muzga S.A. y Call
+    Stock S.A. La empresa Edison Trading S.A.U. se encuentra sin actividad dada su reciente constitución. Las
+    empresas AFM Alta Frecuencia Multipunto S.A. y Woden - Neuss UTE están inactivas. Los siguientes
+    fideicomisos no realizan actividad comercial alguna: Fideicomiso de Garantía JHB BMA, Fideicomiso de
+    Garantía JHB IJ y Fideicomiso de Garantía JHB OT.
+
+
+                                                                      RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                      Página 4 de 16
+                                              Fabricación y comercialización de
+              Pilisar S.A.
+                                          heladeras, freezers, lavarropas y secarropas
+                                          Prestación de servicios de transporte aéreo
+        American Logistic S.A.
+                                                          de pasajeros
+                                            Captura y procesamiento de productos
+             Pesantar S.A.                pesqueros, incluyendo merluza negra, hoki,
+                                          abadejo, calamar, australis, brótola y polaca
+                                            Captura y procesamiento de productos
+     Pesquería del Atlántico S.A.             pesqueros, incluyendo langostino
+                                                 congelado a bordo y calamar
+                                            Captura y procesamiento de productos
+           Xeitosinho S.A.                    pesqueros, incluyendo langostino
+                                                       congelado a bordo
+          Salmon Trout S.A.                          Cría de trucha arcoíris
+                                             Provisión de servicios vinculados a la
+                                             estructuración y gestión de proyectos
+        Woden Energía S.A.U.
+                                               relacionados con la distribución y
+                                             generación de energía y electricidad.
+           IPE Energía S.A.                  Servicios de construcción e ingeniería
+       Patagonia Resources S.A.                       Servicios petroleros
+                                            Servicios de transporte aéreo en aviones
+            Aire Cuyo S.A.
+                                                            privados
+Empresa de Energía de Río Negro S.A.          Distribución de energía (Río Negro)
+Parque Solar Villa de María de Río Seco
+                                            Generación de energía solar (Córdoba)
+                  S.A.
+ Reserva Natural Cerro Colorado S.A.         Organización de eventos corporativos
+       Valle de las Sierras S.A.              Servicios de desarrollo inmobiliario
+        Mar del Sur Club S.A.                Servicios de desarrollo inmobiliario
+                                          Explotación del aprovechamiento integral
+ Consorcio de Empresas Mendocinas
+                                          del Río Mendoza en el marco del Proyecto
+        para Potrerillos S.A.
+                                                    Potrerillos (Mendoza)
+          NORELEC S.A.U.                        Actividad inversora y financiera
+                                           Construcción, operación y mantenimiento
+                                                del segundo tramo del sistema de
+                                                transmisión asociado a la Central
+                                              Hidroeléctrica Yacyretá, operación y
+Líneas de Transmisión del Litoral S.A.         mantenimiento de instalaciones de
+                                          transporte de energía eléctrica de terceros, y
+                                           otros servicios vinculados con el transporte
+                                           de energía eléctrica (regiones del noreste y
+                                                      noroeste de Argentina)
+
+                                                      RE-2026-111257764-APN-SCE#ANC
+
+
+                                                      Página 5 de 16
+                                          Construcción, operación y mantenimiento
+                                           del Subtramo Norte de la interconexión
+     Líneas Mesopotámicas S.A.           Rincón Santa María-Rodríguez y prestación
+                                           de transporte de electricidad (región del
+                                                    noreste de Argentina)
+
+ Empresa de Distribución Eléctrica de     Prestación del servicio de distribución de
+           Tucumán S.A.                            electricidad (Tucumán)
+
+Compañía Eléctrica de Inversiones S.A.        Actividad inversora y financiera
+                                         Distribución y comercialización de energía
+   Empresa Jujeña de Energía S.A.
+                                                       eléctrica (Jujuy)
+                                          Actividades de construcción en general,
+             ECOS S.A.                       prestación de servicios generales y
+                                                       mantenimiento
+                                           Telecomunicaciones, procesamiento de
+                                         datos, desarrollo de software, desarrollo de
+           NOANET S.A.
+                                          electrónica y provisión de equipamiento
+                                                              TIC
+           DIMATER S.A.                     Compraventa de materiales eléctricos
+                                           Explotación de la central hidroeléctrica
+             Alicurá S.A.
+                                                     Alicurá (Neuquén)
+                                           Explotación del complejo hidroeléctrico
+        Cerros Colorados S.A.
+                                                Cerros Colorados (Neuquén)
+                                           Desarrolla actividad de construcción de
+  Fideicomiso Financiero Milkyway
+                                                  viviendas residenciales
+                                         Explotación agropecuaria, en particular cría
+      Inversora Juramento S.A.                 de ganado bovino y producción y
+                                                    comercialización de soja
+                                           Inversión en sociedades que tengan por
+     Camuzzi Gas Inversora S.A.            objeto la distribución de gas natural por
+                                                               redes
+                                             Sociedad constituida con el objeto de
+                                                participar en la privatización de
+       Sodigas Pampeana S.A.
+                                          distribución de gas por requerimiento del
+                                                  respectivo pliego licitatorio
+                                              Sociedad inversora y prestadora de
+                                           servicios cuyo objeto es participar en la
+           Sodigas Sur S.A.               privatización del sector de distribución de
+                                         gas por requerimiento del respectivo pliego
+                                                            licitatorio
+                                               Prestación del servicio público de
+    Camuzzi Gas Pampeana S.A.               distribución de gas natural por cuenta
+                                          propia o de terceros, o asociada a terceros
+
+                                                    RE-2026-111257764-APN-SCE#ANC
+
+
+                                                    Página 6 de 16
+                                              Prestación del servicio público de
+                                         distribución de gas natural en la República
+                                              Argentina, incluyendo el extremo
+      Camuzzi Gas del Sur S.A.
+                                         meridional de la provincia de Buenos Aires
+                                          y las provincias de Neuquén, Río Negro,
+                                           Chubut, Santa Cruz y Tierra del Fuego
+        Camuzzi Energía S.A.                   Comercialización de gas natural
+                                         Cría de ganado ovino, excepto en cabañas y
+                                           para la producción de lana y leche, y en
+            Coy Aike S.A.
+                                            menor medida producción de ganado
+                                                 vacuno y equino (Santa Cruz)
+                                          Venta y cría de hacienda vacuna, equina y
+             Revirsa S.A.
+                                         ovina y arrendamiento de inmuebles rurales
+         LAB Real Estate S.A.                       Actividad inmobiliaria
+           New Lines S.A.                 Servicios de transporte aéreo de pasajeros
+                                                Fabricación de televisión, aires
+              Solnik S.A.                   acondicionados y celulares (Tierra del
+                                                            Fuego)
+                                             Prestación de servicios inmobiliarios
+      Videolar Río Grande S.A.             realizados por cuenta propia, con bienes
+                                                 urbanos propios o arrendados
+             Etercor S.A.                Comercialización de productos tecnológicos
+    Smart Home Technology S.A.                Operación de tiendas tecnológicas
+     Information Technology S.A.         Comercialización de productos tecnológicos
+A.D.E.A. Administradora de Archivos Prestación del servicio de almacenamiento y
+                 S.A.                                  depósito
+        Argentinos Media S.A.             Operación de medios radiofónicos
+Aseguradores Argentinos Compañía de
+                                         Servicio de reaseguros de todo tipo
+           Reaseguros S.A.
+                                       Servicio de hangaraje de aeronaves en el
+           Hangar NB S.A.             Aeropuerto Internacional de San Fernando
+                                                    (Buenos Aires)
+ Anglia S.A. Financiera de Mandatos y
+                                                Actividades financieras
+               Servicios
+ Vizora Desarrollos Inmobiliarios S.A.            Desarrollos inmobiliarios
+
+          Banco Macro S.A.                Prestación de servicios de banca minorista
+                                          Comercialización, a través de plataforma
+                                         digital, de insumos agropecuarios como silo
+      Tienda Campo Simple S.A.
+                                         bolsas, semillas, fertilizantes, agroquímicos
+                                               e insumos para nutrición animal
+
+
+
+                                                     RE-2026-111257764-APN-SCE#ANC
+
+
+                                                     Página 7 de 16
+                                        Servicios tecnológicos y plataformas
+                                    informáticas de comunicaciones, consultoría
+          Unibrica S.A.
+                                       para gestiones de pago y cobranzas por
+                                                       internet
+                                     Desarrollo de negocios inmobiliarios en la
+Fideicomiso Financiero "Madero 6"
+                                         zona de Puerto Madero (CABA)
+        Argenpay S.A.U.                   Servicios de pagos electrónicos
+                                     Promoción, dirección y administración de
+    BMA Asset Management
+                                          fondos comunes de inversión
+                                      Agente de liquidación y compensación
+       BMA Valores S.A.                  integral y agente de colocación y
+                                                distribución integral
+                                      Otorgamiento de garantías a sus socios
+                                        participantes y/o terceros mediante
+         Fintech S.G.R.              contratos regulados por la Ley N° 24.467,
+                                     pudiendo brindar asesoramiento técnico,
+                                              económico y financiero
+       Macro Agro S.A.U.                       Corretaje de cereales
+                                    Actividades de agente fiduciario, análisis y
+     Macro Fiduciaria S.A.U.         asesoramiento financiero, mandataria y
+                                        servicios financieros y de inversión
+                                           Promoción, administración y
+Macro Fondos Sociedad Gerente de
+                                      gerenciamiento de fondos comunes de
+Fondos Comunes de Inversión S.A.
+                                                      inversión
+                                     Agente de liquidación y compensación,
+                                    agente de negociación integral y agente de
+     Macro Securities S.A.U.
+                                       colocación y distribución de fondos
+                                               comunes de inversión
+
+                                     Faena, elaboración y comercialización de
+     Frigorífico Bermejo S.A.
+                                       productos cárnicos de origen vacuno
+
+                                        Compraventa y comercialización de
+           JHB S.A.U.                     insumos relativos a la actividad
+                                       agropecuaria y actividades de acopio
+                                      Resguardo de mercaderías en distintos
+                                        estados o etapas de transformación
+      Macro Warrants S.A.
+                                    industrial, principalmente granos en estado
+                                                      primario
+                                      Cría de ganado bovino y producción de
+   Pallaro Hermanos S.A.C.I.F.       maíz y sorgo destinados a la alimentación
+                                                     del ganado
+
+
+
+                                               RE-2026-111257764-APN-SCE#ANC
+
+
+                                               Página 8 de 16
+                                       Grupo Comprador GENNEIA8
+
+                                                            Provisión de soluciones energéticas
+                     Genneia S.A.9
+                                                                       sustentables
+                                                        Operación de la central térmica Cruz Alta
+              Genneia Desarrollos S.A.
+                                                                       (Tucumán)
+                                         Vehículo de Propósito Específico (SPV) para
+     Parque Eólico Loma Blanca IV S.A.U.   la ejecución, desarrollo y operación del
+                                                Parque Eólico Trelew (Chubut)
+                                         Vehículo de Propósito Específico (SPV) para
+              Ullum 1 Solar SAU            la ejecución, desarrollo y operación del
+                                               Parque Solar Ullum I (San Juan)
+                                         Vehículo de Propósito Específico (SPV) para
+              Ullum 2 Solar SAU            la ejecución, desarrollo y operación del
+                                               Parque Solar Ullum II (San Juan)
+                                         Vehículo de Propósito Específico (SPV) para
+              Ullum 3 Solar SAU            la ejecución, desarrollo y operación del
+                                              Parque Solar Ullum III (San Juan)
+                                         Vehículo de Propósito Específico (SPV) para
+        Genneia Vientos Argentinos S.A.    la ejecución, desarrollo y operación del
+                                          Parque Eólico Villalonga I (Buenos Aires)
+                                         Vehículo de Propósito Específico (SPV) para
+          Genneia Vientos del Sur S.A.     la ejecución, desarrollo y operación del
+                                           Parque Eólico Chubut Norte I (Chubut)
+                                         Vehículo de Propósito Específico (SPV) para
+       Genneia Vientos del Sudoeste S.A.   la ejecución, desarrollo y operación del
+                                             Parque Eólico Pomona I (Río Negro)
+
+                Enersud Energy S.A.U.                           Comercialización de energía
+
+                                                        Actividades de inversión y de garantía de
+               Sofeet International LLC
+                                                                obligaciones financieras
+                                                       Vehículo de Propósito Específico (SPV) para
+              Vientos de Necochea S.A.                   la ejecución, desarrollo y operación del
+                                                         Parque Eólico Necochea (Buenos Aires)
+                                                       Vehículo de Propósito Específico (SPV) para
+      Vientos Sudamericanos Chubut Norte
+                                                         la ejecución, desarrollo y operación del
+                   IV S.A.
+                                                        Parque Eólico Chubut Norte IV (Chubut)
+                                                       Vehículo de Propósito Específico (SPV) para
+       Vientos Patagónicos Chubut Norte III
+                                                         la ejecución, desarrollo y operación del
+                       S.A.
+                                                        Parque Eólico Chubut Norte III (Chubut)
+
+8   El Fideicomiso en Garantía “Genneia ESOP” no realiza actividad comercial alguna.
+9   Las empresas PATAGONIA WIND ENERGY S.A. e INGENTIS II ESQUEL S.A. no se encuentran operativas.
+
+
+                                                                     RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                     Página 9 de 16
+                  Genneia Energía S.A.                      Comercialización de energía eléctrica
+
+                                                   Objeto
+
+
+         Compañía Inversora en Transmisión
+                                                                        Compañía holding
+             Eléctrica CITELEC S.A.
+                                               Prestación del servicio público de transporte
+                                               de energía eléctrica en alta tensión. Opera y
+                                                 mantiene la red nacional de transmisión
+       Transporte de Energía Eléctrica en Alta eléctrica, incluyendo líneas de transmisión y
+             Tensión TRANSENER S.A.              estaciones transformadoras, y desarrolla
+                                                actividades de operación, mantenimiento,
+                                               ingeniería y expansión de la infraestructura
+                                                            de transporte eléctrico.
+                                               Prestación del servicio público de transporte
+                                               de energía eléctrica por distribución troncal
+                                                 en la provincia de Buenos Aires. Opera y
+         Transporte de Energía Eléctrica por
+                                               mantiene líneas de transmisión y estaciones
+       Distribución Troncal de la Provincia de
+                                                  transformadoras provinciales, llevando
+           Buenos Aires S.A. (TRANSBA)
+                                                       adelante tareas de operación,
+                                                   mantenimiento y expansión de la red
+                                                             eléctrica bonaerense.
+                  Fuente: SCE en base a información provista por las partes notificantes.
+
+23.   De la tabla anterior, surgen las siguientes relaciones verticales en razón de las actividades
+      desarrolladas por las empresas involucradas: (i) actividad de generación de energía eléctrica,
+      aguas arriba, por parte de GENNEIA y del grupo EDISON (en conjunto, los “grupos
+      compradores”),10 y actividad de transporte de energía eléctrica, aguas abajo, por parte de
+      TRANSENER, por un lado, y TRANSBA, por el otro lado; (ii) actividad de transporte de
+      energía eléctrica, aguas arriba, por parte de TRANSENER y TRANSBA en forma separada, y
+      distribución de dicha energía por parte del grupo EDISON, aguas abajo.11
+
+
+
+
+ 10   Se trata de las empresas GENNEIA S.A. (incluyendo a todas sus subsidiarias activas en dicho mercado), y
+      de las empresas EDISON LAS MADERAS S.A., PARQUE SOLAR CURA BROCHERO S.A., PARQUE
+      SOLAR CB MATER S.A., PARQUE SOLAR VMRS MATER S.A., PARQUE SOLAR VILLA DE MARÍA DE
+      RÍO SECO S.A., CONSORCIO DE EMPRESAS MENDOCINAS PARA POTRERILLOS S.A., ALICURÁ S.A.,
+      CERROS COLORADOS S.A. y EMPRESA JUJEÑA DE SISTEMAS ENERGÉTICOS DISPERSOS S.A.
+      (EJSEDSA).
+ 11   Las empresas involucradas del lado adquirente son EMPRESA DE ENERGÍA DE RÍO NEGRO S.A.
+      (EDERSA), EMPRESA DE DISTRIBUCIÓN ELÉCTRICA DE TUCUMÁN S.A. (EDET) y EMPRESA JUJEÑA
+      DE ENERGÍA S.A. (EJESA).
+
+
+                                                                      RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                      Página 10 de 16
+III.2. Efectos económicos de la operación notificada
+
+III.2.1.    Definición del mercado relevante
+24.        Como ha sido definido en casos anteriores,12 los mercados relevantes en la operación de
+           concentración bajo análisis corresponden, en forma separada, a la actividad de generación
+           de energía eléctrica, la actividad de transporte de energía eléctrica y la distribución de
+           energía eléctrica en Argentina.
+25.        Al respecto, cabe remarcar que, mientras que la generación de energía eléctrica es una
+           actividad en la que múltiples oferentes compiten entre sí, la actividad de distribución
+           eléctrica se presta en forma monopólica dentro de cada área de concesión y, del mismo modo,
+           la actividad de transporte de energía eléctrica es un servicio concesionado en forma
+           monopólica por el regulador del sector en Argentina, el ENReGE en el caso bajo análisis.
+26.        Así, tanto TRANSENER como TRANSBA son concesionarias troncales bajo los regímenes
+           del Sistema de Transporte de Energía Eléctrica en Alta Tensión (STEEAT) y del Sistema de
+           Transporte por Distribución Troncal (STEED),13 respectivamente, con zona de exclusividad
+           asignada y tarifa general aprobada en el marco de la Revisión Tarifaria
+           Integral/Quinquenal.14 Es decir, se trata de dos monopolios naturales de origen legal, que
+           ofrecen su servicio en un mercado geográfico delimitado.
+27.        De todos modos, en razón del impacto poco significativo de la presente operación de
+           concentración económica sobre la estructura de la oferta en la generación de energía eléctrica
+           y directamente nulo en el caso de su distribución, más las consideraciones particulares que
+           se exponen a continuación en torno de los servicios concesionados en materia de transporte,
+           esta SCE opta por dejar abiertas las distintas definiciones del mercado relevante de producto,
+           analizándolos directamente.
+28.        Desde el punto de vista geográfico, las actividades afectadas tienen alcance regional y
+           nacional producto de la cobertura territorial alcanzada por las empresas involucradas.
+29.        En el caso del transporte de energía eléctrica del lado objeto, la empresa TRANSBA opera
+           solo en la provincia de Buenos Aires, mientras que TRANSENER opera y mantiene la red
+
+
+
+  12       Dictamen ex CNDC de fecha 8 de agosto de 2018, caratulado “PAMPA ENERGÍA S.A. Y PETROBRAS
+           INTERNATIONAL BRASPETRO B.V. S/NOTIFICACIÓN ART. 8 DE LA LEY N° 25.156 (CONC. 1346)” y su
+           acumulado, el expediente N.º S01:0503987/2016, caratulado “PETROBRAS INTERNATIONAL BRASPETRO
+           B.V. Y PETROBRAS ARGENTINA S.A. S/ NOTIFICACIÓN ART. 8 LEY 25.156 (CONC. 1388)”; Dictamen ex
+           CNDC N.º 396, de fecha 21 de julio de 2004, caratulado “Compañía Inversora en Transmisiones Eléctricas
+           CITELEC S.A. y DOLPHIN FUND MANAGEMENT S.A. S/ NOTIFICACIÓN ART. 8° LEY 25.156 (CONC.
+           450)”; Dictamen ex CNDC N.º 346, de fecha 28 de abril de 2003, caratulado “FUNDACION PEREZ
+           COMPANC, GOYAIKE S.A. Y OTROS Y PETROLEO BRASILEIRO S.A. S/ NOTIFICACIÓN ART. 8° LEY
+           25.156 (CONC. 388)”.
+  13       El STEEAT es un sistema de transporte de 220 kV o más, que vincula regiones eléctricas entre sí. Argentina
+           tiene seis regiones eléctricas, cada una de las cuales cuenta con su propio transportista troncal exclusivo por
+           concesión estatal. El STEED, en cambio, vincula generadores, distribuidores y grandes usuarios dentro de
+           una misma región eléctrica.
+  14        Es dable señalar que, en transporte y distribución, las tarifas las fijan el ENReGE y el resto de los órganos
+           de contralor, publicando los cuadros tarifarios.
+
+
+                                                                                RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                                Página 11 de 16
+           nacional de transmisión eléctrica.
+30.        En el caso de la generación y distribución de energía eléctrica, los grupos compradores
+           desarrollan estas actividades en diversas provincias a lo largo del territorio nacional, según
+           surge de la Tabla 1. En particular, en materia de generación, GENNEIA y el grupo EDISON
+           se desempeñan, en conjunto, en las provincias de Buenos Aires, Chubut, Córdoba, Jujuy,
+           Mendoza, Neuquén, Río Negro, San Juan y Tucumán. En materia de distribución, solo el
+           grupo EDISON tiene actividad, a través de EDERSA, EDET y EJESA, en las provincias de
+           Río Negro, Tucumán y Jujuy, respectivamente.
+31.        En base a lo anterior, el efecto vertical entre generación y transporte de energía eléctrica será
+           analizado considerando que tiene lugar en dos áreas geográficas distintas dentro de
+           Argentina, a saber, a nivel regional —en la provincia de Buenos Aires— y a nivel nacional
+           producto del conjunto de provincias en las que actúan los grupos compradores en materia
+           de generación.
+32.        Por otra parte, el análisis vertical entre transporte y distribución de energía eléctrica se
+           efectuará solo a nivel nacional dado que el grupo EDISON —único de los grupos
+           compradores con actividad de distribución— no está presente en la provincia de Buenos
+           Aires en la actividad aguas abajo.
+33.        De todos modos, en atención a la ausencia de problemas de competencia derivados de la
+           transacción, se opta por dejar abiertas las definiciones relativas al mercado geográfico
+           relevante.
+III.2.2.     Análisis de los efectos verticales
+III.2.2.1.    Generación de energía eléctrica, aguas arriba, y transporte de energía eléctrica, aguas
+              abajo
+34.        En cuanto a la dimensión nacional de este primer efecto vertical, es importante mencionar
+           que, dado que el grupo EDISON estaba verticalmente integrado en forma previa a la presente
+           transacción, participando en ambos mercados relevantes, se trataría, en este caso, del
+           reforzamiento de una relación vertical preexistente.15
+35.        Según datos aportados por la parte notificante, la participación conjunta de los grupos
+           compradores, aguas arriba, en materia de generación de electricidad a nivel nacional es
+           reducida, del 6% en promedio a lo largo del trienio 2023-2025.16 Respecto de su participación
+
+
+  15       Esto, en razón de que el grupo EDISON tiene actividad aguas abajo a través de las empresas LÍNEAS DE
+           TRANSMISIÓN DEL LITORAL S.A. y LÍNEAS MESOPOTÁMICAS S.A. que operan a nivel regional dentro
+           del país. De todos modos, cabe señalar que, en ambos casos, se trata de transportistas independientes (“TIE”,
+           en términos de la Ley 24.065 de energía eléctrica), figura autorizada normativamente a fin de permitir el
+           financiamiento privado de obras puntuales de ampliación de la red eléctrica sin extender la concesión ni la
+           zona de exclusividad de los transportistas existentes. Vale decir, se trata de empresas que cumplen una
+           función complementaria de la red troncal, tal que no constituyen rivales de los transportistas de energía
+           eléctrica que operan bajo una concesión exclusiva, como es el caso de las empresas objeto de la presente
+           transacción.
+  16       Se trata de la participación en el Mercado Eléctrico Mayorista (MEM) medida en megavatios-hora (MWh).
+           En términos de capacidad instalada, medida en MW en el MEM, el grupo comprador tuvo una participación
+           promedio del 8% a nivel nacional, entre 2023 y 2025.
+
+
+                                                                               RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                               Página 12 de 16
+      a nivel regional (provincia de Buenos Aires), también fue pequeña en dicho período (inferior
+      a 6%).
+36.   En relación con el mercado aguas abajo, aun cuando tanto TRANSENER como TRANSBA
+      constituyen el 100% de la oferta en sus respectivos mercados, ambas empresas revisten el
+      carácter de servicio público de naturaleza monopólica, prestado en forma exclusiva dentro
+      de su zona de concesión y sujeto a una regulación estatal pormenorizada en materia de
+      tarifas, calidad del servicio y condiciones de acceso.
+37.   Se trata, como se mencionó antes, de monopolios naturales de origen legal que, al estar
+      regulados, no pueden actuar unilateralmente en perjuicio de ninguna empresa aguas arriba.17
+      A su vez, la retribución de estas empresas está regulada bajo los principios de los artículos
+      40, 41 y 44 de la Ley 24.065 de energía eléctrica, y determinada por el ENReGE, lo que impide
+      la aplicación de tarifas diferenciadas o cargos discriminatorios entre agentes. Incluso, en el
+      caso de este servicio aguas abajo, el marco legal argentino impone a los transportistas (y
+      también a los distribuidores) la obligación de permitir el acceso indiscriminado de terceros
+      a la capacidad remanente de sus sistemas,18 aspecto ya analizado por la ex CNDC.19
+38.   Precisamente, en la Resolución ENReGE 130/2026 del 19 de junio de 2026, en la cual aprobó
+      la operación bajo análisis, el ENReGE manifestó “…que la capacidad de ejercicio de poder de
+      mercado derivada de la nueva estructura societaria se encuentra sustancialmente mitigada por el
+      diseño institucional del MERCADO ELÉCTRICO MAYORISTA (MEM), el régimen de acceso
+      abierto de la Ley N.º 24.065 y la naturaleza regulada de las actividades concesionadas”.
+39.   Al respecto, destacó tres ejes de control regulatorio que limitan cualquier distorsión
+      competitiva, profundizando su análisis del impacto competitivo de la transacción sobre cada
+      uno de ellos individualmente: a) Ampliaciones del sistema de transporte concesionado a
+      TRANSENER; b) Tarifas aplicables a los usuarios del sistema de transporte y remuneración
+      de TRANSENER; y c) Libre acceso. Así, el ENReGE consideró que “…de lo expuesto, surge que
+      el control accionario no es suficiente para evaluar la potencialidad del ejercicio de abuso de poder de
+      mercado”, tornándose necesario realizar dicha evaluación desde la limitación que imponen los
+      contratos de concesión y la actividad regulatoria, ya que “…el marco regulatorio limita
+      significativamente la capacidad del transportista de conferir ventajas competitivas selectivas a
+      determinados agentes del MEM, al imponer obligaciones de acceso abierto, trato no discriminatorio y
+
+ 17   De hecho, de querer, por ejemplo, ampliar su red en beneficio de alguna empresa involucrada, este tipo de
+      empresas necesita contar con el respaldo de usuarios interesados (generadores, distribuidores o grandes
+      usuarios) además de la aprobación del propio regulador más una audiencia pública, conforme al artículo 11
+      de la Ley 24.065 y el Decreto PEN 1389/1998.
+ 18   El artículo 2, inc. c), y el artículo 22 de la Ley 24.065 imponen a transportistas y distribuidores la obligación
+      de permitir el acceso indiscriminado de terceros a la capacidad remanente de sus sistemas.
+ 19   En su Dictamen N.º 346 de fecha 28 de abril de 2003, caratulado “FUNDACION PEREZ COMPANC,
+      GOYAIKE S.A. Y OTROS Y PETROLEO BRASILEIRO S.A. S/ NOTIFICACION ART. 8º LEY N.º 25.156”, la ex
+      CNDC señaló que “el acceso abierto (comúnmente conocido por su denominación inglesa como “open access”) es uno
+      de los principios en los que se basa el sistema de transporte de electricidad argentino y su objetivo es evitar que el
+      transportista pueda discriminar a alguno de los agentes del mismo” y que “el acceso indiscriminado al servicio de
+      transporte es, por lo tanto, un requisito fundamental para que la transparencia del mercado no se vea disminuida a
+      través de arreglos discrecionales que dificulten el ingreso y evolución de nuevos participantes en el mercado y
+      obstaculicen el desarrollo de la competencia en el segmento de generación”.
+
+
+                                                                                RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                                Página 13 de 16
+        neutralidad operativa”.
+40.     A su vez, vale mencionar que, si bien los artículos 31 y 33 de la Ley 24.065 impiden a un
+        generador, distribuidor o gran usuario ser propietario o accionista mayoritario de un
+        transportista o su controlante, en el caso bajo análisis, el ENReGE, en el marco de su
+        autorización de la transacción, manifestó que, dado que el comprador no será el accionista
+        mayoritario de CITELEC (PAMPA posee el otro 50% del capital social), se consolidará así un
+        escenario de control conjunto sobre las empresas objeto.
+41.     Incluso, señaló que el comprador se encuentra actualmente bajo el control conjunto de
+        EDISON TRANSMISIÓN y GENNEIA, situación que constituye un elemento adicional que
+        permite descartar cualquier intento de implementar una estrategia anticompetitiva de cierre
+        de mercado (algo que, de todos modos, resultaría inviable tanto en su aspecto normativo
+        como regulatorio).
+42.     Finalmente, considerando el peor escenario desde el punto de vista económico,20 de cierre en
+        la provisión del servicio de transporte de energía eléctrica por parte de TRANSENER y
+        TRANSBA, en perjuicio de empresas rivales de los grupos compradores en la actividad (no
+        regulada) de generación, tal estrategia resultaría ineficiente y antieconómica pues implicaría,
+        para las empresas objeto, sacrificar la provisión del servicio de transporte a más del 90% de
+        la oferta de generación (se recuerda que la participación conjunta de los grupos compradores
+        en esa actividad es inferior al 10%).
+43.     Por lo expuesto, esta SCE considera que la concentración bajo análisis no despierta
+        preocupación desde el punto de vista de la competencia en ninguno de los mercados
+        relevantes tanto en el marco del actual reforzamiento vertical con dimensión nacional, como
+        en el marco del efecto vertical a nivel regional (provincia de Buenos Aires).
+III.2.2.2.   Transporte de energía eléctrica, aguas arriba, y distribución de energía eléctrica, aguas
+             abajo
+44.     En este caso, se trata nuevamente del reforzamiento de una relación vertical preexistente a
+        nivel nacional dado que el grupo EDISON estaba verticalmente integrado en ambos
+        mercados relevantes en forma previa a la presente operación (se recuerda su participación
+        como transportista independiente de energía eléctrica a través de las empresas LÍNEAS DE
+        TRANSMISIÓN DEL LITORAL S.A. y LÍNEAS MESOPOTÁMICAS S.A., que operan en
+        virtud de habilitaciones técnicas específicas y no revisten la condición de agentes del MEM,
+        y como distribuidor a través de EDERSA, EDET y EJESA).
+45.     Respecto del mercado aguas arriba, al presente análisis le caben las consideraciones
+        efectuadas en el apartado anterior.
+46.     En cuanto al mercado aguas abajo de distribución de energía eléctrica, cabe señalar que, al
+        tratarse de un servicio concesionado en forma exclusiva por regiones, cada oferente
+        constituye en sí mismo un monopolio natural y legal en la zona geográfica adjudicada. Así,
+        en el caso bajo análisis, el servicio de distribución ofrecido por el grupo EDISON a través de
+        EDERSA, EDET y EJESA, en las provincias de Río Negro, Tucumán y Jujuy, respectivamente,
+        se encuentra regulado, sujeto a las mismas limitaciones legales que en el caso del transporte
+
+  20    Aunque improbable desde el punto de vista normativo.
+
+
+                                                                   RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                   Página 14 de 16
+      (cada empresa concesionaria tiene sus propias tarifas).
+47.   En este sentido, la ex CNDC se expidió al respecto en anteriores ocasiones,21 al señalar que
+      “[l]a actividad de distribución eléctrica en la República Argentina tiene en todas las jurisdicciones
+      carácter de monopolio natural de capital intensivo y está sujeta a regulación federal o local, según el
+      caso. A su vez, ha sido definida como servicio público (conferido por Ley Marco Regulatorio
+      Eléctrico)”. Asimismo, indicó que “[a]tento al carácter de exclusividad zonal del servicio, no existen
+      otras empresas dentro del área de concesión que puedan ofrecer el servicio de distribución de energía
+      eléctrica. Más precisamente, los clientes no pueden prescindir de la distribución eléctrica de la empresa
+      concesionaria de su zona para optar por otra distribuidora”.
+48.   Incluso, sostuvo, respecto del mercado en cuestión, que “[c]ada distribuidor opera conforme a lo
+      previsto en los respectivos contratos de concesión, los cuales establecen, entre otras cosas, el área de
+      sus respectivas concesiones, la calidad del servicio que deben prestar, las tarifas que se hallan
+      autorizados a cobrar, y su obligación de satisfacer la demanda” y también que “[c]ada provincia (…)
+      determina el marco regulatorio a nivel provincial, y otorga en consecuencia las distintas concesiones
+      para la distribución de energía eléctrica a nivel provincial”.
+49.   En consecuencia, cabe considerar que el reforzamiento vertical producido a partir de la
+      transacción analizada no representa una amenaza real o potencial a la competencia en los
+      mercados relevantes relacionados.
+50.   Por lo tanto, en el presente caso, se concluye que los efectos verticales analizados no revisten
+      entidad en términos de eventuales efectos anticompetitivos derivados de la presente
+      transacción en los mercados relevantes considerados.
+III.3. Cláusulas de restricciones accesorias a la competencia
+
+51.   Esta SCE no advierte la presencia de cláusulas potencialmente restrictivas de la competencia
+      en la documentación contractual acompañada por la parte notificante.
+
+IV    CONCLUSIONES
+
+52.   De acuerdo con lo expuesto precedentemente, esta SECRETARÍA DE
+      CONCENTRACIONES ECONÓMICAS, conforme lo dispuesto por el artículo 31, inc. d), de
+      la Ley 27.442, opina que la operación de concentración económica notificada no infringe el
+      artículo 8º de la norma citada, al no disminuir, restringir o distorsionar la competencia de
+      modo que pueda resultar perjuicio al interés económico general.
+53.   Por ello, aconseja al TRIBUNAL DE DEFENSA DE LA COMPETENCIA autorizar la
+      operación de concentración económica que consiste en la adquisición del 50% del capital
+      social y votos de COMPAÑÍA INVERSORA EN TRANSMISIÓN ELÉCTRICA CITELEC S.A.
+      por parte de TRANSMISIÓN ELÉCTRICA S.A., todo ello en virtud de lo establecido en el
+      artículo 14, inc. a), de la Ley 27.442.
+54.   Elévese el presente Dictamen al TRIBUNAL DE DEFENSA DE LA COMPETENCIA, a sus
+      efectos.
+
+ 21   Véase el expediente N.º 0078043/2013, caratulado “EMPRESA DISTRIBUIDORA Y COMERCIALIZADORA
+      NORTE S.A. Y SERVICIOS DE DISTRIBUCIÓN ELÉCTRICA BUENOS AIRES NORTE S.L. S/
+      NOTIFICACION ART. 8º LEY N.º 25.156 (CONC. 1062)”; véase el expediente N.º 064-006674/2001 (CONC.
+      325), caratulado “EDENOR; EDFI; YPF; ENDESA Y EASA S/ NOTIFICACIÓN ART. 8 LEY 25.156”.
+
+
+                                                                        RE-2026-111257764-APN-SCE#ANC
+
+
+                                                                        Página 15 de 16
+RE-2026-111257764-APN-SCE#ANC
+
+
+Página 16 de 16
+                                                    República Argentina - Poder Ejecutivo Nacional
+                                                            Año de la Grandeza Argentina
+
+                                                             Hoja Adicional de Firmas
+                                                                Dictamen Técnico
+
+Número: RE-2026-111257764-APN-SCE#ANC
+
+                                                                                                      CIUDAD DE BUENOS AIRES
+                                                                                                     Martes 17 de Noviembre de 2026
+
+Referencia: Conc. 2147 - Dictamen SCE [aprueba]
+
+
+El documento fue importado por el sistema GEDO con un total de 16 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2026.11.17 14:08:09 -03:00
+
+
+Germán Augusto Zamorano
+Secretario
+Secretaría de Concentraciones Económicas
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                       Digitally signed by GESTION DOCUMENTAL
+                                                                                                       ELECTRONICA - GDE
+                                                                                                       Date: 2026.11.17 14:08:10 -03:00
+

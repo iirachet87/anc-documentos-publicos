@@ -1,0 +1,735 @@
+# CISCO SYSTEMS INC. INTERNATIONAL BUSINESS CORPORATION
+# Tipo: concentraciones | Dictamen: 38 | Resolución: 42 | Fecha: 2000-03-31
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/38_0.pdf
+# Texto extraído automáticamente (ocr); puede contener errores. Citar siempre el PDF oficial.
+
+M.E.
+
+ESGRALD N"
+
+123
+
+AREA
+EN
+
+42
+
+AB Y
+db -RTO DEMATINE
+
+BUENOS ArrEs, 3 1 MAR 2000
+
+VISTO el Expediente N* 064-021741/99 del Registro del MINISTERIO DE
+
+ECONOMÍA, y
+
+CONSIDERANDO:
+
+Que el artículo 58 de la Ley N* 25.156 faculta a la Autoridad de Aplicación de la Ley N*
+22.262 a intervenir en las causas que se inicien durante la vigencia de la primera de las normas legales
+citadas. subsistiendo sus funciones hasta que se constituya y se ponga en funcionamiento el
+TRIBUNAL NACIONAL DE DEFENSA DE LA COMPETENCIA en el ámbito del MINISTERIO
+DE ECONOMÍA.
+
+Que, en consecuencia, las operaciones de concentración económica en las que
+intervengan empresas cuya envergadura determine que deban realizar la notificación prevista en el
+artículo 8% de la Ley N? 25.156, procede su presentación y tramitación por los obligados ante la
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA, en virtud de lo dispuesto y por la
+integración armónica de los artículos 6” a 16 y 58 de la Ley N* 25.156.
+
+Que las presentes actuaciones dan cuenta de la notificación presentada en los términos del
+referido articulo 8? de la Ley N? 25.156 y con relación a la operación de concentración económica
+llevada a cabo, consistente en la adquisición por parte de CISCO SYSTEMS INC. de ciertos activos
+de la División de Hardware de INTERNATIONAL BUSINESS MACHINES CORPORATION, acto
+que encuadra en el artículo 6”, inciso d), de la Ley N' 25.156.
+
+Que la operación de concentración económica que se notifica con incidencia en los
+mercados nacionales de comercialización de ruteadores, switches, concentradores y controladores de
+interconexión, no infringe en forma alguna el artículo 7” de la Ley N* 25.156 al no disminuir.
+
+restringir o distorsionar la competencia, de modo que pueda resultar perjuicio al interés económico
+
+
+M.E.
+
+«SGRALD N?
+
+23
+
+¡OCBERTO LEMATINE
+IRECCION DESPACHO
+
+Que el suscripto comparte los términos del Dictamen emitido por la COMISIÓN
+NACIONAL DE DEFENSA DE LA COMPETENCIA dependiente de la SECRETARÍA DE
+DEFENSA DE LA COMPETENCIA Y DEL CONSUMIDOR al cual cabe remitirse en honor a la
+brevedad, y cuya copia autenticada se incluye como ANEXO 1 y es parte integrante de la presente.
+
+Que el infrascripto resulta competente para el dictado del presente acto en virtud de lo
+
+establecido en los artículos 13 y 58 de la Ley N* 25.156.
+
+Por ello,
+EL SECRETARIO DE DEFENSA DE LA COMPETENCIA Y DEL CONSUMIDOR
+RESUELVE:
+
+ARTÍCULO 1? .- Autorizar la operación de concentración económica notificada consistente en la
+adquisición por parte de CISCO SYSTEMS INC. a nivel mundial de los activos de la División de
+Hardware de INTERNATIONAL BUSINESS MACHINES CORPORATION, de acuerdo a lo
+previsto en el articulo 13 inc. a) de la Ley N” 25.156.
+
+ARTÍCULO 2? - Considérese parte integrante de la presente al Dictamen emitido por la COMISION
+NACIONAL DE DEFENSA DE LA COMPETENCIA de fecha 29 de marzo del año 2000, que en
+DOCE (12) fojas autenticadas se agrega como Ánexo ].
+
+ARTÍCULO 3". - Registrese, comuniquese + .uhívese.
+
+RESOLUCIÓN N* 4 Q
+
+
+A
+
+227 CUNTINE Dz. Alejandro J.
+oler Ai AC Comisión Nociona! de Defensa de a oncie
+« Secrefarlo
+Poncisadn Hacioned de Defemio de la Ferypatoncia
+Expte. N* 064-021741/99
+DICTAMEN CONCENT. N* 389
+BUENOS AIRES, 2 9 MAR 2000
+SEÑOR SECRETARIO:
+
+Elevamos para su consideración el presente dictamen referido a la operación de
+concentración económica que consiste en la adquisición de ciertos activos de la División de
+Hardware de INTERNATIONAL BUSINESS MACHINES CORPORATION (en adelante
+“IBM”) por parte de la firma CISCO SYSTEMS INC. ( en adelante “CISCO”).
+
+M.E.
+
+DNESGRALY
+Las empresas involucradas dieron cumplimiento en tiempo y forma a lo dispuesto en el
+3 2 3 articulo 8? de la Ley N* 25.156, de Defensa de la Competencia, notificando la operación ante
+
+la COMISIÓN NACIONAL.DE DEFENSA DE LA COMPETENCIA (CNDC).
+
+VA L- NATURALEZA DE LA OPERACION Y ACTIVIDAD DE LAS PARTES
+
+E 1. La operación objeto de notificación se refiere a un Contrato de Licencia, Transferencia
+
+de Propiedad Intelectual y Términos Adicionales que se llevará a cabo entre IBM y
+
+( CISCO, asi como también a la firma de la cláusula 2 de la Reforma N* 11 al Contrato de
+
+5 soporte del Vendedor N* 08670, por medio de los cuales IBM se obliga a transferir a
+
+Cu) CISCO la propiedad intelectual correspondiente a ciertos productos informáticos de
+
+/ trabajo en red ( de ruteo y conmutación) desarrollados y vendidos hasta el momento por
+
+le la División de Hardware de IBM y a implementar un plan migratorio a fin de transferir a
+aquellos clientes de 18M, que asi lo desearan, hacia productos equivalentes de CISCO.
+
+—
+¡37
+
+2. CISCO SYSTEMS INC es una sociedad holding, debidamente constituida conforme a la
+Y legislación vigente en Estados Unidos de América, cuya actividad comercial de alcance
+
+
+A a ES copia MN
+
+FIEL DEL PIGINAL|
+
+( Dx. Alejandió L.Anganut
+Ministerio de Economia es pejece5o >7MATINE Comisión Nacional de Defensa e la Competencia
+Srmatta de Dif de lo Empate y del Eat. ar DLSFACHO Secretarl
+Rorrivión Nemiemad de Deficasa de la Competencia .
+
+42
+
+mundial, es la producción, elaboración, desarrollo, representación, comercialización y
+distribución de la línea completa de máquinas y equipos informáticos de computación en
+todas sus formas, sus repuestos y accesorios, manufacturados, comercializados o con
+licencia de CISCO o cualquier subsidiaria o afiliadas; incluyendo además prestación de
+servicios en general, técnicos, de mantenimiento y consultoría sobre dichos productos
+así como también la explotación de marcas, patentes y derechos de propiedad
+intelectual e industrial (fs. 2.185 del Estatuto).
+
+3. CISCO es actualmente una empresa lider en redes de intemet y sus productos
+
+p comprenden una gama de hardware y software en el campo informático de trabajo en
+
+> red. Su volumen de negocios asciende a OCHO MIL QUINIENTOS MILLONES DE
+DOLARES (US$ 8.500.000.000).
+
+4. En Argentina, CISCO controla a la empresa CISCO SYSTEM ARGENTINA S.A, la cual
+no se dedica a la producción sino que desarrolla actividades de preventa y marketing.
+
+ME.
+
+20ESGRALD ¿y
+
+323
+
+Tampoco realiza importaciones de los productos que CISCO produce, ya que las
+mismas son llevadas a cabo directamente por los mismos clientes o por distribuidores
+independientes. El volumen de negocios registrado durante el ejercicio fiscal 1998 fue de
+VEINTISEIS MILLONES CIEN MIL PESOS ($26.100.000), mientras que al año siguiente
+alcanzó los CUARENTA Y TRES MILLONES SETECIENTOS MIL PESOS
+1 ($43.700.000).
+
+5. IBM es una sociedad debidamente constituida de conformidad con las leyes de Estados
+
+Unidos de América, que tiene por objeto dedicarse a cualquier actividad lícita para la
+
+» / cual pueden constituirse sociedades y ejercer las facultades de la ley de Sociedades (fs.
+
+7 1.016 del Estatuto). Es una empresa que diseña, produce, manufactura y vende
+
+componentes de información avanzada, equipo y suministro de servicios de tecnología
+
+de la información. Su volumen de negocios asciende a la suma de OCHENTA Y UN MIL
+SETECIENTOS MILLONES DE DOLARES (US$ 81.700.000.000).
+
+sd
+! ES 6. En Argentina, opera a través de IBM ARGENTINA S.A., empresa constituida bajo las
+«) leyes nacionales, cuyo volumen de negocios asciende a QUINIENTOS OCHENTA Y
+
+
+ES MEL DEL ORISINAL!
+
+Mimistorio de Eo
+Penatarta e Dif de la Forppetorcia y del Francos Dx. Alejandro Angaul
+Feist Macional de Dieferea de la Corpetorcia Comisión Nacional de Defanso de lo Competencia
+
+Secrelarlo
+42
+
+DOS MILLONES DE PESOS ($582.000.000). La actividad que desarrolla esta empresa
+se reduce al ensamblado manual y testeo de los productos.
+
+7. La operación que se describe tendrá como única contraprestación el pago a ¡8M de la
+suma de DOSCIENTOS CINCUENTA MILLONES DE DÓLARES (US$250.000.000).
+
+8. Concretamente, la operación notificada implica la adquisición por parte de CISCO, de los
+derechos de propiedad intelectual (patentes y solicitudes de patentamiento pendientes,
+derechos de autor correspondientes a documentos y programas, conocimiento, licencias
+
+rn y otros derechos) correspondiente a ciertos productos informáticos de trabajo en red (de
+ruteo y conmutación), desarrollados y vendidos hasta el momento por la División de
+Hardware de IBM. !
+
+9. En el marco del contrato referido CISCO no fabricará los productos cuyos derechos ha
+adquirido, sino que IBM pondrá en marcha un plan de migración de los clientes de sus
+
+M.E. productos transferidos (de ruteo y conmutación) hacia productos equivalentes de CISCO
+PROESGRALUN”
+
+por un periodo de tres años (fs. 532/36 Contrato de Licencia y fs. 663 de la presentación,
+fs. 590, pto. 2 del de la Reforma N* 11). La meta del plan es la de asegurar el mayor
+nivel de satisfacción del cliente con la menor interrupción de las operaciones comerciales
+de IBM quien será responsable de proveer soporte, incluyendo servicio de garantia, para
+todos los productos por ella vendidos (fs. 548 del Contrato).
+
+Asimismo, IBM se compromete a discontinuar la producción de los Productos
+transferidos por el periodo máximo de un año luego de la Fecha de Cierre (fs. 549 del
+Contrato de Transferencia), al tiempo que se compromete a distribuir (con carácter no
+exclusivo) los productos CISCO por un periodo inicial de dos años, sujeto a renovación
+anual una vez transcurrido el periodo inicial (según el Contrato de Servicio de Soporte al
+Proveedor N* 08670, celebrado el día 8 de julio de 1996).
+
+11. Al mismo tiempo y en virtud de la Reforma 11 al mencionado contrato, IBM se
+compromete a realizar una serie de acciones en su carácter de distribuidor de CISCO, a
+saber:
+
+
+(me DEL OBIGINAL;
+
+u Ue
+Ministerio de Eeonomta A. oa ejandro d Angoul
+a Sites de Enmenda : A EN ano "me con Alo de Defensa de la Competencia
+Rerición Namiomal de Defensa de la Ecmpntorecia Secrelario
+
+42
+
+a) Invertir en el entrenamiento de personal para el diseño, venta e instalación de
+soluciones que incluyan productos CISCO, de conformidad con ciertos estándares
+certificados globales y regionales de CISCO.
+
+b) Recibir descuentos adicionales y soporte de CISCO en reconocimiento de su
+experiencia e inversiones en especialización en aplicaciones de voz y en SNA
+(System Network Architecture)! IP (Intemet Protocol). Tendrá a su disposición
+ciertas facilidades ofrecidas a distribuidores claves en los EEUU, como acceso
+preferencial al centro de asistencia técnica de CISCO, permiso para acceder y
+despachar repuestos directamente desde la organización logística de CISCO.
+
+Th c) Habiendo sido designada para apoyar y mantener los productos CISCO, deberá
+disponerse para ser la opción  preestablecida de servicios de
+mantenimiento/soporte en relación con los productos que vende, salvo que los
+clientes soliciten lo contrario.
+
+M.E. 12. En la misma Reforma 11, la Cláusula 2 establece que, con relación a ciertos clientes
+
+ROESGRALD N"
+
+323
+
+individualizados e identificados por IBM como compradores de los productos IBM objeto
+de la operación notificada, CISCO e IBM desarrollarán en forma conjunta una estrategia
+de ventas a fin de ofrecer a dichos clientes productos CISCO en lugar de productos IBM,
+los cuales IBM dejará de producir y vender en virtud de lo dispuesto en el Contrato. A fin
+de que la migración pueda hacerse efectiva, IBM deberá ofrecer inicialmente solo
+productos de CISCO objeto de la presente operación, sin perjuicio que, si el cliente asi lo
+solicitara, o si los productos de CISCO no resultaren técnicamente apropiados, podrá
+
+1
+
+A : está obligado a ofrecer un producto de CISCO en aquellos casos en que IBM posea un
+
+ofrecerse un producto que compita con el ofrecido en primer término, Asimismo, IBM no
+
+producto que compita con dicho producto de CISCO (fs. 2.113).
+
+13. Es importante señalar que entre las condiciones previas al cierre de la operación
+constaba la aprobación de la autoridad de competencia de los Estados Unidos
+(FEDERAL TRADE COMMISSION), hecho acaecido el dia 8 de diciembre de 1999 (tal lo
+informado por las partes a fojas 1.918).
+
+
+7
+ee lA FIEL DELD
+
+/ y l
+Mimnista o de E a OSCAR RCOIOTO DEMA INE
+
+BPenatucta de Defiria de la Eorppatoreaio y del Foniemidos. — * RECCION DEFPACHO
+
+Remisión Nacional de Defiros de lo Eorqpatoraio Dx. Alejandry). Angaut
+Comistán Nacional de Definsa de la Compotencje
+Secrelarlo
+> ENCUADRAMIENTO JURIDICO. 4 2
+
+14. La operación anteriormente descripta y objeto de estudio por esta Comisión Nacional |
+encuadra en las disposiciones del artículo 6* inciso d) por tratarse de una concentración
+económica implementada a través de la transferencia de activos de una empresa a otra.
+
+15. La operación bajo estudio queda sometida a tas disposiciones de la Ley N” 25.156, en !
+virtud de lo dispuesto en el artículo 3? de la ley de la materia, ya que si bien la misma es |
+. llevada a cabo en el exterior, tiene efectos locales a través de las empresas nacionales
+T ' controladas por las involucradas en el acto que se notifica.
+
+16. Las empresas involucradas dieron cumplimiento en tiempo y forma a lo dispuesto en el
+artículo 8? de la norma legal precitada, notificando en forma completa la operación a ta
+COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA (CNDC), el día 28 de
+diciembre de 1999.
+
+M.E.
+
+PROESGRALIYN?
+
+323
+
+17, De acuerdo a lo informado en las presentaciones, el volumen de negocios total de las
+empresas involucradas supera, a nivel mundial, el umbral de DOS MIL QUINIENTOS
+MILLONES DE PESOS ($2.500.000.000) establecido en el citado articulo 8* de la ley, al
+computar el volumen de negocios de la empresa adquirente el cual, según lo
+manifestado anteriormente, está en el orden de los OCHO MIL QUINIENTOS
+
+Ñ Y MILLONES DE DOLARES (US$ 8.500.000.000).
+pS
+A
+y ( lll.- PROCEDIMIENTO
+Cul 18.El día 15 de diciembre de 1999 las empresas intervinientes notificaron, en forma
+! conjunta, la operación conforme a lo establecido en el artículo 8* de la Ley de Defensa
+tn Pl, de la Competencia.
+Y
+2 19. El día 23 del mismo mes, por carecer la presentación de toda la documentación
+
+«| solicitada, esta Comisión Nacional observó la notificación efectuada; requerimiento que
+=T fue cumplimentado en forma satisfactoria por las partes el dia 27 de diciembre.
+
+
+o | ES COPA !
+] Mi ¡FIEL GINAL:
+! Pe Ada
+As ias de E a á E LHO A
+Sisortnío de Dra de la Compacto y del Cenacrideo Pz. AlefandioN. Ador!
+A Cor. teldu Nacional de Defensa do 0: 7 09>
+Secroiaris
+
+42
+
+20. En virtud de ello, el día 28 de enero de 2000 esta Comisión ordenó el pase a estudio de
+la concentración objeto de notificación, por lo que el plazo de 45 días previsto en el
+artículo 13 de la Ley vence el 31 de marzo de 2000.
+
+[V.- EVALUACIÓN DE LOS EFECTOS DE LA OPERACIÓN DE CONCENTRACIÓN
+SOBRE LA COMPETENCIA,
+
+P 21. Como ya se ha señalado, la operación notificada se refiere a la adquisición por parte de
+CISCO de los derechos de propiedad intelectual correspondiente a los productos de
+ruteo y conmutación (“routing" y “switching") que han sido producidos y desarrollados
+hasta ahora por la División Hardware de IBM. Además, CISCO no fabricará los
+productos cuyos derechos ha adquirido, sino que IBM migrará los clientes de sus
+productos de ruteo y conmutación a productos equivalentes de CISCO.
+
+M.E.
+
+ROESGRALO 35"
+
+323
+
+22. Una primera consideración a tener en cuenta es que esta operación debe ser analizada
+dentro del contexto de veloz desarrollo de la industria de equipos informáticos yenel
+marco de las adquisiciones y consolidaciones que se están verificando en ella.
+
+23. En segundo lugar, para una definición más acabada del mercado relevante, será
+
+Y ÓN ) necesario entender el funcionamiento de las redes de transmisión de datos, cuya breve
+.. descripción se realiza a continuación.
+NT.
+24. Históricamente, han existido redes separadas para la voz (telefonia), los datos
+) ( (intercambio de datos comerciales) y la difusión (televisión por cable unidireccional).
++ Actualmente, las redes para la transmisión de voz y de datos están convergiendo para
+73) tw crear un mercado integrado para el trabajo en red. Este desarrollo se ve motorizado por
+. Una serie de factores relacionados, entre los que se pueden mencionar. el extraordinario
+/ aumento en la velocidad del procesamiento de los datos, el crecimiento de Intemet con
+- el consiguiente aumento en la demanda de transmisión de datos y la existencia de
+SF, estándares abiertos y no privados (entendiendo por ellos, aquellos que se pueden elegir
+independientemente de la elección del fabricante).
+LL
+
+
+. Es to BRO e
+¿FIEL DEL OARTGINAL
+
+Di, Alejan Angaui
+Comisión Nacional de Defekso de la Competencia
+Secrelário
+
+42
+
+25. Concretamente, el trabajo en redes de datos implica el transporte de los datos de un
+
+usuario final a otro. Cuando la red se encuentra dentro de un área geográfica limitada se
+
+la conoce con el nombre de red de área local o LAN (Local Area Network). La mayoría
+
+de estas redes están compuestas por diversos segmentos LAN unidos por un sistema de
+
+concentradores, switches y ruteadores. Las LAN ubicadas en distintas áreas geográficas
+
+pueden unirse para conformar redes de área amplia o WAN (World Area Network),
+
+siendo el ejemplo más conocido la Worid Wide Web o internet. Dentro de las redes de
+
+datos, los datos viajan de un usuario a otro bajo la forma de paquetes y los componentes
+
+PM de las redes interactúan de modo tal que el paquete viaja desde su punto de origen
+hasta su destino.
+
+26. Los switches, concentradores y muteadores se utilizan para dividir las redes grandes en
+
+ME.
+
+PROESTIALD N
+
+segmentos más pequeños reduciendo la cantidad de usuarios que comparten los
+mismos recursos y el ancho de banda de red. De esta forma, es posible reducir la
+
+congestión de red y, consecuentemente, mejorar su rendimiento.
+
+27. Particularmente, los switches para LAN permiten dedicar determinado ancho de banda a
+cada dispositivo de la red. Existen cuatro tecnologías o protocolos de conmutación que
+se utilizan en las LAN y que son las siguientes: a) Switches Ethemet, b) Switches ATM,
+
+c) Switches Token Ring y d) Switches FDDI. Todos estos protocolos sirven para conectar
+
+AN ( grupos de trabajo entre si, sin embargo, el protocolo más ampliamente usado es
+Cu E Ethernet, que es a su vez el de menor costo. Los Switches pueden funcionar en la capa
+/ de enlace de datos (o Capa 2), como así también en la capa de la red (o Capa 3). Estos
+
+y - últimos pueden tomar decisiones más sofisticadas que los sistemas de la capa 2, por
+
+( cuanto a diferencia de ellos pueden seleccionar cuál es la mejor vía para dirigir el
+paquete de datos que se transmite o bloquear distintos tipos de paquetes; mientras que
+los primeros pueden trasmitir paquetes de datos a partir de un juego de direcciones
+
+' aprendidas. Concretamente, el desplazamiento de un paquete en la capa 2 se conoce
+
+con el nombre de “conmutación O puenteo" y el realizado en la capa 3 se denomina
+
+¡
+
+
+a AA
+FIEL DE L:9
+
+1
+
+Cf ¡TO DEMATINE
+¡LION DESPACHO Dz. Alejandyó J. Angaut
+Comisión Noclonal de Defensa de la Competencia
+Bervición Aaciorat de Diaria de la Conyásiooncia Secrotarlo
+
+28. Por su parte, los concentradores son los dispositivos predecesores de los switches y
+operan en un sistema de banda compartida. Mientras que un switch transmite los datos
+en forma de paquete solamente al puerto o a los puertos de destino, un concentrador
+transmitirá todos los datos a todos los puertos a los que está conectado. Actualmente, ha
+declinando el uso de concentradores', aunque todavía 'representan prácticamente la
+mitad de todos los puertos vendidos.
+
+29. Los switches para WAN se utilizan para dirigir paquetes de datos a través de la red,
+siendo los protocolos o tecnologías más frecuentemente utilizadas Frame Relay y ATM. '
+”n Actualmente, lo usual es que los switches para WAN sean multiprotocolo,
+
+30. En cuanto a los ruteadores, estos se utilizan para dirigir paquetes de datos, entre las
+LAN o los segmentos de las LAN (es decir intemamente dentro de las redes) y pueden
+
+M.E. determinar la vía más eficiente de transmitir paquetes a través de la red, de forma de
+"ROESGRALD N?
+
+mejorar el rendimiento total de ella. Estos se clasifican teniendo en cuenta
+3 2 3 fundamentalmente su capacidad y funcionalidad. Particularmente, INTERNATIONAL DATA
+CORPORATION (IDC)? los clasifica de acuerdo al precio que registran: a) ruteadores para
+oficina pequeña u hogar (valor promedio menor a US$ 1.500); b) ruteadores para el nivel
+medio más bajo del mercado (valor promedio entre US$ 2.500 y U$S 7.999); e)
+ruteadores para nivel medio del mercado (valor promedio entre US$ 8.000 y 20.000) y d)
+
+Y ruteadores para nivel superior del mercado (valor de venta superior a US$ 20.000).
+) er
+ne . 31. Finalmente, corresponde aclarar que los controladores de interconexión son dispositivos
+utilizados para conectar una “mainframe" (computadora con una gran capacidad de
+) / almacenamiento y velocidad) de IBM a una red de datos LAN. Dentro de la definición
+7 que da IDC de controladores de interconexión existen tres tipos de productos: a)
+
+Controladores 3746-950 de IBM, b) adaptadores de estándares abiertos de IBM y c)
+ruteadores CISCO, IBM y de terceros conectados a canales.
+
+EN
+
+U Se estima que los últimos dos años las ventas mundiales de concentradores se redujeron en aproximadamente
+un $0%.
+
+? Consultora independiente de reconocida trayectoria internacional. 27
+
+
+M.E.
+
+PROESIRALO N"
+
+323
+
+OSdAR HODERTO DEMATINE
+Ministerio de Economia DIREECION DESPACHO Dz. Alejangfo J. Angant
+Besoataría de Dificso de lo Pompeo y dd Corsamidos Comisión Naciona! de Defensa de la Com,
+Boeriión Narinnad de Dificas de la Comxpatemaio
+
+32.
+
+33.
+
+E E
+
+Una de las características de este mercado en particular es la amplia posibilidad de
+reemplazo funcional, tanto entre productos como dentro de cada producto. Los
+productos involucrados en la operación bajo análisis tienen una alta diferenciación y
+existen productos que potencialmente pueden reemplazarlos y que ofrecen una gama
+de diferentes atributos. Por otra parte, los mismos no constituyen mercados estables,
+generando grandes dificultades a la hora de determinar el mercado relevante. En
+definitiva, cada nueva generación de equipos establece un cambio en las relaciones de
+competencia respecto de las previamente existentes entre distintos tipos de productos,
+Asi por ejemplo, la aparición de los switches produjo una extraordinaria caída de los
+precios de los concentradores por tratarse de productos más eficientes o con más
+atributos que los anteriores; especificamente en el caso de los concentradores de 10
+Mbps. la aparición de los switches le significó una reducción de precios de
+
+aproximadamente el 79%.
+
+Este escenario en constante evolución, ha tenido distintas consecuencias tal como
+quedó acreditado en la causa, dentro de las cuales se destaca el hecho de que
+productos que eran distintos entren en competencia directa, tal lo ocurrido con la
+convergencia de las tecnologías para redes de datos y para redes de voz, como así
+también la convergencia entre tecnologias de ruteadores y conmutadores acaecida con
+la aparición de ta última generación de switches-ruteadores.
+
+. Teniendo en cuenta todas las consideraciones precedentes, el mercado relevante del
+
+producto está conformado por switches, ruteadores, concentradores y controladores de
+interconexión en función de la aplicación que los mismos tienen. Tanto IBM como
+CISCO participan con sus productos en este mercado.
+
+. Particularmente, los productos cuyos derechos de propiedad serán transferidos en favor
+
+de CISCO, en virtud de la presente operación, son: a) Switches ATM PARA LAN
+(productos N*: 8210, 8260, 8265 y 8285); b) switches Ethemet (productos N* 8274,
+8277, 8271 y 8275; c) routeadores para inferior del mercado (productos N*: PR 49,
+2210, 2211 y 2212); d) routeador para nivel medio del mercado con funciones
+MAE(producto N*3746); e) routeador para nivel medio a alto del mercado, incluyendo
+
+sus funciones de conexión a la mainframe, caracteristica que lo conforma como
+
+
+Menisters de Economia
+Smraterío de Difireo de le Froxfatercia y ,
+. ión Mid de Des dele Bota
+
+- Fora] JE INE
+DIRA OGION DESPACHO Dx. Alejan ngaut
+. Comilén Naciona! de Deferfa de la Competens!a
+Sscrel
+
+42
+
+controlador de interconexión (producto N* 2216)" , y f) Switch para WAN (producto N*
+2220).
+
+36. El mercado geográfico pertinente para todos tos tipos de productos que sa utilizan en
+redes de datos es el mercado mundial. Esto es asi debido a que, por una parte, se trata
+de tecnologías muy sofisticadas utilizadas por empresas de alcance mundial y por la otra
+debido al elevado valor del producto en relación con los costos de transporte.
+
+n 3, Entre los diez principales proveedores de equipamiento para las redes de voz y redes de
+“datos pueden citarse: Nortel, Luscend/Ascend, Alcatel, Newbridge, Cabletron, CISCO y
+($) “3Com. Cabe señalar que la empresa IBM no es señalada como uno de los principales
+
+, Proveedores en la mayoría de las categorias de productos aquí mencionados, siendo
+“que a su vez tiene intención de abandonar el mercado de productos para redes.
+
+M.E.
+
+PROESGRALD N*
+
+: 38. En Argentina, la presente operación involucra la comercialización de ruteadores,
+3 2 3 * switches LAN y controladores de interconexión, ya que CISCO SYSTEM ARGENTINA,
+
+sin tener actividad de producción a nivel local, cumple solamente un rol de preventa y
+marketing como se ha mencionado anteriormente.
+
+39. De acuerdo a la información recabada en la causa respecto al equipamiento de trabajo
+en redes de datos, la participación de CISCO en Argentina en el equipamiento de redes
+de datos para el año 1998 alcanza al 41,3%, seguida por 3Com con una participación del
+32,7%, mientras que IBM representa tan sólo el 1,3%, ocupando el séptimo lugar entre
+las ocho empresas líderes en el mercado argentino y mundial.
+
+>
+
+s >”
+ES)
+
+y
+,
+
+eS
+
+40. En virtud de ello, se advierte que la operación de concentración no altera en forma
+significativa la estructura de mercado vigente de equipamiento para redes de datos por
+
+cuanto la participación de CISCO a posteriori de la operación se incrementa en 1,3%,
+"pasando del 41,3% al 42,6%.
+
+IS RL=
+
+? Este producto representó en 1998 aproximadamente un tercio de los despachos de controladores de
+interconexión de IBM.
+
+
+AS : Po pg 7 it
+
+ES BOPIA
+FIEL DEL ORIGINA
+
+BERTO DEMATINE
+ON DESPACHO De. Alejandto
+Comisión Naciana! de
+
+42
+
+41. Cabe señalar que esta operación es parte de la estrategia de IBM de salir de un
+mercado en el que no ha encontrado los resultados esperados por cuanto decidió
+concentrarse en una tecnología equivocada (como la Token Ring en lugar de Ethemet,
+de cuyos atributos ya nos hemos ocupado, y de System Network Architecture en lugar
+de Intemet Protocol), por cuanto la misma quedó superada por otras con mejores
+atributos y por ende más eficientes.
+
+Ministerio de E,
+e Stern de Defras de la Portas y del Eon
+End Verciión cional de Def de lo Broygatinaia
+
+42. Por todo lo expuesto, esta Comisión Nacional considera que la operación notificada no
+reviste un carácter tal que $8NDS ANMART SCAN LE ANA A ns ION ta oo
+general.
+
+CLÁUSULAS DE RESTRICCIONES ACCESORIAS
+
+43. En el punto 17 del Contrato, las partes acuerdan una cláusula de no compercscia por la
+
+M.E.
+PROESGRALD N* Cual ¡BM se compromete . por un Ppenñodo Je cinco años, 3 no Jeuxarse mu fenmíá que
+ninguna de sus subsidiarias se dedique a ninguna de las denominadas "Actividades
+3 2 3 Competitivas”, entendiéndose por las mismas el desarrollo, fabricación, o ensamble de
+
+MO , los Productos transferidos que lleven el logo de IBM u otros logos que son de propiedad
+
+exclusiva de IBM, aún cuando puede realizar las actividades permitidas en el Artículo 11
+|] titulado Discontinuidad de Productos del Contrato, asi como tambien adquirir una
+NM persona o negocio que en la fecha de tal adquisición se dedique definidas como
+
+Y E 4 “Actividades Competitivas".
+
+¿Ne . 44, Este tipo de cláusulas, llamadas por la jurisprudencia comparada como “restricciones
+* directamente vinculadas a la operación de concentración” o “restricciones accesorias”,
+
+y deben considerarse conjuntamente con la misma operación de concentración y, para
+
+y que sean aceptadas en el marco del análisis de sus efectos sobre la competencia, las
+
+mismas deben estar estrechamente relacionadas con la implementación de la operación,
+
+/ subordinadas en importancia a la misma y deben ser necesarias para su efectivización,
+debiendo asimismo ser un acuerdo entre partes que no involucre a terceros.
+
+A
+
+E 45. Esta Comisión entiende que tal restricción, con una duración temporal de cinco años, se
+A a AZ
+toma necesaria a fin de que CISCO reciba todo el beneficio de los activos que se le han
+
+
+ed
+
+IAN ES COP
+Ñ [te
+
+¿.. presente operación.
+
+“Y. CONCLUSIONES.
+
+LN 2 46. En virtud de las consideraciones precedentes esta COMISIÓN NACIONAL DE
+DEFENSA DE LA COMPETENCIA concluye que la operación en cuestión que consiste
+en la adquisición por parte de CISCO SYSTEMS INC. a nivel mundial de los activos de
+
+mM la División de Hardware de I8M, con incidencia en los mercados nacionales de
+
+O . comercialización de ruteadores, switches, concentradores y controladores de
+
+interconexión, no infringe el artículo 7% de la Ley N* 25.156 al no disminuir, restringir o
+
+distorsionar la competencia de modo que pueda resultar perjuicio al interés económico
+
+PROESGRAL.D N" "general.
+
+3 2 3 47.Por todo ello, la COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA
+aconseja al señor SECRETARIO DE DEFENSA DE LA COMPETENCIA Y DEL
+CONSUMIDOR, autorizar la operación de transferencia de activos, de acuerdo a lo
+previsto en artículo 13, inc. a) de la Ley N* 25.156.
+
+Pf.
+
+“ br. DIEGO PETRECOLLA
+
+Nocional de Dale de de Capatamcda
+ce. PRESIDENTE
+¡1 PRETO
+
+Dra. MARI, VIVIANA QUEVEDO
+veECaL
+

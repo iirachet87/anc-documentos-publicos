@@ -1,0 +1,684 @@
+# (CONC 2103) THE BRINK’S COMPANY S/NOTIFICACIÓN ART.9 DE LA LEY 27.442
+# Tipo: concentraciones | Dictamen: 102643045 | Resolución: 60 | Fecha: 2026-10-22
+# PDF oficial: https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/conc2103.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+                               República Argentina - Poder Ejecutivo Nacional
+                                        Año de la Grandeza Argentina
+
+                                           Resolución firma conjunta
+
+Número: RESFC-2026-60-APN-TDC#ANC
+
+                                                                                    CIUDAD DE BUENOS AIRES
+                                                                                      Jueves 22 de Octubre de 2026
+
+Referencia: Conc. 2103 | Resolución TDC | Art. 14, inc. a), Ley 27.442
+
+
+
+VISTO:
+
+El expediente EX-2026-46279780- -APN-DR#CNDC, caratulado                      “THE     BRINK’S     COMPANY      S/
+NOTIFICACIÓN ART. 9 DE LA LEY 27.442” (CONC. 2103).
+
+La presentación de fecha 8 de mayo de 2026 mediante la cual THE BRINK’S COMPANY notificó la operación
+de concentración económica consistente en la adquisición del control exclusivo sobre NCR ATLEOS
+CORPORATION.
+
+El Dictamen de la Secretaría de Concentraciones Económicas de la Autoridad Nacional de la Competencia (RE-
+2026-102643045-APN-SCE#ANC), emitido el 21 de octubre de 2026.
+
+El Reglamento para la Notificación de Operaciones de Concentración Económica, aprobado por Resolución (ex)
+SC 905/2023.
+
+Los Lineamientos para el Control de las Concentraciones Económicas, aprobados por Resolución (ex) SC
+208/2018.
+
+Lo dispuesto en los artículos 7º, 8º, 9º, 14, y 28, inc. b), de la Ley 27.442 y del Decreto PEN 480/2018.
+
+Y CONSIDERANDO:
+
+I. La operación notificada y las partes intervinientes
+
+La operación notificada consiste en la adquisición del control exclusivo sobre NCR ATLEOS CORPORATION
+(“NCRA”) por parte de THE BRINK’S COMPANY (“BRINK’S”). La transacción se instrumentó mediante un
+Acuerdo y Plan de Fusión firmado el 26 de febrero de 2026.
+
+BRINK’S es una compañía que cotiza en la bolsa de Nueva York y que ofrece servicios de transporte y
+procesamiento de caudales y valores, junto con servicios de cajeros automáticos (“ATM”). Su oferta incluye el
+recuento de valores, el transporte nacional e internacional, el pago de sueldos y la tercerización de tesorería, así
+como sistemas de cajas fuertes inteligentes, consultoría en medios de pago y transporte de mercaderías sensibles.
+Presta servicios a la comunidad bancaria, comercial e industrial en todo el país.
+
+NCRA es una empresa de tecnología financiera que cotiza en la bolsa de Nueva York, con sede en Atlanta,
+Estados Unidos, que presta soluciones de banca autogestionada a instituciones financieras, comercios, fabricantes,
+minoristas y consumidores. En la República Argentina, su oferta comprende el suministro de hardware y
+software de ATM, el mantenimiento de primera línea (“FLM”) y de segunda línea (“SLM”) de ATM, y servicios
+de mesa de ayuda y de monitoreo, bajo la modalidad de reporte de incidentes.
+
+Si bien ambas empresas tienen su sede en Estados Unidos, la operación tiene efectos en la República Argentina,
+en tanto ambas cuentan con subsidiarias en el país.
+
+La notificación se realizó en tiempo y forma, de conformidad con lo dispuesto en los artículos 9º y 84 de la Ley
+27.442. La operación constituye una concentración económica en los términos del artículo 7°, inc. a), de dicha
+ley.
+
+II. El Dictamen elaborado por la Secretaría de Concentraciones Económicas
+
+La Secretaría de Concentraciones Económicas ha realizado un análisis técnico riguroso de la operación
+notificada, evaluando si la adquisición del control exclusivo sobre NCRA por parte de BRINK’S infringe el
+artículo 8º de la Ley 27.442.
+
+Las actividades de las empresas involucradas evidencian una relación horizontal marginal en los servicios de
+mantenimiento de ATM, específicamente en el FLM. Dada la complementariedad entre la oferta del grupo
+adquirente y la de la empresa objeto, la Secretaría analizó también los posibles efectos de conglomerado de la
+transacción. Los servicios de monitoreo, en cambio, no presentan solapamientos, por ser de naturaleza diferente
+en uno y otro caso.
+
+Para definir el mercado relevante, la Secretaría describió el sector de los ATM y distinguió, dentro del
+mantenimiento, el FLM —reparaciones rápidas y rutinarias realizadas en el lugar, sin conocimientos técnicos
+especializados, usualmente prestadas por el deployer del ATM o por quien brinda la reposición de efectivo— del
+SLM, que comprende tareas avanzadas de reparación y mantenimiento del hardware, y que también puede ser
+prestado por el fabricante del equipo.
+
+Recordó que la Autoridad de Competencia y Mercados del Reino Unido (CMA), en el caso Diebold/Wincor,
+distinguió entre FLM y SLM por la ausencia de sustitución desde la demanda, e identificó un mercado de SLM
+para los ATM de cada fabricante, de alcance no más amplio que el nacional. De manera análoga, los servicios de
+mantenimiento de ATM requieren presencia en el país, capacidad de intervención rápida y conocimiento
+operativo local.
+
+Ante la falta de precedentes de la ex CNDC y de esta ANC sobre el hardware, el software o los servicios
+vinculados a los ATM, y dado que la transacción no genera preocupación bajo ninguna definición posible, la
+Secretaría optó por dejar abierta la definición del mercado relevante de producto y geográfico.
+
+En cuanto a los efectos horizontales, ambas empresas ofrecen FLM a nivel nacional, pero el grupo adquirente lo
+brinda en forma accesoria a otros servicios contratados previamente —principalmente la reposición de efectivo—
+y no como una oferta independiente, mientras que NCRA se especializa en el suministro de hardware y software
+de ATM. Según las partes, no compiten en forma directa: cada una presta FLM únicamente a sus propios clientes,
+de modo que sus servicios no resultan sustituibles ni participan en procesos competitivos por las mismas
+oportunidades.
+
+Toda superposición debe entenderse, entonces, como una hipótesis teórica. Aun bajo el escenario más restrictivo,
+la participación combinada posterior a la transacción resulta inferior al 10% sobre la totalidad de los ATM
+instalados en el país. La Secretaría concluyó que la operación no altera de manera significativa la estructura de la
+oferta.
+
+Respecto de los efectos de conglomerado, las empresas involucradas ofrecen servicios complementarios en la
+cadena de valor del ciclo del efectivo y de la infraestructura de ATM, lo que en abstracto permitiría estrategias
+basadas en una cartera integrada de productos y servicios. La Secretaría descartó, sin embargo, la capacidad de
+llevarlas a cabo: en los mercados adyacentes, el grupo adquirente tuvo entre 2023 y 2025 una participación ínfima
+(0-5%) en la reposición de efectivo y moderada (15-20%) en el transporte de caudales y procesamiento de
+efectivo.
+
+Ponderó, además, que las empresas enfrentan una demanda con poder compensatorio, integrada mayormente por
+entidades bancarias con elevado poder de negociación. Las entidades públicas adquieren ATM mediante
+licitaciones en las que el precio es el principal factor de decisión; las privadas priorizan el desempeño y la
+funcionalidad, y pueden elegir distintos proveedores para cada componente.
+
+En la Argentina, las entidades bancarias suelen licitar por separado el hardware de ATM y los servicios
+vinculados al efectivo, y no existe una tendencia consolidada hacia el empaquetamiento de estos servicios;
+muchas, incluso, se autoabastecen de FLM. Las partes carecerían, por ello, de incentivos para empaquetar, a
+riesgo de quedar excluidas de licitaciones que exigen ofertas desagregadas. A todo evento, la ampliación de la
+oferta de la entidad fusionada incrementaría las opciones disponibles para la demanda.
+
+Sobre esa base, la Secretaría concluyó que la concentración no despierta preocupación desde el punto de vista de
+la defensa de la competencia. Señaló, asimismo, que la operación encuadra en el artículo 3°, inc. c), del ANEXO I
+de la Disposición (ex) CNDC 156/2024, pero que, al presentar efectos de cartera, queda excluida del
+Procedimiento Sumario (PROSUM) por aplicación del inciso h) del artículo 4° de esa misma disposición.
+
+Por último, la Secretaría no advirtió la presencia de cláusulas potencialmente restrictivas de la competencia en la
+documentación contractual acompañada por la parte notificante.
+
+La Secretaría recomendó, asimismo, hacer saber a BRINK’S que, por no encontrarse perfeccionada la operación
+al momento de su notificación, la autorización caducará dentro del plazo de UN (1) año contado desde su
+notificación, si la operación no fuera efectuada, conforme al artículo 14 del Decreto PEN 480/2018.
+
+El Dictamen concluye que la operación no restringe ni distorsiona la competencia de modo que pueda resultar en
+perjuicio al interés económico general, y recomienda su autorización conforme al artículo 14, inc. a), de la Ley
+27.442.
+
+III. Análisis y conclusión del Tribunal
+
+Tras examinar los antecedentes del expediente, este Tribunal comparte el análisis y las conclusiones alcanzadas
+por la Secretaría de Concentraciones Económicas en su Dictamen del 21 de octubre de 2026.
+En consecuencia, este Tribunal concluye que la operación de concentración económica notificada no infringe el
+artículo 8º de la Ley 27.442, al no restringir o distorsionar la competencia de modo que pueda resultar perjuicio al
+interés económico general.
+
+Por lo tanto, corresponde autorizar la operación de concentración económica notificada conforme a lo establecido
+en el artículo 14, inc. a), de la Ley 27.442.
+
+Corresponde, asimismo, hacer saber a THE BRINK’S COMPANY que la autorización caducará si la operación
+no fuera efectuada dentro del plazo de UN (1) año, de conformidad con el artículo 14 del Decreto PEN 480/2018.
+
+Por ello,
+
+                                            EL TRIBUNAL DE DEFENSA DE LA COMPETENCIA
+                                                            RESUELVE:
+
+Artículo 1°.- Autorizar la operación de concentración económica consistente en la adquisición del control
+exclusivo sobre NCR ATLEOS CORPORATION por parte de THE BRINK’S COMPANY, de conformidad con
+lo establecido en el artículo 14, inc. a), de la Ley 27.442.
+
+Artículo 2°.- Hacer saber a THE BRINK’S COMPANY que, conforme lo dispuesto por el artículo 14 del
+Decreto PEN 480/2018, la autorización otorgada en el artículo 1° caducará dentro del plazo de UN (1) año
+contado desde la notificación de la presente, si la operación de concentración económica no fuera efectuada.
+
+Artículo 3°.- Notifíquese a THE BRINK’S COMPANY la presente y el Dictamen de la SECRETARÍA DE
+CONCENTRACIONES ECONÓMICAS (RE-2026-102643045-APN-SCE#ANC).
+
+Artículo 4°.- Líbrese nota de estilo a la SECRETARÍA DE CONCENTRACIONES ECONÓMICAS.
+
+Artículo 5°.- Publíquese el presente y el Dictamen de la SECRETARÍA DE CONCENTRACIONES
+ECONÓMICAS en el sitio web de la Autoridad Nacional de la Competencia.
+
+
+
+
+Digitally signed by Marcelo D'Amore                               Digitally signed by Lucas TREVISANI VESPA
+Date: 2026.10.22 13:31:44 ART                                     Date: 2026.10.22 16:12:54 ART
+Location: Ciudad Autónoma de Buenos Aires                         Location: Ciudad Autónoma de Buenos Aires
+Marcelo D'Amore                                                   Lucas TREVISANI VESPA
+Vocal                                                             Vocal
+Tribunal de Defensa de la Competencia                             Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia                              Autoridad Nacional de la Competencia
+Digitally signed by Eduardo Rodolfo Montamat
+Date: 2026.10.22 17:38:20 ART
+Location: Ciudad Autónoma de Buenos Aires
+
+Eduardo Rodolfo Montamat
+Presidente
+Tribunal de Defensa de la Competencia
+Autoridad Nacional de la Competencia
+
+
+
+
+                                               Digitally signed by GESTION DOCUMENTAL
+                                               ELECTRONICA - GDE
+                                               Date: 2026.10.22 17:39:48 -03:00
+AL TRIBUNAL DE DEFENSA DE LA COMPETENCIA:
+
+La SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (SCE) eleva para su
+consideración el presente dictamen, referido a la operación de concentración económica que
+tramita bajo expediente EX-2026-46279780- -APN-DR#CNDC, caratulado "THE BRINK’S
+COMPANY S/ NOTIFICACIÓN ART. 9 DE LA LEY 27.442" (CONC 2103).
+
+I    DESCRIPCIÓN DE LA OPERACIÓN Y ACTIVIDAD DE LAS PARTES
+
+1.    La operación notificada consiste en la adquisición del control exclusivo sobre NCR
+      ATLEOS CORPORATION (“NCRA”), por parte de THE BRINK’S COMPANY
+      (“BRINK’S”).
+2.    La transacción se implementó por medio de un Acuerdo y Plan de Fusión firmado el 26
+      de febrero de 2026.
+3.    BRINK’S es una compañía que cotiza en la bolsa de New York y que ofrece servicios de
+      transporte y procesamiento de caudales y valores, junto con servicios de cajeros
+      automáticos (“ATM”), lo cual incluye los servicios de recuento de valores, transporte
+      nacional e internacional, servicio de pago de sueldos y de tercerización de tesorería.
+      También ofrece sistemas de cajas fuertes inteligentes con terminales interactivas y
+      software aplicativo, servicios de consultoría en medios de pago y servicios de transporte
+      de mercaderías sensibles. BRINKS presta servicios a la comunidad bancaria, comercial
+      e industrial en todo el país.
+4.    NCRA es una empresa de tecnología financiera que cotiza en la bolsa de New York,
+      con sede en Atlanta, Estados Unidos, que presta soluciones de banca autogestionada a
+      una base global de clientes, que incluye instituciones financieras, comercios,
+      fabricantes, minoristas y consumidores. La oferta de NCRA en la República Argentina
+      comprende el suministro de hardware de ATM operados por los clientes; el suministro
+      de software ATM; mantenimiento de primera línea de ATM (“FLM”); mantenimiento de
+      segunda línea de ATM (“SLM”); servicios de mesa de ayuda y servicios de monitoreo,
+      bajo la modalidad de servicios de reporte de incidentes.
+5.    El perfeccionamiento de la transacción se estima que se lleve a cabo el primer semestre
+      del 2027 y su notificación a la AUTORIDAD NACIONAL DE LA COMPETENCIA
+      (ANC) se realizó el 8 de mayo de 2026.
+
+II    ENCUADRAMIENTO JURÍDICO Y PROCEDIMIENTO
+
+6.    El 8 de mayo de 2026, BRINK’S notificó la operación de concentración económica
+      mediante la presentación del formulario F0. La notificación fue realizada en tiempo y
+      forma, de acuerdo con lo estipulado en los artículos 9º y 84 de la Ley 27.442 de Defensa
+      de la Competencia (LDC).
+
+
+
+
+                                                              RE-2026-102643045-APN-SCE#ANC
+
+
+                                                              Página 1 de 9
+7.    La operación notificada constituye una concentración económica en los términos del
+      artículo 7º, inc. a), de la LDC.
+8.    La obligación de efectuar la notificación obedece a que el volumen de negocios de las
+      firmas afectadas supera la suma correspondiente a cien millones (100.000.000) de
+      unidades móviles —monto que, al momento de la notificación de la operación,
+      equivalía a PESOS CIENTO CUARENTA Y CINCO MIL CINCO MILLONES (AR$
+      145.005.000.000)—, lo cual se encuentra por encima del umbral establecido en el
+      artículo 9° de la LDC, y la transacción no encuadra en ninguna de las excepciones
+      previstas en dicha norma.1
+9.    Al momento de su notificación, la fusión no fue perfeccionada, por lo que resulta
+      necesario hacer saber a la empresa notificante que, conforme lo dispuesto por el
+      artículo 14 del decreto PEN 480/18 reglamentario de la LDC, la autorización que más
+      adelante se recomienda caducará dentro del plazo de UN (1) año contado desde la
+      notificación de la autorización expresa, si la operación de concentración económica no
+      fuera efectuada.
+10.   El 15 de mayo de 2026 —y tras analizar la presentación efectuada—, esta SCE
+      consideró que la información aportada se hallaba incompleta, solicitando el formulario
+      F1 y formulando observaciones y comunicando a la parte notificante que el plazo
+      previsto en el artículo 14 de la LDC no comenzó su cómputo y que el mismo quedaría
+      automáticamente suspendido hasta tanto no diera cumplimiento a lo solicitado.2
+11.   El 18 de mayo de 2026 se solicitó al BANCO CENTRAL DE LA REPÚBLICA
+      ARGENTINA (BCRA) la intervención que le compete con respecto a la operación de
+      concentración notificada, de acuerdo con lo estipulado en el artículo 17 de la LDC. El
+      BCRA no dio respuesta a la intervención solicitada, por lo que se concluye —por
+      aplicación del artículo citado— que no tiene objeción alguna que formular a la
+      operación notificada.
+12.   El 20 de agosto de 2026, la parte notificante dio respuesta a lo solicitado, teniéndose
+      por completo el formulario F0+F1.
+13.   El plazo estipulado en el artículo 14 de la LDC inició su cómputo el día hábil posterior
+      a la fecha mencionada.
+
+ 1    La Ley 27.442 establece en su artículo 85 que “A los efectos de la presente ley defínase a la unidad móvil como
+      unidad de cuenta. El valor inicial de la unidad móvil se establece en veinte (20) pesos, y será actualizado
+      automáticamente cada un (1) año utilizando la variación del índice de precios al consumidor (IPC) que publica el
+      Instituto Nacional de Estadística y Censos (INDEC) o el indicador de inflación oficial que lo reemplace en el futuro.
+      La actualización se realizará al último día hábil de cada año, entrando en vigencia desde el momento de su
+      publicación. La Autoridad Nacional de la Competencia publicará el valor actualizado de la unidad móvil en su página
+      web”. El 19 de enero de 2026, la Autoridad Nacional de la Competencia dictó la Resolución 6/2026, que
+      estableció el valor de la unidad móvil en mil cuatrocientos cincuenta pesos con cinco centavos (AR$
+      1450,05).
+ 2    El 17 de noviembre de 2025, mediante Decreto PEN 810/2025, fue constituida la AUTORIDAD
+      NACIONAL DE LA COMPETENCIA (ANC) con el nombramiento de su Presidente, de dos vocales del
+      Tribunal de Defensa de la Competencia, y de los Secretarios Instructores de Conductas Anticompetitivas y
+      de Concentraciones Económicas. Ahora bien, en lo que es pertinente, el Decreto PEN 480/2025 establece en
+      su artículo 6º que “[h]asta tanto la estructura organizativa de la AUTORIDAD NACIONAL DE LA
+      COMPETENCIA cuente con plena operatividad, la ex COMISIÓN NACIONAL DE DEFENSA DE LA
+      COMPETENCIA continuará actuando… con su estructura actual…”.
+
+
+
+                                                                               RE-2026-102643045-APN-SCE#ANC
+
+
+                                                                               Página 2 de 9
+III EFECTOS DE LA OPERACIÓN NOTIFICADA
+
+III.1. Naturaleza de la operación
+
+14.   La operación consiste en la adquisición del control exclusivo sobre NCRA, por parte de
+      BRINK’S.
+15.   Si bien BRINK´S y NCRA tienen su sede en Estados Unidos, la operación tiene efectos
+      en la República Argentina en tanto ambas empresas cuentan con subsidiarias en el
+      país.
+16.   A continuación, se presentan las empresas afectadas y la actividad que desarrolla cada
+      una en el país:
+
+        Tabla 1│ Actividades de las empresas afectadas en la República Argentina
+
+                 Empresa                                     Actividad económica
+
+
+                                           Grupo Adquirente
+
+
+                                             Desarrolla actividades en (a) servicios de gestión
+                                               integral de cajeros automáticos (ATM managed
+                                           services), que comprenden (i) reposición de efectivo,
+                                           incluyendo la gestión y manipulación de valores, lo
+                                             que implica el transporte y la carga de efectivo en
+                                          los cajeros automáticos, así como el monitoreo de los
+                                             niveles de efectivo en los mismos; (ii) servicios de
+                                            seguridad consistentes en la provisión de guardias
+      BRINK´S ARGENTINA S.A.               in situ, en particular cuando los cajeros automáticos
+                                             son abiertos o se encuentran en mantenimiento; y
+                                                 (iii) servicios de monitoreo; así como en (b)
+                                                    mantenimiento de cajeros automáticos,
+                                              específicamente servicios de mantenimiento de
+                                              primera línea (FLM, por sus siglas en inglés), los
+                                          cuales suelen prestarse como un servicio accesorio a
+                                                   la reposición de efectivo y no de manera
+                                                                 independiente.3
+
+
+
+
+ 3    FLM se refiere a servicios básicos de mantenimiento en el lugar, consistentes en intervenciones simples y
+      rutinarias, tales como el reemplazo de consumibles y la resolución de inconvenientes técnicos menores,
+      que pueden llevarse a cabo sin necesidad de conocimientos técnicos especializados y que, por lo general,
+      son prestados a nivel local como parte de servicios operativos más amplios vinculados a cajeros
+      automáticos.
+
+
+
+                                                                        RE-2026-102643045-APN-SCE#ANC
+
+
+                                                                        Página 3 de 9
+                                            Presta servicios de reposición de efectivo. Manipula
+               DUCIT S.A.                    y procesa efectivo, y brinda servicios de bóveda.
+                                            Custodia y gestiona efectivo y otros objetos de valor.
+
+
+        BRINK´S SEGURIDAD                     Prestación de servicios de seguridad corporativa.
+         CORPORATIVA S.A.                          Servicios de vigilancia física en el lugar.
+
+
+                                                Prestación de servicios generales de logística y
+      BRINK´S LOGÍSTICA S.A.
+                                                         transporte terrestre de carga.
+
+
+                                                     Objeto
+
+
+                                            Se encuentra activa en (i) la provisión de hardware de
+                                              cajeros automáticos operados por clientes, (ii) la
+                                             provisión de software para cajeros automáticos, (iii)
+                                            servicios de FLM, (iv) servicios de segunda línea de
+      NCR ARGENTINA S.R.L.
+                                             mantenimiento (SLM, por sus siglas en inglés), (v)
+                                                servicios de mesa de ayuda (help-desk), y (vi)
+                                               servicios de monitoreo en forma de reportes de
+                                                                 incidentes.
+
+                      Fuente: SCE en base a información provista por las partes notificantes.
+
+17.   Las actividades desarrolladas por las empresas evidencian una relación horizontal
+      marginal en los servicios de mantenimiento de cajeros automáticos (ATM),
+      específicamente en los servicios de mantenimiento de primera línea o FLM.4
+18.   Asimismo, dada la complementariedad entre el grupo adquirente y la objeto, en la
+      oferta de estos servicios, se analizarán posibles efectos de conglomerado derivados de
+      la transacción.
+
+ 4    En su presentación, las partes informan que los servicios de monitoreo de las fusionadas son de naturaleza
+      diferente. En el caso de BRINK´S, consisten en el seguimiento de fallas técnicas de los ATM y de los
+      niveles de efectivo contenidos en los mismos. En Argentina, BRINK´S no utiliza herramientas de
+      monitoreo propias, sino que recibe alertas e información directamente a través del software de sus clientes.
+      Los servicios de monitoreo de BRINK´S se brindan, por lo general, como un servicio accesorio a su oferta
+      de reposición de efectivo. Si bien BRINK´S ofrece servicios de monitoreo de manera independiente, en la
+      actualidad no presta dichos servicios en forma independiente en el país. BRINK´S también ofrece a las
+      entidades bancarias servicios de monitoreo de alarmas de seguridad destinados a prevenir incidentes de
+      seguridad, tales como sensores sísmicos, que son detectores especializados de vibraciones instalados en
+      ATM para protegerlos contra robos mediante la identificación, en tiempo real, de los patrones de vibración
+      característicos de herramientas de intrusión y de apertura de bóvedas. Por su parte, NCRA presta servicios
+      de monitoreo utilizando su propio software de monitoreo, los cuales se materializan en servicios de reporte
+      de incidentes, y no presta servicios de monitoreo de alarmas de seguridad. En consecuencia, los servicios
+      de monitoreo no presentan solapamientos, de modo que no serán objeto de análisis adicional en el
+      presente informe.
+
+
+
+                                                                            RE-2026-102643045-APN-SCE#ANC
+
+
+                                                                            Página 4 de 9
+III.2. EFECTOS DE LA OPERACIÓN NOTIFICADA
+
+III.2.1.    Definición del mercado relevante
+19.        Un cajero automático (ATM) es una terminal bancaria electrónica de autoservicio que
+           permite a los usuarios realizar transacciones financieras básicas, tales como la
+           extracción de efectivo, sin la intervención de personal de una sucursal bancaria.
+           Cualquier usuario que posea una tarjeta bancaria (de crédito o de débito) puede
+           acceder a efectivo a través de un ATM.
+20.        En términos generales, el sector de los ATM comprende diversos productos y
+           servicios.5 El servicio esencial que prestan todos los ATM es la dispensación de
+           efectivo. Algunos ATM son dispensadores monofuncionales de efectivo, mientras que
+           otros cuentan con funcionalidades más avanzadas, tales como la aceptación de
+           depósitos, la verificación, clasificación y autenticación de billetes, así como el reciclado
+           de efectivo.
+21.        Habitualmente, los ATM son ofrecidos por las entidades bancarias para uso de sus
+           propios clientes y, asimismo, para clientes de otras entidades bancarias, respecto de los
+           cuales se perciben reembolsos mediante comisiones de intercambio y/o cargos por uso.
+           A fin de habilitar transacciones de clientes de terceros bancos, los ATM deben
+           encontrarse conectados a las correspondientes redes de pago o redes de cajeros
+           automáticos y a los esquemas de tarjetas pertinentes.
+22.        A su vez, los ATM requieren asimismo un mantenimiento continuo para funcionar
+           adecuadamente y limitar los tiempos de inactividad. El mantenimiento de cajeros
+           automáticos comprende el FLM y SLM.
+23.        El FLM se refiere a reparaciones rápidas realizadas en el lugar, que incluyen, por
+           ejemplo, el reemplazo de piezas (como papel de impresión), y que pueden llevarse a
+           cabo localmente sin requerir conocimientos técnicos especializados en ATM.6 Dada la
+           naturaleza de este tipo de intervenciones, el FLM suele ser prestado por quien provee
+           el servicio de despliegue (i.e., “deployer” por su término en inglés) del ATM o por la
+           parte que brinda los servicios de reposición de efectivo.
+24.        A mayor abundamiento, el servicio de FLM se caracteriza por su naturaleza operativa,
+           descentralizada e intensiva en mano de obra, dependiendo de redes locales de
+           prestación, coordinación logística y capacidad de respuesta rápida, más que de
+           instalaciones de manufactura o procesos productivos industriales. Estos servicios
+           suelen prestarse en conexión con otras actividades vinculadas a cajeros automáticos, en
+           particular la reposición de efectivo, y se ejecutan de manera recurrente o conforme a
+           demanda.
+25.        El SLM se refiere a la realización de tareas avanzadas de reparación y mantenimiento
+           del hardware de los ATM, que comprenden servicios correctivos y preventivos, así
+           como el reemplazo de piezas.
+
+  5        Los ATM son fabricados por empresas especializadas en el rubro, tales como DIEBOLD NIXDORF, GRG,
+           HYOSUNG TNS y NCRA, entre otras.
+  6        Consisten en soporte técnico básico en el lugar, tales como reparaciones simples, reinicio de equipos y
+           reemplazo de piezas, y no involucra la adopción de decisiones estratégicas, el despliegue u operación de
+           ATM, ni servicios vinculados al efectivo que requieran acceso a bóvedas de efectivo o a infraestructura de
+           transporte.
+
+
+
+                                                                             RE-2026-102643045-APN-SCE#ANC
+
+
+                                                                             Página 5 de 9
+26.        Los servicios de mantenimiento pueden ser prestados junto con otros servicios de
+           gestión de ATM como parte de un paquete más amplio o de una solución integral, ya
+           sea directamente por el proveedor de servicios o mediante asociaciones con terceros
+           (prestadores de tales servicios). En particular, un fabricante de ATM también puede
+           brindar el servicio de SLM, de manera directa a los clientes finales (entidades bancarias
+           y titulares de sitios) o a través de proveedores de servicios de gestión de ATM y de
+           operadores independientes de cajeros automáticos (IAD, por sus siglas en inglés).
+27.        En materia de jurisprudencia internacional, la Autoridad de Competencia y Mercados
+           del Reino Unido (CMA, por sus siglas en inglés), en el caso DIEBOLD/WINCOR,7
+           distinguió entre los servicios FLM y SLM debido a la ausencia de sustitución desde el
+           lado de la demanda, e identificó un mercado diferenciado para la prestación de
+           servicios de SLM respecto de los ATM de cada fabricante de equipos originales (OEM,
+           por sus siglas en inglés). Asimismo, en dicho caso, la CMA consideró que el mercado
+           de servicios de SLM para los ATM de los OEM no debía ser más amplio que el ámbito
+           nacional, y dejó abierta la definición del mercado geográfico más amplio ante la
+           ausencia de preocupaciones desde el punto de vista de la competencia. De manera
+           análoga, los servicios de mantenimiento de ATM requieren presencia en el país,
+           capacidades de intervención rápida y conocimiento operativo local, elementos que
+           respaldan una definición del mercado geográfico de alcance nacional.
+28.        Si bien no hay antecedentes de la ex CNDC,8 ni de la actual ANC, de definiciones
+           vinculadas con el hardware o el software de los ATM, o con servicios relacionados con
+           los ATM (incluido su mantenimiento), dado que la transacción no genera preocupación
+           en términos de una posible afectación a la competencia bajo ninguna definición de
+           mercado posible, como se verá más adelante, se opta, en esta ocasión, por dejar abierta
+           tanto la definición del mercado relevante de producto como aquella del mercado
+           geográfico relevante.
+III.2.2.    Efectos horizontales
+29.        En el caso bajo análisis, las empresas involucradas ofrecen el servicio de FLM a nivel
+           nacional,9 con la particularidad de que el grupo adquirente brinda dicho servicio en el
+           marco de uno más amplio, es decir, en forma accesoria a otros servicios contratados
+           previamente (principalmente el de reposición de efectivo, dentro del servicio de
+           gestión y manipulación de efectivo) y no como una oferta independiente. Por su parte,
+           la empresa objeto se dedica al suministro de hardware y software de ATM en tanto se
+           especializa en la fabricación de cajeros automáticos.
+30.        Según las partes notificantes, estas empresas no prestan servicios de FLM en
+           competencia directa en el mercado en la medida en que cada una de ellas los brinda
+
+  7        Véase ME/6613/16 Diebold/Wincor (2017).
+  8        En precedentes en los que se mencionaron actividades vinculadas a ATM, tales como TELLEX /
+           PROSEGUR (CONC. 912) y BRINK´S / MACO (CONC. 1490), la Autoridad se refirió a dichas actividades
+           de manera meramente descriptiva, sin llevar a cabo un ejercicio específico de definición de mercado ni un
+           análisis competitivo centrado en los distintos segmentos del sector de ATM.
+  9        Se recuerda que este servicio de mantenimiento forma parte, en Argentina, de una oferta usualmente más
+           amplia, consistente en servicios de ATM a titulares de sitios y propietarios de cajeros automáticos.
+           También, que consiste en soporte técnico básico in situ (reparaciones simples, reinicio de equipos,
+           reemplazo de piezas, remoción de tarjetas bancarias trabadas en la máquina).
+
+
+
+                                                                             RE-2026-102643045-APN-SCE#ANC
+
+
+                                                                             Página 6 de 9
+           únicamente a sus propios clientes y sólo en forma accesoria a otros servicios
+           previamente contratados (es decir, no los brinda como una oferta independiente). Así,
+           los servicios de FLM provistos por el grupo adquirente no resultan sustituibles por
+           aquellos prestados por NCRA, ni ambas participan en procesos competitivos por las
+           mismas oportunidades.
+31.        En base a lo anterior, toda referencia a una eventual superposición debe entenderse
+           como una hipótesis teórica, sin perjuicio de la posición de las partes notificantes en
+           cuanto a que no existe superposición efectiva. En este sentido, las involucradas se
+           superpondrían, de manera limitada, en el servicio de FLM en particular dentro del
+           servicio de mantenimiento de cajeros automáticos, en tanto lo proveen en el marco de
+           contrataciones de índole diferente, resultantes precisamente de la oferta disímil que
+           cada una brinda localmente.
+32.        Bajo tal hipótesis, al tomar el escenario más restrictivo en base a la información
+           provista, la participación combinada post transacción resulta inferior al 10% en
+           términos de volumen, es decir, sobre la totalidad de cajeros automáticos instalados en
+           Argentina.
+33.        En consecuencia, la operación notificada no afecta la dinámica competitiva del
+           mercado relevante analizado en tanto no altera de manera significativa la estructura de
+           su oferta.
+III.2.3.    Efectos de conglomerado
+34.        La operación bajo análisis involucra empresas que ofrecen servicios que se
+           complementan en la cadena de valor del ciclo del efectivo y la infraestructura de
+           cajeros automáticos. Mientras que el grupo adquirente custodia y gestiona efectivo
+           (incluyendo su reposición en cajeros automáticos) y objetos de valor, brinda servicios
+           básicos asociados a ATM (incluyendo FLM) y ciertos servicios de monitoreo, ofrece
+           servicios de bóveda, presta servicios de logística y transporte terrestre de carga y
+           servicios de vigilancia para empresas, la empresa objeto provee servicios end-to-end
+           sobre cajeros automáticos. Así, podrían efectuar diversas estrategias anticompetitivas
+           valiéndose de una cartera integrada de productos y servicios que antes requerían
+           múltiples proveedores.
+35.        Considerando el hipotético caso en el que las fusionadas decidieran comercializar sus
+           servicios en forma conjunta en Argentina, generando efectos de cartera, cabe señalar,
+           en primer lugar, que no tendrían la capacidad para hacerlo en tanto, en mercados
+           adyacentes al de servicios de FLM, el grupo adquirente —que es quien despliega varias
+           actividades a lo largo de la cadena de valor mencionada antes— tiene participaciones
+           poco significativas. En los servicios de reposición de efectivo a nivel nacional, incluidos
+           los servicios de gestión y manipulación de efectivo, el grupo tuvo una participación
+           promedio ínfima (0-5%) entre 2023 y 2025, y en los servicios de transporte de caudales
+           y procesamiento de efectivo, la participación promedio fue moderada (15-20%).
+36.        Por otra parte, ante una eventual estrategia de oferta atada o en paquete, las empresas
+           involucradas se enfrentan a una demanda con poder compensatorio, integrada
+           mayormente por entidades bancarias (tanto privadas como públicas) con elevado
+           poder de negociación.
+37.        En el caso de las entidades bancarias del sector público, estas suelen adquirir ATM
+           mediante procesos licitatorios formales, en los cuales el precio constituye el principal
+           factor de decisión, favoreciendo así a los proveedores de menor costo. Por su parte, las
+
+                                                                    RE-2026-102643045-APN-SCE#ANC
+
+
+                                                                    Página 7 de 9
+      entidades privadas otorgan mayor relevancia al desempeño, la funcionalidad y
+      determinadas características específicas del hardware, y pueden seleccionar distintos
+      proveedores en función de la calidad de los componentes individuales.
+38.   Según las partes notificantes, en la República Argentina, las entidades bancarias suelen
+      llevar adelante licitaciones separadas para la provisión de hardware de ATM y para los
+      servicios vinculados al efectivo (tales como la reposición de efectivo), en lugar de
+      procurar soluciones integradas o externalizadas de ATM. Así, las involucradas no
+      tendrían incentivos comerciales para empaquetar servicios, dado que ello resultaría
+      incompatible con las actuales prácticas de contratación en estos mercados, y hasta
+      podría implicar el riesgo de exclusión en licitaciones que requieren ofertas
+      desagregadas. Esto retrata una demanda conformada por clientes de peso, en la cual se
+      destacan las entidades bancarias, que conservan un elevado grado de control directo
+      sobre la operación de sus ATM.10
+39.   Por lo general, los clientes en la cadena de valor de los ATM puntualmente, llevan a
+      cabo procesos de contratación estructurados y competitivos para la provisión de
+      hardware, software, servicios de mantenimiento y servicios de gestión de ATM, en los
+      cuales se invita a múltiples proveedores a presentar ofertas.11 Según las notificantes, no
+      existe en el país una tendencia consolidada hacia el empaquetamiento de estos
+      servicios, de modo tal que el hardware, el software y demás servicios de ATM, se tratan
+      de manera separada en función de las necesidades de cada cliente, teniendo en cuenta
+      que muchos de ellos se autoabastecen en ciertos servicios, en forma interna, tal el caso
+      de los servicios de FLM.
+40.   A todo evento, una eventual ampliación en la oferta de la entidad fusionada, resultante
+      de la operación bajo análisis, incrementaría el abanico de opciones disponibles para la
+      demanda, sin que ello implique una afectación negativa sobre la competencia ni una
+      limitación sobre la capacidad de elección de la demanda.
+41.   Por lo tanto, a la luz de la información provista, esta SCE entiende que la presente
+      operación no altera negativamente las condiciones de competencia imperantes en el
+      mercado relevante afectado por la misma. En este sentido, esta SCE considera que la
+      concentración bajo análisis no despierta preocupación desde el punto de vista de la
+      defensa de la competencia.
+42.   Conforme se observa del análisis efectuado, la operación notificada encuadra en el
+      artículo 3°, inc. c), del ANEXO I de la Disposición (ex) CNDC 156/2024 (publicada en el
+      B.O. 03/01/2025), que establece que “las Concentraciones horizontales, si la participación de
+      mercado conjunta en cada uno de los mercados relevantes afectados por la transacción notificada
+      resulta inferior al VEINTE POR CIENTO (20%)”, pero al presentar efectos de cartera, por
+      aplicación del inciso h) del artículo 4° de la misma disposición, queda excluida del
+      PROCEDIMIENTO SUMARIO (PROSUM).
+III.3. Cláusulas de restricciones accesorias a la competencia
+
+43.   Esta SCE no advierte la presencia de cláusulas potencialmente restrictivas de la
+      competencia en la documentación contractual acompañada por la parte notificante.
+
+ 10   En estos mercados, la demanda tiene la capacidad de cambiar de proveedor, desagregar servicios o
+      autoabastecerse.
+ 11   Es decir, llevan adelante procesos de contratación separados, por cada tipo de servicio ofrecido.
+
+
+
+                                                                          RE-2026-102643045-APN-SCE#ANC
+
+
+                                                                          Página 8 de 9
+IV    CONCLUSIONES
+
+44.   De acuerdo con lo expuesto precedentemente, esta SECRETARÍA DE
+      CONCENTRACIONES ECONÓMICAS, conforme lo dispuesto por el artículo 31, inc.
+      d), de la Ley 27.442, opina que la operación de concentración económica notificada no
+      infringe el artículo 8° de la norma citada, al no disminuir, restringir o distorsionar la
+      competencia de modo que pueda resultar perjuicio al interés económico general.
+45.   Por ello, aconseja al TRIBUNAL DE DEFENSA DE LA COMPETENCIA autorizar la
+      operación de concentración económica que consiste en la adquisición del control
+      exclusivo sobre NCR ATLEOS CORPORATION, por parte de THE BRINK’S
+      COMPANY, todo ello en virtud de lo establecido en el artículo 14, inc. a), de la Ley
+      27.442.
+46.   Asimismo, se recomienda hacer saber a THE BRINK’S COMPANY que, conforme lo
+      dispuesto por el artículo 14 del decreto PEN 480/18 reglamentario de la Ley 27.442, la
+      autorización caducará dentro del plazo de UN (1) año contado desde la notificación de
+      la autorización expresa, si tal operación no fuera efectuada.
+47.   Elévese el presente Dictamen al TRIBUNAL DE DEFENSA DE LA COMPETENCIA, a
+      sus efectos.
+
+
+
+
+                                                              RE-2026-102643045-APN-SCE#ANC
+
+
+                                                              Página 9 de 9
+                                                    República Argentina - Poder Ejecutivo Nacional
+                                                            Año de la Grandeza Argentina
+
+                                                             Hoja Adicional de Firmas
+                                                                Dictamen Técnico
+
+Número: RE-2026-102643045-APN-SCE#ANC
+
+                                                                                                      CIUDAD DE BUENOS AIRES
+                                                                                                     Miércoles 21 de Octubre de 2026
+
+Referencia: Conc. 2103 - Dictamen SCE [aprueba]
+
+
+El documento fue importado por el sistema GEDO con un total de 9 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2026.10.21 18:00:14 -03:00
+
+
+Germán Augusto Zamorano
+Secretario
+Secretaría de Concentraciones Económicas
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                       Digitally signed by GESTION DOCUMENTAL
+                                                                                                       ELECTRONICA - GDE
+                                                                                                       Date: 2026.10.21 18:00:14 -03:00
+
