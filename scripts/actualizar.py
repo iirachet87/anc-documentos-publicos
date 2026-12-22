@@ -203,7 +203,10 @@ def _sha1(ruta: Path) -> str:
 def _guardar_texto(indice: dict[str, dict], fila: dict, sha1: str, txt: str, paginas: int, metodo: str,
                    pdf_bytes: int) -> None:
     """Guarda el texto salvo que el mismo PDF (mismo sha1) ya esté en otro registro."""
-    previo = next((r["id"] for r in indice.values() if r.get("sha1") == sha1 and r["id"] != fila["id"]), None)
+    # Sólo cuenta como original un registro que ya tiene su texto: si no, dos copias pendientes de OCR
+    # se marcaban como repetidas entre sí y ninguna guardaba el texto (pasó con 14 documentos).
+    previo = next((r["id"] for r in indice.values() if r.get("sha1") == sha1 and r["id"] != fila["id"]
+                   and r.get("metodo_texto") in ("pdftotext", "ocr")), None)
     fila.update({"sha1": sha1, "paginas": paginas, "pdf_bytes": fila.get("pdf_bytes") or pdf_bytes,
                  "actualizado": time.strftime("%Y-%m-%d")})
     if previo:
