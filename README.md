@@ -8,6 +8,6 @@ Este repositorio contiene sólo material ya publicado por la autoridad:
 - `texto/<tipo>/<id>.txt`: texto extraído de cada PDF (pdftotext; OCR con Tesseract cuando el PDF es una imagen). Puede tener errores de reconocimiento: ante cualquier duda, vale el PDF oficial.
 - `scripts/`: los programas que descargan el índice y los PDF del sitio oficial, un pedido por vez y con pausa.
 
-Cuando el sitio oficial publica el mismo documento más de una vez, el texto se guarda una sola vez, en la copia más completa. Los demás registros siguen en el índice con su enlace oficial y `metodo_texto = duplicado_de:<id>`. Al 22/12/2026 hay 4.769 registros y 4.321 textos; 14 documentos están pendientes de reconocimiento de texto (`pendiente_ocr`).
+Cuando el sitio oficial publica el mismo documento más de una vez, el texto se guarda una sola vez, en la copia más completa. Los demás registros siguen en el índice con su enlace oficial y `metodo_texto = duplicado_de:<id>`. Al 22/12/2026 hay 4.769 registros y 4.330 textos.
 
 Fuentes: buscador de la CNDC (cndc.produccion.gob.ar), su sección de fallos y los buscadores temáticos de argentina.gob.ar. El texto oficial es siempre el del PDF publicado por la autoridad.
