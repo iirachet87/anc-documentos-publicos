@@ -1,0 +1,593 @@
+# (INC. V CONC. 2025) TELECOM ARGENTINA S.A. - DICTAMEN SCE: APROBACIÓN DEFINITIVA, ART. 14 INC. A)
+# Tipo: concentraciones | Dictamen: RE-2026-114720430-APN-SCE#ANC | Resolución:  | Fecha: 2026-11-27
+# PDF oficial: https://www.argentina.gob.ar/sites/default/files/2026/06/inc._v_-_conc._2025_-_dictamen_sce_aprueba.pdf
+# Texto extraído automáticamente (pdftotext); puede contener errores. Citar siempre el PDF oficial.
+
+AL TRIBUNAL DE DEFENSA DE LA COMPETENCIA:
+
+La SECRETARÍA DE CONCENTRACIONES ECONÓMICAS (SCE) eleva para su consideración el
+presente dictamen, emitido en las actuaciones que tramitan bajo el expediente EX-2026-70115946-
+-APN-DR#CNDC, caratulado “INC. V - CONC. 2025 TELECOM ARGENTINA S.A. S/INCIDENTE
+DE DESINVERSIÓN”, relativo a la operación de concentración económica que tramitó bajo el
+expediente EX-2025-22498026- -APN-DR#CNDC, caratulado “TELECOM ARGENTINA S.A. S/
+NOTIFICACIÓN ART. 9 DE LA LEY N.° 27.442” (Conc. 2025).
+
+I    ANTECEDENTES
+1.   Por Resolución TDC 38/2026 (RESFC-2026-38-APN-TDC#ANC), del 17 de junio de 2026, el
+     TRIBUNAL DE DEFENSA DE LA COMPETENCIA (TDC) subordinó la autorización de la
+     operación al cumplimiento del condicionamiento aprobado como su «Anexo I» (IF-2026-
+     60062041-APN-TDC#ANC) (el “Condicionamiento”), de conformidad con el artículo 14, inc.
+     b), de la Ley 27.442 (LDC).
+2.   La operación consiste en la adquisición del control exclusivo sobre TELEFÓNICA MÓVILES
+     ARGENTINA S.A. (“TELEFÓNICA”) y sus subsidiarias por parte de TELECOM
+     ARGENTINA S.A. (“TELECOM” y, junto a TELEFÓNICA, las “Partes Obligadas”).
+3.   El eje del Condicionamiento es la desinversión de dos paquetes de activos: el del segmento
+     móvil y el de internet residencial. A ello se suman la obligación de celebrar acuerdos de
+     compartición con el adquirente y obligaciones de conducta en los segmentos de internet
+     residencial, servicios corporativos y servicios mayoristas.
+4.   El artículo 4º de la Resolución TDC 38/2026 delegó en esta SCE la supervisión y el control del
+     cumplimiento del Condicionamiento, con las más amplias facultades, incluida la de dictar
+     las medidas complementarias e interpretativas que estime pertinentes.
+5.   Por Disposición TDC 22/2026 (DISFC-2026-22-APN-TDC#ANC), del 15 de julio de 2026, el
+     TDC designó como Agente de Monitoreo a TOGETHER BUSINESS CONSULTING S.R.L. (el
+     “Agente de Monitoreo”).
+6.   Por Disposición TDC 28/2026 (DISFC-2026-28-APN-TDC#ANC), del 4 de septiembre de
+     2026, el TDC aprobó a C.P.S. COMUNICACIONES S.A. (“METROTEL” o el “Adquirente”)
+     como adquirente de ambos paquetes de activos. Lo hizo previo dictamen de esta SCE del 31
+     de agosto de 2026 (RE-2026-84076695-APN-SCE#ANC), emitido en los términos del artículo
+     29.3 del Condicionamiento.
+7.   Esa disposición requirió a las Partes Obligadas que acompañaran la constancia de aceptación
+     de la «Oferta Irrevocable N.° 1/2026» (artículo 4º), la composición definitiva de la base de
+     clientes móviles y la modalidad de desinversión de internet residencial fuera de la Ciudad
+     Autónoma de Buenos Aires (artículo 5º), y los contratos definitivos (artículo 6º). La
+     disposición instruyó también al Agente de Monitoreo para que informara sobre el
+     cumplimiento de esos recaudos (artículo 8º).
+8.   Después de esa aprobación, METROTEL informó un cambio relevante en su composición
+     accionaria: el control indirecto de la sociedad pasó a un nuevo accionista.
+9.   Este dictamen se expide sobre dos cuestiones. La primera es sobre el cambio de control sobre
+     METROTEL informado después de su aprobación como adquirente de los paquetes de
+
+
+
+                                                                RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                Página 1 de 12
+      activos a desinvertir. La segunda es si se reúnen las condiciones del artículo 44.1 del
+      Condicionamiento para la aprobación definitiva de la operación.
+
+II    CONFIDENCIALIDAD
+10.   TELECOM pidió el tratamiento confidencial de su presentación del 16 de octubre de 2026 y
+      de la documentación acompañada, por contener información comercialmente sensible sobre
+      precios, condiciones contractuales, datos de abonados y derechos de espectro. Acompañó su
+      resumen no confidencial el 5 de noviembre de 2026 (IF-2026-107984743-APN-DTD#JGM).
+11.   METROTEL pidió el tratamiento confidencial de su presentación del 5 de noviembre de 2026
+      y retroactivamente de la que había efectuado el 13 de octubre que ya estaba vinculada sin
+      restricción en autos. El pedido incluía la identidad de las personas humanas que controlan
+      en forma indirecta a su nuevo accionista. Lo hizo para evitar el acceso de TELECOM a esa
+      información y su reproducción en resoluciones de acceso público. A requerimiento de esta
+      SCE (PV-2026-109670073-APN-SCE#ANC, del 12 de noviembre de 2026), el 24 de noviembre
+      de 2026 acompañó un resumen no confidencial de su presentación del 5 de noviembre (IF-
+      2026-113242478-APN-DR#CNDC). Ese resumen incluye la identidad de las personas
+      humanas que controlan en forma indirecta a NIPPUR y sus porcentajes de participación, el
+      volumen de negocios de METROTEL y sus subsidiarias y una descripción de las
+      participaciones de esas personas en otras sociedades. METROTEL aclaró, además, que las
+      declaraciones juradas de independencia y de competidor independiente acompañadas como
+      Anexos I y II de esa presentación no tienen carácter confidencial.
+12.   Por Disposición SCE 130/2026 - DI-2026-114651857-APN-SCE#ANC del 27 de noviembre de
+      2026, esta SCE concedió el tratamiento confidencial pedido por TELECOM respecto de su
+      presentación del 16 de octubre de 2026 y por Disposición SCE 129/2026 - DI-2026-114649238-
+      APN-SCE#ANC del 27 de noviembre de 2026 por METROTEL respecto de sus
+      presentaciones del 13 de octubre y del 5 de noviembre de 2026, en los términos de los
+      resúmenes no confidenciales acompañados.
+13.   En consecuencia, este dictamen se refiere a la información confidencial en los términos de
+      esos resúmenes y en los necesarios para fundar sus conclusiones. La identidad de las
+      personas humanas que controlan en forma indirecta a METROTEL se consigna porque figura
+      en el resumen no confidencial presentado por METROTEL.
+
+III   EL CAMBIO DE CONTROL DE METROTEL
+
+III.1. La presentación de METROTEL del 13 de octubre de 2026
+
+14.   El 9 de octubre de 2026, fuera del horario hábil, METROTEL informó al TDC, por correo
+      electrónico dirigido a la Dirección de Registro, un cambio en su control indirecto (IF-2026-
+      99671529-APN-DR#CNDC). La comunicación se recibió el 13 de octubre de 2026.
+15.   Según lo informado, ese mismo día Nippur Fiber Holdings LLC (“NIPPUR”) adquirió el 51%
+      y Beacon Fiber Holdings, LLC (“BEACON”) el 49% del capital de TELCO Holdings
+      (Cayman) Limited, controlante indirecta de METROTEL. Hasta entonces, el control último
+      de METROTEL correspondía a THE BLACKSTONE GROUP L.P. y a RIVERWOOD
+      CAPITAL II GP LTD., tal como se consideró en la Disposición TDC 28/2026.
+
+
+
+
+                                                                RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                Página 2 de 12
+16.   En esa comunicación METROTEL reprodujo, con efecto a esa fecha, la declaración jurada de
+      independencia de los artículos 28.1, inc. a), 9.1, inc. a), y 16.1, inc. a), y la de competidor
+      independiente del artículo 28.1, inc. d), del Condicionamiento.
+17.   Mediante providencia del 22 de octubre de 2026, esta SCE requirió a METROTEL que, dentro
+      de los diez (10) días: (a) explicara los motivos por los que sus accionistas consideran que la
+      adquisición de control está exenta de la obligación de notificar del artículo 9º de la LDC; (b)
+      acompañara las declaraciones juradas de independencia y de competidor independiente
+      respecto de los nuevos accionistas; y (c) informara si estos tienen participaciones en
+      sociedades con actividad en el país.
+18.   METROTEL contestó en término el 5 de noviembre de 2026 (IF-2026-109799517-APN-
+      DR#CNDC). Con esa presentación se formó informe reservado.
+III.2. La nueva estructura de control
+
+19.   NIPPUR es una sociedad organizada bajo las leyes del Estado de Delaware, Estados Unidos,
+      de propósito específico y constituida para esta inversión. Ejerce el control exclusivo de
+      TELCO Holdings (Cayman) Limited y, por esa vía, de METROTEL.
+20.   NIPPUR está controlada en forma indirecta por Luis María BLAQUIER (“LMB”), de
+      nacionalidad argentina, titular indirecto del 65% de su capital, que ejerce su control
+      exclusivo. Sebastián Luis CAPUTO (“SLC”) es titular indirecto del 35% restante. METROTEL
+      informó que no existe entre ambos un acuerdo de socios respecto de NIPPUR ni de su cadena
+      de control, de modo que SLC carece de derechos de veto sobre las decisiones estratégicas de
+      NIPPUR o de METROTEL.
+21.   BEACON es también una sociedad de propósito específico, constituida para esta inversión.
+      Según lo informado, su participación del 49% es minoritaria y pasiva: no le confiere control
+      exclusivo ni conjunto en los términos del artículo 7º de la LDC, ni influencia significativa
+      sobre las decisiones estratégicas de la sociedad.
+22.   El cambio no altera la persona del Adquirente. METROTEL es la misma sociedad que el TDC
+      evaluó y aprobó, con los mismos activos, licencias, red, personal y estados contables. Lo que
+      cambia es su controlante último, por lo que corresponde verificar, respecto de la nueva
+      cadena de control, los requisitos del Adquirente que dependen de ella.
+III.3. Independencia y supuestos de exclusión
+
+23.   METROTEL acompañó nuevas declaraciones juradas (Anexos I y II de su presentación). En
+      la de independencia declaró que ni ella, ni NIPPUR, ni la cadena de control de esta mantienen
+      ni han mantenido con las Partes Obligadas, ni con sus sociedades vinculadas o controlantes,
+      relación societaria, contractual, crediticia o de otra naturaleza que pueda comprometer su
+      independencia como operador autónomo.
+24.   Declaró, además, que ni METROTEL ni sus accionistas controlantes tienen participación
+      accionaria, directa o indirecta, en las Partes Obligadas ni en sus sociedades vinculadas o
+      controlantes; que las Partes Obligadas no tienen participación en METROTEL ni en sus
+      accionistas controlantes; y que ninguno de ellos es AMÉRICA MÓVIL, S.A.B. de C.V. ni AMX
+      ARGENTINA S.A., ni está vinculado a esas sociedades.
+25.   En la declaración jurada de competidor independiente (Anexo II), METROTEL ratificó su
+      compromiso de operar los activos adquiridos como competidor independiente, en los
+      términos del artículo 28.1, inc. d), del Condicionamiento.
+
+                                                                 RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                 Página 3 de 12
+26.   Sobre las participaciones de los nuevos accionistas, METROTEL informó que LMB es
+      accionista minoritario de tres sociedades agropecuarias de carácter familiar, sin funciones en
+      su administración. SLC tiene participaciones minoritarias en cuatro sociedades de los
+      sectores de electrónica y autopartes, hidrocarburos, distribución de energía eléctrica e
+      inmobiliario, sin ser director, síndico, gerente ni empleado de ninguna de ellas.
+27.   Ambos tienen, además, inversiones de cartera en sociedades con oferta pública, por debajo
+      del umbral del 5% a partir del cual la normativa de la Comisión Nacional de Valores obliga
+      a informar la tenencia. Según lo declarado, ninguna de las sociedades mencionadas presta
+      servicios de tecnologías de la información y las comunicaciones, es licenciataria de esos
+      servicios en el país, ni está vinculada a las Partes Obligadas o al grupo AMÉRICA MÓVIL /
+      CLARO.
+28.   De lo expuesto no surge vinculación societaria, directa ni indirecta, entre la nueva cadena de
+      control de METROTEL y las Partes Obligadas. Se mantiene, por lo tanto, el requisito de
+      independencia de los artículos 9.1, inc. a)1, y 16.1, inc. a), del Condicionamiento.
+29.   Tampoco se configura ninguno de los supuestos de exclusión de los artículos 9.32 y 16.33.
+      METROTEL no es una de las Partes Obligadas ni una sociedad vinculada a ellas; las Partes
+      Obligadas no tienen participación en su capital; y ni METROTEL ni su nueva cadena de
+      control integran el grupo AMÉRICA MÓVIL / CLARO.
+30.   La capacidad técnica y la capacidad financiera del Adquirente se evaluaron sobre la base de
+      la experiencia, la red, los estados contables y la calificación crediticia de METROTEL.
+      Ninguno de esos elementos se modifica por el cambio en el control indirecto de la sociedad.
+III.4. El personal transferido de TELEFÓNICA
+
+31.   En la declaración jurada de independencia METROTEL manifestó que ninguno de los
+      miembros de su directorio ni de su alta gerencia desempeñó funciones en TELECOM ni en
+      sus sociedades vinculadas durante los últimos tres (3) años, “... con excepción del personal de
+      Telefónica Móviles Argentina S.A. transferido y a ser transferido a Metrotel producto de la
+      desinversión”.
+32.   La excepción es compatible con el artículo 9.1, inc. a), del Condicionamiento. La segunda
+      oración de esa norma impide que los miembros de los órganos de administración y de la alta
+      gerencia del Adquirente hayan desempeñado funciones en TELECOM durante los últimos
+      tres (3) años y no menciona a TELEFÓNICA.
+33.   La distinción fue deliberada, ya que el Condicionamiento define a “TELECOM” y a
+      “TELEFÓNICA” como términos distintos, cada uno con sus sociedades controladas, y utiliza
+      la expresión “las Partes” cuando quiere comprender a ambas. Así ocurre en la primera
+
+ 1    Condicionamiento, artículo 9.1: “El Adquirente del paquete de activos del segmento móvil deberá cumplir los
+      siguientes requisitos: (a) Independencia: No tener vinculación societaria, directa ni indirecta, con las Partes. Los
+      miembros de sus órganos de administración y alta gerencia no podrán haber desempeñado funciones en TELECOM
+      durante los últimos tres (3) años. […]”.
+ 2    Condicionamiento, artículo 9.3: “No podrá ser Adquirente de los activos que componen el remedio del segmento
+      móvil: (a) Las Partes ni sus sociedades vinculadas. (b) Sociedades en las que las Partes tengan participación accionaria
+      directa o indirecta. (c) América Móvil / Claro, ni sus sociedades vinculadas.”
+ 3    Condicionamiento, artículo 16.3: “No podrán ser Adquirentes: (a) Las Partes ni sus sociedades vinculadas. (b)
+      Sociedades en las que las Partes tengan participación accionaria, directa o indirecta.”
+
+
+                                                                                 RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                                 Página 4 de 12
+      oración del mismo artículo 9.1, inc. a), que exige que el Adquirente no tenga vinculación
+      societaria con “las Partes”.
+34.   La restricción se limitó a TELECOM porque el remedio prevé que el personal de
+      TELEFÓNICA afectado a los activos pase al Adquirente junto con ellos. El «Acuerdo de
+      Transferencia de Activos» contempla la cesión de los contratos de trabajo de líderes de
+      equipo y de sus equipos, para que METROTEL cuente con la capacidad técnica y comercial
+      necesaria para operar el negocio. Extender la restricción a TELEFÓNICA frustraría esa
+      transferencia.
+35.   En consecuencia, la incorporación a METROTEL de personal proveniente de TELEFÓNICA
+      no compromete el requisito de independencia del artículo 9.1, inc. a), del Condicionamiento.
+III.5. La operación no está sujeta a notificación
+
+36.   METROTEL explicó, con la información y la documentación que acompañó, por qué la
+      adquisición de su control por NIPPUR no está sujeta a la notificación del artículo 9º de la
+      LDC.
+37.   El umbral de ese artículo —el volumen de negocios del conjunto de empresas afectadas a
+      partir del cual la operación debe notificarse— es de cien millones (100.000.000) de unidades
+      móviles. Con el valor fijado por la Resolución TDC 6/2026 ($1.450,05 por unidad), equivale a
+      $145.005.000.000 de volumen de negocios total del conjunto de empresas afectadas en el país.
+38.   NIPPUR es una sociedad de propósito específico sin volumen de negocios en la República
+      Argentina. Según METROTEL, tampoco controlan empresas con volumen de negocios en el
+      país la sociedad a través de la cual LMB controla a NIPPUR ni el propio LMB. En
+      consecuencia, el volumen de negocios relevante es el de METROTEL y sus subsidiarias —
+      TELARGINV S.A.U., INVERSORA DE TELECOMUNICACIONES S.A.U. y QUALITAS X
+      S.A.—, que en el ejercicio 2025 ascendió a $80.347.219.659, según los estados contables ya
+      agregados a este expediente.
+39.   Las tres sociedades agropecuarias en las que LMB es accionista minoritario no integran el
+      conjunto de empresas afectadas, porque LMB no tiene en ellas control ni influencia
+      sustancial. Aun si se computaran sus ingresos completos, el resultado no cambia.
+      METROTEL acompañó sus últimos balances (Anexos III a V de su presentación).
+40.   Sumados al volumen de negocios de METROTEL y sus subsidiarias, los ingresos netos de
+      esas sociedades dejan el total muy por debajo del umbral de $145.005 millones.
+41.   Las participaciones minoritarias de SLC no le otorgan el control de las sociedades en las que
+      las tiene, y la de BEACON no le confiere el control de METROTEL. Ninguna de ellas
+      incorpora, por lo tanto, otras empresas al conjunto de empresas afectadas. METROTEL
+      declaró, además, que ni BEACON ni sus accionistas controlan ni ejercen influencia
+      significativa sobre otra sociedad en el país.
+42.   Esta SCE considera que las cifras expuestas son consistentes con la documentación
+      acompañada y con los estados contables de METROTEL que el TDC ya consideró al
+      aprobarla como Adquirente. La adquisición del control de METROTEL por NIPPUR no
+      supera el umbral del artículo 9º de la LDC y no está sujeta a notificación.
+43.   En suma, la nueva estructura de control de METROTEL no altera el cumplimiento de los
+      requisitos del Adquirente evaluados en la Disposición TDC 28/2026. Por lo tanto,
+      METROTEL continúa reuniendo los requisitos de los artículos 9.1 y 16.1 del
+
+
+                                                                RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                Página 5 de 12
+      Condicionamiento y no se encuentra alcanzada por los supuestos de exclusión de sus
+      artículos 9.3 y 16.3.
+
+IV    EL CUMPLIMIENTO DEL CONDICIONAMIENTO
+
+IV.1. Las condiciones del artículo 44.1
+
+44.   El artículo 44.1 del Condicionamiento establece que el TDC declarará la aprobación
+      definitiva de la operación cuando se verifiquen tres condiciones:
+          “(a) Se hayan perfeccionado todas las desinversiones ordenadas en el Título II.”
+          “(b) Los acuerdos de compartición previstos en el Capítulo 1 del Título II se encuentren
+          celebrados, en vigor y operativos para el Adquirente al momento de solicitar la Aprobación
+          Definitiva.”
+          “(c) El Agente de Monitoreo haya emitido un informe en el que certifique que, a la fecha de
+          la solicitud de Aprobación Definitiva, no se registran incumplimientos graves e infundados
+          pendientes de subsanación de las obligaciones conductuales establecidas en el Título II.”
+45.   Según el artículo 44.2, las medidas conductuales siguen siendo exigibles después de la
+      aprobación definitiva, por los plazos establecidos en cada una de ellas. El artículo 44.3
+      dispone que la aprobación definitiva se instrumente por resolución del TDC dentro de los
+      treinta (30) días hábiles de verificadas las condiciones del artículo 44.1.
+46.   El 16 de octubre de 2026, TELECOM informó el cumplimiento del Condicionamiento,
+      acompañó los contratos definitivos celebrados con METROTEL y pidió que se tenga por
+      cumplido el Condicionamiento y se autorice la operación (IF-2026-100674881-APN-
+      DTD#JGM).
+IV.2. La aceptación de la oferta y los contratos definitivos
+
+47.   El 14 de octubre de 2026, el directorio de TELECOM (Acta N.° 502) y el de TELEFÓNICA
+      (Acta N.° 421) aceptaron la «Oferta Irrevocable N.° 1/2026». La parte pertinente del acta de
+      TELECOM se publicó en la Autopista de la Información Financiera de la Comisión Nacional
+      de Valores.
+48.   Ese mismo día se celebraron, mediante ofertas de METROTEL y cartas de aceptación de
+      TELECOM y de TELEFÓNICA, los cuatro instrumentos que integran la desinversión:
+      (a) «Acuerdo de Transferencia de Activos». Es el instrumento principal para la
+          implementación de la operación de desinversión. Regula la transferencia de las
+          bases de clientes móviles y de internet residencial, el espectro radioeléctrico, la
+          infraestructura física, otros activos y el personal, y las obligaciones de las Partes
+          Obligadas posteriores a la transferencia.
+      (b) «Acuerdo Marco de Compartición». Instrumenta los acuerdos de compartición
+          del artículo 8º del Condicionamiento y otros servicios de acceso a la red de las
+          Partes Obligadas.
+      (c) «Acuerdo de Servicios de Transición». Regula los servicios que las Partes
+          Obligadas prestan a METROTEL en forma transitoria, entre ellos el acceso a sus
+          sistemas de soporte a las operaciones y al negocio (OSS/BSS).
+
+
+
+                                                                      RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                      Página 6 de 12
+          (d) «Acuerdo de Licencia de Uso de Marca». Otorga a METROTEL una licencia
+              exclusiva y onerosa de la marca Tuenti en la República Argentina, para servicios
+              móviles a clientes empresariales y residenciales, y para servicios de banda ancha
+              fija y telefonía fija a clientes residenciales.
+49.       TELECOM acompañó el 16 de octubre de 2026 las cartas de aceptación de la oferta, los cuatro
+          contratos con sus respectivas cartas de aceptación y la parte pertinente de ambas actas de
+          directorio. Con ello quedan cumplidos los requerimientos de la Disposición TDC 28/2026 de
+          acompañar la constancia de aceptación de la oferta (artículo 4º) y los contratos definitivos
+          (artículo 6º).
+50.       Según informó el Agente de Monitoreo, la transferencia de los activos a METROTEL se
+          perfeccionó el 14 de octubre de 2026 y fue comunicada al TDC el 16 de octubre de 2026,
+          dentro del plazo de cinco (5) días hábiles del artículo 30.2 del Condicionamiento.
+IV.3. La desinversión del paquete móvil
+
+IV.3.1.    Base de clientes
+51.       El «Acuerdo de Transferencia de Activos» transfiere a METROTEL una cantidad de clientes
+          de servicios móviles que supera la base mínima de 6.000.000 del artículo 5.1 del
+          Condicionamiento y su distribución territorial.
+IV.3.2.    Composición de la cartera
+52.       El Agente de Monitoreo evaluó los criterios de selección de clientes en su informe
+          complementario del 28 de agosto de 2026 y volvió a hacerlo en su respuesta del 13 de
+          noviembre de 2026 al requerimiento de esta SCE del 28 de octubre de 2026 (IF-2026-
+          109795726-APN-DTD#JGM).
+53.       Esos criterios contemplan la distribución geográfica entre el Área Metropolitana de Buenos
+          Aires y el interior, la incorporación de la cartera Tuenti complementada con clientes de
+          prepago y de abono, y la priorización de perfiles por conveniencia, antigüedad, actividad y
+          concentración geográfica. El Agente de Monitoreo concluyó que el mix de clientes “... resulta
+          razonable y se encuentra, en términos generales, alineado con el racional de negocio expuesto por la
+          compañía, por lo que puede considerarse adecuado desde la perspectiva de su composición global”.
+54.       Esta SCE no advierte que la composición acordada resulte incompatible con el objetivo del
+          remedio, de modo que se cumple el artículo 5.2 del Condicionamiento. Con ella, las Partes
+          Obligadas precisaron la composición definitiva de la base de clientes móviles que les había
+          requerido el artículo 5º, inc. a), de la Disposición TDC 28/2026.
+IV.3.3.    Migración
+55.       La transferencia comprende la migración de los contratos, la numeración, el historial, las
+          condiciones, el saldo no consumido de los clientes de prepago y las promociones aplicables,
+          como exige el artículo 5.3. Según informó el Agente de Monitoreo, el 1 de octubre de 2026 la
+          Subsecretaría de Defensa del Consumidor y Lealtad Comercial aprobó el proceso de
+          comunicación del cambio de prestador a los clientes.
+IV.3.4.    Espectro radioeléctrico
+56.       El «Acuerdo de Transferencia de Activos» prevé que TELECOM y TELEFÓNICA cedan a
+          METROTEL derechos de uso de espectro radioeléctrico por región o localidad, identificados
+
+                                                                         RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                         Página 7 de 12
+          en su anexo 3.1(ii), conforme lo asignado por el ENTE NACIONAL DE COMUNICACIONES
+          (ENACOM).
+57.       Con la cesión, METROTEL pasa a ser titular de esas asignaciones como operador de red,
+          como exige el artículo 6.1. La cesión se pactó en forma simultánea con la transferencia de la
+          base de clientes, como exige el artículo 6.4.
+58.       A su vez, METROTEL otorga a las Partes Obligadas un derecho de uso oneroso sobre una
+          parte del espectro cedido, distinta de la que es objeto de la desinversión (cláusula 3.7, inc. c),
+          del «Acuerdo de Transferencia de Activos»).
+59.       El artículo 6.1 fija como referencia de magnitud una cesión del orden de sesenta (60) MHz al
+          Adquirente. Descontado el espectro sujeto al derecho de uso de las Partes Obligadas, el
+          espectro a disposición exclusiva de METROTEL queda en el orden de los sesenta (60) MHz,
+          en línea con esa referencia.
+60.       Las Partes Obligadas, por su parte, devuelven al ENACOM el espectro previsto en el artículo
+          6.1, del orden de veinte (20) MHz: diez (10) MHz en la Región Norte y diez (10) MHz en la
+          Región Sur. Según informó el Agente de Monitoreo, el 15 de octubre de 2026 se solicitó al
+          ENACOM la autorización de la cesión de las asignaciones de frecuencias a METROTEL y el
+          16 de octubre de 2026 se le informó la devolución de bandas.
+61.       La cesión, la devolución y el derecho de uso a favor de las Partes Obligadas quedan sujetos
+          a la autorización y a la intervención del ENACOM, conforme el artículo 6.2 del
+          Condicionamiento y la normativa aplicable.
+IV.3.5.    Acceso a sistemas y capacidad de red
+62.       El «Acuerdo de Servicios de Transición» garantiza a METROTEL el acceso a los sistemas
+          OSS/BSS de las Partes Obligadas, en cumplimiento con el artículo 6.3 del Condicionamiento.
+IV.3.6.    Infraestructura
+63.       METROTEL ejerció parcialmente la opción del artículo 7º del Condicionamiento. El paquete
+          se transfiere a un único Adquirente, como exige el artículo 9.2.
+IV.3.7.    Otros activos y personal
+64.       El «Acuerdo de Transferencia de Activos» comprende, además, un stock de tarjetas SIM, la
+          numeración móvil asignada, códigos de señalización, el código de red móvil y vehículos.
+          Según informó el Agente de Monitoreo, al 19 de octubre de 2026 la mayoría de los líderes de
+          equipo había aceptado su transferencia a METROTEL.
+IV.4. La desinversión del paquete de internet residencial
+
+65.       El «Acuerdo de Transferencia de Activos» transfiere a METROTEL una cantidad de clientes
+          de internet residencial en las veintiocho (28) localidades del artículo 13.1 del
+          Condicionamiento, con la línea de telefonía fija que tienen asociada. La cartera supera los
+          211.400 abonados de esa norma.
+66.       En la Ciudad Autónoma de Buenos Aires se transfiere la red de fibra óptica hasta el hogar
+          (FTTH) desplegada por TELEFÓNICA, junto con los abonados conectados a ella, como exige
+          el artículo 15.4. La transferencia incluye la cesión de los contratos accesorios a esa red, el
+          derecho de uso de los postes asociados, y el equipamiento de núcleo de red, cuya
+          transferencia admite el artículo 15.2 cuando media acuerdo entre las partes.
+
+
+                                                                       RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                       Página 8 de 12
+67.   En el resto de las localidades, la cesión de la cartera se combina con la apertura de la red de
+      acceso de las Partes Obligadas en formato mayorista, prevista en el segundo párrafo del
+      artículo 14.1 del Condicionamiento. Se instrumenta mediante el «Contrato de Conectividad
+      Fija – Alquiler de Puertos Red FTTH», anexo al «Acuerdo Marco de Compartición», que
+      permite a METROTEL prestar el servicio a sus propios clientes en forma independiente
+      dentro de las zonas de cobertura definidas en cada localidad. Con ello, las Partes Obligadas
+      precisaron la modalidad de desinversión de internet residencial fuera de la Ciudad
+      Autónoma de Buenos Aires, tal como les había requerido el artículo 5º, inc. b), de la
+      Disposición TDC 28/2026.
+IV.5. El estado de la migración de clientes
+
+68.   Según el «Acuerdo de Transferencia de Activos», la cesión de cada cliente se torna efectiva
+      en la fecha en que se le notifica, dentro de un plazo máximo de noventa (90) días desde la
+      aceptación de la oferta. La notificación es gradual y depende de las condiciones técnicas de
+      la migración.
+69.   Según informó el Agente de Monitoreo a partir del panel de seguimiento al que tiene acceso,
+      al 11 de noviembre de 2026 se había cedido el 87,8% de los clientes móviles y el 65,3% de los
+      clientes de internet residencial. Las Partes Obligadas estiman terminar la migración a fines
+      de noviembre de 2026.
+70.   A criterio de esta SCE, la desinversión está materialmente cumplida. Los instrumentos que
+      perfeccionan la transferencia están celebrados, la transferencia se perfeccionó el 14 de
+      octubre de 2026 y la migración de clientes avanza dentro del plazo contractual. Los actos
+      pendientes —la conclusión de la migración y la autorización del ENACOM para la cesión
+      del espectro— son de ejecución.
+71.   Su conclusión queda bajo la supervisión del Agente de Monitoreo, que deberá informarla, y
+      la cesión del espectro, sujeta a la autorización del ENACOM. Se cumple la condición del
+      artículo 44.1, inc. a), del Condicionamiento.
+IV.6. Los acuerdos de compartición
+
+72.   El «Acuerdo Marco de Compartición» se celebró el 14 de octubre de 2026, en forma
+      simultánea con el «Acuerdo de Transferencia de Activos». Comprende los cuatro acuerdos
+      del artículo 8.1 del Condicionamiento:
+      (a) RAN sharing (artículo 8.1, inc. a).
+      (b) Roaming nacional (artículo 8.1, inc. b).
+      (c) Roaming internacional (artículo 8.1, inc. c), sujeto a los consentimientos de los
+          operadores del exterior.
+      (d) Co-ubicación de infraestructura pasiva (artículo 8.1, inc. d).
+73.   Según informó el Agente de Monitoreo, todos superan o igualan la duración mínima de tres
+      (3) años del artículo 8.2.
+74.   El «Acuerdo Marco de Compartición» dispone que las controversias que surjan
+      exclusivamente respecto de las condiciones de los cuatro acuerdos del artículo 8.1 serán
+      resueltas en instancia administrativa por el ENACOM, como exige el artículo 8.3.
+75.   El Agente de Monitoreo verificó que los acuerdos de compartición se encuentran celebrados,
+      en vigor y operativos, en su primer reporte trimestral del 22 de octubre de 2026 (IF-2026-
+
+                                                                 RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                 Página 9 de 12
+      102639010-APN-DTD#JGM) y en su informe del 13 de noviembre de 2026. Se cumple la
+      condición del artículo 44.1, inc. b), del Condicionamiento.
+IV.7. El informe del Agente de Monitoreo
+
+76.   El 13 de noviembre de 2026 el Agente de Monitoreo presentó el informe del artículo 44.1, inc.
+      c), del Condicionamiento (IF-2026-109797294-APN-DTD#JGM). Siguiendo su plan detallado
+      de monitoreo del 28 de agosto de 2026, verificó las obligaciones conductuales de los cuatro
+      capítulos del Título II:
+      (a) Telefonía móvil: el acceso transitorio a OSS/BSS (artículo 6.3), las obligaciones del
+          período de transición (artículo 10.1) y las posteriores al Cierre (artículo 11.1).
+      (b) Internet residencial: las obligaciones en las diecisiete (17) localidades sin
+          desinversión (artículo 17.1) y el acceso mayorista (artículo 18.1).
+      (c) Servicios corporativos: los compromisos de conducta del artículo 20.1.
+      (d) Servicios mayoristas: la igualdad de acceso y la continuidad de los contratos
+          mayoristas (artículos 21.3, 22.1, 22.2 y 22.3).
+77.   Para ello se basó en declaraciones juradas y memorandos de TELECOM, en la revisión de
+      muestras de contratos y órdenes de servicio, y en constancias notariales de las páginas web
+      de las Partes Obligadas. Concluyó que no se registran incumplimientos graves e infundados
+      pendientes de subsanación.
+78.   Respecto de la prohibición de resolver unilateralmente contratos mayoristas (artículo 22.3),
+      el Agente de Monitoreo señaló que su cumplimiento efectivo deberá seguir validándose
+      durante los cinco (5) años de vigencia de la obligación, lo cual es consistente con el artículo
+      44.2 del Condicionamiento.
+79.   Se cumple la condición del artículo 44.1, inc. c), del Condicionamiento.
+IV.8. Las obligaciones que subsisten
+
+80.   La aprobación definitiva no extingue las obligaciones conductuales, que siguen siendo
+      exigibles por los plazos establecidos en cada una de ellas (artículo 44.2). Entre ellas, la
+      prohibición de readquirir los activos desinvertidos durante cinco (5) años y las de no
+      contactar proactivamente a los clientes transferidos ni utilizar su base de datos con fines
+      comerciales durante dos (2) años, contados desde el Cierre (artículo 11.1).
+81.   El Agente de Monitoreo continúa en funciones y debe presentar reportes trimestrales
+      durante toda la vigencia del remedio (artículo 36.1, inc. b). Esta SCE conserva la supervisión
+      y el control del cumplimiento del Condicionamiento, conforme el artículo 4º de la Resolución
+      TDC 38/2026.
+82.   La aprobación definitiva tampoco importa pronunciamiento sobre las autorizaciones,
+      registros y aprobaciones regulatorias exigibles para la implementación de la operación, en
+      particular sobre la cesión y la devolución de espectro radioeléctrico, el derecho de uso de
+      espectro otorgado a las Partes Obligadas y la cesión de códigos de señalización y de red
+      móvil, cuya consideración corresponde al ENACOM.
+IV.9. Conclusión sobre el artículo 44.1
+
+83.   Por lo expuesto en esta sección, esta SCE concluye que:
+
+
+                                                                  RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                  Página 10 de 12
+      (a) se han perfeccionado las desinversiones ordenadas en el Título II del
+          Condicionamiento;
+      (b) los acuerdos de compartición del Capítulo 1 del Título II del Condicionamiento se
+          encuentran celebrados, en vigor y operativos;
+      (c) el Agente de Monitoreo certificó que no se registran incumplimientos graves e
+          infundados pendientes de subsanación de las obligaciones conductuales del Título
+          II;
+      (d) y, en consecuencia, se verifican las condiciones del artículo 44.1 del
+          Condicionamiento para la aprobación definitiva de la operación.
+
+V     CONCLUSIONES
+84.   Por lo expuesto, esta SECRETARÍA DE CONCENTRACIONES ECONÓMICAS, conforme el
+      artículo 4º de la Resolución TDC 38/2026 y el artículo 44 del condicionamiento aprobado
+      como su «Anexo I», recomienda al TRIBUNAL DE DEFENSA DE LA COMPETENCIA:
+      (a) tener por informado el cambio de control indirecto de C.P.S. COMUNICACIONES
+          S.A. comunicado el 13 de octubre de 2026, y por acreditado que continúa
+          reuniendo los requisitos de los artículos 9.1 y 16.1 del condicionamiento y que no
+          se encuentra alcanzada por los supuestos de exclusión de sus artículos 9.3 y 16.3;
+      (b) tener por cumplidas las condiciones del artículo 44.1 del condicionamiento y
+          autorizar la operación consistente en la adquisición del control exclusivo sobre
+          TELEFÓNICA MÓVILES ARGENTINA S.A. y sus subsidiarias por parte de
+          TELECOM ARGENTINA S.A., en los términos del artículo 14, inc. a), de la Ley
+          27.442;
+      (c) requerir a TOGETHER BUSINESS CONSULTING S.R.L., en su carácter de Agente
+          de Monitoreo, que informe la conclusión de la migración de clientes dentro de los
+          diez (10) días de producida, y a TELECOM ARGENTINA S.A. y a TELEFÓNICA
+          MÓVILES ARGENTINA S.A. que acrediten la autorización del ENTE NACIONAL
+          DE COMUNICACIONES para la cesión del espectro radioeléctrico dentro de los
+          diez (10) días de obtenida;
+      (d) hacer saber a TELECOM ARGENTINA S.A. y a TELEFÓNICA MÓVILES
+          ARGENTINA S.A. que las obligaciones conductuales del condicionamiento siguen
+          siendo exigibles por sus plazos, que el Agente de Monitoreo continúa en funciones
+          y que esta SECRETARÍA DE CONCENTRACIONES ECONÓMICAS conserva su
+          supervisión;
+      (e) hacer saber que la aprobación no importa pronunciamiento sobre las
+          autorizaciones regulatorias que corresponden al ENTE NACIONAL DE
+          COMUNICACIONES;
+      (f) y notificar la resolución que se dicte y el presente dictamen al ENTE NACIONAL
+          DE COMUNICACIONES (ENACOM), a la COMISIÓN NACIONAL DE
+          VALORES (CNV) y a la INSPECCIÓN GENERAL DE JUSTICIA (IGJ).
+
+
+
+                                                                RE-2026-114720430-APN-SCE#ANC
+
+
+                                                                Página 11 de 12
+85.   Elévese el presente dictamen al TRIBUNAL DE DEFENSA DE LA COMPETENCIA, a sus
+      efectos.
+
+
+
+
+                                                     RE-2026-114720430-APN-SCE#ANC
+
+
+                                                     Página 12 de 12
+                                                    República Argentina - Poder Ejecutivo Nacional
+                                                            Año de la Grandeza Argentina
+
+                                                             Hoja Adicional de Firmas
+                                                                Dictamen Técnico
+
+Número: RE-2026-114720430-APN-SCE#ANC
+
+                                                                                                       CIUDAD DE BUENOS AIRES
+                                                                                                     Viernes 27 de Noviembre de 2026
+
+Referencia: Inc. V - Conc. 2025 - Dictamen SCE [ Art. 14, inc. a), de la Ley 27.442 ]
+
+
+El documento fue importado por el sistema GEDO con un total de 12 pagina/s.
+
+
+
+
+Digitally signed by GESTION DOCUMENTAL ELECTRONICA - GDE
+Date: 2026.11.27 13:06:39 -03:00
+
+
+Germán Augusto Zamorano
+Secretario
+Secretaría de Concentraciones Económicas
+Autoridad Nacional de la Competencia
+
+
+
+
+                                                                                                        Digitally signed by GESTION DOCUMENTAL
+                                                                                                        ELECTRONICA - GDE
+                                                                                                        Date: 2026.11.27 13:06:39 -03:00
+
