@@ -1,0 +1,49 @@
+name: Incorporar documentos subidos a entrada/
+
+on:
+  push:
+    branches: [main]
+    paths: ["entrada/**", "scripts/incorporar.py", ".github/workflows/incorporar.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  incorporar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa
+          pip install -q requests beautifulsoup4 pytest
+
+      - name: Pruebas
+        run: python -m pytest -q tests
+
+      - name: Incorporar
+        run: |
+          set -o pipefail
+          python scripts/incorporar.py | tee resultado.txt
+          cat resultado.txt >> "$GITHUB_STEP_SUMMARY"
+          rm resultado.txt
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "actualizador-automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A datos texto entrada
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -q -m "Carga automática desde entrada/ $(date -u +%Y-%m-%d)"
+            git pull -q --rebase && git push
+          fi
