@@ -28,6 +28,7 @@ import time
 from pathlib import Path
 
 import requests
+import fecha_acto
 from bs4 import BeautifulSoup
 
 BASE = "https://cndc.produccion.gob.ar"
@@ -36,7 +37,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 INDICE = RAIZ / "datos" / "indice.csv"
 TEXTO = RAIZ / "texto"
 CAMPOS = [
-    "id", "tipo", "caratula", "dictamen", "resolucion", "fecha", "pdf_url",
+    "id", "tipo", "caratula", "dictamen", "resolucion", "fecha", "fecha_acto", "fecha_control", "pdf_url",
     "pdf_bytes", "paginas", "metodo_texto", "palabras", "actualizado",
     "expediente", "industria", "tipo_concentracion", "fuentes", "datos_anc", "sha1", "nota",
 ]
@@ -210,7 +211,10 @@ def _guardar_texto(indice: dict[str, dict], fila: dict, sha1: str, txt: str, pag
     fila.update({"sha1": sha1, "paginas": paginas, "pdf_bytes": fila.get("pdf_bytes") or pdf_bytes,
                  "actualizado": time.strftime("%Y-%m-%d")})
     if previo:
-        fila.update({"metodo_texto": f"duplicado_de:{previo}", "palabras": ""})
+        mismo = indice[previo].get("expediente") == fila.get("expediente")
+        acto = indice[previo].get("fecha_acto", "") if mismo else ""
+        fila.update({"metodo_texto": f"duplicado_de:{previo}", "palabras": "", "fecha_acto": acto,
+                     "fecha_control": fecha_acto.estado(fila, acto)})
         return
     if metodo == "pendiente_ocr":
         fila.update({"metodo_texto": metodo, "palabras": ""})
@@ -218,7 +222,11 @@ def _guardar_texto(indice: dict[str, dict], fila: dict, sha1: str, txt: str, pag
     destino = TEXTO / fila["tipo"] / f"{fila['id']}.txt"
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(_cabecera(fila, metodo) + txt, encoding="utf-8")
-    fila.update({"metodo_texto": metodo, "palabras": len(re.findall(r"\w+", txt))})
+    acto, control = fecha_acto.comparar(fila, txt)
+    fila.update({"metodo_texto": metodo, "palabras": len(re.findall(r"\w+", txt)),
+                 "fecha_acto": acto, "fecha_control": control})
+    if control in ("distinta", "revisar"):
+        print(f"  AVISO {fila['id']}: el buscador dice {fila['fecha']} y el acto, {acto or 'otra fecha y otro número'}")
 
 
 def _cabecera(fila: dict, metodo: str) -> str:

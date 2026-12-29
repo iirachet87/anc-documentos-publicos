@@ -36,6 +36,9 @@ jobs:
           cat resultado.txt >> "$GITHUB_STEP_SUMMARY"
           rm resultado.txt
 
+      - name: Controlar las fechas contra el texto
+        run: python scripts/fecha_acto.py --control
+
       - name: Guardar cambios
         run: |
           git config user.name "actualizador-automatico"

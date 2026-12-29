@@ -113,6 +113,11 @@ def main(raiz: Path = actualizar.RAIZ) -> int:
     for f in hay:
         f.unlink()
     print(f"Incorporados {hechos} documentos: " + ", ".join(f["id"] for f in filas))
+    for f in filas:
+        r = indice[f["id"]]
+        print({"coincide": f"Fecha comprobada en {f['id']}: {r['fecha']}",
+               "distinta": f"FECHA DISTINTA en {f['id']}: el buscador dice {r['fecha']} y el acto es del {r['fecha_acto']}",
+               }.get(r.get("fecha_control"), f"FECHA SIN COMPROBAR en {f['id']}: abrir el PDF y mirarla"))
     return 0
 
 

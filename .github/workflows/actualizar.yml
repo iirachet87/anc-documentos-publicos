@@ -65,6 +65,11 @@ jobs:
           MAX="${{ github.event.inputs.max_textos }}"
           python scripts/actualizar.py --textos --max "${MAX:-400}" --minutos 280
 
+      - name: Controlar las fechas contra el texto
+        run: |
+          python scripts/fecha_acto.py
+          python scripts/fecha_acto.py --control
+
       - name: Guardar cambios
         run: |
           git config user.name "actualizador-automatico"
